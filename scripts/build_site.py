@@ -344,6 +344,8 @@ def main():
             snippet = "Repository asset manifest (1,143+ PNG files)."
         else:
             body_html, toc = render_wiki_body(raw, media_map, page_lookup)
+            m_src = re.search(r"<!--\s*sources:\s*(.+?)\s*-->", raw, re.S)
+            sources = [s.strip() for s in re.split(r"[,;\n]+", m_src.group(1)) if s.strip()] if m_src else []
             m_title = re.search(r"^(?:=|#)\s*(.+?)\s*(?:=)?$", raw, re.M)
             title = html.unescape(re.sub(r"'''|''|<[^>]+>", "", m_title.group(1)).strip()) if m_title else p.stem.replace("_", " ")
             plain = re.sub(r"<[^>]+>", " ", body_html)
@@ -359,6 +361,7 @@ def main():
             "section": section,
             "html": body_html,
             "toc": toc,
+            "sources": sources if pid != "Templates/IMAGE_MANIFEST" else [],
             "bytes": len(raw.encode("utf-8")),
         }, ensure_ascii=False), encoding="utf-8")
 

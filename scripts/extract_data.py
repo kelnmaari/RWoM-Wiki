@@ -145,11 +145,17 @@ def count_defs_in(mod_dir: Path) -> dict:
     return counts
 
 
-def extract_addon_catalog_entries(mod_dir: Path) -> list[dict]:
-    """Extract concise real Def summaries (buildings, items, recipes, research, hediffs) for each addon."""
+def extract_addon_catalog_entries(mod_dir: Path) -> tuple[list[dict], list[str]]:
+    """Extract concise real Def summaries (buildings, items, recipes, research, hediffs) and exact source file paths."""
     defs_dir = mod_dir / "v1.7" / "Defs"
     if not defs_dir.exists():
-        return []
+        src_only = []
+        if (mod_dir / "About" / "About.xml").exists():
+            src_only.append("About/About.xml")
+        for cp in sorted(mod_dir.rglob("*.cs")):
+            if "obj" not in cp.parts and "bin" not in cp.parts:
+                src_only.append(cp.relative_to(mod_dir).as_posix())
+        return [], src_only
     entries = []
     for xml_path in sorted(defs_dir.rglob("*.xml")):
         root = safe_parse_xml(xml_path)
@@ -210,7 +216,19 @@ def extract_addon_catalog_entries(mod_dir: Path) -> list[dict]:
                 "extra": extra,
                 "source": xml_path.name,
             })
-    return entries
+    # Collect exact repo-relative XML/CS source file paths for GitHub footer links
+    source_files = []
+    defs_dir = mod_dir / "v1.7" / "Defs"
+    if (mod_dir / "About" / "About.xml").exists():
+        source_files.append("About/About.xml")
+    if defs_dir.exists():
+        for xp in sorted(defs_dir.rglob("*.xml")):
+            source_files.append(xp.relative_to(mod_dir).as_posix())
+    for cp in sorted(mod_dir.rglob("*.cs")):
+        if "obj" not in cp.parts and "bin" not in cp.parts:
+            source_files.append(cp.relative_to(mod_dir).as_posix())
+
+    return entries, source_files
 
 
 def extract_keyed_lang_map(mod_dir: Path, rel_glob: str) -> dict[str, dict[str, str]]:
@@ -328,8 +346,23 @@ def extract_bestiary() -> list[dict]:
         r["sprites"] = views
         result.append(r)
 
-    # Save affinity/repro labels too
+    # Save affinity/repro labels + authoritative source links for footer attribution
+    src_files = [
+        "v1.7/Defs/Races_Pure.xml",
+        "v1.7/Defs/Races_Anima.xml",
+        "v1.7/Defs/Races_Wild.xml",
+        "v1.7/Defs/Races_Necrotic.xml",
+        "v1.7/Defs/Races_Void.xml",
+        "v1.7/Defs/Things_Items.xml",
+        "v1.7/Defs/Bestiary_Families.xml",
+        "Source/TorannMagic.AethericBestiary/BestiaryComps.cs",
+        "Source/TorannMagic.AethericBestiary/ModdedBiomeFallback.cs",
+        "Source/TorannMagic.AethericBestiary/AetherTradeCompat.cs",
+        "Source/TorannMagic.AethericBestiary/Dialog_AethericBestiary.cs",
+    ]
     return {
+        "repoUrl": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary",
+        "sourceFiles": src_files,
         "creatures": result,
         "affinityLabels": {
             af: keyed_i18n.get(f"TM_AB_Affinity_{af}", {})
@@ -377,7 +410,7 @@ def main():
         about = read_about(d)
         counts = count_defs_in(d)
         cs_count = sum(1 for _ in d.rglob("*.cs"))
-        catalog = extract_addon_catalog_entries(d)
+        catalog, source_files = extract_addon_catalog_entries(d)
         # Copy Preview.png to public/addons/<name>_Preview.png
         prev_src = d / "About" / "Preview.png"
         prev_rel = ""
@@ -388,10 +421,12 @@ def main():
             prev_rel = f"addons/{d.name}_Preview.png"
         addons.append({
             "id": d.name,
+            "repoUrl": f"https://github.com/kelnmaari/{d.name}",
             "about": about,
             "counts": counts,
             "csFiles": cs_count,
             "preview": prev_rel,
+            "sourceFiles": source_files,
             "catalogCount": len(catalog),
             "catalog": catalog,
         })

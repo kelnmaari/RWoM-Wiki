@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 15:02 UTC",
+  "generatedAt": "2026-12-27 15:06 UTC",
   "mainMod": {
     "about": {
       "name": "A RimWorld of Magic: Aetheric",
@@ -161,6 +161,7 @@
   "addons": [
     {
       "id": "RWOM-Aether-Appliance",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Aether-Appliance",
       "about": {
         "name": "RWoM: Aether Appliances",
         "packageId": "huginn.rwom.aetherappliances",
@@ -197,6 +198,17 @@
       },
       "csFiles": 9,
       "preview": "addons/RWOM-Aether-Appliance_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/TM_AetherAppliances_Defs.xml",
+        "Source/TorannMagic.AetherAppliances/AetherApplianceBuildings.cs",
+        "Source/TorannMagic.AetherAppliances/AetherAppliancesStartup.cs",
+        "Source/TorannMagic.AetherAppliances/AetherImpurityProfile.cs",
+        "Source/TorannMagic.AetherAppliances/AetherRecipeMirror.cs",
+        "Source/TorannMagic.AetherAppliances/AetherResearchCompat.cs",
+        "Source/TorannMagic.AetherAppliances/AetherSaveStorageCompat.cs",
+        "Source/TorannMagic.AetherAppliances/CompAetherConsumer.cs"
+      ],
       "catalogCount": 21,
       "catalog": [
         {
@@ -465,6 +477,7 @@
     },
     {
       "id": "RWOM-Aether-Bastion",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Aether-Bastion",
       "about": {
         "name": "RWoM: Aether Bastion",
         "packageId": "huginn.rwom.aetherbastion",
@@ -501,6 +514,11 @@
       },
       "csFiles": 3,
       "preview": "addons/RWOM-Aether-Bastion_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/AetherBastion_Defs.xml",
+        "Source/TorannMagic.AetherBastion/AetherBastion.cs"
+      ],
       "catalogCount": 5,
       "catalog": [
         {
@@ -558,6 +576,7 @@
     },
     {
       "id": "RWOM-Aether-Crystalloid",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Aether-Crystalloid",
       "about": {
         "name": "RWoM: Aetheric Crystalloid",
         "packageId": "huginn.rwom.aethericcrystalloid",
@@ -599,6 +618,35 @@
       },
       "csFiles": 8,
       "preview": "addons/RWOM-Aether-Crystalloid_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/AbilityDefs/TM_AC_Abilities.xml",
+        "v1.7/Defs/DamageDefs/TM_AC_DamageDefs.xml",
+        "v1.7/Defs/FactionDefs/TM_AC_Factions.xml",
+        "v1.7/Defs/GeneDefs/TM_AC_Genes.xml",
+        "v1.7/Defs/HediffDefs/TM_AC_ConstructHediffs.xml",
+        "v1.7/Defs/HediffDefs/TM_AC_Hediffs.xml",
+        "v1.7/Defs/PawnKindDefs/TM_AC_PawnKinds.xml",
+        "v1.7/Defs/ResearchProjectDefs/TM_AC_Research.xml",
+        "v1.7/Defs/Scenarios/TM_AC_Scenarios.xml",
+        "v1.7/Defs/Storyteller/TM_AC_Incidents.xml",
+        "v1.7/Defs/ThingDefs_Buildings/TM_AC_Buildings.xml",
+        "v1.7/Defs/ThingDefs_Buildings/TM_AC_ConstructBuildings.xml",
+        "v1.7/Defs/ThingDefs_Buildings/TM_AC_Royalty.xml",
+        "v1.7/Defs/ThingDefs_Misc/TM_AC_Apparel.xml",
+        "v1.7/Defs/ThingDefs_Misc/TM_AC_Items.xml",
+        "v1.7/Defs/ThingDefs_Misc/TM_AC_Weapons.xml",
+        "v1.7/Defs/ThingDefs_Race/TM_AC_Constructs.xml",
+        "v1.7/Defs/ThingDefs_Race/TM_AC_ThetaPrism.xml",
+        "v1.7/Defs/TraitDefs/TM_AC_Traits.xml",
+        "v1.7/Defs/XenotypeDefs/TM_AC_Xenotypes.xml",
+        "Source/TorannMagic.AethericCrystalloid/AetherCrystalloidConstructs.cs",
+        "Source/TorannMagic.AethericCrystalloid/AetherCrystalloidIndustry.cs",
+        "Source/TorannMagic.AethericCrystalloid/AetherCrystalloidSymbiosis.cs",
+        "Source/TorannMagic.AethericCrystalloid/AethericCrystalloidDefOf.cs",
+        "Source/TorannMagic.AethericCrystalloid/AethericCrystalloidStartup.cs",
+        "Source/TorannMagic.AethericCrystalloid/CrystalloidAbilities.cs"
+      ],
       "catalogCount": 88,
       "catalog": [
         {
@@ -1457,6 +1505,7 @@
     },
     {
       "id": "RWOM-Aether-Ecology",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Aether-Ecology",
       "about": {
         "name": "RWoM: Aether Ecology",
         "packageId": "huginn.rwom.aetherecology",
@@ -1493,6 +1542,11 @@
       },
       "csFiles": 3,
       "preview": "addons/RWOM-Aether-Ecology_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/AetherEcology_Defs.xml",
+        "Source/TorannMagic.AetherEcology/AetherEcology.cs"
+      ],
       "catalogCount": 16,
       "catalog": [
         {
@@ -1644,6 +1698,7 @@
     },
     {
       "id": "RWOM-Aether-Medicine",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Aether-Medicine",
       "about": {
         "name": "RWoM: Aether Medicine",
         "packageId": "huginn.rwom.aethermedicine",
@@ -1682,6 +1737,13 @@
       },
       "csFiles": 4,
       "preview": "addons/RWOM-Aether-Medicine_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/AetherDiseases_Defs.xml",
+        "v1.7/Defs/AetherMedicine_Defs.xml",
+        "Source/TorannMagic.AetherMedicine/AetherDiseases.cs",
+        "Source/TorannMagic.AetherMedicine/AetherMedicine.cs"
+      ],
       "catalogCount": 34,
       "catalog": [
         {
@@ -2033,6 +2095,7 @@
     },
     {
       "id": "RWOM-Aether-Realms",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Aether-Realms",
       "about": {
         "name": "RWoM: Aether Realms",
         "packageId": "huginn.rwom.aetherrealms",
@@ -2069,6 +2132,27 @@
       },
       "csFiles": 19,
       "preview": "addons/RWOM-Aether-Realms_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/TM_AetherRealms_Defs.xml",
+        "Source/TorannMagic.AetherRealms/AetherRealmProfiles.cs",
+        "Source/TorannMagic.AetherRealms/AetherRealmsDefCache.cs",
+        "Source/TorannMagic.AetherRealms/AetherRealmsModSettings.cs",
+        "Source/TorannMagic.AetherRealms/AetherRealmsStartup.cs",
+        "Source/TorannMagic.AetherRealms/AetherShaderVfx.cs",
+        "Source/TorannMagic.AetherRealms/AetherSkillUtility.cs",
+        "Source/TorannMagic.AetherRealms/Building_AetherCrystalOutcrop.cs",
+        "Source/TorannMagic.AetherRealms/Building_AetherReliquary.cs",
+        "Source/TorannMagic.AetherRealms/Building_AetherRiftGate.cs",
+        "Source/TorannMagic.AetherRealms/CompAetherRiftFeed.cs",
+        "Source/TorannMagic.AetherRealms/GameCondition_AetherRealmAtmosphere.cs",
+        "Source/TorannMagic.AetherRealms/GenStep_AetherRealm.cs",
+        "Source/TorannMagic.AetherRealms/HediffComp_AetherBoss.cs",
+        "Source/TorannMagic.AetherRealms/HediffComp_AetherMutant.cs",
+        "Source/TorannMagic.AetherRealms/MapComponent_AetherRealmEvents.cs",
+        "Source/TorannMagic.AetherRealms/MapComponent_AetherTelegraphs.cs",
+        "Source/TorannMagic.AetherRealms/MutantVisualPatches.cs"
+      ],
       "catalogCount": 14,
       "catalog": [
         {
@@ -2198,6 +2282,7 @@
     },
     {
       "id": "RWOM-Aether-Relics",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Aether-Relics",
       "about": {
         "name": "RWoM: Aether Relics",
         "packageId": "huginn.rwom.aetherrelics",
@@ -2234,6 +2319,11 @@
       },
       "csFiles": 3,
       "preview": "addons/RWOM-Aether-Relics_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/AetherRelics_Defs.xml",
+        "Source/TorannMagic.AetherRelics/AetherRelics.cs"
+      ],
       "catalogCount": 7,
       "catalog": [
         {
@@ -2310,6 +2400,7 @@
     },
     {
       "id": "RWOM-Aether-Trade",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Aether-Trade",
       "about": {
         "name": "RWoM: Aether Trade & Guilds",
         "packageId": "huginn.rwom.aethertrade",
@@ -2347,6 +2438,11 @@
       },
       "csFiles": 3,
       "preview": "addons/RWOM-Aether-Trade_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/AetherTrade_Defs.xml",
+        "Source/TorannMagic.AetherTrade/AetherTrade.cs"
+      ],
       "catalogCount": 7,
       "catalog": [
         {
@@ -2430,6 +2526,7 @@
     },
     {
       "id": "RWOM-Aether-Voyages",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Aether-Voyages",
       "about": {
         "name": "RWoM: Aether Voyages",
         "packageId": "huginn.rwom.aethervoyages",
@@ -2468,6 +2565,11 @@
       },
       "csFiles": 3,
       "preview": "addons/RWOM-Aether-Voyages_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/AetherVoyages_Defs.xml",
+        "Source/TorannMagic.AetherVoyages/AetherVoyages.cs"
+      ],
       "catalogCount": 2,
       "catalog": [
         {
@@ -2502,6 +2604,7 @@
     },
     {
       "id": "RWOM-Aetheric-Bestiary",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary",
       "about": {
         "name": "RWoM: Aetheric Bestiary",
         "packageId": "huginn.rwom.aethericbestiary",
@@ -2540,6 +2643,24 @@
       },
       "csFiles": 8,
       "preview": "addons/RWOM-Aetheric-Bestiary_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/Bestiary_Families.xml",
+        "v1.7/Defs/Buildings_Bestiary.xml",
+        "v1.7/Defs/Hediffs_Bestiary.xml",
+        "v1.7/Defs/Races_Anima.xml",
+        "v1.7/Defs/Races_Necrotic.xml",
+        "v1.7/Defs/Races_Pure.xml",
+        "v1.7/Defs/Races_Void.xml",
+        "v1.7/Defs/Races_Wild.xml",
+        "v1.7/Defs/Things_Items.xml",
+        "Source/TorannMagic.AethericBestiary/AethericBestiaryDefExtension.cs",
+        "Source/TorannMagic.AethericBestiary/AetherTradeCompat.cs",
+        "Source/TorannMagic.AethericBestiary/BestiaryComps.cs",
+        "Source/TorannMagic.AethericBestiary/Building_BestiaryStand.cs",
+        "Source/TorannMagic.AethericBestiary/Dialog_AethericBestiary.cs",
+        "Source/TorannMagic.AethericBestiary/ModdedBiomeFallback.cs"
+      ],
       "catalogCount": 92,
       "catalog": [
         {
@@ -3433,6 +3554,7 @@
     },
     {
       "id": "RWOM-Arcane-Academy",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Arcane-Academy",
       "about": {
         "name": "RWoM: Arcane Academy",
         "packageId": "huginn.rwom.arcaneacademy",
@@ -3470,6 +3592,11 @@
       },
       "csFiles": 3,
       "preview": "addons/RWOM-Arcane-Academy_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/ArcaneAcademy_Defs.xml",
+        "Source/TorannMagic.ArcaneAcademy/ArcaneAcademy.cs"
+      ],
       "catalogCount": 6,
       "catalog": [
         {
@@ -3544,6 +3671,7 @@
     },
     {
       "id": "RWOM-Elemental-Aether",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Elemental-Aether",
       "about": {
         "name": "RWoM: Elemental Aether",
         "packageId": "huginn.rwom.elementalaether",
@@ -3581,6 +3709,11 @@
       },
       "csFiles": 3,
       "preview": "addons/RWOM-Elemental-Aether_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/ElementalAether_Defs.xml",
+        "Source/TorannMagic.ElementalAether/ElementalAether.cs"
+      ],
       "catalogCount": 27,
       "catalog": [
         {
@@ -3874,6 +4007,7 @@
     },
     {
       "id": "RWOM-Metamagic",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Metamagic",
       "about": {
         "name": "RWoM: Metamagic",
         "packageId": "huginn.rwom.metamagic",
@@ -3910,6 +4044,18 @@
       },
       "csFiles": 9,
       "preview": "addons/RWOM-Metamagic_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/MetamagicAspectDefs.xml",
+        "v1.7/Defs/MetamagicBuildingsAndItems.xml",
+        "Source/TorannMagic.Metamagic/AltarAndJobs.cs",
+        "Source/TorannMagic.Metamagic/Dialog_AltarOfAspects.cs",
+        "Source/TorannMagic.Metamagic/MetamagicDecipherVfx.cs",
+        "Source/TorannMagic.Metamagic/MetamagicDefs.cs",
+        "Source/TorannMagic.Metamagic/MetamagicLibrary.cs",
+        "Source/TorannMagic.Metamagic/MetamagicPatches.cs",
+        "Source/TorannMagic.Metamagic/MetamagicStartup.cs"
+      ],
       "catalogCount": 4,
       "catalog": [
         {
@@ -3957,6 +4103,7 @@
     },
     {
       "id": "RWOM-Race-Support",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Race-Support",
       "about": {
         "name": "RWoM: Xenotype & Race Support",
         "packageId": "huginn.rwom.racesupport",
@@ -4005,6 +4152,24 @@
       },
       "csFiles": 16,
       "preview": "addons/RWOM-Race-Support_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/HediffDefs/RaceSupport_Hediffs.xml",
+        "Source/TorannMagic.RaceSupport/ArchetypePresets.cs",
+        "Source/TorannMagic.RaceSupport/CustomPresetDialogs.cs",
+        "Source/TorannMagic.RaceSupport/CustomPresetShare.cs",
+        "Source/TorannMagic.RaceSupport/FantasyCeBridge.cs",
+        "Source/TorannMagic.RaceSupport/Hediff_RacialBonus.cs",
+        "Source/TorannMagic.RaceSupport/RaceDetector.cs",
+        "Source/TorannMagic.RaceSupport/RaceSupportEngine.cs",
+        "Source/TorannMagic.RaceSupport/RaceSupportMod.cs",
+        "Source/TorannMagic.RaceSupport/RaceSupportModels.cs",
+        "Source/TorannMagic.RaceSupport/RaceSupportPatches.cs",
+        "Source/TorannMagic.RaceSupport/RaceSupportSettings.cs",
+        "Source/TorannMagic.RaceSupport/RaceSupportStartup.cs",
+        "Source/TorannMagic.RaceSupport/RaceSupportTheme.cs",
+        "Source/TorannMagic.RaceSupport/WorldComponent_RaceSupport.cs"
+      ],
       "catalogCount": 1,
       "catalog": [
         {

@@ -23,7 +23,7 @@ window.RWOM_UI = {
     bestiary_title: "Aetheric Bestiary (50 Creatures)", filter_all: "All", search_creatures: "Filter creatures, biomes, drops…",
     fallback_note: "This legacy article is currently shown in English. Full 9-language deep-dive mechanics rewrites roll out in Stages 2–3.",
     calc_title: "Aether Flow & Impurity Calculator", calc_desc: "Live reference model for ambient Aether density, dominant impurity effects, and Aether Medicine parasite pain scaling.",
-    toc_title: "On this page", synced_at: "Auto-extracted from v1.7/Defs on",
+    toc_title: "On this page", synced_at: "Auto-extracted from v1.7/Defs on", data_sources: "Data Sources (code & XML)",
     g_core: "Ecosystem", g_systems: "Core Mechanics", g_addons: "All 14 Addons", g_classes: "Classes", g_world: "World & Factions", g_docs: "Spells, Items & More"
   },
   ru: {
@@ -37,7 +37,7 @@ window.RWOM_UI = {
     bestiary_title: "Эфирный бестиарий (50 существ)", filter_all: "Все", search_creatures: "Поиск по имени, биому, дропу…",
     fallback_note: "Эта статья пока показана на английском. Полные подробные переводы всех 9 языков добавляются на Этапах 2–3.",
     calc_title: "Калькулятор потоков и примесей эфира", calc_desc: "Интерактивный расчёт плотности эфира, доминирующей примеси и роста боли при эфирных паразитах (Medicine).",
-    toc_title: "Содержание", synced_at: "Автовыгрузка из v1.7/Defs:",
+    toc_title: "Содержание", synced_at: "Автовыгрузка из v1.7/Defs:", data_sources: "Источники данных (код и XML)",
     g_core: "Экосистема", g_systems: "Механики ядра", g_addons: "Все 14 аддонов", g_classes: "Классы", g_world: "Мир и фракции", g_docs: "Заклинания и прочее"
   },
   zh: {
@@ -51,7 +51,7 @@ window.RWOM_UI = {
     bestiary_title: "以太兽典（50种生物）", filter_all: "全部", search_creatures: "筛选生物、群系、掉落…",
     fallback_note: "此旧版词条暂以英文显示。第 2–3 阶段将补齐全部 9 种语言的详尽机制翻译。",
     calc_title: "以太流与杂质计算器", calc_desc: "环境以太浓度、主导杂质效果以及以太寄生虫痛觉缩放参考。",
-    toc_title: "本页目录", synced_at: "提取自 v1.7/Defs：",
+    toc_title: "本页目录", synced_at: "提取自 v1.7/Defs：", data_sources: "数据来源（代码与 XML）",
     g_core: "生态系统", g_systems: "核心机制", g_addons: "全部 14 个扩展", g_classes: "职业", g_world: "世界与派系", g_docs: "法术与物品"
   },
   ja: {
@@ -65,7 +65,7 @@ window.RWOM_UI = {
     bestiary_title: "エーテル魔獣図鑑（50種）", filter_all: "すべて", search_creatures: "名前・バイオーム・ドロップで検索…",
     fallback_note: "この旧記事は現在英語で表示されています。ステージ2〜3で9言語すべての詳細解説を追加予定です。",
     calc_title: "エーテル流・不純物計算機", calc_desc: "環境エーテル濃度・不純物の効果・エーテル寄生虫の痛み計算リファレンス。",
-    toc_title: "目次", synced_at: "v1.7/Defs 自動抽出日時:",
+    toc_title: "目次", synced_at: "v1.7/Defs 自動抽出日時:", data_sources: "データ出典（コード・XML）",
     g_core: "エコシステム", g_systems: "コアシステム", g_addons: "全14アドオン", g_classes: "クラス", g_world: "世界と派閥", g_docs: "呪文・アイテム"
   },
   pt: {
@@ -79,7 +79,7 @@ window.RWOM_UI = {
     bestiary_title: "Bestiário Etéreo (50 criaturas)", filter_all: "Todas", search_creatures: "Filtrar criaturas, biomas, espólios…",
     fallback_note: "Este artigo legado está em inglês por enquanto. As traduções completas para 9 idiomas chegam nas Etapas 2–3.",
     calc_title: "Calculadora de Fluxo e Impurezas de Éter", calc_desc: "Modelo de referência para densidade de Éter, impureza dominante e dor de parasitas etéreos.",
-    toc_title: "Nesta página", synced_at: "Extraído de v1.7/Defs em",
+    toc_title: "Nesta página", synced_at: "Extraído de v1.7/Defs em", data_sources: "Fontes de dados (código e XML)",
     g_core: "Ecossistema", g_systems: "Mecânicas Principais", g_addons: "Todos os 14 Addons", g_classes: "Classes", g_world: "Mundo e Facções", g_docs: "Magias e Itens"
   },
   "pt-BR": {
@@ -93,7 +93,7 @@ window.RWOM_UI = {
     bestiary_title: "Bestiário Etéreo (50 criaturas)", filter_all: "Todas", search_creatures: "Filtrar criaturas, biomas, espólios…",
     fallback_note: "Este artigo legado está em inglês por enquanto. As traduções completas para 9 idiomas chegam nas Etapas 2–3.",
     calc_title: "Calculadora de Fluxo e Impurezas de Éter", calc_desc: "Modelo de referência para densidade de Éter, impureza dominante e dor de parasitas etéreos.",
-    toc_title: "Nesta página", synced_at: "Extraído de v1.7/Defs em",
+    toc_title: "Nesta página", synced_at: "Extraído de v1.7/Defs em", data_sources: "Fontes de dados (código e XML)",
     g_core: "Ecossistema", g_systems: "Mecânicas Principais", g_addons: "Todos os 14 Addons", g_classes: "Classes", g_world: "Mundo e Facções", g_docs: "Magias e Itens"
   },
   es: {
@@ -107,7 +107,7 @@ window.RWOM_UI = {
     bestiary_title: "Bestiario Etéreo (50 criaturas)", filter_all: "Todas", search_creatures: "Filtrar criaturas, biomas, botín…",
     fallback_note: "Este artículo heredado se muestra en inglés por ahora. Las traducciones completas a 9 idiomas llegan en las Etapas 2–3.",
     calc_title: "Calculadora de Flujo e Impurezas de Éter", calc_desc: "Modelo de referencia para densidad de Éter, impureza dominante y dolor de parásitos etéreos.",
-    toc_title: "En esta página", synced_at: "Extraído de v1.7/Defs el",
+    toc_title: "En esta página", synced_at: "Extraído de v1.7/Defs el", data_sources: "Fuentes de datos (código y XML)",
     g_core: "Ecosistema", g_systems: "Mecánicas Básicas", g_addons: "Los 14 Addons", g_classes: "Clases", g_world: "Mundo y Facciones", g_docs: "Hechizos y Objetos"
   },
   tr: {
@@ -121,7 +121,7 @@ window.RWOM_UI = {
     bestiary_title: "Eterik Yaratık Külliyatı (50 tür)", filter_all: "Tümü", search_creatures: "Yaratık, biyom, ganimet filtrele…",
     fallback_note: "Bu eski makale şimdilik İngilizce gösteriliyor. 9 dilde tam kapsamlı çeviriler 2–3. Aşamalarda eklenecektir.",
     calc_title: "Eter Akışı ve Safsızlık Hesaplayıcı", calc_desc: "Ortam Eter yoğunluğu, baskın safsızlık ve Eter paraziti ağrı ölçeklemesi referansı.",
-    toc_title: "Bu sayfada", synced_at: "v1.7/Defs çıkarma zamanı:",
+    toc_title: "Bu sayfada", synced_at: "v1.7/Defs çıkarma zamanı:", data_sources: "Veri kaynakları (kod ve XML)",
     g_core: "Ekosistem", g_systems: "Temel Mekanikler", g_addons: "14 Eklenti", g_classes: "Sınıflar", g_world: "Dünya ve Gruplar", g_docs: "Büyüler ve Eşyalar"
   },
   uk: {
@@ -135,7 +135,7 @@ window.RWOM_UI = {
     bestiary_title: "Ефірний бестіарій (50 істот)", filter_all: "Усі", search_creatures: "Фільтр за назвою, біомом, дропом…",
     fallback_note: "Ця стаття поки показана англійською. Повні детальні переклади всіма 9 мовами додаються на Етапах 2–3.",
     calc_title: "Калькулятор потоків і домішок ефіру", calc_desc: "Інтерактивний розрахунок щільності ефіру, домінуючої домішки та зростання болю при ефірних паразитах.",
-    toc_title: "Зміст", synced_at: "Автовивантаження з v1.7/Defs:",
+    toc_title: "Зміст", synced_at: "Автовивантаження з v1.7/Defs:", data_sources: "Джерела даних (код і XML)",
     g_core: "Екосистема", g_systems: "Механіки ядра", g_addons: "Усі 14 адонів", g_classes: "Класи", g_world: "Світ і фракції", g_docs: "Заклинання та інше"
   }
 };

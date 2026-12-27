@@ -1,4 +1,18 @@
 {
+  "repoUrl": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary",
+  "sourceFiles": [
+    "v1.7/Defs/Races_Pure.xml",
+    "v1.7/Defs/Races_Anima.xml",
+    "v1.7/Defs/Races_Wild.xml",
+    "v1.7/Defs/Races_Necrotic.xml",
+    "v1.7/Defs/Races_Void.xml",
+    "v1.7/Defs/Things_Items.xml",
+    "v1.7/Defs/Bestiary_Families.xml",
+    "Source/TorannMagic.AethericBestiary/BestiaryComps.cs",
+    "Source/TorannMagic.AethericBestiary/ModdedBiomeFallback.cs",
+    "Source/TorannMagic.AethericBestiary/AetherTradeCompat.cs",
+    "Source/TorannMagic.AethericBestiary/Dialog_AethericBestiary.cs"
+  ],
   "creatures": [
     {
       "defName": "AB_AetherManta",

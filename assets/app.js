@@ -14,6 +14,16 @@
   const t = (k) => (window.RWOM_UI[state.lang] && window.RWOM_UI[state.lang][k]) || window.RWOM_UI.en[k] || k;
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+  function renderSourcesFooter(items) {
+    if (!items || !items.length) return "";
+    const pills = items.map((it) => {
+      const url = typeof it === "string" ? it : it.url;
+      const label = typeof it === "string" ? it.replace(/^https:\/\/github\.com\/kelnmaari\/[^/]+\/blob\/main\//, "") : it.label;
+      return `<a class="source-pill" href="${esc(url)}" target="_blank" rel="noopener">↗ ${esc(label)}</a>`;
+    }).join("");
+    return `<footer class="sources-footer"><h4>${esc(t("data_sources"))}</h4><div class="sources-list">${pills}</div></footer>`;
+  }
+
   function parseRoute() {
     const raw = (location.hash || "#/en/home").replace(/^#\/?/, "");
     const parts = raw.split("/");
@@ -132,6 +142,13 @@
         ${esc(t("synced_at"))} <code>${esc(eco.generatedAt)}</code> ·
         Main <code>${esc(mm.about.version)}</code> · Core <code>${esc(eco.core.about.version)}</code> · Integrations <code>${esc(eco.integrations.about.version)}</code>
       </p>
+      ${renderSourcesFooter([
+        { label: "RWoM/About/About.xml", url: "https://github.com/kelnmaari/RWoM/blob/main/About/About.xml" },
+        { label: "RWOM-Core/About/About.xml", url: "https://github.com/kelnmaari/RWOM-Core/blob/main/About/About.xml" },
+        { label: "RWOM-Integrations/About/About.xml", url: "https://github.com/kelnmaari/RWOM-Integrations/blob/main/About/About.xml" },
+        { label: "RWoM-Wiki/scripts/extract_data.py", url: "https://github.com/kelnmaari/RWoM-Wiki/blob/main/scripts/extract_data.py" },
+        { label: "RWoM-Wiki/data/ecosystem.json", url: "https://github.com/kelnmaari/RWoM-Wiki/blob/main/data/ecosystem.json" }
+      ])}
     `;
   }
 
@@ -195,6 +212,10 @@
           <tr><th>Type</th><th>Name / DefName</th><th>Description (XML)</th></tr>
           ${catalogRows || '<tr><td colspan="3">Pure C# / harmony patch addon (no standalone Defs).</td></tr>'}
         </table></div>
+        ${renderSourcesFooter((a.sourceFiles || []).map((f) => ({
+          label: `${a.id}/${f}`,
+          url: `${a.repoUrl || ("https://github.com/kelnmaari/" + a.id)}/blob/main/${f}`
+        })))}
       </article>
     `;
   }
@@ -255,6 +276,10 @@
           <span class="badge badge-gold">${filtered.length} / ${data.creatures.length}</span>
         </div>
         <div class="creature-grid">${cards}</div>
+        ${renderSourcesFooter((data.sourceFiles || []).map((f) => ({
+          label: `RWOM-Aetheric-Bestiary/${f}`,
+          url: `${data.repoUrl || "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary"}/blob/main/${f}`
+        })))}
       </article>
     `;
 
@@ -305,6 +330,12 @@
             <div class="calc-out" id="b-out"></div>
           </div>
         </div>
+        ${renderSourcesFooter([
+          { label: "RWOM-Aether-Medicine/Source", url: "https://github.com/kelnmaari/RWOM-Aether-Medicine/tree/main/Source" },
+          { label: "RWOM-Aether-Appliance/Source", url: "https://github.com/kelnmaari/RWOM-Aether-Appliance/tree/main/Source" },
+          { label: "RWOM-Aetheric-Bestiary/v1.7/Defs", url: "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary/tree/main/v1.7/Defs" },
+          { label: "RWoM/RimWorldOfMagic/AetherFlow", url: "https://github.com/kelnmaari/RWoM/tree/main/RimWorldOfMagic/RimWorldOfMagic" }
+        ])}
       </article>`;
 
     const updateCalc = () => {
@@ -347,7 +378,9 @@
     try {
       const p = await loadPage(pid);
       const fallback = state.lang !== "en" ? `<div class="notice">${esc(t("fallback_note"))}</div>` : "";
-      content.innerHTML = `<article class="article">${fallback}${p.html}</article>`;
+      const srcLinks = [{ label: `wiki/${pid}.md`, url: `https://github.com/kelnmaari/RWoM-Wiki/blob/main/wiki/${pid}.md` }];
+      for (const s of (p.sources || [])) srcLinks.push(s);
+      content.innerHTML = `<article class="article">${fallback}${p.html}${renderSourcesFooter(srcLinks)}</article>`;
       // Rewrite wikilinks inside page to preserve active language
       content.querySelectorAll("a.wikilink").forEach((a) => {
         const href = a.getAttribute("href") || "";
