@@ -3,6 +3,7 @@
     lang: "en",
     ecosystem: null,
     bestiary: null,
+    labels: {},
     pagesMeta: [],
     searchIndex: [],
     pageCache: new Map(),
@@ -13,6 +14,51 @@
 
   const t = (k) => (window.RWOM_UI[state.lang] && window.RWOM_UI[state.lang][k]) || window.RWOM_UI.en[k] || k;
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  function capFirst(s) {
+    if (!s) return s;
+    const ch = s.charAt(0);
+    return ch === ch.toLowerCase() ? ch.toUpperCase() + s.slice(1) : s;
+  }
+
+  function defLabel(defName, lang = state.lang) {
+    const entry = state.labels && state.labels[defName];
+    if (!entry) return "";
+    const raw = entry[lang] || entry.en || "";
+    return capFirst(raw);
+  }
+
+  function hydrateDefLabels(rootEl) {
+    if (!rootEl || !state.labels) return;
+    rootEl.querySelectorAll("code").forEach((el) => {
+      if (el.closest("pre") || el.classList.contains("def-sub") || el.hasAttribute("data-no-hydrate")) return;
+      const raw = (el.textContent || "").trim();
+      if (!raw || raw.length > 80 || /\s/.test(raw)) return;
+      const lbl = defLabel(raw, state.lang);
+      if (!lbl) return;
+      const td = el.closest("td, th");
+      const table = el.closest("table");
+      const colIdx = td ? td.cellIndex : -1;
+      const thTxt = (table && colIdx >= 0 && table.rows[0] && table.rows[0].cells[colIdx])
+        ? (table.rows[0].cells[colIdx].textContent || "").toLowerCase()
+        : "";
+      // Don't double-render localized name inside a dedicated "DefName" column where column 1 already shows the name
+      if (td && td.tagName === "TD" && thTxt.includes("defname")) return;
+      const isSoleCell = td && td.children.length === 1 && td.textContent.trim() === raw;
+      if (isSoleCell) {
+        const wrap = document.createElement("span");
+        wrap.className = "def-localized";
+        wrap.innerHTML = `<strong>${esc(lbl)}</strong><code class="def-sub">${esc(raw)}</code>`;
+        el.replaceWith(wrap);
+      } else {
+        const sp = document.createElement("span");
+        sp.className = "def-inline";
+        sp.title = raw;
+        sp.textContent = lbl;
+        el.replaceWith(sp);
+      }
+    });
+  }
 
   function renderSourcesFooter(items) {
     if (!items || !items.length) return "";
@@ -95,9 +141,10 @@
       return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span>${mark}</a>`;
     }).join("");
 
-    const clsLinks = bySec("Classes").slice(0, 40).map((p) =>
-      `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}">${esc(p.title)}</a>`
-    ).join("");
+    const clsLinks = bySec("Classes").slice(0, 45).map((p) => {
+      const lbl = (p.titles && p.titles[state.lang]) || p.title;
+      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}">${esc(lbl)}</a>`;
+    }).join("");
 
     sb.innerHTML =
       group(t("g_core"), coreLinks, true) +
@@ -199,12 +246,16 @@
       ? `<div class="notice">${esc(t("fallback_note"))}</div>`
       : "";
 
-    const catalogRows = (a.catalog || []).slice(0, 120).map((e) => `
+    const catalogRows = (a.catalog || []).slice(0, 120).map((e) => {
+      const locName = (e.labels && (e.labels[state.lang] || e.labels.en)) || defLabel(e.defName) || e.label;
+      const locDesc = (e.descriptions && (e.descriptions[state.lang] || e.descriptions.en)) || e.description;
+      return `
       <tr>
         <td><span class="badge">${esc(e.kind)}</span></td>
-        <td><strong>${esc(e.label)}</strong><br/><code>${esc(e.defName)}</code></td>
-        <td>${esc(e.description)}</td>
-      </tr>`).join("");
+        <td><strong>${esc(capFirst(locName))}</strong><br/><code data-no-hydrate>${esc(e.defName)}</code></td>
+        <td>${esc(locDesc)}</td>
+      </tr>`;
+    }).join("");
 
     const srcItems = [];
     const seenUrls = new Set();
@@ -226,23 +277,25 @@
       <article class="article">
         <h1>${esc(titleText)} <span class="badge badge-gold">v${esc(a.about.version || "?")}</span></h1>
         <p>
-          Package ID: <code>${esc(a.about.packageId)}</code> ·
-          C# files: <code>${a.csFiles}</code> ·
-          Defs: <code>${a.counts.BuildingDef} bld / ${a.counts.ThingDef} things / ${a.counts.RecipeDef} recipes / ${a.counts.PawnKindDef} pawns</code>
+          ${esc(t("meta_pkg"))}: <code data-no-hydrate>${esc(a.about.packageId)}</code> ·
+          ${esc(t("meta_cs"))}: <code data-no-hydrate>${a.csFiles}</code> ·
+          ${esc(t("meta_defs"))}: <code data-no-hydrate>${a.counts.BuildingDef} / ${a.counts.ThingDef} / ${a.counts.RecipeDef} / ${a.counts.PawnKindDef}</code>
         </p>
         ${overviewNotice}${overviewHtml}
         <h2>${esc(t("live_defs"))} (${a.catalogCount})</h2>
         <div class="table-wrap"><table class="wikitable">
-          <tr><th>Type</th><th>Name / DefName</th><th>Description (XML)</th></tr>
-          ${catalogRows || '<tr><td colspan="3">Pure C# / harmony patch addon (no standalone Defs).</td></tr>'}
+          <tr><th>${esc(t("col_type"))}</th><th>${esc(t("col_name"))}</th><th>${esc(t("col_desc"))}</th></tr>
+          ${catalogRows || `<tr><td colspan="3">${esc(t("no_defs"))}</td></tr>`}
         </table></div>
         ${renderSourcesFooter(srcItems)}
       </article>
     `;
-    document.getElementById("content").querySelectorAll("a.wikilink").forEach((lnk) => {
+    const contentEl = document.getElementById("content");
+    contentEl.querySelectorAll("a.wikilink").forEach((lnk) => {
       const href = lnk.getAttribute("href") || "";
       lnk.setAttribute("href", href.replace(/^#\/en\//, `#/${state.lang}/`));
     });
+    hydrateDefLabels(contentEl);
   }
 
   function renderBestiary() {
@@ -282,12 +335,12 @@
           <div class="creature-stats">
             <code>${esc(c.defName)}</code>
             <span class="badge">${esc(rpLbl(c.reproduction))}</span>
-            <span>Size ${c.bodySize} · Draw ${draw}</span>
-            <span>HP×${c.healthScale} · Spd ${c.moveSpeed}</span>
+            <span>${esc(t("lbl_size"))} ${c.bodySize} · ${esc(t("lbl_draw"))} ${draw}</span>
+            <span>HP×${c.healthScale} · ${esc(t("lbl_spd"))} ${c.moveSpeed}</span>
           </div>
           <p class="creature-desc">${esc(desc)}</p>
-          <div class="addon-meta"><strong>Biomes:</strong> ${esc(biomes || "fallback only")}</div>
-          <div class="addon-meta"><strong>Group:</strong> ${esc(c.wildGroupSize)} · <strong>Drops:</strong> <code>${esc(c.meatDef)}</code>, <code>${esc(c.leatherDef)}</code>${Object.keys(c.butcherProducts || {}).map((k) => `, <code>${esc(k)}</code>`).join("")}</div>
+          <div class="addon-meta"><strong>${esc(t("lbl_biomes"))}:</strong> ${esc(biomes || "fallback only")}</div>
+          <div class="addon-meta"><strong>${esc(t("lbl_group"))}:</strong> ${esc(c.wildGroupSize)} · <strong>${esc(t("lbl_drops"))}:</strong> ${[c.meatDef, c.leatherDef, ...Object.keys(c.butcherProducts || {})].filter(Boolean).map((k) => { const dl = defLabel(k); return dl ? `<span class="def-inline" title="${esc(k)}">${esc(dl)}</span>` : `<code>${esc(k)}</code>`; }).join(", ")}</div>
         </div>`;
     }).join("");
 
@@ -327,27 +380,28 @@
 
   function renderCalculator() {
     document.getElementById("toc").innerHTML = "";
+    const impName = (def, fallback) => defLabel(def) || fallback;
     document.getElementById("content").innerHTML = `
       <article class="article">
         <h1>${esc(t("calc_title"))}</h1>
         <p>${esc(t("calc_desc"))}</p>
         <div class="calc-grid">
           <div class="calc-box">
-            <h3>Aether Parasite Pain Scaling (Medicine)</h3>
-            <label>Local Aether Density: <strong id="c-dens-v">120%</strong></label>
+            <h3>${esc(t("calc_p_title"))}</h3>
+            <label>${esc(t("calc_dens"))}: <strong id="c-dens-v">120%</strong></label>
             <input id="c-dens" type="range" min="0" max="250" step="5" value="120" />
-            <label>Dominant Impurity</label>
+            <label>${esc(t("calc_imp"))}</label>
             <select id="c-imp" style="width:100%;padding:7px;border-radius:7px;background:var(--bg);color:var(--text);border:1px solid var(--border);">
-              <option value="Pure">Pure Mana (-1)</option>
-              <option value="Necrotic">Necrotic Miasma (0)</option>
-              <option value="Wild">Wild Surge (1)</option>
-              <option value="Anima">Anima Grace (2)</option>
-              <option value="Void">Void Haze (3)</option>
+              <option value="Pure">${esc(impName("TM_ManaCrystal_Pure", "Pure Mana"))} (-1)</option>
+              <option value="Necrotic">${esc(impName("TM_Impurity_NecroticMiasma", "Necrotic Miasma"))} (0)</option>
+              <option value="Wild">${esc(impName("TM_Impurity_WildSurge", "Wild Surge"))} (1)</option>
+              <option value="Anima">${esc(impName("TM_Impurity_AnimaGrace", "Anima Grace"))} (2)</option>
+              <option value="Void">${esc(impName("TM_Impurity_VoidHaze", "Void Haze"))} (3)</option>
             </select>
             <div class="calc-out" id="c-out"></div>
           </div>
           <div class="calc-box">
-            <h3>Bestiary Adult DrawSize Formula</h3>
+            <h3>${esc(t("calc_b_title"))}</h3>
             <label>baseBodySize: <strong id="b-sz-v">1.25</strong></label>
             <input id="b-sz" type="range" min="0.2" max="3.0" step="0.05" value="1.25" />
             <label>Sprite Aspect (W/H): <strong id="b-asp-v">1.60</strong></label>
@@ -368,11 +422,11 @@
       const imp = document.getElementById("c-imp").value;
       document.getElementById("c-dens-v").textContent = d + "%";
       const steps = d > 50 ? Math.floor((d - 50) / 25) + 1 : 0;
-      const risk = d > 180 ? "HIGH — >180% for 6h can trigger Aether Parasites" : (d <= 40 ? "SAFE — 0–40% clears parasites in 24h" : "Moderate");
-      const wildRisk = imp === "Wild" && d >= 50 ? "YES — ≥50% Wild Aether for 6h can trigger Wild Corruption" : "No";
-      const appMult = imp === "Anima" ? "+10% efficiency / lower drain" : imp === "Wild" ? "+35% speed (overload risk)" : imp === "Necrotic" ? "140% Crematorium speed" : imp === "Void" ? "Corrosive / Abyssal Fold fuel" : "1.0× baseline";
+      const risk = d > 180 ? t("calc_risk_high") : (d <= 40 ? t("calc_risk_safe") : t("calc_risk_mod"));
+      const wildRisk = imp === "Wild" && d >= 50 ? t("calc_wild_yes") : t("calc_wild_no");
+      const appMult = imp === "Anima" ? t("calc_app_anima") : imp === "Wild" ? t("calc_app_wild") : imp === "Necrotic" ? t("calc_app_necro") : imp === "Void" ? t("calc_app_void") : t("calc_app_pure");
       document.getElementById("c-out").innerHTML =
-        `Parasite pain steps (>50%, +25%): <b>+${steps}</b><br/>Parasite status: <b>${risk}</b><br/>Wild corruption risk: <b>${wildRisk}</b><br/>Appliance modifier: <b>${appMult}</b>`;
+        `${esc(t("calc_steps"))}: <b>+${steps}</b><br/>${esc(t("calc_status"))}: <b>${esc(risk)}</b><br/>${esc(t("calc_wild"))}: <b>${esc(wildRisk)}</b><br/>${esc(t("calc_app"))}: <b>${esc(appMult)}</b>`;
 
       const bs = Number(document.getElementById("b-sz").value);
       const asp = Number(document.getElementById("b-asp").value);
@@ -419,6 +473,7 @@
         const href = a.getAttribute("href") || "";
         a.setAttribute("href", href.replace(/^#\/en\//, `#/${state.lang}/`));
       });
+      hydrateDefLabels(content);
       if (p.toc && p.toc.length > 0) {
         tocEl.innerHTML = `<h4>${esc(t("toc_title"))}</h4>` +
           p.toc.map((h) => `<a class="lvl-${h.level}" href="#${h.id}">${esc(h.title)}</a>`).join("");
@@ -493,7 +548,7 @@
       }
       results.innerHTML = hits.slice(0, 40).map((h) =>
         `<a class="search-hit" href="${h.href}"><span class="badge">${esc(h.sec)}</span><strong>${esc(h.title)}</strong><small>${esc(h.desc)}</small></a>`
-      ).join("") || `<div class="search-hit">No matches.</div>`;
+      ).join("") || `<div class="search-hit">${esc(t("search_empty"))}</div>`;
       results.querySelectorAll("a").forEach((a) => a.addEventListener("click", close));
     };
 
@@ -530,16 +585,18 @@
       document.getElementById("sidebar").classList.toggle("open");
     });
 
-    const [eco, best, meta, idx] = await Promise.all([
+    const [eco, best, meta, idx, labels] = await Promise.all([
       fetch("data/ecosystem.json").then((r) => r.json()),
       fetch("data/bestiary.json").then((r) => r.json()),
       fetch("data/pages_meta.json").then((r) => r.json()),
-      fetch("data/search_index.json").then((r) => r.json())
+      fetch("data/search_index.json").then((r) => r.json()),
+      fetch("data/labels.json").then((r) => r.ok ? r.json() : {}).catch(() => ({}))
     ]);
     state.ecosystem = eco;
     state.bestiary = best;
     state.pagesMeta = meta;
     state.searchIndex = idx;
+    state.labels = labels;
 
     setupSearch();
     window.addEventListener("hashchange", route);

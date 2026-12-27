@@ -1,0 +1,56 @@
+{
+  "id": "Core/Overview",
+  "section": "Core",
+  "sidebarOrder": 1,
+  "sources": [
+    { "label": "RWOM-Core/About/About.xml", "url": "https://github.com/kelnmaari/RWOM-Core/blob/main/About/About.xml" },
+    { "label": "RWOM-Core/Source", "url": "https://github.com/kelnmaari/RWOM-Core/tree/main/Source" }
+  ],
+  "locales": {
+    "en": {
+      "title": "RWoM Core: Aetheric (API)",
+      "snippet": "Shared vendor-neutral Ability Framework and integration API used by all 14 official addons.",
+      "body": "**RWoM Core: Aetheric** (`huginn.rwom.core`) is the shared, vendor-neutral **Ability Framework & integration API** for **A RimWorld of Magic: Aetheric** and third-party addons. It contains zero third-party assembly references.\n\n## Key API Surfaces\n\n- **Stable Spell IDs** (`AbilityCore`, `SpellIdentityExtension`) — identify abilities independently of display names or defName renames.\n- **Unified Resource Access** (`TMResource`) — read, spend, and restore Mana, Stamina, Spirit, Chi, Blood, Psionic, Hate, Light, Herbs, and custom addon resources.\n- **Read-Only Spell & Class Queries** (`PawnSpellKnowledge`, `PawnDisciplines`) — inspect learned abilities, ranks, upgrades, autocast, and progression.\n- **Cast Eligibility & Ownership** (`AbilityCasting`, `CastOwnership`) — yield autocast cleanly to external AI mods (e.g., Ability AI).\n- **Lifecycle Event Bus** (`RWoMEvents`) — exception-isolated events: `SpellCast`, `ClassChanged`, `AtlasNodeChanged`, `AetherSilenceDetonated`.\n- **Aether Pipe Consumer Contract** (`IAetherPipeConsumer`) — connect addon buildings to `AetherPipeNetwork` (Pure `-1`, impurities `0..3`).\n- **Colony Atlas Satellite Cluster API** (`AtlasClusterBuilder`, `AtlasClusterRegistry`) — attach sub-constellations to the Atlas rim.\n- **Craft Diagnostics API** — query which pawns can execute a recipe/bill and exact failure reasons.\n"
+    },
+    "ru": {
+      "title": "RWoM Core: Aetheric (API)",
+      "snippet": "Общий независимый API-фреймворк способностей и интеграции для всех 14 официальных аддонов.",
+      "body": "**RWoM Core: Aetheric** (`huginn.rwom.core`) — общий **API-фреймворк способностей и интеграции** без сторонних зависимостей, используемый основным модом и всеми 14 аддонами.\n\n## Ключевые поверхности API\n\n- **Стабильные ID заклинаний** (`AbilityCore`, `SpellIdentityExtension`) — не зависят от локализации и переименований defName.\n- **Единый доступ к ресурсам** (`TMResource`) — чтение, трата и восстановление маны, выносливости, духа, ци, крови, псионики, ненависти, света, трав и кастомных ресурсов.\n- **Запросы классов и заклинаний** (`PawnSpellKnowledge`, `PawnDisciplines`) — ранги, улучшения, автокаст и прогрессия.\n- **Владение автокастом** (`AbilityCasting`, `CastOwnership`) — передача управления сторонним ИИ-модам (например, Ability AI).\n- **Шина событий** (`RWoMEvents`) — `SpellCast`, `ClassChanged`, `AtlasNodeChanged`, `AetherSilenceDetonated`.\n- **Контракт эфирных труб** (`IAetherPipeConsumer`) — подключение построек к `AetherPipeNetwork` (слоты `-1..3`).\n- **Кластеры Атласа** (`AtlasClusterBuilder`, `AtlasClusterRegistry`) — регистрация веток созвездия из аддонов.\n- **Диагностика крафта** — проверка, какие пешки могут выполнить рецепт и почему остальные не могут.\n"
+    },
+    "zh": {
+      "title": "RWoM Core: Aetheric（核心 API）",
+      "snippet": "供全部 14 个官方扩展与第三方模组使用的通用能力框架与集成 API。",
+      "body": "**RWoM Core: Aetheric** (`huginn.rwom.core`) 是零第三方依赖的共享能力框架与集成 API：\n\n- `AbilityCore` / `SpellIdentityExtension`：稳定法术 ID。\n- `TMResource`：统一资源读写（法力、耐力、灵气、气、血等）。\n- `PawnSpellKnowledge` / `PawnDisciplines`：只读查询职业与法术。\n- `CastOwnership`：将自动施法无冲突移交给 Ability AI 等模组。\n- `RWoMEvents`：隔离异常的生命周期事件总线。\n- `IAetherPipeConsumer`：以太管道接入契约（`-1..3`）。\n- `AtlasClusterBuilder` / `AtlasClusterRegistry`：殖民地星图卫星星群 API。\n"
+    },
+    "ja": {
+      "title": "RWoM Core: Aetheric（API）",
+      "snippet": "公式14アドオンが利用する共通アビリティ基盤・連携 API。",
+      "body": "**RWoM Core: Aetheric** (`huginn.rwom.core`) は外部依存ゼロの共通 API です：\n\n- `AbilityCore` / `SpellIdentityExtension`（安定呪文ID）\n- `TMResource`（統一リソース操作）\n- `PawnSpellKnowledge` / `PawnDisciplines`（読取専用照会）\n- `CastOwnership`（外部AIへの自動詠唱移譲）\n- `RWoMEvents`（イベントバス）\n- `IAetherPipeConsumer`（エーテル配管契約 `-1..3`）\n- `AtlasClusterBuilder` / `AtlasClusterRegistry`（アトラス衛星クラスタAPI）\n"
+    },
+    "pt": {
+      "title": "RWoM Core: Aetheric (API)",
+      "snippet": "Framework partilhada e API de integração usada pelos 14 addons oficiais.",
+      "body": "**RWoM Core: Aetheric** (`huginn.rwom.core`) fornece `AbilityCore`, `TMResource`, `PawnSpellKnowledge`, `CastOwnership`, `RWoMEvents`, `IAetherPipeConsumer` e `AtlasClusterBuilder` sem dependências externas."
+    },
+    "pt-BR": {
+      "title": "RWoM Core: Aetheric (API)",
+      "snippet": "Framework compartilhada e API de integração usada pelos 14 addons oficiais.",
+      "body": "**RWoM Core: Aetheric** (`huginn.rwom.core`) fornece `AbilityCore`, `TMResource`, `PawnSpellKnowledge`, `CastOwnership`, `RWoMEvents`, `IAetherPipeConsumer` e `AtlasClusterBuilder` sem dependências externas."
+    },
+    "es": {
+      "title": "RWoM Core: Aetheric (API)",
+      "snippet": "Framework compartido y API de integración para los 14 addons oficiales.",
+      "body": "**RWoM Core: Aetheric** (`huginn.rwom.core`) expone `AbilityCore`, `TMResource`, `PawnSpellKnowledge`, `CastOwnership`, `RWoMEvents`, `IAetherPipeConsumer` y `AtlasClusterBuilder` sin dependencias de terceros."
+    },
+    "tr": {
+      "title": "RWoM Core: Aetheric (API)",
+      "snippet": "Tüm 14 resmi eklentinin kullandığı ortak yetenek çatısı ve entegrasyon API'si.",
+      "body": "**RWoM Core: Aetheric** (`huginn.rwom.core`), harici bağımlılık olmadan `AbilityCore`, `TMResource`, `PawnSpellKnowledge`, `CastOwnership`, `RWoMEvents`, `IAetherPipeConsumer` ve `AtlasClusterBuilder` sunar."
+    },
+    "uk": {
+      "title": "RWoM Core: Aetheric (API)",
+      "snippet": "Спільний незалежний API-фреймворк здібностей та інтеграції для всіх 14 офіційних адонів.",
+      "body": "**RWoM Core: Aetheric** (`huginn.rwom.core`) — спільний API без сторонніх залежностей:\n\n- `AbilityCore`, `SpellIdentityExtension` — стабільні ID заклинань.\n- `TMResource` — єдиний доступ до мани, витривалості, духу, ці, крові та інших ресурсів.\n- `PawnSpellKnowledge`, `PawnDisciplines` — запити класів, рангів і автокасту.\n- `CastOwnership` — передача автокасту зовнішнім ШІ-модам.\n- `RWoMEvents` — ізольована шина подій.\n- `IAetherPipeConsumer` — підключення до ефірних труб (`-1..3`).\n- `AtlasClusterBuilder`, `AtlasClusterRegistry` — кластери Атласу колонії.\n"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "RWoM/Systems/DLC_Support",
+  "section": "Systems",
+  "sidebarOrder": 13,
+  "sources": [
+    { "label": "RWoM/v1.7/Royalty", "url": "https://github.com/kelnmaari/RWoM/tree/main/v1.7/Royalty" },
+    { "label": "RWoM/v1.7/Ideology", "url": "https://github.com/kelnmaari/RWoM/tree/main/v1.7/Ideology" },
+    { "label": "RWoM/v1.7/Biotech", "url": "https://github.com/kelnmaari/RWoM/tree/main/v1.7/Biotech" },
+    { "label": "RWoM/v1.7/Anomaly", "url": "https://github.com/kelnmaari/RWoM/tree/main/v1.7/Anomaly" },
+    { "label": "RWoM/v1.7/Odyssey", "url": "https://github.com/kelnmaari/RWoM/tree/main/v1.7/Odyssey" }
+  ],
+  "locales": {
+    "en": {
+      "title": "DLC Support",
+      "snippet": "Native optional integration for Royalty, Ideology, Biotech, Anomaly, and Odyssey DLCs.",
+      "body": "**A RimWorld of Magic: Aetheric** includes native optional content for every official RimWorld DLC:\n\n- **Royalty:** Psyfocus synergy for Psionics, Psi Draught restores Psyfocus, ship landing beacons ([[addon:RWOM-Aether-Appliance|RWoM: Aether Appliances]]), and Animus Crystal / Ekrian Monolith meditation shrines ([[addon:RWOM-Aether-Crystalloid|RWoM: Aetheric Crystalloid]]).\n- **Ideology:** Magic-use precepts & thoughts (Abhorrent / Venerated), apparel equivalence optimization, and magical prosthetic precept integration.\n- **Biotech:** Full xenotype/gene support via [[addon:RWOM-Race-Support|RWoM: Xenotype & Race Support]] and [[addon:RWOM-Aether-Crystalloid|RWoM: Aetheric Crystalloid]] (3 xenotypes + 5 Archogenes).\n- **Anomaly:** Necrotic Aether heals Anomaly Shamblers, Anomaly Arcane recipes at the Arcane Forge, and optional Anomaly boss integration in [[addon:RWOM-Aether-Realms|RWoM: Aether Realms]].\n- **Odyssey:** **Worlds Collide** scenario (`TM_MagicalVoyagers`), gravship/magofuel recipes, Odyssey shields (with CE reflection support via [[Integrations/Overview|RWoM Integrations]]), and oxygen/fuel pipe adapters for Vanilla Gravship Expanded.\n"
+    },
+    "ru": {
+      "title": "Поддержка DLC",
+      "snippet": "Нативная опциональная интеграция для Royalty, Ideology, Biotech, Anomaly и Odyssey.",
+      "body": "**A RimWorld of Magic: Aetheric** поддерживает все официальные дополнения RimWorld:\n\n- **Royalty:** синергия псифокуса для псиоников, Psi Draught восстанавливает псифокус, посадочные маяки ([[addon:RWOM-Aether-Appliance|Aether Appliances]]) и алтари медитации ([[addon:RWOM-Aether-Crystalloid|Aetheric Crystalloid]]).\n- **Ideology:** заветы и мысли об отношении к магии (порицание / почитание), оптимизация эквивалентности одежды и поддержка магических протезов.\n- **Biotech:** поддержка ксенотипов и генов через [[addon:RWOM-Race-Support|Xenotype & Race Support]] и [[addon:RWOM-Aether-Crystalloid|Aetheric Crystalloid]] (3 ксенотипа + 5 археогенов).\n- **Anomaly:** некротический эфир лечит шаркающих из Anomaly, рецепты на Магической кузне и интеграция боссов в [[addon:RWOM-Aether-Realms|Aether Realms]].\n- **Odyssey:** сценарий **Столкновение миров** (`TM_MagicalVoyagers`), рецепты маготоплива/гравикорабля, щиты Odyssey (с поддержкой CE через [[Integrations/Overview|Integrations]]) и адаптеры труб VGE.\n"
+    },
+    "zh": {
+      "title": "DLC 支援与联动",
+      "snippet": "原生支持皇权、文化、生物科技、异常与奥德赛全部官方 DLC。",
+      "body": "**A RimWorld of Magic: Aetheric** 对全部官方 DLC 提供原生可选内容：\n\n- **皇权 (Royalty)：** 灵能者专注度联动、着陆信标（[[addon:RWOM-Aether-Appliance|Aether Appliances]]）、冥想圣坛（[[addon:RWOM-Aether-Crystalloid|Aetheric Crystalloid]]）。\n- **文化 (Ideology)：** 魔法信仰戒律（厌恶/崇敬）、服饰等效优化与义体戒律兼容。\n- **生物科技 (Biotech)：** 通过 [[addon:RWOM-Race-Support|Race Support]] 与 [[addon:RWOM-Aether-Crystalloid|Aetheric Crystalloid]] 提供异种人与基因支持。\n- **异常 (Anomaly)：** 死灵以太治疗蹒跚者、奥术锻造配方与 [[addon:RWOM-Aether-Realms|Aether Realms]] Boss 联动。\n- **奥德赛 (Odyssey)：** `TM_MagicalVoyagers` 剧本、重力船燃料配方、护盾与 VGE 管道适配。\n"
+    },
+    "ja": {
+      "title": "DLC サポート",
+      "snippet": "Royalty / Ideology / Biotech / Anomaly / Odyssey 全公式DLCのネイティブ対応。",
+      "body": "**A RimWorld of Magic: Aetheric** は全公式 DLC に対応しています：\n\n- **Royalty:** サイフォーカス連動、着陸ビーコン（[[addon:RWOM-Aether-Appliance|Aether Appliances]]）、瞑想祭壇（[[addon:RWOM-Aether-Crystalloid|Aetheric Crystalloid]]）。\n- **Ideology:** 魔法への戒律と思考、義体戒律連動。\n- **Biotech:** [[addon:RWOM-Race-Support|Race Support]] と [[addon:RWOM-Aether-Crystalloid|Aetheric Crystalloid]] のゼノタイプ/遺伝子対応。\n- **Anomaly:** 死霊エーテルでシャンブラー回復、鍛造レシピ、[[addon:RWOM-Aether-Realms|Aether Realms]] ボス連動。\n- **Odyssey:** `TM_MagicalVoyagers` シナリオ、重力船燃料、シールド・VGE 配管アダプタ。\n"
+    },
+    "pt": {
+      "title": "Suporte a DLCs",
+      "snippet": "Integração nativa opcional para Royalty, Ideology, Biotech, Anomaly e Odyssey.",
+      "body": "- **Royalty:** Sinergia de psyfocus, sinalizadores de aterragem ([[addon:RWOM-Aether-Appliance|Aether Appliances]]) e santuários de meditação.\n- **Ideology:** Preceitos de magia e integração de próteses.\n- **Biotech:** Xenótipos e genes via [[addon:RWOM-Race-Support|Race Support]] e [[addon:RWOM-Aether-Crystalloid|Crystalloid]].\n- **Anomaly:** Éter necrótico cura Shamblers e integra chefes em [[addon:RWOM-Aether-Realms|Aether Realms]].\n- **Odyssey:** Cenário `TM_MagicalVoyagers`, combustível mágico, escudos e adaptadores VGE.\n"
+    },
+    "pt-BR": {
+      "title": "Suporte a DLCs",
+      "snippet": "Integração nativa opcional para Royalty, Ideology, Biotech, Anomaly e Odyssey.",
+      "body": "- **Royalty:** Sinergia de psyfocus, sinalizadores de pouso ([[addon:RWOM-Aether-Appliance|Aether Appliances]]) e santuários de meditação.\n- **Ideology:** Preceitos de magia e integração de próteses.\n- **Biotech:** Xenótipos e genes via [[addon:RWOM-Race-Support|Race Support]] e [[addon:RWOM-Aether-Crystalloid|Crystalloid]].\n- **Anomaly:** Éter necrótico cura Shamblers e integra chefes em [[addon:RWOM-Aether-Realms|Aether Realms]].\n- **Odyssey:** Cenário `TM_MagicalVoyagers`, combustível mágico, escudos e adaptadores VGE.\n"
+    },
+    "es": {
+      "title": "Soporte de DLC",
+      "snippet": "Integración nativa opcional para Royalty, Ideology, Biotech, Anomaly y Odyssey.",
+      "body": "- **Royalty:** Sinergia de psifoco, balizas de aterrizaje ([[addon:RWOM-Aether-Appliance|Aether Appliances]]) y santuarios de meditación.\n- **Ideology:** Preceptos mágicos y prótesis.\n- **Biotech:** Xenotipos y genes vía [[addon:RWOM-Race-Support|Race Support]] y [[addon:RWOM-Aether-Crystalloid|Crystalloid]].\n- **Anomaly:** El éter necrótico cura Shamblers e integra jefes en [[addon:RWOM-Aether-Realms|Aether Realms]].\n- **Odyssey:** Escenario `TM_MagicalVoyagers`, combustible mágico, escudos y adaptadores VGE.\n"
+    },
+    "tr": {
+      "title": "DLC Desteği",
+      "snippet": "Royalty, Ideology, Biotech, Anomaly ve Odyssey için yerleşik isteğe bağlı entegrasyon.",
+      "body": "- **Royalty:** Psi odak sinerjisi, iniş fenerleri ([[addon:RWOM-Aether-Appliance|Aether Appliances]]) ve meditasyon mabetleri.\n- **Ideology:** Büyü ilkeleri ve protez entegrasyonu.\n- **Biotech:** [[addon:RWOM-Race-Support|Race Support]] ve [[addon:RWOM-Aether-Crystalloid|Crystalloid]] ile ksenotip/gen desteği.\n- **Anomaly:** Nekrotik eter Shambler iyileştirir; [[addon:RWOM-Aether-Realms|Aether Realms]] patron entegrasyonu.\n- **Odyssey:** `TM_MagicalVoyagers` senaryosu, büyü yakıtı, kalkanlar ve VGE boru uyumu.\n"
+    },
+    "uk": {
+      "title": "Підтримка DLC",
+      "snippet": "Нативна опціональна інтеграція для Royalty, Ideology, Biotech, Anomaly та Odyssey.",
+      "body": "**A RimWorld of Magic: Aetheric** підтримує всі офіційні DLC RimWorld:\n\n- **Royalty:** синергія псіфокусу, посадкові маяки ([[addon:RWOM-Aether-Appliance|Aether Appliances]]) та вівтарі медитації.\n- **Ideology:** заповіді ставлення до магії та інтеграція протезів.\n- **Biotech:** ксенотипи й гени через [[addon:RWOM-Race-Support|Race Support]] і [[addon:RWOM-Aether-Crystalloid|Crystalloid]].\n- **Anomaly:** некротичний ефір лікує шаркаючих, рецепти кузні та боси [[addon:RWOM-Aether-Realms|Aether Realms]].\n- **Odyssey:** сценарій `TM_MagicalVoyagers`, паливо гравікорабля, щити та адаптери труб VGE.\n"
+    }
+  }
+}

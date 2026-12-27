@@ -1,0 +1,56 @@
+{
+  "id": "RWoM/Systems/Medieval_Aether",
+  "section": "Systems",
+  "sidebarOrder": 14,
+  "sources": [
+    { "label": "RWoM/v1.7/Patches/MO_AetherFlow_Patch.xml", "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Patches/MO_AetherFlow_Patch.xml" },
+    { "label": "RWoM/RimWorldOfMagic/RimWorldOfMagic/AetherFlow/MedievalAetherSystem.cs", "url": "https://github.com/kelnmaari/RWoM/blob/main/RimWorldOfMagic/RimWorldOfMagic/AetherFlow/MedievalAetherSystem.cs" }
+  ],
+  "locales": {
+    "en": {
+      "title": "Neolithic & Medieval Aether (MO)",
+      "snippet": "All 16 zero-electricity Neolithic & Medieval Aether buildings unlocked with Medieval Overhaul, including hidden conduits and the Bell Aether Dampener.",
+      "body": "When **Medieval Overhaul** (`DankPyon.Medieval.Overhaul`) is active, `MO_AetherFlow_Patch.xml` unlocks **16 zero-electricity buildings** (8 Medieval + 8 Neolithic, including hidden conduits) and swaps Steel costs to `DankPyon_IronIngot`, plus links research to `DankPyon_Engineering` / `DankPyon_Alchemy`.\n\n> [!NOTE] The Bell Aether Dampener accepts up to **4 mana crystals** after construction to scale suppression: **Void `1.35× / +1.0r`**, **Necrotic `1.15× / +0.5r`**, **Pure `1.00×`**, **Wild `0.85× / +0.5r`**, **Anima `0.70×`**.\n\n## Unlocked Buildings (16)\n\n| Role | Neolithic | Medieval |\n| --- | --- | --- |\n| Pump | `TM_AetherPump_Neolithic` | `TM_AetherPump_Medieval` |\n| Conduit | `TM_AetherConduit_Neolithic` | `TM_AetherConduit_Medieval` |\n| Hidden Conduit | `TM_AetherConduit_Neolithic_Hidden` | `TM_AetherConduit_Medieval_Hidden` |\n| Outlet | `TM_AetherOutlet_Neolithic` | `TM_AetherOutlet_Medieval` |\n| Astrolabe | `TM_AetherAstrolabe_Neolithic` | `TM_AetherAstrolabe_Medieval` |\n| Crystallizer (`24h`) | `TM_AetherCrystallizer_Neolithic` (`700u`) | `TM_AetherCrystallizer_Medieval` (`600u`) |\n| Mana Crucible | `TM_ManaCrucible_Neolithic` | `TM_ManaCrucible_Medieval` |\n| Field Suppressor | `TM_AetherFieldSuppressor_Neolithic` | `TM_AetherFieldSuppressor_Medieval` |\n\nAlso patched: `TM_AetherReservoir`.\n"
+    },
+    "ru": {
+      "title": "Неолитический и средневековый эфир (MO)",
+      "snippet": "Все 16 безэлектрических построек эфира для Medieval Overhaul (включая скрытые трубы) и колокол подавления.",
+      "body": "При активном **Medieval Overhaul** (`DankPyon.Medieval.Overhaul`) патч `MO_AetherFlow_Patch.xml` открывает **16 безэлектрических построек** (8 средневековых + 8 неолитических, включая скрытые трубы), заменяет сталь на `DankPyon_IronIngot` и привязывает исследования к `DankPyon_Engineering` / `DankPyon_Alchemy`.\n\n> [!NOTE] Колокол подавления эфира принимает до **4 манакристаллов** после постройки: **Void `1.35× / +1.0r`**, **Necrotic `1.15× / +0.5r`**, **Pure `1.00×`**, **Wild `0.85× / +0.5r`**, **Anima `0.70×`**.\n\n## Разблокируемые постройки (16)\n\n| Роль | Неолит | Средневековье |\n| --- | --- | --- |\n| Насос | `TM_AetherPump_Neolithic` | `TM_AetherPump_Medieval` |\n| Труба | `TM_AetherConduit_Neolithic` | `TM_AetherConduit_Medieval` |\n| Скрытая труба | `TM_AetherConduit_Neolithic_Hidden` | `TM_AetherConduit_Medieval_Hidden` |\n| Вывод | `TM_AetherOutlet_Neolithic` | `TM_AetherOutlet_Medieval` |\n| Астролябия | `TM_AetherAstrolabe_Neolithic` | `TM_AetherAstrolabe_Medieval` |\n| Кристаллизатор (`24ч`) | `TM_AetherCrystallizer_Neolithic` (`700 ед.`) | `TM_AetherCrystallizer_Medieval` (`600 ед.`) |\n| Тигель маны | `TM_ManaCrucible_Neolithic` | `TM_ManaCrucible_Medieval` |\n| Подавитель поля | `TM_AetherFieldSuppressor_Neolithic` | `TM_AetherFieldSuppressor_Medieval` |\n\nТакже адаптирован: `TM_AetherReservoir`.\n"
+    },
+    "zh": {
+      "title": "新石器与中世纪以太（MO）",
+      "snippet": "启用 Medieval Overhaul 后解锁全部 16 座无电以太建筑（含隐藏管道）。",
+      "body": "启用 **Medieval Overhaul** 后，`MO_AetherFlow_Patch.xml` 解锁 **16 座无电以太建筑**（8 中世纪 + 8 新石器，含隐藏管道），并将钢材替换为 `DankPyon_IronIngot`。\n\n| 类别 | 新石器 | 中世纪 |\n| --- | --- | --- |\n| 水泵 | `TM_AetherPump_Neolithic` | `TM_AetherPump_Medieval` |\n| 管道 | `TM_AetherConduit_Neolithic` | `TM_AetherConduit_Medieval` |\n| 隐藏管道 | `TM_AetherConduit_Neolithic_Hidden` | `TM_AetherConduit_Medieval_Hidden` |\n| 出口 | `TM_AetherOutlet_Neolithic` | `TM_AetherOutlet_Medieval` |\n| 星盘 | `TM_AetherAstrolabe_Neolithic` | `TM_AetherAstrolabe_Medieval` |\n| 结晶器 (`24h`) | `TM_AetherCrystallizer_Neolithic` (`700`) | `TM_AetherCrystallizer_Medieval` (`600`) |\n| 魔力坩埚 | `TM_ManaCrucible_Neolithic` | `TM_ManaCrucible_Medieval` |\n| 力场抑制器 | `TM_AetherFieldSuppressor_Neolithic` | `TM_AetherFieldSuppressor_Medieval` |\n"
+    },
+    "ja": {
+      "title": "新石器・中世エーテル（MO）",
+      "snippet": "Medieval Overhaul 導入時に解放される無電力エーテル建築16種（隠し配管含む）。",
+      "body": "**Medieval Overhaul** 有効時、`MO_AetherFlow_Patch.xml` が **16種の無電力建築**（中世8＋新石器8、隠し配管含む）を解放します。\n\n| 役割 | 新石器 | 中世 |\n| --- | --- | --- |\n| ポンプ | `TM_AetherPump_Neolithic` | `TM_AetherPump_Medieval` |\n| 配管 | `TM_AetherConduit_Neolithic` | `TM_AetherConduit_Medieval` |\n| 隠し配管 | `TM_AetherConduit_Neolithic_Hidden` | `TM_AetherConduit_Medieval_Hidden` |\n| 吐出口 | `TM_AetherOutlet_Neolithic` | `TM_AetherOutlet_Medieval` |\n| アストロラーベ | `TM_AetherAstrolabe_Neolithic` | `TM_AetherAstrolabe_Medieval` |\n| 結晶器 (`24h`) | `TM_AetherCrystallizer_Neolithic` (`700`) | `TM_AetherCrystallizer_Medieval` (`600`) |\n| 坩堝 | `TM_ManaCrucible_Neolithic` | `TM_ManaCrucible_Medieval` |\n| 抑制器 | `TM_AetherFieldSuppressor_Neolithic` | `TM_AetherFieldSuppressor_Medieval` |\n"
+    },
+    "pt": {
+      "title": "Éter Neolítico e Medieval (MO)",
+      "snippet": "16 construções de Éter sem eletricidade desbloqueadas com Medieval Overhaul.",
+      "body": "Com **Medieval Overhaul**, `MO_AetherFlow_Patch.xml` liberta **16 construções sem eletricidade** (8 Medievais + 8 Neolíticas, incluindo condutas ocultas).\n\n| Função | Neolítico | Medieval |\n| --- | --- | --- |\n| Bomba | `TM_AetherPump_Neolithic` | `TM_AetherPump_Medieval` |\n| Conduta | `TM_AetherConduit_Neolithic` | `TM_AetherConduit_Medieval` |\n| Conduta Oculta | `TM_AetherConduit_Neolithic_Hidden` | `TM_AetherConduit_Medieval_Hidden` |\n| Saída | `TM_AetherOutlet_Neolithic` | `TM_AetherOutlet_Medieval` |\n| Astrolábio | `TM_AetherAstrolabe_Neolithic` | `TM_AetherAstrolabe_Medieval` |\n| Cristalizador (`24h`) | `TM_AetherCrystallizer_Neolithic` (`700`) | `TM_AetherCrystallizer_Medieval` (`600`) |\n| Cadinho | `TM_ManaCrucible_Neolithic` | `TM_ManaCrucible_Medieval` |\n| Supressor | `TM_AetherFieldSuppressor_Neolithic` | `TM_AetherFieldSuppressor_Medieval` |\n"
+    },
+    "pt-BR": {
+      "title": "Éter Neolítico e Medieval (MO)",
+      "snippet": "16 construções de Éter sem eletricidade desbloqueadas com Medieval Overhaul.",
+      "body": "Com **Medieval Overhaul**, `MO_AetherFlow_Patch.xml` libera **16 construções sem eletricidade** (8 Medievais + 8 Neolíticas, incluindo conduítes ocultos).\n\n| Função | Neolítico | Medieval |\n| --- | --- | --- |\n| Bomba | `TM_AetherPump_Neolithic` | `TM_AetherPump_Medieval` |\n| Conduíte | `TM_AetherConduit_Neolithic` | `TM_AetherConduit_Medieval` |\n| Conduíte Oculto | `TM_AetherConduit_Neolithic_Hidden` | `TM_AetherConduit_Medieval_Hidden` |\n| Saída | `TM_AetherOutlet_Neolithic` | `TM_AetherOutlet_Medieval` |\n| Astrolábio | `TM_AetherAstrolabe_Neolithic` | `TM_AetherAstrolabe_Medieval` |\n| Cristalizador (`24h`) | `TM_AetherCrystallizer_Neolithic` (`700`) | `TM_AetherCrystallizer_Medieval` (`600`) |\n| Cadinho | `TM_ManaCrucible_Neolithic` | `TM_ManaCrucible_Medieval` |\n| Supressor | `TM_AetherFieldSuppressor_Neolithic` | `TM_AetherFieldSuppressor_Medieval` |\n"
+    },
+    "es": {
+      "title": "Éter Neolítico y Medieval (MO)",
+      "snippet": "16 edificios de Éter sin electricidad desbloqueados con Medieval Overhaul.",
+      "body": "Con **Medieval Overhaul**, `MO_AetherFlow_Patch.xml` desbloquea **16 edificios sin electricidad** (8 Medievales + 8 Neolíticos, incluidos conductos ocultos).\n\n| Función | Neolítico | Medieval |\n| --- | --- | --- |\n| Bomba | `TM_AetherPump_Neolithic` | `TM_AetherPump_Medieval` |\n| Conducto | `TM_AetherConduit_Neolithic` | `TM_AetherConduit_Medieval` |\n| Conducto Oculto | `TM_AetherConduit_Neolithic_Hidden` | `TM_AetherConduit_Medieval_Hidden` |\n| Salida | `TM_AetherOutlet_Neolithic` | `TM_AetherOutlet_Medieval` |\n| Astrolabio | `TM_AetherAstrolabe_Neolithic` | `TM_AetherAstrolabe_Medieval` |\n| Cristalizador (`24h`) | `TM_AetherCrystallizer_Neolithic` (`700`) | `TM_AetherCrystallizer_Medieval` (`600`) |\n| Crisol | `TM_ManaCrucible_Neolithic` | `TM_ManaCrucible_Medieval` |\n| Supresor | `TM_AetherFieldSuppressor_Neolithic` | `TM_AetherFieldSuppressor_Medieval` |\n"
+    },
+    "tr": {
+      "title": "Neolitik ve Ortaçağ Eteri (MO)",
+      "snippet": "Medieval Overhaul ile açılan 16 elektriksiz eter yapısı (gizli borular dahil).",
+      "body": "**Medieval Overhaul** etkinken `MO_AetherFlow_Patch.xml` **16 elektriksiz yapı** açar (8 Ortaçağ + 8 Neolitik, gizli borular dahil).\n\n| Görev | Neolitik | Ortaçağ |\n| --- | --- | --- |\n| Pompa | `TM_AetherPump_Neolithic` | `TM_AetherPump_Medieval` |\n| Boru | `TM_AetherConduit_Neolithic` | `TM_AetherConduit_Medieval` |\n| Gizli Boru | `TM_AetherConduit_Neolithic_Hidden` | `TM_AetherConduit_Medieval_Hidden` |\n| Çıkış | `TM_AetherOutlet_Neolithic` | `TM_AetherOutlet_Medieval` |\n| Usturlap | `TM_AetherAstrolabe_Neolithic` | `TM_AetherAstrolabe_Medieval` |\n| Kristalleştirici (`24sa`) | `TM_AetherCrystallizer_Neolithic` (`700`) | `TM_AetherCrystallizer_Medieval` (`600`) |\n| Pota | `TM_ManaCrucible_Neolithic` | `TM_ManaCrucible_Medieval` |\n| Bastırıcı | `TM_AetherFieldSuppressor_Neolithic` | `TM_AetherFieldSuppressor_Medieval` |\n"
+    },
+    "uk": {
+      "title": "Неолітичний і середньовічний ефір (MO)",
+      "snippet": "Усі 16 безелектричних будівель ефіру для Medieval Overhaul (включно з прихованими трубами).",
+      "body": "Із **Medieval Overhaul** патч `MO_AetherFlow_Patch.xml` відкриває **16 безелектричних будівель** (8 середньовічних + 8 неолітичних, включно з прихованими трубами).\n\n| Роль | Неоліт | Середньовіччя |\n| --- | --- | --- |\n| Насос | `TM_AetherPump_Neolithic` | `TM_AetherPump_Medieval` |\n| Труба | `TM_AetherConduit_Neolithic` | `TM_AetherConduit_Medieval` |\n| Прихована труба | `TM_AetherConduit_Neolithic_Hidden` | `TM_AetherConduit_Medieval_Hidden` |\n| Вивід | `TM_AetherOutlet_Neolithic` | `TM_AetherOutlet_Medieval` |\n| Астролябія | `TM_AetherAstrolabe_Neolithic` | `TM_AetherAstrolabe_Medieval` |\n| Кристалізатор (`24г`) | `TM_AetherCrystallizer_Neolithic` (`700`) | `TM_AetherCrystallizer_Medieval` (`600`) |\n| Тигель мани | `TM_ManaCrucible_Neolithic` | `TM_ManaCrucible_Medieval` |\n| Придушувач поля | `TM_AetherFieldSuppressor_Neolithic` | `TM_AetherFieldSuppressor_Medieval` |\n"
+    }
+  }
+}

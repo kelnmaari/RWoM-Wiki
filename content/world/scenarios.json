@@ -1,0 +1,56 @@
+{
+  "id": "RWoM/World_and_Factions/Scenarios",
+  "section": "World & Factions",
+  "sidebarOrder": 4,
+  "sources": [
+    { "label": "RWoM/v1.7/Odyssey/Defs/Scenarios_MagicalShip.xml", "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Odyssey/Defs/Scenarios_MagicalShip.xml" },
+    { "label": "RWoM/v1.7/Defs", "url": "https://github.com/kelnmaari/RWoM/tree/main/v1.7/Defs" }
+  ],
+  "locales": {
+    "en": {
+      "title": "Scenarios",
+      "snippet": "All 5 starting scenarios including Odyssey's Worlds Collide (TM_MagicalVoyagers).",
+      "body": "| Scenario | DefName | Requirement | Summary |\n| --- | --- | --- | --- |\n| **The Abandoned Academy** | `TM_AbandonedAcademy` | Core mod | Three settlers in a safe residential wing. Settlers without a class receive a random magical class. Explore a circular academy on one map, open sealed doors, defeat its inhabitants and reclaim its rooms. |\n| **The Exiled Golemancer** | `TM_ExiledGolemancer` | Core mod | An exiled golemancer, five crude servants, and a stolen sphere. (Has a Medieval Overhaul variant.) |\n| **Lone Spirit** | `TM_LoneSpirit` | Beta class progression | One ethereal spirit with no prepared host: find a body yourself. |\n| **Spirits of the Village Graveyard** | `TM_VillageGraveyardSpirits` | Beta class progression | Three ethereal spirits, three opened graves and three exposed bodies to possess when you choose. |\n| **Worlds Collide** | `TM_MagicalVoyagers` | Odyssey DLC | A catastrophe tore open your magical world and merged it with this one. Three mages and their small ship emerge through the rupture. |\n"
+    },
+    "ru": {
+      "title": "Сценарии",
+      "snippet": "Все 5 стартовых сценариев, включая Worlds Collide (TM_MagicalVoyagers) для Odyssey DLC.",
+      "body": "| Сценарий | DefName | Требование | Описание |\n| --- | --- | --- | --- |\n| **Заброшенная академия** | `TM_AbandonedAcademy` | Основной мод | Трое поселенцев в безопасном жилом крыле. Пешки без класса получают случайный магический класс. Исследуйте круглую академию на одной карте, открывайте запечатанные двери и освобождайте залы. |\n| **Изгнанный големант** | `TM_ExiledGolemancer` | Основной мод | Изгнанный големант, пятеро грубых слуг и украденная сфера (есть адаптация под Medieval Overhaul). |\n| **Одинокий дух** | `TM_LoneSpirit` | Бета-прогрессия классов | Один эфирный дух без готового носителя: найдите тело самостоятельно. |\n| **Духи сельского кладбища** | `TM_VillageGraveyardSpirits` | Бета-прогрессия классов | Три эфирных духа, три вскрытые могилы и три открытых тела для вселения. |\n| **Столкновение миров** | `TM_MagicalVoyagers` | Odyssey DLC | Катастрофа разорвала ваш магический мир и слила его с этим. Трое магов и их небольшой корабль выходят из разлома. |\n"
+    },
+    "zh": {
+      "title": "开局剧本",
+      "snippet": "全部 5 个开局剧本（含 Odyssey DLC 的 Worlds Collide）。",
+      "body": "| 剧本 | DefName | 要求 | 简介 |\n| --- | --- | --- | --- |\n| **废弃学院** | `TM_AbandonedAcademy` | 主模组 | 三名定居者位于安全居住翼，无职业者随机获得魔法职业；探索整座圆形学院。 |\n| **流亡魔像师** | `TM_ExiledGolemancer` | 主模组 | 一名流亡魔像师、五名简陋仆从与一颗窃取的魔球（含 MO 适配）。 |\n| **孤魂** | `TM_LoneSpirit` | 测试版职业进度 | 一道无宿主幽灵，自行寻找肉体附身。 |\n| **墓园之灵** | `TM_VillageGraveyardSpirits` | 测试版职业进度 | 三道幽灵、三座敞开的坟墓与三具待附身躯体。 |\n| **世界碰撞** | `TM_MagicalVoyagers` | Odyssey DLC | 三名法师乘小型飞船穿越裂隙降临陌生星球。 |\n"
+    },
+    "ja": {
+      "title": "シナリオ",
+      "snippet": "Odyssey DLC の Worlds Collide を含む全5種の開始シナリオ。",
+      "body": "| シナリオ | DefName | 要件 | 概要 |\n| --- | --- | --- | --- |\n| **廃墟の学院** | `TM_AbandonedAcademy` | 本体 | 安全な居住棟の入植者3名で円形学院を探索。無職はランダムな魔法職を獲得。 |\n| **追放されたゴーレマンサー** | `TM_ExiledGolemancer` | 本体 | 追放された術者、粗末な従者5体、盗まれたスフィア。 |\n| **孤独な霊** | `TM_LoneSpirit` | ベータ職進行 | 肉体を持たない霊1体で開始。自ら宿主を探す。 |\n| **村墓地の精霊たち** | `TM_VillageGraveyardSpirits` | ベータ職進行 | 霊3体、開かれた墓3つ、憑依可能な遺体3体。 |\n| **世界の衝突** | `TM_MagicalVoyagers` | Odyssey DLC | 裂け目を通って小型船で異世界へ漂着した魔術師3名。 |\n"
+    },
+    "pt": {
+      "title": "Cenários",
+      "snippet": "Todos os 5 cenários iniciais incluindo Worlds Collide (Odyssey DLC).",
+      "body": "| Cenário | DefName | Requisito | Resumo |\n| --- | --- | --- | --- |\n| **A Academia Abandonada** | `TM_AbandonedAcademy` | Mod base | Três colonos exploram uma academia circular selada. |\n| **O Golemante Exilado** | `TM_ExiledGolemancer` | Mod base | Um golemante exilado, cinco servos e uma esfera roubada. |\n| **Espírito Solitário** | `TM_LoneSpirit` | Progressão beta | Um espírito etéreo sem corpo preparado. |\n| **Espíritos do Cemitério** | `TM_VillageGraveyardSpirits` | Progressão beta | Três espíritos, três sepulturas abertas e três corpos para possuir. |\n| **Mundos Colidem** | `TM_MagicalVoyagers` | Odyssey DLC | Três magos e a sua pequena nave chegam através de uma rutura dimensional. |\n"
+    },
+    "pt-BR": {
+      "title": "Cenários",
+      "snippet": "Todos os 5 cenários iniciais incluindo Worlds Collide (Odyssey DLC).",
+      "body": "| Cenário | DefName | Requisito | Resumo |\n| --- | --- | --- | --- |\n| **A Academia Abandonada** | `TM_AbandonedAcademy` | Mod base | Três colonos exploram uma academia circular selada. |\n| **O Golemante Exilado** | `TM_ExiledGolemancer` | Mod base | Um golemante exilado, cinco servos e uma esfera roubada. |\n| **Espírito Solitário** | `TM_LoneSpirit` | Progressão beta | Um espírito etéreo sem corpo preparado. |\n| **Espíritos do Cemitério** | `TM_VillageGraveyardSpirits` | Progressão beta | Três espíritos, três sepulturas abertas e três corpos para possuir. |\n| **Mundos Colidem** | `TM_MagicalVoyagers` | Odyssey DLC | Três magos e sua pequena nave chegam através de uma ruptura dimensional. |\n"
+    },
+    "es": {
+      "title": "Escenarios",
+      "snippet": "Los 5 escenarios iniciales incluyendo Worlds Collide (Odyssey DLC).",
+      "body": "| Escenario | DefName | Requisito | Resumen |\n| --- | --- | --- | --- |\n| **La Academia Abandonada** | `TM_AbandonedAcademy` | Mod base | Tres colonos exploran una academia circular sellada. |\n| **El Golemante Exiliado** | `TM_ExiledGolemancer` | Mod base | Un golemante exiliado, cinco sirvientes y una esfera robada. |\n| **Espíritu Solitario** | `TM_LoneSpirit` | Progresión beta | Un espíritu etéreo sin cuerpo preparado. |\n| **Espíritus del Cementerio** | `TM_VillageGraveyardSpirits` | Progresión beta | Tres espíritus, tres tumbas abiertas y tres cuerpos para poseer. |\n| **Mundos Colisionan** | `TM_MagicalVoyagers` | Odyssey DLC | Tres magos y su pequeña nave atraviesan una grieta dimensional. |\n"
+    },
+    "tr": {
+      "title": "Senaryolar",
+      "snippet": "Odyssey DLC Worlds Collide dahil tüm 5 başlangıç senaryosu.",
+      "body": "| Senaryo | DefName | Gereksinim | Özet |\n| --- | --- | --- | --- |\n| **Terk Edilmiş Akademi** | `TM_AbandonedAcademy` | Ana mod | Üç yerleşimci mühürlü dairesel akademiyi keşfeder. |\n| **Sürgün Golemant** | `TM_ExiledGolemancer` | Ana mod | Bir sürgün golemant, beş hizmetkâr ve çalınmış bir küre. |\n| **Yalnız Ruh** | `TM_LoneSpirit` | Beta ilerleme | Hazır bedeni olmayan tek bir ruh. |\n| **Köy Mezarlığı Ruhları** | `TM_VillageGraveyardSpirits` | Beta ilerleme | Üç ruh, üç açık mezar ve ele geçirilecek üç beden. |\n| **Dünyalar Çarpışıyor** | `TM_MagicalVoyagers` | Odyssey DLC | Üç büyücü küçük gemileriyle boyutsal yarıktan gelir. |\n"
+    },
+    "uk": {
+      "title": "Сценарії",
+      "snippet": "Усі 5 стартових сценаріїв, включно з Worlds Collide (Odyssey DLC).",
+      "body": "| Сценарій | DefName | Вимога | Опис |\n| --- | --- | --- | --- |\n| **Покинута академія** | `TM_AbandonedAcademy` | Основний мод | Троє поселенців досліджують круглу академію, відчиняють двері й звільняють зали. |\n| **Вигнаний големант** | `TM_ExiledGolemancer` | Основний мод | Вигнаний големант, п'ятеро грубих слуг і вкрадена сфера. |\n| **Самотній дух** | `TM_LoneSpirit` | Бета-прогресія | Один ефірний дух без готового тіла. |\n| **Духи сільського кладовища** | `TM_VillageGraveyardSpirits` | Бета-прогресія | Три духи, три відкриті могили та три тіла для вселення. |\n| **Зіткнення світів** | `TM_MagicalVoyagers` | Odyssey DLC | Троє магів і їхній корабель виходять крізь розлом. |\n"
+    }
+  }
+}

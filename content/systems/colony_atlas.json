@@ -1,0 +1,56 @@
+{
+  "id": "RWoM/Systems/Colony_Atlas",
+  "section": "Systems",
+  "sidebarOrder": 12,
+  "sources": [
+    { "label": "RWoM/v1.7/Defs", "url": "https://github.com/kelnmaari/RWoM/tree/main/v1.7/Defs" },
+    { "label": "RWOM-Core/Source", "url": "https://github.com/kelnmaari/RWOM-Core/tree/main/Source" }
+  ],
+  "locales": {
+    "en": {
+      "title": "Colony Atlas & Tree of Knowledge",
+      "snippet": "Colony-wide passive constellation powered by the Heart of the Colony, up to 18 Atlas Sub-Cores within 8.9 tiles, and Trees of Knowledge.",
+      "body": "The **Colony Atlas** is a colony-wide passive constellation powered by the **Heart of the Colony** (`TM_ColonyHeart`) and up to **18 Atlas Sub-Cores** within **`8.9` tiles**.\n\n## Tree of Knowledge & Aether Appetite\n\nWith Aether Flow enabled, planting more **Trees of Knowledge** (`TM_TreeOfKnowledge`) scales their mana appetite non-linearly. Starving trees wither and die without dropping free wood (`TM_KnowledgeWood`). Tree/undead Aether consumption and personal mana ratio are tunable in Mod Settings.\n\n## Key Defs & Quest Rewards\n\n- `TM_ColonyHeart` — Central Atlas core\n- `TM_TreeOfKnowledge` — Living research & magic tree\n- `TM_KnowledgeWood` — Harvested timber from healthy trees\n- `TM_DevelopmentNotes` — Progression notes obtainable from vanilla quests\n\n## Addon Satellite Clusters\n\nExternal addons register sub-constellations on the Atlas rim via **[[Core/Overview|RWoM Core]]**'s `AtlasClusterBuilder` and `AtlasClusterRegistry` APIs.\n"
+    },
+    "ru": {
+      "title": "Атлас колонии и Древо познания",
+      "snippet": "Общеколониальное пассивное созвездие: Сердце колонии, до 18 суб-ядер в радиусе 8.9 клеток и нелинейный аппетит Древ познания.",
+      "body": "**Атлас колонии** — пассивное созвездие, питаемое **Сердцем колонии** (`TM_ColonyHeart`) и до **18 суб-ядрами** в радиусе **`8.9` клеток**.\n\n## Древо познания и потребление эфира\n\nПри включённых потоках эфира рост числа **Древ познания** (`TM_TreeOfKnowledge`) нелинейно увеличивает их аппетит к мане. Голодающие деревья увядают и гибнут без бесплатной древесины (`TM_KnowledgeWood`). Потребление деревьев/нежити и долю личной маны можно настроить в опциях мода.\n\n## Ключевые DefName и награды\n\n- `TM_ColonyHeart` — центральное ядро Атласа\n- `TM_TreeOfKnowledge` — живое магическое дерево\n- `TM_KnowledgeWood` — древесина здоровых деревьев\n- `TM_DevelopmentNotes` — записки о развитии (выпадают в ванильных квестах)\n\n## Спутниковые кластеры аддонов\n\nСторонние аддоны добавляют свои ветви на край Атласа через API `AtlasClusterBuilder` и `AtlasClusterRegistry` из **[[Core/Overview|RWoM Core]]**.\n"
+    },
+    "zh": {
+      "title": "殖民地星图与知识之树",
+      "snippet": "殖民地之心与最多 18 个子核心（半径 8.9 格）驱动的全局被动星图及知识之树机制。",
+      "body": "**殖民地星图**由 `TM_ColonyHeart` 及其 **`8.9` 格**内最多 **18 个子核心**共同驱动。\n\n- 启用以太流后，种植越多 `TM_TreeOfKnowledge`，法力需求呈非线性增长；缺蓝会枯死且不掉落 `TM_KnowledgeWood`。\n- `TM_DevelopmentNotes` 可通过原版任务奖励获取。\n- 扩展可通过 **[[Core/Overview|RWoM Core]]** 的 `AtlasClusterBuilder` / `AtlasClusterRegistry` 注册卫星星群。\n"
+    },
+    "ja": {
+      "title": "コロニーアトラスと知恵の樹",
+      "snippet": "コロニーの心臓と半径8.9マス内の最大18サブコアで動く星座システム。",
+      "body": "**コロニーアトラス**は `TM_ColonyHeart` と半径 **`8.9` マス**内の最大 **18 サブコア**によって駆動されます。\n\n- エーテル流有効時、`TM_TreeOfKnowledge` の数に応じてマナ消費が非線形に増加。枯渇すると `TM_KnowledgeWood` を落とさずに枯死します。\n- `TM_DevelopmentNotes` はバニラクエスト報酬でも入手可能です。\n- 外部アドオンは **[[Core/Overview|RWoM Core]]** の `AtlasClusterBuilder` / `AtlasClusterRegistry` で衛星クラスタを登録できます。\n"
+    },
+    "pt": {
+      "title": "Atlas da Colónia e Árvore do Conhecimento",
+      "snippet": "Constelação passiva alimentada pelo Coração da Colónia e até 18 sub-núcleos num raio de 8,9 células.",
+      "body": "O **Atlas da Colónia** é alimentado por `TM_ColonyHeart` e até **18 sub-núcleos** a **`8.9` células**.\n\n- Com Fluxo de Éter ativo, mais `TM_TreeOfKnowledge` aumentam o consumo de mana de forma não linear.\n- `TM_KnowledgeWood` só cai de árvores saudáveis.\n- `TM_DevelopmentNotes` também aparecem em missões.\n- Addons externos ligam-se via `AtlasClusterBuilder` / `AtlasClusterRegistry` em **[[Core/Overview|RWoM Core]]**.\n"
+    },
+    "pt-BR": {
+      "title": "Atlas da Colônia e Árvore do Conhecimento",
+      "snippet": "Constelação passiva alimentada pelo Coração da Colônia e até 18 sub-núcleos em raio de 8,9 células.",
+      "body": "O **Atlas da Colônia** é alimentado por `TM_ColonyHeart` e até **18 sub-núcleos** a **`8.9` células**.\n\n- Com Fluxo de Éter ativo, mais `TM_TreeOfKnowledge` aumentam o consumo de mana de forma não linear.\n- `TM_KnowledgeWood` só cai de árvores saudáveis.\n- `TM_DevelopmentNotes` também aparecem em missões.\n- Addons externos conectam-se via `AtlasClusterBuilder` / `AtlasClusterRegistry` em **[[Core/Overview|RWoM Core]]**.\n"
+    },
+    "es": {
+      "title": "Atlas de la Colonia y Árbol del Conocimiento",
+      "snippet": "Constelación pasiva alimentada por el Corazón de la Colonia y hasta 18 sub-núcleos a 8,9 casillas.",
+      "body": "El **Atlas de la Colonia** funciona con `TM_ColonyHeart` y hasta **18 sub-núcleos** en **`8.9` casillas**.\n\n- Con Flujo de Éter activo, plantar más `TM_TreeOfKnowledge` escala su consumo de maná de forma no lineal.\n- `TM_KnowledgeWood` no cae si el árbol muere de hambre.\n- `TM_DevelopmentNotes` aparece también como recompensa de misiones.\n- Los addons registran clústeres vía `AtlasClusterBuilder` / `AtlasClusterRegistry` en **[[Core/Overview|RWoM Core]]**.\n"
+    },
+    "tr": {
+      "title": "Koloni Atlası ve Bilgi Ağacı",
+      "snippet": "Koloni Kalbi ve 8.9 kare içindeki en fazla 18 alt çekirdekle çalışan küresel pasif takımyıldız.",
+      "body": "**Koloni Atlası**, `TM_ColonyHeart` ve **`8.9` kare** içindeki en fazla **18 alt çekirdek** ile çalışır.\n\n- Eter Akışı açıkken daha fazla `TM_TreeOfKnowledge`, mana ihtiyacını doğrusal olmayan biçimde artırır.\n- `TM_KnowledgeWood` yalnızca sağlıklı ağaçlardan düşer.\n- `TM_DevelopmentNotes` görev ödüllerinden de elde edilebilir.\n- Eklentiler **[[Core/Overview|RWoM Core]]** üzerinden `AtlasClusterBuilder` / `AtlasClusterRegistry` kullanır.\n"
+    },
+    "uk": {
+      "title": "Атлас колонії та Дерево пізнання",
+      "snippet": "Загальноколоніальне пасивне сузір'я: Серце колонії, до 18 суб-ядер у радіусі 8.9 клітинок і Дерева пізнання.",
+      "body": "**Атлас колонії** живиться від `TM_ColonyHeart` і до **18 суб-ядер** у радіусі **`8.9` клітинок**.\n\n- З увімкненими потоками ефіру більше `TM_TreeOfKnowledge` нелінійно збільшує апетит до мани. Голодні дерева гинуть без `TM_KnowledgeWood`.\n- `TM_DevelopmentNotes` трапляються у ванільних квестах.\n- Адони реєструють свої гілки через `AtlasClusterBuilder` і `AtlasClusterRegistry` з **[[Core/Overview|RWoM Core]]**.\n"
+    }
+  }
+}

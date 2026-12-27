@@ -1,0 +1,56 @@
+{
+  "id": "RWoM/World_and_Factions/Quests_and_Incidents",
+  "section": "World & Factions",
+  "sidebarOrder": 3,
+  "sources": [
+    { "label": "RWoM/v1.7/Defs/IncidentDefs/Incident_MageHunterCamp.xml", "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/IncidentDefs/Incident_MageHunterCamp.xml" },
+    { "label": "RWoM/v1.7/Defs/FactionDefs/Faction_MageHunters.xml", "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/FactionDefs/Faction_MageHunters.xml" }
+  ],
+  "locales": {
+    "en": {
+      "title": "Quests & Incidents",
+      "snippet": "Quest rewards (Notes of Development, Ancient Axiom Fragments, Unknown Aspects) and world incidents like Mage Hunter Field Camp.",
+      "body": "Vanilla quest reward pools can grant **Notes of Development** (`TM_DevelopmentNotes`), **Ancient Axiom Fragments**, and (with [[addon:RWOM-Metamagic|RWoM: Metamagic]]) **Unknown Aspects**.\n\n## Incidents\n\n| Incident | DefName | Category | Base Chance | Notes |\n| --- | --- | --- | --- | --- |\n| **Mage Hunter Field Camp** | `TM_MageHunterFieldCamp` | `ThreatBig` | `0.45` | Spawns a hostile [[RWoM/World_and_Factions/Factions_and_Enemies|Mage Hunters]] camp targeting spellcasters. |\n"
+    },
+    "ru": {
+      "title": "Квесты и события",
+      "snippet": "Награды ванильных квестов (Записки о развитии, Фрагменты древних аксиом, Неизвестные аспекты) и инцидент полевого лагеря охотников на магов.",
+      "body": "Ванильные пулы наград за квесты могут выдавать **Записки о развитии** (`TM_DevelopmentNotes`), **Фрагменты древних аксиом**, а при наличии [[addon:RWOM-Metamagic|RWoM: Metamagic]] — **Неизвестные аспекты**.\n\n## Инциденты\n\n| Событие | DefName | Категория | Базовый шанс | Примечание |\n| --- | --- | --- | --- | --- |\n| **Полевой лагерь охотников на магов** | `TM_MageHunterFieldCamp` | `ThreatBig` | `0.45` | Создаёт враждебный лагерь фракции `TM_MageHunters`. |\n"
+    },
+    "zh": {
+      "title": "任务与事件",
+      "snippet": "原版任务奖励池（发展笔记、远古公理碎片、未知相位）及猎法者营地事件。",
+      "body": "原版任务奖励池可发放 **发展笔记** (`TM_DevelopmentNotes`)、**远古公理碎片**，以及在启用 [[addon:RWOM-Metamagic|RWoM: Metamagic]] 时的 **未知相位**。\n\n## 事件\n\n| 事件 | DefName | 类别 | 基础概率 |\n| --- | --- | --- | --- |\n| **猎法者野战营地** | `TM_MageHunterFieldCamp` | `ThreatBig` | `0.45` |\n"
+    },
+    "ja": {
+      "title": "クエストとイベント",
+      "snippet": "バニラクエスト報酬とメイジハンター野営地イベント。",
+      "body": "バニラのクエスト報酬として `TM_DevelopmentNotes`、古代公理の欠片、[[addon:RWOM-Metamagic|RWoM: Metamagic]] 導入時は未知のアスペクトが出現します。\n\n| イベント | DefName | カテゴリ | 基本確率 |\n| --- | --- | --- | --- |\n| **メイジハンター野営地** | `TM_MageHunterFieldCamp` | `ThreatBig` | `0.45` |\n"
+    },
+    "pt": {
+      "title": "Missões e Incidentes",
+      "snippet": "Recompensas de missões e incidente de acampamento dos caçadores de magos.",
+      "body": "As missões baunilha podem recompensar `TM_DevelopmentNotes`, Fragmentos de Axioma Antigo e (com [[addon:RWOM-Metamagic|RWoM: Metamagic]]) Aspetos Desconhecidos.\n\n| Incidente | DefName | Categoria | Hipótese Base |\n| --- | --- | --- | --- |\n| **Acampamento de Caçadores de Magos** | `TM_MageHunterFieldCamp` | `ThreatBig` | `0.45` |\n"
+    },
+    "pt-BR": {
+      "title": "Missões e Incidentes",
+      "snippet": "Recompensas de missões e incidente de acampamento dos caçadores de magos.",
+      "body": "As missões do jogo base podem recompensar `TM_DevelopmentNotes`, Fragmentos de Axioma Antigo e (com [[addon:RWOM-Metamagic|RWoM: Metamagic]]) Aspectos Desconhecidos.\n\n| Incidente | DefName | Categoria | Chance Base |\n| --- | --- | --- | --- |\n| **Acampamento de Caçadores de Magos** | `TM_MageHunterFieldCamp` | `ThreatBig` | `0.45` |\n"
+    },
+    "es": {
+      "title": "Misiones e Incidentes",
+      "snippet": "Recompensas de misiones e incidente de campamento cazador de magos.",
+      "body": "Las misiones base pueden recompensar `TM_DevelopmentNotes`, Fragmentos de Axioma Antiguo y (con [[addon:RWOM-Metamagic|RWoM: Metamagic]]) Aspectos Desconocidos.\n\n| Incidente | DefName | Categoría | Probabilidad Base |\n| --- | --- | --- | --- |\n| **Campamento de Cazadores de Magos** | `TM_MageHunterFieldCamp` | `ThreatBig` | `0.45` |\n"
+    },
+    "tr": {
+      "title": "Görevler ve Olaylar",
+      "snippet": "Görev ödülleri ve büyücü avcısı kampı olayı.",
+      "body": "Oyun görev havuzları `TM_DevelopmentNotes`, Kadim Aksiyom Parçaları ve [[addon:RWOM-Metamagic|RWoM: Metamagic]] ile Bilinmeyen Yönler verebilir.\n\n| Olay | DefName | Kategori | Temel Şans |\n| --- | --- | --- | --- |\n| **Büyücü Avcısı Kampı** | `TM_MageHunterFieldCamp` | `ThreatBig` | `0.45` |\n"
+    },
+    "uk": {
+      "title": "Квести та події",
+      "snippet": "Нагороди ванільних квестів та інцидент польового табору мисливців на магів.",
+      "body": "Ванільні пули нагород квестів можуть видавати **Записки про розвиток** (`TM_DevelopmentNotes`), **Фрагменти давніх аксіом**, а з [[addon:RWOM-Metamagic|RWoM: Metamagic]] — **Невідомі аспекти**.\n\n## Інциденти\n\n| Подія | DefName | Категорія | Базовий шанс |\n| --- | --- | --- | --- |\n| **Польовий табір мисливців на магів** | `TM_MageHunterFieldCamp` | `ThreatBig` | `0.45` |\n"
+    }
+  }
+}
