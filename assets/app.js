@@ -4,15 +4,23 @@
     ecosystem: null,
     bestiary: null,
     labels: {},
+    itemsDb: {},
+    itemDescsCache: new Map(),
     pagesMeta: [],
     searchIndex: [],
     pageCache: new Map(),
     bfAffinity: "All",
     bfRepro: "All",
     bfQuery: "",
+    ifKind: "All",
+    ifMod: "All",
+    ifQuery: "",
+    ifOnlyRecipes: false,
+    addonCatTab: "All",
     sidebarOpen: {
       core: true,
       systems: true,
+      catalogs: true,
       addons: true,
       world: false,
       classes: false
@@ -30,9 +38,88 @@
 
   function defLabel(defName, lang = state.lang) {
     const entry = state.labels && state.labels[defName];
-    if (!entry) return "";
-    const raw = entry[lang] || entry.en || "";
-    return capFirst(raw);
+    if (entry) {
+      const raw = entry[lang] || entry.en || "";
+      if (raw) return capFirst(raw);
+    }
+    const it = state.itemsDb && state.itemsDb[defName];
+    if (it && it.l && it.l !== defName) return capFirst(it.l);
+    return "";
+  }
+
+  async function ensureItemDescs(lang = state.lang) {
+    if (state.itemDescsCache.has(lang)) return state.itemDescsCache.get(lang);
+    try {
+      const d = await fetch(`data/item_descs/${lang}.json`).then((r) => (r.ok ? r.json() : {}));
+      state.itemDescsCache.set(lang, d);
+      if (lang !== "en" && !state.itemDescsCache.has("en")) {
+        const en = await fetch(`data/item_descs/en.json`).then((r) => (r.ok ? r.json() : {}));
+        state.itemDescsCache.set("en", en);
+      }
+      return d;
+    } catch {
+      return {};
+    }
+  }
+
+  function itemDesc(dn, lang = state.lang) {
+    const d = state.itemDescsCache.get(lang);
+    if (d && d[dn]) return d[dn];
+    const en = state.itemDescsCache.get("en");
+    if (en && en[dn]) return en[dn];
+    return "";
+  }
+
+  function itemIconHtml(dn, cls = "mini-ico") {
+    const it = state.itemsDb && state.itemsDb[dn];
+    if (!it || !it.i) return "";
+    return `<img class="${cls}" src="${esc(it.i)}" alt="" loading="lazy" />`;
+  }
+
+  function ingChipHtml(dn, qty, isCat = false) {
+    const lbl = isCat ? dn : (defLabel(dn) || dn);
+    const it = !isCat && state.itemsDb && state.itemsDb[dn];
+    const ico = it && it.i ? `<img src="${esc(it.i)}" alt="" loading="lazy" />` : "";
+    const qtyHtml = qty !== undefined && qty !== null && qty !== "" ? `<span class="ing-qty">×${esc(qty)}</span>` : "";
+    if (it) {
+      return `<a class="ing-chip" href="#/${state.lang}/item/${encodeURIComponent(dn)}" title="${esc(dn)}">${ico}<span>${esc(lbl)}</span>${qtyHtml}</a>`;
+    }
+    return `<span class="ing-chip" title="${esc(dn)}">${ico}<span>${esc(lbl)}</span>${qtyHtml}</span>`;
+  }
+
+  function renderRecipeCard(rec) {
+    const cleanId = rec.recipe.replace(/^(Build|Make):/, "");
+    const recName = defLabel(rec.recipe) || defLabel(cleanId) || rec.label || cleanId;
+    const ings = (rec.ingredients || []).map((ig) => {
+      if (ig.defs && ig.defs.length) {
+        return ig.defs.slice(0, 3).map((d) => ingChipHtml(d, ig.count)).join(" / ");
+      }
+      if (ig.cats && ig.cats.length) {
+        return ingChipHtml(ig.cats[0], ig.count, true);
+      }
+      return "";
+    }).join("");
+    const prods = Object.entries(rec.products || {}).map(([pd, pq]) => ingChipHtml(pd, pq)).join("");
+    const benches = (rec.workbenches || []).map((w) => defLabel(w) || w).join(", ");
+    const res = (rec.research || []).map((r) => defLabel(r) || r).join(", ");
+    const kindLbl = rec.kind === "build" ? t("k_Building") : rec.kind === "craft" ? t("k_Item") : t("k_RecipeDef");
+    return `
+      <div class="recipe-card">
+        <div class="recipe-head">
+          <span>${esc(capFirst(recName))}</span>
+          <span class="badge">${esc(kindLbl)}</span>
+        </div>
+        <div class="recipe-flow">
+          ${ings}
+          <span class="recipe-arrow">→</span>
+          ${prods}
+        </div>
+        <div class="recipe-meta">
+          ${benches ? `<span><b>${esc(t("workbenches"))}:</b> ${esc(benches)}</span>` : ""}
+          ${res ? `<span><b>${esc(t("research_req"))}:</b> ${esc(res)}</span>` : ""}
+          ${rec.workAmount ? `<span><b>${esc(t("work_amt"))}:</b> ${esc(rec.workAmount)}</span>` : ""}
+        </div>
+      </div>`;
   }
 
   function hydrateDefLabels(rootEl) {
@@ -42,26 +129,47 @@
       const raw = (el.textContent || "").trim();
       if (!raw || raw.length > 80 || /\s/.test(raw)) return;
       const lbl = defLabel(raw, state.lang);
-      if (!lbl) return;
+      const it = state.itemsDb && state.itemsDb[raw];
+      if (!lbl && !it) return;
+      const dispLbl = lbl || raw;
+      const ico = it && it.i ? `<img class="mini-ico" src="${esc(it.i)}" alt="" loading="lazy" />` : "";
       const td = el.closest("td, th");
       const table = el.closest("table");
       const colIdx = td ? td.cellIndex : -1;
       const thTxt = (table && colIdx >= 0 && table.rows[0] && table.rows[0].cells[colIdx])
         ? (table.rows[0].cells[colIdx].textContent || "").toLowerCase()
         : "";
-      // Don't double-render localized name inside a dedicated "DefName" column where column 1 already shows the name
-      if (td && td.tagName === "TD" && thTxt.includes("defname")) return;
+      if (td && td.tagName === "TD" && thTxt.includes("defname")) {
+        if (it) {
+          const a = document.createElement("a");
+          a.className = "def-link";
+          a.href = `#/${state.lang}/item/${encodeURIComponent(raw)}`;
+          a.innerHTML = `${ico}<code>${esc(raw)}</code>`;
+          el.replaceWith(a);
+        }
+        return;
+      }
       const isSoleCell = td && td.children.length === 1 && td.textContent.trim() === raw;
       if (isSoleCell) {
         const wrap = document.createElement("span");
         wrap.className = "def-localized";
-        wrap.innerHTML = `<strong>${esc(lbl)}</strong><code class="def-sub">${esc(raw)}</code>`;
+        const namePart = it
+          ? `<a class="def-link" href="#/${state.lang}/item/${encodeURIComponent(raw)}">${ico}<strong>${esc(dispLbl)}</strong></a>`
+          : `<strong>${esc(dispLbl)}</strong>`;
+        wrap.innerHTML = `${namePart}<code class="def-sub">${esc(raw)}</code>`;
         el.replaceWith(wrap);
+      } else if (it) {
+        const a = document.createElement("a");
+        a.className = "def-link";
+        a.href = `#/${state.lang}/item/${encodeURIComponent(raw)}`;
+        a.title = raw;
+        a.innerHTML = `${ico}${esc(dispLbl)}`;
+        el.replaceWith(a);
       } else {
         const sp = document.createElement("span");
         sp.className = "def-inline";
         sp.title = raw;
-        sp.textContent = lbl;
+        sp.textContent = dispLbl;
         el.replaceWith(sp);
       }
     });
@@ -83,11 +191,9 @@
     const valid = window.RWOM_LANGS.some((l) => l.code === parts[0]);
     if (valid) {
       state.lang = parts[0];
-      const view = parts[1] || "home";
-      const rest = parts.slice(2).join("/");
-      return { lang: state.lang, view, rest };
+      return { lang: state.lang, view: parts[1] || "home", rest: decodeURIComponent(parts.slice(2).join("/")) };
     }
-    return { lang: state.lang, view: parts[0] || "home", rest: parts.slice(1).join("/") };
+    return { lang: state.lang, view: parts[0] || "home", rest: decodeURIComponent(parts.slice(1).join("/")) };
   }
 
   function go(view, rest = "") {
@@ -101,6 +207,7 @@
     document.getElementById("search-input").placeholder = t("search_ph");
     const navMap = {
       home: [t("nav_home"), `#/${state.lang}/home`],
+      items: [t("nav_items"), `#/${state.lang}/items`],
       addons: [t("nav_addons"), `#/${state.lang}/addons`],
       bestiary: [t("nav_bestiary"), `#/${state.lang}/bestiary`],
       calculator: [t("nav_calc"), `#/${state.lang}/calculator`],
@@ -108,9 +215,12 @@
     };
     let topActive = activeRoute.view;
     if (activeRoute.view === "addon") topActive = "addons";
+    else if (activeRoute.view === "item") topActive = "items";
     else if (activeRoute.view === "page" && activeRoute.rest.startsWith("RWoM/Systems/")) topActive = "systems";
+    else if (activeRoute.view === "page" && activeRoute.rest.startsWith("Addons/")) topActive = "addons";
     document.querySelectorAll("#topnav a").forEach((a) => {
       const k = a.dataset.nav;
+      if (!navMap[k]) return;
       a.textContent = navMap[k][0];
       a.href = navMap[k][1];
       a.classList.toggle("active", k === topActive);
@@ -119,7 +229,6 @@
 
   function renderSidebar(activeRoute) {
     const sb = document.getElementById("sidebar");
-    // Preserve current open/closed toggles & scroll position across re-renders
     sb.querySelectorAll("details.nav-group[data-group]").forEach((det) => {
       state.sidebarOpen[det.dataset.group] = det.open;
     });
@@ -129,16 +238,32 @@
     const bySec = (sec) => state.pagesMeta.filter((p) => p.section === sec);
 
     const sysPages = bySec("Systems");
+    const catalogIds = [
+      "RWoM/Buildings/Aether_Infrastructure",
+      "RWoM/Buildings/Arcane_Power_and_Defense",
+      "RWoM/Buildings/Portals_and_Utility",
+      "RWoM/Buildings/Production_Buildings",
+      "RWoM/Equipment_and_Items/Weapons_and_Staves",
+      "RWoM/Equipment_and_Items/Apparel_and_Artifacts",
+      "RWoM/Equipment_and_Items/Consumables_and_Materials",
+      "RWoM/Equipment_and_Items/Gems_and_Enchantments",
+      "RWoM/Equipment_and_Items/Scrolls_and_Tomes",
+      "RWoM/Equipment_and_Items/Prosthetics_and_Implants",
+      "RWoM/Golems/Golems_Overview",
+      "RWoM/Golems/Golem_Types",
+      "RWoM/Golems/Golem_Upgrades",
+      "RWoM/Research/Research_Tree"
+    ];
+    const metaById = Object.fromEntries(state.pagesMeta.map((p) => [p.id, p]));
+    const catalogPages = catalogIds.map((id) => metaById[id]).filter(Boolean);
     const worldPages = bySec("World & Factions").concat(bySec("Core")).concat(bySec("Integrations"));
     const clsPages = bySec("Classes").slice(0, 45);
 
-    // Ensure the group containing the active route stays expanded
-    if (["home", "addons", "bestiary", "calculator"].includes(activeRoute.view)) {
-      state.sidebarOpen.core = true;
-    } else if (activeRoute.view === "addon") {
-      state.sidebarOpen.addons = true;
-    } else if (activeRoute.view === "page") {
+    if (["home", "items", "addons", "bestiary", "calculator"].includes(activeRoute.view)) state.sidebarOpen.core = true;
+    if (activeRoute.view === "addon" || (activeRoute.view === "page" && activeRoute.rest.startsWith("Addons/"))) state.sidebarOpen.addons = true;
+    if (activeRoute.view === "page") {
       if (sysPages.some((p) => p.id === activeRoute.rest)) state.sidebarOpen.systems = true;
+      else if (catalogIds.includes(activeRoute.rest)) state.sidebarOpen.catalogs = true;
       else if (worldPages.some((p) => p.id === activeRoute.rest)) state.sidebarOpen.world = true;
       else if (clsPages.some((p) => p.id === activeRoute.rest)) state.sidebarOpen.classes = true;
     }
@@ -148,6 +273,7 @@
 
     const coreLinks = [
       `<a href="#/${state.lang}/home" class="${activeRoute.view === "home" ? "active" : ""}">${esc(t("nav_home"))}</a>`,
+      `<a href="#/${state.lang}/items" class="${activeRoute.view === "items" || activeRoute.view === "item" ? "active" : ""}">${esc(t("nav_items"))}</a>`,
       `<a href="#/${state.lang}/addons" class="${activeRoute.view === "addons" ? "active" : ""}">${esc(t("nav_addons"))}</a>`,
       `<a href="#/${state.lang}/bestiary" class="${activeRoute.view === "bestiary" ? "active" : ""}">${esc(t("nav_bestiary"))}</a>`,
       `<a href="#/${state.lang}/calculator" class="${activeRoute.view === "calculator" ? "active" : ""}">${esc(t("nav_calc"))}</a>`
@@ -155,21 +281,33 @@
 
     const sysLinks = sysPages.map((p) => {
       const lbl = (p.titles && p.titles[state.lang]) || p.title;
-      const mark = p.localized ? `<span class="nav-ver" style="color:var(--aether);">●</span>` : "";
-      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span>${mark}</a>`;
+      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span></a>`;
     }).join("");
 
-    const addonLinks = addons.map((a) =>
-      `<a href="#/${state.lang}/addon/${a.id}" class="${activeRoute.view === "addon" && activeRoute.rest === a.id ? "active" : ""}">
-        <span>${esc(a.id.replace("RWOM-", ""))}</span>
+    const catLinks = catalogPages.map((p) => {
+      const lbl = (p.titles && p.titles[state.lang]) || p.title;
+      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span></a>`;
+    }).join("");
+
+    const addonLinks = addons.map((a) => {
+      const locName = (a.titles && a.titles[state.lang]) || a.about.name.replace(/^RWoM:\s*/i, "");
+      const isAct = (activeRoute.view === "addon" && activeRoute.rest === a.id) || (activeRoute.view === "page" && activeRoute.rest.startsWith(`Addons/${a.id}/`));
+      const shortSum = (a.summaries && (a.summaries[state.lang] || a.summaries.en)) || "";
+      const subs = (isAct && a.subPages && a.subPages.length)
+        ? a.subPages.map((sp) => {
+            const st = (sp.titles && (sp.titles[state.lang] || sp.titles.en)) || sp.id.split("/").pop();
+            return `<a href="#/${state.lang}/page/${sp.id}" class="nav-sublink ${activeRoute.rest === sp.id ? "active" : ""}">↳ ${esc(st)}</a>`;
+          }).join("")
+        : "";
+      return `<a href="#/${state.lang}/addon/${a.id}" class="addon-nav-link ${activeRoute.view === "addon" && activeRoute.rest === a.id ? "active" : ""}">
+        <span class="nav-addon-left"><span>${esc(locName.replace(/^RWoM:\s*/i, ""))}</span>${shortSum ? `<span class="nav-addon-desc">${esc(shortSum.slice(0, 52))}${shortSum.length > 52 ? "…" : ""}</span>` : ""}</span>
         <span class="nav-ver">${esc(a.about.version || "")}</span>
-      </a>`
-    ).join("");
+      </a>${subs}`;
+    }).join("");
 
     const worldLinks = worldPages.map((p) => {
       const lbl = (p.titles && p.titles[state.lang]) || p.title;
-      const mark = p.localized ? `<span class="nav-ver" style="color:var(--aether);">●</span>` : "";
-      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span>${mark}</a>`;
+      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span></a>`;
     }).join("");
 
     const clsLinks = clsPages.map((p) => {
@@ -180,14 +318,13 @@
     sb.innerHTML =
       group("core", t("g_core"), coreLinks) +
       group("systems", t("g_systems"), sysLinks) +
+      group("catalogs", t("g_catalogs"), catLinks) +
       group("addons", t("g_addons"), addonLinks) +
       group("world", t("g_world"), worldLinks) +
       group("classes", t("g_classes"), clsLinks);
 
     sb.querySelectorAll("details.nav-group[data-group]").forEach((det) => {
-      det.addEventListener("toggle", () => {
-        state.sidebarOpen[det.dataset.group] = det.open;
-      });
+      det.addEventListener("toggle", () => { state.sidebarOpen[det.dataset.group] = det.open; });
     });
     sb.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => sb.classList.remove("open")));
 
@@ -196,9 +333,7 @@
     if (activeEl) {
       const sRect = sb.getBoundingClientRect();
       const aRect = activeEl.getBoundingClientRect();
-      if (aRect.top < sRect.top || aRect.bottom > sRect.bottom) {
-        activeEl.scrollIntoView({ block: "nearest" });
-      }
+      if (aRect.top < sRect.top || aRect.bottom > sRect.bottom) activeEl.scrollIntoView({ block: "nearest" });
     }
   }
 
@@ -206,13 +341,15 @@
     const eco = state.ecosystem;
     const mm = eco.mainMod;
     const bestCount = state.bestiary?.creatures?.length || 0;
+    const itemCount = Object.keys(state.itemsDb || {}).length;
     document.getElementById("toc").innerHTML = "";
     document.getElementById("content").innerHTML = `
       <section class="hero">
         <h1>${esc(t("hero_title"))}</h1>
         <p>${esc(t("hero_sub"))}</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#/${state.lang}/addons">${esc(t("btn_addons"))}</a>
+          <a class="btn btn-primary" href="#/${state.lang}/items">${esc(t("nav_items"))} (${itemCount})</a>
+          <a class="btn" href="#/${state.lang}/addons">${esc(t("btn_addons"))}</a>
           <a class="btn" href="#/${state.lang}/bestiary">${esc(t("btn_bestiary"))}</a>
           <a class="btn" href="#/${state.lang}/calculator">${esc(t("btn_calc"))}</a>
           <a class="btn" href="https://github.com/kelnmaari/RWoM" target="_blank" rel="noopener">GitHub ↗</a>
@@ -221,19 +358,17 @@
       </section>
 
       <div class="stat-grid">
+        <div class="stat-card"><div class="stat-num">${itemCount}</div><div class="stat-lbl">${esc(t("st_items"))}</div></div>
         <div class="stat-card"><div class="stat-num">${eco.addonCount}</div><div class="stat-lbl">${esc(t("st_addons"))}</div></div>
         <div class="stat-card"><div class="stat-num">${bestCount}</div><div class="stat-lbl">${esc(t("st_bestiary"))}</div></div>
         <div class="stat-card"><div class="stat-num">${mm.counts.AbilityDef}</div><div class="stat-lbl">${esc(t("st_abilities"))}</div></div>
         <div class="stat-card"><div class="stat-num">${mm.counts.BuildingDef}</div><div class="stat-lbl">${esc(t("st_buildings"))}</div></div>
-        <div class="stat-card"><div class="stat-num">${mm.counts.ThingDef}</div><div class="stat-lbl">${esc(t("st_items"))}</div></div>
         <div class="stat-card"><div class="stat-num">${mm.counts.RecipeDef}</div><div class="stat-lbl">${esc(t("st_recipes"))}</div></div>
         <div class="stat-card"><div class="stat-num">${eco.integrations.modules.length}</div><div class="stat-lbl">${esc(t("st_compat"))}</div></div>
       </div>
 
       <h2>${esc(t("addons_title"))}</h2>
-      <div class="card-grid">
-        ${eco.addons.map(renderAddonCard).join("")}
-      </div>
+      <div class="card-grid">${eco.addons.map(renderAddonCard).join("")}</div>
 
       <p style="margin-top:28px;color:var(--muted);font-size:0.82rem;">
         ${esc(t("synced_at"))} <code>${esc(eco.generatedAt)}</code> ·
@@ -243,24 +378,36 @@
         { label: "RWoM/About/About.xml", url: "https://github.com/kelnmaari/RWoM/blob/main/About/About.xml" },
         { label: "RWOM-Core/About/About.xml", url: "https://github.com/kelnmaari/RWOM-Core/blob/main/About/About.xml" },
         { label: "RWOM-Integrations/About/About.xml", url: "https://github.com/kelnmaari/RWOM-Integrations/blob/main/About/About.xml" },
-        { label: "RWoM-Wiki/scripts/extract_data.py", url: "https://github.com/kelnmaari/RWoM-Wiki/blob/main/scripts/extract_data.py" },
-        { label: "RWoM-Wiki/data/ecosystem.json", url: "https://github.com/kelnmaari/RWoM-Wiki/blob/main/data/ecosystem.json" }
+        { label: "RWoM-Wiki/scripts/extract_items_recipes.py", url: "https://github.com/kelnmaari/RWoM-Wiki/blob/main/scripts/extract_items_recipes.py" }
       ])}
     `;
   }
 
   function renderAddonCard(a) {
-    const img = a.preview ? `<img src="${esc(a.preview)}" alt="${esc(a.about.name)}" loading="lazy" />` : "";
+    const img = a.preview ? `<a href="#/${state.lang}/addon/${a.id}"><img src="${esc(a.preview)}" alt="${esc(a.about.name)}" loading="lazy" /></a>` : "";
+    const locTitle = (a.titles && a.titles[state.lang]) || a.about.name;
+    const summary = (a.summaries && (a.summaries[state.lang] || a.summaries.en)) || "";
+    const ws = a.about.workshopId ? `<a class="badge" href="https://steamcommunity.com/sharedfiles/filedetails/?id=${esc(a.about.workshopId)}" target="_blank" rel="noopener">Steam ↗</a>` : "";
+    const subs = (a.subPages || []).map((sp) => {
+      const st = (sp.titles && (sp.titles[state.lang] || sp.titles.en)) || sp.id.split("/").pop();
+      return `<a class="subpage-pill" href="#/${state.lang}/page/${sp.id}">${esc(st)}</a>`;
+    }).join("");
+    const pills = [
+      a.counts.BuildingDef ? `<span class="badge">${a.counts.BuildingDef} ${esc(t("k_Building"))}</span>` : "",
+      a.counts.ThingDef ? `<span class="badge">${a.counts.ThingDef} ${esc(t("k_Item"))}</span>` : "",
+      a.counts.RecipeDef ? `<span class="badge">${a.counts.RecipeDef} ${esc(t("k_RecipeDef"))}</span>` : "",
+      a.counts.ResearchProjectDef ? `<span class="badge">${a.counts.ResearchProjectDef} ${esc(t("k_ResearchProjectDef"))}</span>` : "",
+      a.counts.PawnKindDef ? `<span class="badge">${a.counts.PawnKindDef} ${esc(t("k_Creature"))}</span>` : ""
+    ].filter(Boolean).join("");
     return `
       <div class="addon-card">
         ${img}
         <div class="addon-card-body">
-          <h3><a href="#/${state.lang}/addon/${a.id}">${esc(a.about.name)}</a></h3>
-          <div class="addon-meta">
-            <span class="badge badge-gold">v${esc(a.about.version || "?")}</span>
-            <span class="badge">${a.counts.BuildingDef} bld · ${a.counts.ThingDef} def · ${a.counts.RecipeDef} rec</span>
-          </div>
-          <div class="addon-meta"><code>${esc(a.about.packageId)}</code></div>
+          <h3><a href="#/${state.lang}/addon/${a.id}">${esc(locTitle)}</a></h3>
+          <div class="addon-meta"><span class="badge badge-gold">v${esc(a.about.version || "?")}</span>${ws}<a class="badge" href="${esc(a.repoUrl)}" target="_blank" rel="noopener">GitHub ↗</a></div>
+          ${summary ? `<p class="addon-summary">${esc(summary)}</p>` : ""}
+          <div class="addon-meta">${pills}</div>
+          ${subs ? `<div class="subpage-pills">${subs}</div>` : ""}
         </div>
       </div>`;
   }
@@ -277,14 +424,157 @@
     `;
   }
 
+  async function renderItemsExplorer() {
+    await ensureItemDescs(state.lang);
+    const items = Object.values(state.itemsDb || {});
+    const kinds = ["All", "Building", "Weapon", "Apparel", "Consumable", "Material", "Artifact", "Scroll", "Prosthetic", "Plant", "Creature"];
+    const mods = ["All", "RWoM", ...(state.ecosystem?.addons || []).map((a) => a.id)];
+
+    const q = (state.ifQuery || "").trim().toLowerCase();
+    const filtered = items.filter((it) => {
+      if (state.ifKind !== "All" && it.k !== state.ifKind) return false;
+      if (state.ifMod !== "All" && it.m !== state.ifMod) return false;
+      if (state.ifOnlyRecipes && !(it.cb?.length || it.ui?.length)) return false;
+      if (q) {
+        const lbl = (defLabel(it.d) || it.l || "").toLowerCase();
+        const dsc = itemDesc(it.d).toLowerCase();
+        if (!lbl.includes(q) && !it.d.toLowerCase().includes(q) && !dsc.includes(q)) return false;
+      }
+      return true;
+    }).sort((a, b) => (b.i ? 1 : 0) - (a.i ? 1 : 0) || (defLabel(a.d) || a.l).localeCompare(defLabel(b.d) || b.l));
+
+    const cards = filtered.slice(0, 180).map((it) => {
+      const lbl = defLabel(it.d) || it.l;
+      const dsc = itemDesc(it.d);
+      const ico = it.i ? `<img src="${esc(it.i)}" alt="${esc(lbl)}" loading="lazy" />` : "◇";
+      const recBadges = [
+        it.cb?.length ? `<span class="badge">← ${it.cb.length}</span>` : "",
+        it.ui?.length ? `<span class="badge badge-gold">→ ${it.ui.length}</span>` : ""
+      ].filter(Boolean).join("");
+      return `
+        <a class="item-card" href="#/${state.lang}/item/${encodeURIComponent(it.d)}">
+          <div class="item-card-ico">${ico}</div>
+          <div class="item-card-body">
+            <div class="item-card-title">${esc(lbl)}</div>
+            <div class="item-card-meta">
+              <span class="badge">${esc(t("k_" + it.k) || it.k)}</span>
+              <span>${esc(it.m.replace("RWOM-", ""))}</span>
+              ${recBadges}
+            </div>
+            ${dsc ? `<div class="item-card-desc">${esc(dsc)}</div>` : ""}
+          </div>
+        </a>`;
+    }).join("");
+
+    document.getElementById("toc").innerHTML = "";
+    document.getElementById("content").innerHTML = `
+      <article class="article">
+        <h1>${esc(t("items_title"))}</h1>
+        <p>${esc(t("items_sub"))}</p>
+        <div class="filter-bar">
+          <input id="if-q" type="text" value="${esc(state.ifQuery)}" placeholder="${esc(t("search_items"))}" />
+          <select id="if-mod">${mods.map((m) => `<option value="${esc(m)}" ${state.ifMod === m ? "selected" : ""}>${esc(m === "All" ? t("all_mods") : m.replace("RWOM-", ""))}</option>`).join("")}</select>
+          <label style="display:flex;align-items:center;gap:5px;font-size:0.84rem;color:var(--muted);cursor:pointer;">
+            <input id="if-rec" type="checkbox" ${state.ifOnlyRecipes ? "checked" : ""} /> ${esc(t("only_recipes"))}
+          </label>
+          <span class="badge badge-gold">${filtered.length} / ${items.length}</span>
+        </div>
+        <div class="filter-bar" style="margin-top:0;">
+          ${kinds.map((k) => `<button class="chip ${state.ifKind === k ? "active" : ""}" data-ik="${k}">${esc(t("k_" + k) || k)}</button>`).join("")}
+        </div>
+        <div class="item-grid">${cards || `<div class="notice">${esc(t("search_empty"))}</div>`}</div>
+      </article>
+    `;
+
+    document.getElementById("if-q").addEventListener("input", (e) => {
+      state.ifQuery = e.target.value;
+      const pos = e.target.selectionStart;
+      renderItemsExplorer().then(() => {
+        const inp = document.getElementById("if-q");
+        if (inp) { inp.focus(); inp.setSelectionRange(pos, pos); }
+      });
+    });
+    document.getElementById("if-mod").addEventListener("change", (e) => { state.ifMod = e.target.value; renderItemsExplorer(); });
+    document.getElementById("if-rec").addEventListener("change", (e) => { state.ifOnlyRecipes = e.target.checked; renderItemsExplorer(); });
+    document.querySelectorAll("[data-ik]").forEach((b) => b.addEventListener("click", () => { state.ifKind = b.dataset.ik; renderItemsExplorer(); }));
+  }
+
+  async function renderItemDetail(defName) {
+    await ensureItemDescs(state.lang);
+    const it = state.itemsDb && state.itemsDb[defName];
+    document.getElementById("toc").innerHTML = "";
+    if (!it) {
+      document.getElementById("content").innerHTML = `<div class="notice">${esc(t("search_empty"))} <code>${esc(defName)}</code></div>`;
+      return;
+    }
+    const lbl = defLabel(defName) || it.l || defName;
+    const dsc = itemDesc(defName);
+    const ico = it.i ? `<img src="${esc(it.i)}" alt="${esc(lbl)}" />` : `<span style="font-size:2rem;color:var(--muted);">◇</span>`;
+    const modLink = it.m === "RWoM"
+      ? `<a class="badge badge-gold" href="#/${state.lang}/page/RWoM/Overview">RWoM Core</a>`
+      : `<a class="badge badge-gold" href="#/${state.lang}/addon/${encodeURIComponent(it.m)}">${esc(it.m)}</a>`;
+
+    const STAT_NAMES = {
+      en: { MarketValue: "💰 Market Value", Mass: "⚖ Mass", MaxHitPoints: "❤ HP", Size: "⊞ Size", Power: "⚡ Power", WorkToMake: "⚒ Work", WorkToBuild: "⚒ Build Work", ArmorRating_Sharp: "🛡 Sharp Armor", ArmorRating_Blunt: "🛡 Blunt Armor", MeleePower: "⚔ Melee Power", Range: "◎ Range", Beauty: "✦ Beauty", MedicalPotency: "✚ Med. Potency", Nutrition: "🍎 Nutrition" },
+      ru: { MarketValue: "💰 Цена", Mass: "⚖ Масса", MaxHitPoints: "❤ Прочность", Size: "⊞ Размер", Power: "⚡ Мощность", WorkToMake: "⚒ Работа", WorkToBuild: "⚒ Постройка", ArmorRating_Sharp: "🛡 Острый", ArmorRating_Blunt: "🛡 Тупой", MeleePower: "⚔ Ближний бой", Range: "◎ Дальность", Beauty: "✦ Красота", MedicalPotency: "✚ Мед. сила", Nutrition: "🍎 Питательность" },
+      zh: { MarketValue: "💰 价值", Mass: "⚖ 重量", MaxHitPoints: "❤ 耐久", Size: "⊞ 尺寸", Power: "⚡ 电力", WorkToMake: "⚒ 工时", WorkToBuild: "⚒ 建造工时", ArmorRating_Sharp: "🛡 利器护甲", ArmorRating_Blunt: "🛡 钝器护甲", MeleePower: "⚔ 近战伤害", Range: "◎ 射程", Beauty: "✦ 美观度", MedicalPotency: "✚ 药效", Nutrition: "🍎 营养" },
+      ja: { MarketValue: "💰 価値", Mass: "⚖ 質量", MaxHitPoints: "❤ 耐久力", Size: "⊞ サイズ", Power: "⚡ 電力", WorkToMake: "⚒ 工数", WorkToBuild: "⚒ 建設工数", ArmorRating_Sharp: "🛡 鋭利装甲", ArmorRating_Blunt: "🛡 打撃装甲", MeleePower: "⚔ 近接威力", Range: "◎ 射程", Beauty: "✦ 美しさ", MedicalPotency: "✚ 医療効果", Nutrition: "🍎 栄養" },
+      pt: { MarketValue: "💰 Valor", Mass: "⚖ Massa", MaxHitPoints: "❤ Vida", Size: "⊞ Tamanho", Power: "⚡ Energia", WorkToMake: "⚒ Trabalho", WorkToBuild: "⚒ Obra", ArmorRating_Sharp: "🛡 Arm. Corte", ArmorRating_Blunt: "🛡 Arm. Impacto", MeleePower: "⚔ Corpo a Corpo", Range: "◎ Alcance", Beauty: "✦ Beleza", MedicalPotency: "✚ Pot. Médica", Nutrition: "🍎 Nutrição" },
+      "pt-BR": { MarketValue: "💰 Valor", Mass: "⚖ Massa", MaxHitPoints: "❤ Vida", Size: "⊞ Tamanho", Power: "⚡ Energia", WorkToMake: "⚒ Trabalho", WorkToBuild: "⚒ Obra", ArmorRating_Sharp: "🛡 Arm. Corte", ArmorRating_Blunt: "🛡 Arm. Impacto", MeleePower: "⚔ Corpo a Corpo", Range: "◎ Alcance", Beauty: "✦ Beleza", MedicalPotency: "✚ Pot. Médica", Nutrition: "🍎 Nutrição" },
+      es: { MarketValue: "💰 Valor", Mass: "⚖ Masa", MaxHitPoints: "❤ Vida", Size: "⊞ Tamaño", Power: "⚡ Energía", WorkToMake: "⚒ Trabajo", WorkToBuild: "⚒ Obra", ArmorRating_Sharp: "🛡 Arm. Filo", ArmorRating_Blunt: "🛡 Arm. Cont.", MeleePower: "⚔ Cuerpo a Cuerpo", Range: "◎ Alcance", Beauty: "✦ Belleza", MedicalPotency: "✚ Pot. Médica", Nutrition: "🍎 Nutrición" },
+      tr: { MarketValue: "💰 Değer", Mass: "⚖ Kütle", MaxHitPoints: "❤ Can", Size: "⊞ Boyut", Power: "⚡ Güç", WorkToMake: "⚒ İş", WorkToBuild: "⚒ İnşa", ArmorRating_Sharp: "🛡 Keskin Zırh", ArmorRating_Blunt: "🛡 Ezici Zırh", MeleePower: "⚔ Yakın Güç", Range: "◎ Menzil", Beauty: "✦ Güzellik", MedicalPotency: "✚ Tıbbi Güç", Nutrition: "🍎 Besin" },
+      uk: { MarketValue: "💰 Ціна", Mass: "⚖ Маса", MaxHitPoints: "❤ Міцність", Size: "⊞ Розмір", Power: "⚡ Потужність", WorkToMake: "⚒ Робота", WorkToBuild: "⚒ Будівництво", ArmorRating_Sharp: "🛡 Гострий", ArmorRating_Blunt: "🛡 Тупий", MeleePower: "⚔ Ближній бій", Range: "◎ Дальність", Beauty: "✦ Краса", MedicalPotency: "✚ Мед. сила", Nutrition: "🍎 Поживність" }
+    };
+    const statLabels = STAT_NAMES[state.lang] || STAT_NAMES.en;
+    const statPills = Object.entries(it.st || {}).filter(([k]) => statLabels[k]).map(([k, v]) =>
+      `<div class="stat-pill"><small>${esc(statLabels[k])}</small><strong>${esc(v)}</strong></div>`
+    ).join("");
+    const resPills = (it.res || []).map((r) =>
+      `<div class="stat-pill"><small>${esc(t("research_req"))}</small><strong>${esc(defLabel(r) || r)}</strong></div>`
+    ).join("");
+
+    const cbHtml = (it.cb && it.cb.length)
+      ? `<div class="recipe-list">${it.cb.map(renderRecipeCard).join("")}</div>`
+      : `<p style="color:var(--muted);">${esc(t("no_recipes"))}</p>`;
+
+    const uiHtml = (it.ui && it.ui.length)
+      ? `<h2>${esc(t("used_in"))} (${it.ui.length})</h2><div class="recipe-list">${it.ui.map(renderRecipeCard).join("")}</div>`
+      : "";
+
+    const dropsHtml = (it.dr && Object.keys(it.dr).length)
+      ? `<h2>${esc(t("lbl_drops"))}</h2><div class="recipe-flow">${Object.entries(it.dr).map(([dd, dq]) => ingChipHtml(dd, typeof dq === "number" ? dq : "")).join("")}</div>`
+      : "";
+
+    document.getElementById("content").innerHTML = `
+      <article class="article">
+        <div class="item-hero">
+          <div class="item-hero-ico">${ico}</div>
+          <div class="item-hero-body">
+            <h1>${esc(lbl)}</h1>
+            <div class="addon-meta">
+              <span class="badge">${esc(t("k_" + it.k) || it.k)}</span>
+              ${modLink}
+              <code data-no-hydrate>${esc(defName)}</code>
+            </div>
+            ${dsc ? `<p style="margin:10px 0 0;line-height:1.55;">${esc(dsc)}</p>` : ""}
+          </div>
+        </div>
+        ${(statPills || resPills) ? `<h2>${esc(t("stats_lbl"))}</h2><div class="stat-pills">${statPills}${resPills}</div>` : ""}
+        <h2>${esc(t("crafted_from"))}</h2>
+        ${cbHtml}
+        ${uiHtml}
+        ${dropsHtml}
+        ${renderSourcesFooter([{ label: `${it.m}/${it.f}`, url: `${it.r}/blob/main/${it.f}` }])}
+      </article>`;
+  }
+
   async function renderAddonDetail(addonId) {
+    await ensureItemDescs(state.lang);
     const a = state.ecosystem.addons.find((x) => x.id === addonId);
     if (!a) { renderHome(); return; }
     const overviewId = `Addons/${addonId}/Overview`;
     let overviewPage = null;
-    try {
-      overviewPage = await loadPage(overviewId, state.lang);
-    } catch { overviewPage = null; }
+    try { overviewPage = await loadPage(overviewId, state.lang); } catch { overviewPage = null; }
 
     const isLoc = Boolean(overviewPage && overviewPage.localized && overviewPage.lang === state.lang);
     const overviewHtml = overviewPage ? overviewPage.html : "";
@@ -292,13 +582,35 @@
       ? `<div class="notice">${esc(t("fallback_note"))}</div>`
       : "";
 
-    const catalogRows = (a.catalog || []).slice(0, 120).map((e) => {
+    const catalog = a.catalog || [];
+    const catKinds = ["All", ...Array.from(new Set(catalog.map((e) => e.kind)))];
+    if (!catKinds.includes(state.addonCatTab)) state.addonCatTab = "All";
+    const shownCat = state.addonCatTab === "All" ? catalog : catalog.filter((e) => e.kind === state.addonCatTab);
+
+    const catalogRows = shownCat.map((e) => {
       const locName = (e.labels && (e.labels[state.lang] || e.labels.en)) || defLabel(e.defName) || e.label;
-      const locDesc = (e.descriptions && (e.descriptions[state.lang] || e.descriptions.en)) || e.description;
+      const locDesc = (e.descriptions && (e.descriptions[state.lang] || e.descriptions.en)) || itemDesc(e.defName) || e.description;
+      const it = state.itemsDb && state.itemsDb[e.defName];
+      const icPath = e.icon || (it && it.i) || "";
+      const icCell = icPath ? `<img class="tbl-ico" src="${esc(icPath)}" alt="" loading="lazy" />` : "";
+      const nameHtml = it
+        ? `<a href="#/${state.lang}/item/${encodeURIComponent(e.defName)}"><strong>${esc(capFirst(locName))}</strong></a>`
+        : `<strong>${esc(capFirst(locName))}</strong>`;
+      let extraHtml = "";
+      if (it && it.cb && it.cb.length) {
+        const ings = (it.cb[0].ingredients || []).slice(0, 4).map((ig) => {
+          const idn = ig.defs ? ig.defs[0] : ig.cats ? ig.cats[0] : "";
+          return idn ? ingChipHtml(idn, ig.count, !ig.defs) : "";
+        }).join(" ");
+        if (ings) extraHtml = `<div class="recipe-flow" style="margin-top:5px;">${ings}</div>`;
+      } else if (e.extra && e.extra.products) {
+        extraHtml = `<div class="recipe-flow" style="margin-top:5px;">${Object.entries(e.extra.products).map(([pd, pq]) => ingChipHtml(pd, pq)).join(" ")}</div>`;
+      }
       return `
       <tr>
-        <td><span class="badge">${esc(e.kind)}</span></td>
-        <td><strong>${esc(capFirst(locName))}</strong><br/><code data-no-hydrate>${esc(e.defName)}</code></td>
+        <td style="width:44px;">${icCell}</td>
+        <td><span class="badge">${esc(t("k_" + (e.itemKind || e.kind)) || e.kind)}</span></td>
+        <td>${nameHtml}<br/><code data-no-hydrate>${esc(e.defName)}</code>${extraHtml}</td>
         <td>${esc(locDesc)}</td>
       </tr>`;
     }).join("");
@@ -312,26 +624,44 @@
       srcItems.push(it);
     };
     if (overviewPage && overviewPage.sources) overviewPage.sources.forEach(pushSrc);
-    (a.sourceFiles || []).forEach((f) => pushSrc({
-      label: `${a.id}/${f}`,
-      url: `${a.repoUrl || ("https://github.com/kelnmaari/" + a.id)}/blob/main/${f}`
-    }));
+    (a.sourceFiles || []).forEach((f) => pushSrc({ label: `${a.id}/${f}`, url: `${a.repoUrl || ("https://github.com/kelnmaari/" + a.id)}/blob/main/${f}` }));
 
-    const titleText = (isLoc && overviewPage.title) ? overviewPage.title : a.about.name;
+    const titleText = (isLoc && overviewPage.title) ? overviewPage.title : ((a.titles && a.titles[state.lang]) || a.about.name);
+    const summary = (a.summaries && (a.summaries[state.lang] || a.summaries.en)) || "";
+    const wsBtn = a.about.workshopId ? `<a class="btn btn-primary" href="https://steamcommunity.com/sharedfiles/filedetails/?id=${esc(a.about.workshopId)}" target="_blank" rel="noopener">Steam Workshop ↗</a>` : "";
+    const subPills = (a.subPages || []).map((sp) => {
+      const st = (sp.titles && (sp.titles[state.lang] || sp.titles.en)) || sp.id.split("/").pop();
+      return `<a class="subpage-pill" href="#/${state.lang}/page/${sp.id}">📄 ${esc(st)}</a>`;
+    }).join("");
+
     document.getElementById("toc").innerHTML = "";
     document.getElementById("content").innerHTML = `
       <article class="article">
-        <h1>${esc(titleText)} <span class="badge badge-gold">v${esc(a.about.version || "?")}</span></h1>
-        <p>
-          ${esc(t("meta_pkg"))}: <code data-no-hydrate>${esc(a.about.packageId)}</code> ·
-          ${esc(t("meta_cs"))}: <code data-no-hydrate>${a.csFiles}</code> ·
-          ${esc(t("meta_defs"))}: <code data-no-hydrate>${a.counts.BuildingDef} / ${a.counts.ThingDef} / ${a.counts.RecipeDef} / ${a.counts.PawnKindDef}</code>
-        </p>
+        <div class="addon-hero">
+          ${a.preview ? `<img src="${esc(a.preview)}" alt="${esc(titleText)}" />` : ""}
+          <div class="addon-hero-body">
+            <h1>${esc(titleText)} <span class="badge badge-gold">v${esc(a.about.version || "?")}</span></h1>
+            ${summary ? `<p style="margin:6px 0 10px;color:var(--text);">${esc(summary)}</p>` : ""}
+            <div class="addon-meta">
+              <span>${esc(t("meta_pkg"))}: <code data-no-hydrate>${esc(a.about.packageId)}</code></span>
+              <span>${esc(t("meta_cs"))}: <code data-no-hydrate>${a.csFiles}</code></span>
+            </div>
+            <div class="hero-actions" style="margin-top:10px;">
+              ${wsBtn}
+              <a class="btn" href="${esc(a.repoUrl)}" target="_blank" rel="noopener">GitHub ↗</a>
+              <a class="btn" href="#/${state.lang}/items">${esc(t("nav_items"))}</a>
+            </div>
+            ${subPills ? `<div class="subpage-pills">${subPills}</div>` : ""}
+          </div>
+        </div>
         ${overviewNotice}${overviewHtml}
-        <h2>${esc(t("live_defs"))} (${a.catalogCount})</h2>
+        <h2>${esc(t("live_defs"))} (${catalog.length})</h2>
+        <div class="filter-bar">
+          ${catKinds.map((ck) => `<button class="chip ${state.addonCatTab === ck ? "active" : ""}" data-ack="${ck}">${esc(t("k_" + ck) || ck)}</button>`).join("")}
+        </div>
         <div class="table-wrap"><table class="wikitable">
-          <tr><th>${esc(t("col_type"))}</th><th>${esc(t("col_name"))}</th><th>${esc(t("col_desc"))}</th></tr>
-          ${catalogRows || `<tr><td colspan="3">${esc(t("no_defs"))}</td></tr>`}
+          <tr><th></th><th>${esc(t("col_type"))}</th><th>${esc(t("col_name"))}</th><th>${esc(t("col_desc"))}</th></tr>
+          ${catalogRows || `<tr><td colspan="4">${esc(t("no_defs"))}</td></tr>`}
         </table></div>
         ${renderSourcesFooter(srcItems)}
       </article>
@@ -341,6 +671,10 @@
       const href = lnk.getAttribute("href") || "";
       lnk.setAttribute("href", href.replace(/^#\/en\//, `#/${state.lang}/`));
     });
+    contentEl.querySelectorAll("[data-ack]").forEach((b) => b.addEventListener("click", () => {
+      state.addonCatTab = b.dataset.ack;
+      renderAddonDetail(addonId);
+    }));
     hydrateDefLabels(contentEl);
   }
 
@@ -370,6 +704,8 @@
       const desc = c.descriptions[state.lang] || c.descriptions.en || "";
       const biomes = Object.entries(c.biomes || {}).map(([b, w]) => `${b} (${w})`).join(", ");
       const draw = (c.drawSizes || []).slice(-1)[0] || "?";
+      const dropsHtml = [c.meatDef, c.leatherDef, ...Object.keys(c.butcherProducts || {})].filter(Boolean)
+        .map((k) => ingChipHtml(k, "")).join(" ");
       return `
         <div class="creature-card">
           <div class="creature-views">
@@ -377,16 +713,17 @@
             <img src="${esc(c.sprites.north || "")}" alt="${esc(name)} N" title="North" loading="lazy" />
             <img src="${esc(c.sprites.south || "")}" alt="${esc(name)} S" title="South" loading="lazy" />
           </div>
-          <h3><span>${esc(name)}</span><span class="badge badge-${esc(c.affinity)}">${esc(afLbl(c.affinity))}</span></h3>
+          <h3><a href="#/${state.lang}/item/${encodeURIComponent(c.defName)}">${esc(name)}</a><span class="badge badge-${esc(c.affinity)}">${esc(afLbl(c.affinity))}</span></h3>
           <div class="creature-stats">
-            <code>${esc(c.defName)}</code>
+            <code data-no-hydrate>${esc(c.defName)}</code>
             <span class="badge">${esc(rpLbl(c.reproduction))}</span>
             <span>${esc(t("lbl_size"))} ${c.bodySize} · ${esc(t("lbl_draw"))} ${draw}</span>
             <span>HP×${c.healthScale} · ${esc(t("lbl_spd"))} ${c.moveSpeed}</span>
           </div>
           <p class="creature-desc">${esc(desc)}</p>
           <div class="addon-meta"><strong>${esc(t("lbl_biomes"))}:</strong> ${esc(biomes || "fallback only")}</div>
-          <div class="addon-meta"><strong>${esc(t("lbl_group"))}:</strong> ${esc(c.wildGroupSize)} · <strong>${esc(t("lbl_drops"))}:</strong> ${[c.meatDef, c.leatherDef, ...Object.keys(c.butcherProducts || {})].filter(Boolean).map((k) => { const dl = defLabel(k); return dl ? `<span class="def-inline" title="${esc(k)}">${esc(dl)}</span>` : `<code>${esc(k)}</code>`; }).join(", ")}</div>
+          <div class="addon-meta"><strong>${esc(t("lbl_group"))}:</strong> ${esc(c.wildGroupSize)}</div>
+          <div class="recipe-flow">${dropsHtml}</div>
         </div>`;
     }).join("");
 
@@ -414,14 +751,8 @@
       const inp = document.getElementById("bf-q");
       inp.focus(); inp.setSelectionRange(pos, pos);
     });
-    document.querySelectorAll("[data-af]").forEach((b) => b.addEventListener("click", () => {
-      state.bfAffinity = b.dataset.af;
-      renderBestiary();
-    }));
-    document.getElementById("bf-repro").addEventListener("change", (e) => {
-      state.bfRepro = e.target.value;
-      renderBestiary();
-    });
+    document.querySelectorAll("[data-af]").forEach((b) => b.addEventListener("click", () => { state.bfAffinity = b.dataset.af; renderBestiary(); }));
+    document.getElementById("bf-repro").addEventListener("change", (e) => { state.bfRepro = e.target.value; renderBestiary(); });
   }
 
   function renderCalculator() {
@@ -514,7 +845,6 @@
       ];
       const heading = p.localized && !/^\s*(?:<h1[\s>]|<div class="infobox-card")/i.test(p.html) ? `<h1>${esc(p.title)}</h1>` : "";
       content.innerHTML = `<article class="article">${fallback}${heading}${p.html}${renderSourcesFooter(srcLinks)}</article>`;
-      // Rewrite wikilinks inside page to preserve active language
       content.querySelectorAll("a.wikilink").forEach((a) => {
         const href = a.getAttribute("href") || "";
         a.setAttribute("href", href.replace(/^#\/en\//, `#/${state.lang}/`));
@@ -531,7 +861,7 @@
       } else {
         tocEl.innerHTML = "";
       }
-    } catch (err) {
+    } catch {
       tocEl.innerHTML = "";
       content.innerHTML = `<div class="notice">Page not found: <code>${esc(pid)}</code></div>`;
     }
@@ -549,6 +879,8 @@
     } else {
       lay.classList.add("no-toc");
       if (r.view === "home") renderHome();
+      else if (r.view === "items") await renderItemsExplorer();
+      else if (r.view === "item") await renderItemDetail(r.rest);
       else if (r.view === "addons") renderAddons();
       else if (r.view === "addon") await renderAddonDetail(r.rest);
       else if (r.view === "bestiary") renderBestiary();
@@ -568,32 +900,33 @@
     const renderResults = (q) => {
       const ql = (q || "").trim().toLowerCase();
       const hits = [];
-      // Addons first
       for (const a of (state.ecosystem?.addons || [])) {
-        const hay = `${a.id} ${a.about.name} ${a.about.packageId}`.toLowerCase();
-        if (!ql || hay.includes(ql)) {
-          hits.push({ href: `#/${state.lang}/addon/${a.id}`, title: a.about.name, sec: `Addon v${a.about.version}`, desc: a.about.packageId });
+        const locTitle = (a.titles && a.titles[state.lang]) || a.about.name;
+        const sum = (a.summaries && (a.summaries[state.lang] || a.summaries.en)) || a.about.packageId;
+        if (!ql || `${a.id} ${locTitle} ${a.about.name} ${sum}`.toLowerCase().includes(ql)) {
+          hits.push({ href: `#/${state.lang}/addon/${a.id}`, title: locTitle, sec: `Addon v${a.about.version}`, desc: sum, ico: a.preview });
         }
       }
-      // Bestiary creatures
-      for (const c of (state.bestiary?.creatures || [])) {
-        const nm = c.labels[state.lang] || c.labels.en || c.defName;
-        if (ql && `${nm} ${c.defName} ${c.affinity}`.toLowerCase().includes(ql)) {
-          hits.push({ href: `#/${state.lang}/bestiary`, title: nm, sec: `Bestiary · ${c.affinity}`, desc: c.defName });
+      if (ql) {
+        for (const it of Object.values(state.itemsDb || {})) {
+          const nm = defLabel(it.d) || it.l;
+          if (`${nm} ${it.d} ${it.m}`.toLowerCase().includes(ql)) {
+            hits.push({ href: `#/${state.lang}/item/${encodeURIComponent(it.d)}`, title: nm, sec: `${t("k_" + it.k) || it.k} · ${it.m.replace("RWOM-", "")}`, desc: it.d, ico: it.i });
+          }
+          if (hits.length >= 26) break;
         }
       }
-      // Pages
       for (const p of state.searchIndex) {
         if (!ql && p.s !== "Systems") continue;
         const locTitle = (p.tt && p.tt[state.lang]) || p.t;
         const allTitles = p.tt ? Object.values(p.tt).join(" ") : p.t;
         if (!ql || `${locTitle} ${allTitles} ${p.s} ${p.d} ${p.id}`.toLowerCase().includes(ql)) {
-          hits.push({ href: `#/${state.lang}/page/${p.id}`, title: locTitle, sec: p.deep ? `${p.s} ★` : p.s, desc: p.d });
+          hits.push({ href: `#/${state.lang}/page/${p.id}`, title: locTitle, sec: p.deep ? `${p.s} ★` : p.s, desc: p.d, ico: "" });
         }
-        if (hits.length >= 40) break;
+        if (hits.length >= 45) break;
       }
-      results.innerHTML = hits.slice(0, 40).map((h) =>
-        `<a class="search-hit" href="${h.href}"><span class="badge">${esc(h.sec)}</span><strong>${esc(h.title)}</strong><small>${esc(h.desc)}</small></a>`
+      results.innerHTML = hits.slice(0, 45).map((h) =>
+        `<a class="search-hit" href="${h.href}"><span class="badge">${esc(h.sec)}</span><div class="search-hit-row">${h.ico ? `<img class="search-hit-ico" src="${esc(h.ico)}" alt="" />` : ""}<div><strong>${esc(h.title)}</strong><small>${esc(h.desc)}</small></div></div></a>`
       ).join("") || `<div class="search-hit">${esc(t("search_empty"))}</div>`;
       results.querySelectorAll("a").forEach((a) => a.addEventListener("click", close));
     };
@@ -631,18 +964,20 @@
       document.getElementById("sidebar").classList.toggle("open");
     });
 
-    const [eco, best, meta, idx, labels] = await Promise.all([
+    const [eco, best, meta, idx, labels, itemsDb] = await Promise.all([
       fetch("data/ecosystem.json").then((r) => r.json()),
       fetch("data/bestiary.json").then((r) => r.json()),
       fetch("data/pages_meta.json").then((r) => r.json()),
       fetch("data/search_index.json").then((r) => r.json()),
-      fetch("data/labels.json").then((r) => r.ok ? r.json() : {}).catch(() => ({}))
+      fetch("data/labels.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+      fetch("data/items_db.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({}))
     ]);
     state.ecosystem = eco;
     state.bestiary = best;
     state.pagesMeta = meta;
     state.searchIndex = idx;
     state.labels = labels;
+    state.itemsDb = itemsDb;
 
     setupSearch();
     window.addEventListener("hashchange", route);

@@ -989,10 +989,17 @@ def main():
 
     pages_meta.sort(key=lambda m: (m.get("section", ""), m.get("order", 99), m.get("title", "").lower()))
 
-    for jf in ("ecosystem.json", "bestiary.json", "labels.json"):
+    for jf in ("ecosystem.json", "bestiary.json", "labels.json", "items_db.json"):
         src = DATA_DIR / jf
         if src.exists():
             shutil.copy2(src, DIST_DIR / "data" / jf)
+
+    item_descs_src = DATA_DIR / "item_descs"
+    if item_descs_src.exists():
+        item_descs_dst = DIST_DIR / "data" / "item_descs"
+        item_descs_dst.mkdir(parents=True, exist_ok=True)
+        for fp in item_descs_src.glob("*.json"):
+            shutil.copy2(fp, item_descs_dst / fp.name)
 
     (DIST_DIR / "data" / "pages_meta.json").write_text(json.dumps(pages_meta, ensure_ascii=False), encoding="utf-8")
     (DIST_DIR / "data" / "search_index.json").write_text(json.dumps(search_index, ensure_ascii=False), encoding="utf-8")

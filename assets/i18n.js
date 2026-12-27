@@ -13,7 +13,13 @@ window.RWOM_LANGS = [
 
 window.RWOM_UI = {
   en: {
-    nav_home: "Home", nav_addons: "Addons (14)", nav_bestiary: "Bestiary (50)", nav_calc: "Aether Calc", nav_systems: "Systems",
+    nav_home: "Home", nav_items: "Items & Craft", nav_addons: "Addons (14)", nav_bestiary: "Bestiary (50)", nav_calc: "Aether Calc", nav_systems: "Systems",
+    items_title: "Items, Buildings & Crafting Explorer", items_sub: "Browse all extracted items, buildings, weapons, apparel, scrolls, and potions with real in-game icons and full crafting chains.",
+    search_items: "Search items, buildings, weapons, defNames…", only_recipes: "With recipes only",
+    crafted_from: "Crafted / Built From", used_in: "Used To Craft / Build", no_recipes: "No direct crafting recipes in XML (loot, quest, or natural source).",
+    workbenches: "Workbench", research_req: "Research", work_amt: "Work", stats_lbl: "Stats", subpages_lbl: "Detailed Pages",
+    g_catalogs: "Reference Catalogs", open_item: "View card & recipes", all_mods: "All mods",
+    k_All: "All", k_Building: "Buildings", k_Weapon: "Weapons", k_Apparel: "Apparel", k_Consumable: "Consumables", k_Material: "Materials", k_Artifact: "Gems & Artifacts", k_Scroll: "Scrolls & Tomes", k_Prosthetic: "Prosthetics", k_Plant: "Plants", k_Creature: "Creatures", k_Item: "Items", k_RecipeDef: "Recipes", k_ResearchProjectDef: "Research", k_HediffDef: "Hediffs",
     search_btn: "Search…", search_ph: "Search pages, addons, defNames, creatures…", search_empty: "No matches.",
     hero_title: "A RimWorld of Magic: Aetheric Wiki",
     hero_sub: "Complete knowledge base auto-synced from live v1.7 Defs across the main mod, Core, Integrations, and all 14 modular addons.",
@@ -37,7 +43,13 @@ window.RWOM_UI = {
     g_core: "Ecosystem", g_systems: "Core Mechanics", g_addons: "All 14 Addons", g_classes: "Classes", g_world: "World & Factions", g_docs: "Spells, Items & More"
   },
   ru: {
-    nav_home: "Главная", nav_addons: "Аддоны (14)", nav_bestiary: "Бестиарий (50)", nav_calc: "Калькулятор", nav_systems: "Системы",
+    nav_home: "Главная", nav_items: "Предметы", nav_addons: "Аддоны (14)", nav_bestiary: "Бестиарий (50)", nav_calc: "Калькулятор", nav_systems: "Системы",
+    items_title: "Предметы, постройки и крафт", items_sub: "Каталог всех предметов, построек, оружия, брони, свитков и зелий с реальными иконками из игры и цепочками крафта.",
+    search_items: "Поиск предметов, построек, оружия, defName…", only_recipes: "Только с рецептами",
+    crafted_from: "Из чего крафтится / строится", used_in: "Что можно скрафтить из этого", no_recipes: "Прямых рецептов в XML нет (добыча, квесты или природный источник).",
+    workbenches: "Верстак", research_req: "Исследование", work_amt: "Трудоёмкость", stats_lbl: "Характеристики", subpages_lbl: "Подробные разделы",
+    g_catalogs: "Справочники и каталоги", open_item: "Карточка и крафт", all_mods: "Все моды",
+    k_All: "Все", k_Building: "Постройки", k_Weapon: "Оружие", k_Apparel: "Одежда и броня", k_Consumable: "Расходники", k_Material: "Материалы", k_Artifact: "Самоцветы и артефакты", k_Scroll: "Свитки и тома", k_Prosthetic: "Протезы", k_Plant: "Растения", k_Creature: "Существа", k_Item: "Предметы", k_RecipeDef: "Рецепты", k_ResearchProjectDef: "Исследования", k_HediffDef: "Состояния",
     search_btn: "Поиск…", search_ph: "Поиск страниц, аддонов, defName, существ…", search_empty: "Ничего не найдено.",
     hero_title: "A RimWorld of Magic: Aetheric — Вики",
     hero_sub: "Единая база знаний, автоматически синхронизированная с v1.7 Defs основного мода, Core, Integrations и всех 14 аддонов.",
@@ -61,7 +73,13 @@ window.RWOM_UI = {
     g_core: "Экосистема", g_systems: "Механики ядра", g_addons: "Все 14 аддонов", g_classes: "Классы", g_world: "Мир и фракции", g_docs: "Заклинания и прочее"
   },
   zh: {
-    nav_home: "首页", nav_addons: "扩展 (14)", nav_bestiary: "兽典 (50)", nav_calc: "以太计算器", nav_systems: "核心机制",
+    nav_home: "首页", nav_items: "物品与合成", nav_addons: "扩展 (14)", nav_bestiary: "兽典 (50)", nav_calc: "以太计算器", nav_systems: "核心机制",
+    items_title: "物品、建筑与合成百科", items_sub: "收录全部物品、建筑、武器、护甲、卷轴与药剂，附游戏原版图标与完整合成链。",
+    search_items: "搜索物品、建筑、武器、defName…", only_recipes: "仅显示有配方",
+    crafted_from: "合成/建造来源", used_in: "可用于合成/建造", no_recipes: "XML 中无直接配方（掉落、任务或自然获取）。",
+    workbenches: "工作台", research_req: "研究", work_amt: "工作量", stats_lbl: "属性", subpages_lbl: "详细子页面",
+    g_catalogs: "图鉴与目录", open_item: "查看卡片与配方", all_mods: "全部模组",
+    k_All: "全部", k_Building: "建筑", k_Weapon: "武器", k_Apparel: "护甲服饰", k_Consumable: "消耗品", k_Material: "材料", k_Artifact: "宝石与神器", k_Scroll: "卷轴与典籍", k_Prosthetic: "义体", k_Plant: "植物", k_Creature: "生物", k_Item: "物品", k_RecipeDef: "配方", k_ResearchProjectDef: "研究", k_HediffDef: "状态",
     search_btn: "搜索…", search_ph: "搜索页面、扩展、defName、生物…", search_empty: "未找到匹配项。",
     hero_title: "A RimWorld of Magic: Aetheric 维基",
     hero_sub: "直接从 v1.7 Defs 自动同步的知识库，涵盖主模组、Core、Integrations 与全部 14 个官方扩展。",
@@ -85,7 +103,13 @@ window.RWOM_UI = {
     g_core: "生态系统", g_systems: "核心机制", g_addons: "全部 14 个扩展", g_classes: "职业", g_world: "世界与派系", g_docs: "法术与物品"
   },
   ja: {
-    nav_home: "ホーム", nav_addons: "アドオン (14)", nav_bestiary: "魔獣図鑑 (50)", nav_calc: "エーテル計算", nav_systems: "仕組み",
+    nav_home: "ホーム", nav_items: "アイテム", nav_addons: "アドオン (14)", nav_bestiary: "魔獣図鑑 (50)", nav_calc: "エーテル計算", nav_systems: "仕組み",
+    items_title: "アイテム・建築・クラフト図鑑", items_sub: "全アイテム・建築・武器・防具・巻物・薬を実アイコンとレシピ付きで閲覧。",
+    search_items: "アイテム・建築・defNameで検索…", only_recipes: "レシピありのみ",
+    crafted_from: "作成・建築素材", used_in: "作成可能なもの", no_recipes: "XML上に直接レシピなし。",
+    workbenches: "作業台", research_req: "研究", work_amt: "工数", stats_lbl: "ステータス", subpages_lbl: "詳細ページ",
+    g_catalogs: "カタログ", open_item: "詳細とレシピ", all_mods: "全MOD",
+    k_All: "すべて", k_Building: "建築", k_Weapon: "武器", k_Apparel: "防具・衣装", k_Consumable: "消耗品", k_Material: "素材", k_Artifact: "宝石・遺物", k_Scroll: "巻物・書物", k_Prosthetic: "義体", k_Plant: "植物", k_Creature: "生物", k_Item: "アイテム", k_RecipeDef: "レシピ", k_ResearchProjectDef: "研究", k_HediffDef: "状態",
     search_btn: "検索…", search_ph: "ページ・アドオン・defName・生物を検索…", search_empty: "該当なし。",
     hero_title: "A RimWorld of Magic: Aetheric Wiki",
     hero_sub: "本体・Core・Integrations・全14アドオンの v1.7 Defs から自動同期される総合データベース。",
@@ -109,7 +133,13 @@ window.RWOM_UI = {
     g_core: "エコシステム", g_systems: "コアシステム", g_addons: "全14アドオン", g_classes: "クラス", g_world: "世界と派閥", g_docs: "呪文・アイテム"
   },
   pt: {
-    nav_home: "Início", nav_addons: "Addons (14)", nav_bestiary: "Bestiário (50)", nav_calc: "Calc. Éter", nav_systems: "Sistemas",
+    nav_home: "Início", nav_items: "Itens", nav_addons: "Addons (14)", nav_bestiary: "Bestiário (50)", nav_calc: "Calc. Éter", nav_systems: "Sistemas",
+    items_title: "Itens, Construções e Fabrico", items_sub: "Explore todos os itens, construções, armas, armaduras, pergaminhos e poções com ícones reais e receitas.",
+    search_items: "Pesquisar itens, construções, defNames…", only_recipes: "Apenas com receitas",
+    crafted_from: "Fabricado / Construído com", used_in: "Usado para criar / construir", no_recipes: "Sem receitas diretas no XML.",
+    workbenches: "Bancada", research_req: "Pesquisa", work_amt: "Trabalho", stats_lbl: "Estatísticas", subpages_lbl: "Páginas detalhadas",
+    g_catalogs: "Catálogos", open_item: "Ver ficha e receitas", all_mods: "Todos os mods",
+    k_All: "Tudo", k_Building: "Construções", k_Weapon: "Armas", k_Apparel: "Vestuário", k_Consumable: "Consumíveis", k_Material: "Materiais", k_Artifact: "Gemas e Artefactos", k_Scroll: "Pergaminhos", k_Prosthetic: "Próteses", k_Plant: "Plantas", k_Creature: "Criaturas", k_Item: "Itens", k_RecipeDef: "Receitas", k_ResearchProjectDef: "Pesquisa", k_HediffDef: "Condições",
     search_btn: "Pesquisar…", search_ph: "Pesquisar páginas, addons, defNames, criaturas…", search_empty: "Sem resultados.",
     hero_title: "Wiki A RimWorld of Magic: Aetheric",
     hero_sub: "Base de conhecimento sincronizada automaticamente dos Defs v1.7 do mod principal, Core, Integrations e 14 addons.",
@@ -133,7 +163,13 @@ window.RWOM_UI = {
     g_core: "Ecossistema", g_systems: "Mecânicas Principais", g_addons: "Todos os 14 Addons", g_classes: "Classes", g_world: "Mundo e Facções", g_docs: "Magias e Itens"
   },
   "pt-BR": {
-    nav_home: "Início", nav_addons: "Addons (14)", nav_bestiary: "Bestiário (50)", nav_calc: "Calc. Éter", nav_systems: "Sistemas",
+    nav_home: "Início", nav_items: "Itens", nav_addons: "Addons (14)", nav_bestiary: "Bestiário (50)", nav_calc: "Calc. Éter", nav_systems: "Sistemas",
+    items_title: "Itens, Construções e Criação", items_sub: "Explore todos os itens, construções, armas, armaduras, pergaminhos e poções com ícones reais e receitas.",
+    search_items: "Buscar itens, construções, defNames…", only_recipes: "Somente com receitas",
+    crafted_from: "Feito / Construído com", used_in: "Usado para criar / construir", no_recipes: "Sem receitas diretas no XML.",
+    workbenches: "Bancada", research_req: "Pesquisa", work_amt: "Trabalho", stats_lbl: "Atributos", subpages_lbl: "Páginas detalhadas",
+    g_catalogs: "Catálogos", open_item: "Ver ficha e receitas", all_mods: "Todos os mods",
+    k_All: "Tudo", k_Building: "Construções", k_Weapon: "Armas", k_Apparel: "Roupas e Armaduras", k_Consumable: "Consumíveis", k_Material: "Materiais", k_Artifact: "Gemas e Artefatos", k_Scroll: "Pergaminhos", k_Prosthetic: "Próteses", k_Plant: "Plantas", k_Creature: "Criaturas", k_Item: "Itens", k_RecipeDef: "Receitas", k_ResearchProjectDef: "Pesquisa", k_HediffDef: "Condições",
     search_btn: "Buscar…", search_ph: "Buscar páginas, addons, defNames, criaturas…", search_empty: "Nenhum resultado.",
     hero_title: "Wiki A RimWorld of Magic: Aetheric",
     hero_sub: "Base de conhecimento sincronizada automaticamente dos Defs v1.7 do mod principal, Core, Integrations e 14 addons.",
@@ -157,7 +193,13 @@ window.RWOM_UI = {
     g_core: "Ecossistema", g_systems: "Mecânicas Principais", g_addons: "Todos os 14 Addons", g_classes: "Classes", g_world: "Mundo e Facções", g_docs: "Magias e Itens"
   },
   es: {
-    nav_home: "Inicio", nav_addons: "Addons (14)", nav_bestiary: "Bestiario (50)", nav_calc: "Calc. Éter", nav_systems: "Sistemas",
+    nav_home: "Inicio", nav_items: "Objetos", nav_addons: "Addons (14)", nav_bestiary: "Bestiario (50)", nav_calc: "Calc. Éter", nav_systems: "Sistemas",
+    items_title: "Objetos, Edificios y Fabricación", items_sub: "Explora todos los objetos, edificios, armas, armaduras, pergaminhos y pociones con iconos reales y recetas.",
+    search_items: "Buscar objetos, edificios, defNames…", only_recipes: "Solo con recetas",
+    crafted_from: "Fabricado / Construido con", used_in: "Usado para crear / construir", no_recipes: "Sin recetas directas en XML.",
+    workbenches: "Mesa", research_req: "Investigación", work_amt: "Trabajo", stats_lbl: "Estadísticas", subpages_lbl: "Páginas detalladas",
+    g_catalogs: "Catálogos", open_item: "Ver ficha y recetas", all_mods: "Todos los mods",
+    k_All: "Todo", k_Building: "Edificios", k_Weapon: "Armas", k_Apparel: "Ropa y Armadura", k_Consumable: "Consumibles", k_Material: "Materiales", k_Artifact: "Gemas y Artefactos", k_Scroll: "Pergaminos", k_Prosthetic: "Prótesis", k_Plant: "Plantas", k_Creature: "Criaturas", k_Item: "Objetos", k_RecipeDef: "Recetas", k_ResearchProjectDef: "Investigación", k_HediffDef: "Estados",
     search_btn: "Buscar…", search_ph: "Buscar páginas, addons, defNames, criaturas…", search_empty: "Sin resultados.",
     hero_title: "Wiki A RimWorld of Magic: Aetheric",
     hero_sub: "Base de conocimiento sincronizada automáticamente con los Defs v1.7 del mod principal, Core, Integrations y 14 addons.",
@@ -181,7 +223,13 @@ window.RWOM_UI = {
     g_core: "Ecosistema", g_systems: "Mecánicas Básicas", g_addons: "Los 14 Addons", g_classes: "Clases", g_world: "Mundo y Facciones", g_docs: "Hechizos y Objetos"
   },
   tr: {
-    nav_home: "Ana Sayfa", nav_addons: "Eklentiler (14)", nav_bestiary: "Yaratıklar (50)", nav_calc: "Eter Hesap", nav_systems: "Sistemler",
+    nav_home: "Ana Sayfa", nav_items: "Eşyalar", nav_addons: "Eklentiler (14)", nav_bestiary: "Yaratıklar (50)", nav_calc: "Eter Hesap", nav_systems: "Sistemler",
+    items_title: "Eşyalar, Yapılar ve Üretim", items_sub: "Gerçek oyun simgeleri ve üretim zincirleriyle tüm eşya, yapı, silah, zırh, parşömen ve iksirler.",
+    search_items: "Eşya, yapı, silah, defName ara…", only_recipes: "Yalnızca tarifli",
+    crafted_from: "Üretim / İnşa Malzemeleri", used_in: "Şunları üretmekte kullanılır", no_recipes: "XML'de doğrudan tarif yok.",
+    workbenches: "Tezgah", research_req: "Araştırma", work_amt: "İş gücü", stats_lbl: "Özellikler", subpages_lbl: "Ayrıntılı Sayfalar",
+    g_catalogs: "Kataloglar", open_item: "Kart ve tarifler", all_mods: "Tüm modlar",
+    k_All: "Tümü", k_Building: "Yapılar", k_Weapon: "Silahlar", k_Apparel: "Zırh ve Giyim", k_Consumable: "Tüketilebilir", k_Material: "Malzemeler", k_Artifact: "Mücevher ve Eserler", k_Scroll: "Parşömenler", k_Prosthetic: "Protezler", k_Plant: "Bitkiler", k_Creature: "Yaratıklar", k_Item: "Eşyalar", k_RecipeDef: "Tarifler", k_ResearchProjectDef: "Araştırma", k_HediffDef: "Durumlar",
     search_btn: "Ara…", search_ph: "Sayfa, eklenti, defName, yaratık ara…", search_empty: "Sonuç yok.",
     hero_title: "A RimWorld of Magic: Aetheric Wiki",
     hero_sub: "Ana mod, Core, Integrations ve 14 eklentinin v1.7 Defs verilerinden otomatik senkronize edilen bilgi tabanı.",
@@ -205,7 +253,13 @@ window.RWOM_UI = {
     g_core: "Ekosistem", g_systems: "Temel Mekanikler", g_addons: "14 Eklenti", g_classes: "Sınıflar", g_world: "Dünya ve Gruplar", g_docs: "Büyüler ve Eşyalar"
   },
   uk: {
-    nav_home: "Головна", nav_addons: "Адони (14)", nav_bestiary: "Бестіарій (50)", nav_calc: "Калькулятор", nav_systems: "Системи",
+    nav_home: "Головна", nav_items: "Предмети", nav_addons: "Адони (14)", nav_bestiary: "Бестіарій (50)", nav_calc: "Калькулятор", nav_systems: "Системи",
+    items_title: "Предмети, будівлі та крафт", items_sub: "Каталог усіх предметів, будівель, зброї, броні, сувоїв і зілля з реальними іконками та ланцюжками крафту.",
+    search_items: "Пошук предметів, будівель, зброї, defName…", only_recipes: "Лише з рецептами",
+    crafted_from: "З чого крафтиться / будується", used_in: "Що можна скрафтити з цього", no_recipes: "Прямих рецептів у XML немає.",
+    workbenches: "Верстат", research_req: "Дослідження", work_amt: "Трудомісткість", stats_lbl: "Характеристики", subpages_lbl: "Детальні розділи",
+    g_catalogs: "Довідники та каталоги", open_item: "Картка і крафт", all_mods: "Усі моди",
+    k_All: "Усі", k_Building: "Будівлі", k_Weapon: "Зброя", k_Apparel: "Одяг і броня", k_Consumable: "Витратні", k_Material: "Матеріали", k_Artifact: "Самоцвіти й артефакти", k_Scroll: "Сувої й томи", k_Prosthetic: "Протези", k_Plant: "Рослини", k_Creature: "Істоти", k_Item: "Предмети", k_RecipeDef: "Рецепти", k_ResearchProjectDef: "Дослідження", k_HediffDef: "Стани",
     search_btn: "Пошук…", search_ph: "Пошук сторінок, адонів, defName, істот…", search_empty: "Нічого не знайдено.",
     hero_title: "A RimWorld of Magic: Aetheric — Вікі",
     hero_sub: "Єдина база знань, автоматично синхронізована з v1.7 Defs основного мода, Core, Integrations і всіх 14 адонів.",

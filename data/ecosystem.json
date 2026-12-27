@@ -239,7 +239,10 @@
             "es": "Una estación de forja arcana alimentada por tuberías de éter presurizado en lugar de electricidad. Inmune a erupciones solares y pulsos PEM. Admite todas las recetas de herrería.",
             "tr": "Elektrik yerine basınçlı Eter borularıyla çalışan arkana demirci tezgâhı. Güneş patlamalarına ve EMP darbelerine karşı bağışıklıdır. Tüm demircilik tariflerini destekler.",
             "uk": "Арканна ковальська станція, що живиться від труб стисненого ефіру замість електрики. Неуразлива до сонячних спалахів та ЕМІ. Підтримує всі рецепти кузні."
-          }
+          },
+          "icon": "icons/AetherSmithy_south_f72eb4.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -269,7 +272,10 @@
             "es": "Una cocina arcana limpia con cuatro fogones de zafiro alimentados por tuberías de éter presurizado. Inmune a erupciones solares y no produce humo. Admite todas las recetas de cocina eléctrica.",
             "tr": "Basınçlı Eter borularından beslenen dört safir ısıtma halkasına sahip temiz arkana ocağı. Güneş patlamalarına dayanıklıdır ve hiç duman çıkarmaz. Tüm elektrikli ocak tariflerini destekler.",
             "uk": "Чиста арканна плита з чотирма сапфіровими конфорками від труб стисненого ефіру. Неуразлива до сонячних спалахів і не утворює диму. Підтримує всі рецепти електроплити."
-          }
+          },
+          "icon": "icons/AetherStove_south_cda4c7.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -299,7 +305,10 @@
             "es": "Un crisol arcano de alta potencia impulsado por éter presurizado. Inmune a erupciones solares. Extrae metal de la escoria y funde armas o vestimenta.",
             "tr": "Basınçlı Eter ile çalışan yüksek verimli arkana pota ergiticisi. Güneş patlamalarına dayanıklıdır. Cüruftan metal çıkarır ve silah veya giysileri ergitir.",
             "uk": "Потужна арканна тигельна плавильня на стисненому ефірі. Неуразлива до сонячних спалахів. Виплавляє метал із шлаку та переплавляє зброю й одяг."
-          }
+          },
+          "icon": "icons/AetherSmelter_south_28a9eb.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -329,7 +338,10 @@
             "es": "Una fresadora de precisión y mesa de ensamblaje alimentada por conductos de éter presurizado. Inmune a erupciones solares. Admite todas las recetas de la mesa de mecanizado.",
             "tr": "Basınçlı Eter kanallarıyla çalışan hassas bir freze ve montaj masası. Güneş patlamalarına dayanıklıdır. Tüm torna tezgâhı tariflerini destekler.",
             "uk": "Точний фрезерно-складальний верстат на каналах стисненого ефіру. Неуразливий до сонячних спалахів. Підтримує всі рецепти слюсарного верстата."
-          }
+          },
+          "icon": "icons/AetherMachiningTable_south_83af71.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -359,7 +371,10 @@
             "es": "Una cámara de incineración arcana alimentada por éter presurizado. Inmune a erupciones solares. Funciona un 40% más rápido cuando recibe Miasma necrótico.",
             "tr": "Basınçlı Eter ile çalışan arkana yakma odası. Güneş patlamalarına dayanıklıdır. Nekrotik Miazma ile beslendiğinde %40 daha hızlı çalışır.",
             "uk": "Арканна камера спалювання на стисненому ефірі. Неуразлива до сонячних спалахів. Працює на 40% швидше за подачі Некротичних міазм."
-          }
+          },
+          "icon": "icons/AetherCrematorium_south_077298.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -389,7 +404,10 @@
             "es": "Un equipo de destilación arcano que refina quimicombustible a partir de madera o materia orgánica usando éter presurizado. Inmune a erupciones solares.",
             "tr": "Basınçlı Eter kullanarak odundan veya organik maddelerden kimyakıt damıtan arkana arıtma düzeneği. Güneş patlamalarına dayanıklıdır.",
             "uk": "Арканна перегінна установка, що виробляє хімпаливо з деревини або органіки за допомогою стисненого ефіру. Неуразлива до сонячних спалахів."
-          }
+          },
+          "icon": "icons/AetherRefinery_south_6cc839.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -424,7 +442,10 @@
             "es": "Un elegante farol de acero y pizarra que brilla con éter presurizado. Inmune a erupciones solares. El color del brillo cambia al alimentarse con éter rico en impurezas.",
             "tr": "Basınçlı Eter ile parlayan şık arduvaz-çelik fener. Güneş patlamalarına dayanıklıdır. Safsızlık açısından zengin Eterle beslendiğinde ışık rengi değişir.",
             "uk": "Витончений ліхтар зі сланцевої сталі, що світиться завдяки стисненому ефіру. Неуразливий до сонячних спалахів. Колір світіння змінюється за наявності домішок в ефірі."
-          }
+          },
+          "icon": "icons/AetherStandingLamp_3422f7.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -459,7 +480,10 @@
             "es": "Un aplique de pared de zafiro etéreo que ilumina pasillos sin consumir electricidad. Inmune a erupciones solares.",
             "tr": "Elektrik tüketmeden koridorları aydınlatan duvara monte safir Eter apliği. Güneş patlamalarına dayanıklıdır.",
             "uk": "Настінний сапфіровий ефірний світильник, що освітлює коридори без споживання електрики. Неуразливий до сонячних спалахів."
-          }
+          },
+          "icon": "icons/AetherWallLamp_south_db00a4.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -495,7 +519,10 @@
             "es": "Un proyector arcano de zafiro de haz amplio que ilumina grandes patios y talleres. Inmune a erupciones solares.",
             "tr": "Geniş avluları ve atölyeleri aydınlatan geniş açılı safir arkana projektörü. Güneş patlamalarına dayanıklıdır.",
             "uk": "Широкопроменевий сапфіровий арканний прожектор, що освітлює великі подвір’я та майстерні. Неуразливий до сонячних спалахів."
-          }
+          },
+          "icon": "icons/AetherFloodLight_dff843.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -531,7 +558,10 @@
             "es": "Un emisor de zafiro de alta intensidad lo bastante brillante para cultivar en interiores usando tuberías de éter presurizado. Inmune a erupciones solares. Se apaga automáticamente por la noche.",
             "tr": "Basınçlı Eter borularını kullanarak iç mekânda bitki yetiştirecek kadar parlak yüksek yoğunluklu safir yayıcı. Güneş patlamalarına dayanıklıdır. Gece otomatik olarak dinlenir.",
             "uk": "Потужний сапфіровий випромінювач на трубах стисненого ефіру, достатньо яскравий для вирощування рослин у приміщенні. Неуразливий до сонячних спалахів. Автоматично вимикається на ніч."
-          }
+          },
+          "icon": "icons/AetherSunLamp_c84c26.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -567,7 +597,10 @@
             "es": "Convierte el éter presurizado en calor radiante limpio. Inmune a erupciones solares y pulsos PEM. La eficiencia escala con las impurezas disueltas del éter.",
             "tr": "Basınçlı Eteri temiz ışınımlı ısıya dönüştürür. Güneş patlamalarına ve EMP darbelerine karşı bağışıklıdır. Verimlilik, çözünmüş Eter safsızlıklarıyla ölçeklenir.",
             "uk": "Перетворює стиснений ефір на чисте променисте тепло. Неуразливий до сонячних спалахів та ЕМІ. Ефективність залежить від розчинених в ефірі домішок."
-          }
+          },
+          "icon": "icons/AetherHeater_f481bc.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -603,7 +636,10 @@
             "es": "Un intercambiador de calor arcano empotrado en pared y alimentado por éter presurizado. Enfría un lado mientras expulsa el calor residual por detrás. Inmune a erupciones solares.",
             "tr": "Basınçlı Eterle çalışan duvara gömme arkana ısı eşanjörü. Bir tarafı soğuturken atık ısıyı arkadan dışarı atar. Güneş patlamalarına dayanıklıdır.",
             "uk": "Вбудований у стіну арканний теплообмінник на стисненому ефірі. Охолоджує один бік і відводить надлишкове тепло позаду. Неуразливий до сонячних спалахів."
-          }
+          },
+          "icon": "icons/AetherCooler_south_f21f15.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -640,7 +676,10 @@
             "es": "Convierte directamente el éter presurizado de las tuberías conectadas en electricidad estable para la colonia (1200 W con Maná puro). La salida escala con las impurezas disueltas: Gracia de Ánima aumenta la producción y reduce el consumo, mientras que Éter salvaje otorga +35% de potencia con riesgo de sobrecarga.",
             "tr": "Bağlı borulardan gelen basınçlı Eteri doğrudan kararlı koloni elektriğine dönüştürür (Saf Manada 1200 W). Çıkış, çözünmüş safsızlıklarla ölçeklenir — Anima Lütfu tüketimi azaltırken çıkışı artırır, Vahşi Eter aşırı yük riskiyle +%35 güç sağlar.",
             "uk": "Перетворює стиснений ефір із підключених труб безпосередньо на стабільну електрику колонії (1200 Вт на Чистій мані). Вихід залежить від розчинених домішок: Благодать Аніми підвищує віддачу та зменшує витрату, а Дикий ефір дає +35% потужності з ризиком перевантаження."
-          }
+          },
+          "icon": "icons/AetherGenerator_03e7dd.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -670,7 +709,10 @@
             "es": "Un amplio banco de ensamblaje arcano de precisión equipado con dos manipuladores articulados de latón impulsados por éter presurizado. Inmune a erupciones solares y pulsos PEM. Admite todas las recetas del banco de fabricación.",
             "tr": "Basınçlı Eterle hareket eden çift eklemli pirinç manipülatörlerle donatılmış geniş, hassas arkana montaj tezgâhı. Güneş patlamalarına ve EMP darbelerine dayanıklıdır. Tüm imalat tezgâhı tariflerini destekler.",
             "uk": "Широкий точний арканний верстат із двома шарнірними латунними маніпуляторами на стисненому ефірі. Неуразливий до сонячних спалахів та ЕМІ. Підтримує всі рецепти верстата виготовлення."
-          }
+          },
+          "icon": "icons/AetherFabricationBench_south_5f05e3.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -708,7 +750,10 @@
             "es": "Un escritorio de laboratorio arcano equipado con una pantalla luminosa de éter, óptica de latón y tubos presurizados de reactivos. Inmune a erupciones solares. Se vincula tanto con multianalizadores vanilla como de éter.",
             "tr": "Işıltılı bir Eter ekranı, pirinç optikler ve basınçlı reaktif tüpleriyle donatılmış arkana laboratuvar masası. Güneş patlamalarına dayanıklıdır. Hem vanilla hem de Eter Çoklu Analizörlerine bağlanır.",
             "uk": "Арканний лабораторний стіл зі світним ефірним дисплеєм, латунною оптикою та трубками реагентів. Неуразливий до сонячних спалахів. Підключається до звичайного та ефірного мультианалізаторів."
-          }
+          },
+          "icon": "icons/AetherHiTechResearchBench_south_b576b9.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -747,7 +792,10 @@
             "es": "Un prisma de zafiro rodeado de anillos de astrolabio y alimentado por tuberías de éter presurizado. Aumenta la velocidad de investigación de los bancos avanzados cercanos (vanilla y de éter) en un +10%, incluso durante erupciones solares.",
             "tr": "Basınçlı Eter borularıyla beslenen usturlap halkalı safir prizma. Güneş patlamaları sırasında bile yakındaki vanilla ve Eter yüksek teknoloji araştırma masalarının araştırma hızını +%10 artırır.",
             "uk": "Сапфірова призма в кільцях астролябії на стисненому ефірі. Прискорює дослідження на сусідніх звичайних та ефірних високотехнологічних столах на +10%, навіть під час сонячних спалахів."
-          }
+          },
+          "icon": "icons/AetherMultiAnalyzer_888e62.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -783,7 +831,10 @@
             "es": "Un marcador reforzado de plataforma de aterrizaje que proyecta una brillante baliza de zafiro desde tuberías de éter presurizado. Guía naves aliadas incluso durante erupciones solares.",
             "tr": "Basınçlı Eter borularından parlak safir bir işaret ışığı yayan güçlendirilmiş iniş pisti işaretçisi. Güneş patlamaları sırasında bile dost uzay gemilerine rehberlik eder.",
             "uk": "Посилений маркер посадкового майданчика з яскравим сапфіровим променем від труб стисненого ефіру. Спрямовує дружні космічні кораблі навіть під час сонячних спалахів."
-          }
+          },
+          "icon": "icons/AetherShipLandingBeacon_6b5f2c.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -820,7 +871,10 @@
             "es": "Un ornamentado pedestal de garras de acero y pizarra que sostiene una esfera luminosa de cristal etéreo con luz estelar en miniatura girando en su interior. Los colonos (incluidos pacientes en camas cercanas) pueden contemplar el orbe para recrearse incluso durante erupciones solares.",
             "tr": "İçinde minyatür yıldız ışıkları dönen parlak bir Eter kristal küresini tutan süslü arduvaz-çelik pençe kaidesi. Kolonistler (yakındaki yataklardaki hastalar dâhil) güneş patlamaları sırasında bile zengin eğlence için küreyi seyredebilir.",
             "uk": "Орнаментований сталевий постамент-кігті зі світною ефірною сферою, всередині якої кружляють мініатюрні зорі. Колоністи (включно з пацієнтами на сусідніх ліжках) можуть споглядати сферу для відпочинку навіть під час сонячних спалахів."
-          }
+          },
+          "icon": "icons/AetherPonderingOrb_3212eb.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -858,7 +912,10 @@
             "es": "Una matriz arcana asistida por sonar alimentada por tuberías de éter presurizado. Localiza depósitos minerales profundos sin electricidad y permanece inmune a erupciones solares.",
             "tr": "Basınçlı Eter borularıyla çalışan sonar destekli arkana dizisi. Elektrik olmadan derin yeraltı maden yataklarını tespit eder ve güneş patlamalarına dayanıklıdır.",
             "uk": "Сонарний арканний сканер на трубах стисненого ефіру. Знаходить глибокі підземні поклади корисних копалин без електрики та залишається неуразливим до сонячних спалахів."
-          }
+          },
+          "icon": "icons/AetherGroundPenetratingScanner_576db6.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -896,7 +953,10 @@
             "es": "Una antena parabólica cristalina inclinada alimentada por tuberías de éter presurizado. Detecta vetas minerales distantes en el mapa mundial sin electricidad y permanece inmune a erupciones solares.",
             "tr": "Basınçlı Eter borularıyla beslenen eğimli kristal çanak dizisi. Elektrik olmadan dünya haritasındaki uzak maden kütlelerini tespit eder ve güneş patlamalarına dayanıklıdır.",
             "uk": "Похила кристалічна антена на трубах стисненого ефіру. Виявляє віддалені поклади мінералів на мапі світу без електрики та не боїться сонячних спалахів."
-          }
+          },
+          "icon": "icons/AetherLongRangeMineralScanner_a3ca4f.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -933,6 +993,47 @@
             "es": "Un taladro minero trípode con dos cilindros de zafiro presurizados. Extrae minerales subterráneos profundos sin electricidad y permanece inmune a erupciones solares.",
             "tr": "İki basınçlı safir silindirli üç ayaklı maden matkabı. Elektrik olmadan derin yeraltı minerallerini çıkarır ve güneş patlamalarına dayanıklıdır.",
             "uk": "Триножний гірничий бур із двома сапфіровими циліндрами тиску. Видобуває глибокі підземні копалини без електрики та залишається неуразливим до сонячних спалахів."
+          },
+          "icon": "icons/AetherDeepDrill_9efd42.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        }
+      ],
+      "summaries": {
+        "en": "21 piped-Aether buildings immune to Solar Flares & EMP, exact impurity efficiency/drain multipliers, Wild overload burn, and Heater/Cooler double-step note.",
+        "ru": "21 безэлектрическая постройка с иммунитетом к вспышкам и EMP, таблица множителей примесей (1.40× крематорий, 1.35× дикий), нюансы обогревателя/охладителя и лампы солнца.",
+        "zh": "21 种免疫太阳耀斑/EMP 的管道以太建筑与杂质倍率表。",
+        "ja": "EMP/太陽フレア耐性の21種配管エーテル設備と不純物倍率。",
+        "pt": "21 edifícios imunes a EMP/erupções solares e multiplicadores de impureza.",
+        "pt-BR": "21 construções imunes a EMP/erupção solar e multiplicadores de impureza.",
+        "es": "21 edificios inmunes a EMP y multiplicadores de impureza.",
+        "tr": "EMP/güneş patlamasına bağışık 21 yapı ve safsızlık çarpanları.",
+        "uk": "21 споруда з імунітетом до спалахів/EMP та таблиця домішок."
+      },
+      "titles": {
+        "en": "RWoM: Aether Appliances",
+        "ru": "RWoM: Эфирные приборы",
+        "zh": "RWoM：以太电器",
+        "ja": "RWoM：エーテル家電",
+        "pt": "RWoM: Aparelhos de Éter",
+        "pt-BR": "RWoM: Aparelhos de Éter",
+        "es": "RWoM: Aparatos de Éter",
+        "tr": "RWoM: Eter Cihazları",
+        "uk": "RWoM: Ефірні прилади"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Aether-Appliance/RWoM_Aether_Appliances_Content",
+          "titles": {
+            "en": "RWoM: Aether Appliances Content",
+            "ru": "RWoM: Эфирные приборы — контент",
+            "zh": "RWoM：以太器具 — 内容",
+            "ja": "RWoM：エーテル器具 — コンテンツ",
+            "pt": "RWoM: Aparelhos Etéreos — Conteúdo",
+            "pt-BR": "RWoM: Aparelhos Etéreos — Conteúdo",
+            "es": "RWoM: Aparatos Etéreos — Contenido",
+            "tr": "RWoM: Eter Aletleri — İçerik",
+            "uk": "RWoM: Ефірні прилади — контент"
           }
         }
       ]
@@ -1016,7 +1117,10 @@
             "es": "Válvula de piedra controlable con compuertas de latón. Abierta deja pasar el éter y el miasma (82%); cerrada sella herméticamente la casilla (0%).",
             "tr": "Pirinç kanatlı kontrollü taş vana. Açıkken Eter ve miazmayı geçirir (%82), kapalıyken kareyi hava geçirmez şekilde kapatır (%0).",
             "uk": "Керований кам’яний клапан із латунними стулками. У відкритому стані пропускає ефір і міазми (82%), у закритому герметично перекриває клітинку (0%)."
-          }
+          },
+          "icon": "icons/AetherSluiceGate_5e6abb.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -1052,7 +1156,10 @@
             "es": "Estabiliza la densidad del éter y depura impurezas dañinas en un radio de 5.9 casillas. En modo cuarentena consume magicita en bruto para crear un vacío antimágico.",
             "tr": "5.9 kare yarıçapında Eter yoğunluğunu dengeler ve zararlı safsızlıkları temizler. Karantina modunda ham majisit tüketerek antibüyü vakumu oluşturur.",
             "uk": "Вирівнює щільність ефіру та очищує шкідливі домішки в радіусі 5.9 клітинок. У режимі карантину витрачає сирий магицит, створюючи антимагічний вакуум."
-          }
+          },
+          "icon": "icons/AetherBarrierPylon_91b60f.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -1082,7 +1189,10 @@
             "es": "Mina de presión cargada con Miasma necrótico. Enfría a los asaltantes vivos y cura a los tambaleantes y no muertos aliados.",
             "tr": "Nekrotik Miazma yüklü baskı mayını. Canlı akıncıları üşütür, dost şamblerleri ve ölümsüzleri iyileştirir.",
             "uk": "Натискна міна з некротичними міазмами. Охолоджує живих рейдерів і лікує союзних шамблерів та нежить."
-          }
+          },
+          "icon": "icons/TrapNecroticMine_492847.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -1112,7 +1222,10 @@
             "es": "Bobina de latón inestable. Golpea a los enemigos con un pulso PEM y provoca sobrecarga de éter.",
             "tr": "Kararsız pirinç bobin. Düşmanlara EMP darbesi vurur ve Eter aşırı yüklenmesine yol açar.",
             "uk": "Нестабільна латунна котушка. Вражає ворогів ЕМІ-імпульсом і спричиняє перевантаження ефіру."
-          }
+          },
+          "icon": "icons/TrapWildDischarger_786d8e.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -1142,6 +1255,47 @@
             "es": "Trampa antimágica que colapsa el éter local: silencia a los magos hostiles y otorga claridad a los combatientes comunes.",
             "tr": "Yerel Eteri çökerterek düşman büyücüleri susturan ve sıradan savaşçılara berraklık veren antibüyü tuzağı.",
             "uk": "Антимагічна пастка, що схлопує місцевий ефір: змушує ворожих магів замовкнути й дарує ясність звичайним бійцям."
+          },
+          "icon": "icons/TrapVacuumCutter_ca4a61.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        }
+      ],
+      "summaries": {
+        "en": "Sluice Gate valve (82% open / 0% closed), Barrier Pylon (Stabilize 5.9 vs Quarantine 4.5), and 3 impurity traps with real-code caveats.",
+        "ru": "Шлюз-амбразура (82% / 0%), Пилон барьера (Стабилизация 5.9 / Карантин 4.5) и 3 эфирные ловушки.",
+        "zh": "闸门射击孔、屏障塔（稳定 5.9 / 隔离 4.5）与 3 种以太陷阱。",
+        "ja": "水門銃眼・障壁パイロン（安定5.9/隔離4.5）・3種の罠。",
+        "pt": "Comporta, Pilão de Barreira (5.9 / 4.5) e 3 armadilhas.",
+        "pt-BR": "Comporta, Pilão de Barreira (5.9 / 4.5) e 3 armadilhas.",
+        "es": "Compuerta, Pilón de Barrera (5.9 / 4.5) y 3 trampas.",
+        "tr": "Savak Kapısı, Bariyer Pilonu (5.9 / 4.5) ve 3 tuzak.",
+        "uk": "Шлюз-амбразура, Пілон бар'єру (5.9 / 4.5) і 3 пастки."
+      },
+      "titles": {
+        "en": "RWoM: Aether Bastion",
+        "ru": "RWoM: Эфирный бастион",
+        "zh": "RWoM：以太堡垒",
+        "ja": "RWoM：エーテル砦",
+        "pt": "RWoM: Bastião de Éter",
+        "pt-BR": "RWoM: Bastião de Éter",
+        "es": "RWoM: Bastión de Éter",
+        "tr": "RWoM: Eter Kalesi",
+        "uk": "RWoM: Ефірний бастіон"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Aether-Bastion/RWoM_Aether_Bastion_Content",
+          "titles": {
+            "en": "RWoM: Aether Bastion Content",
+            "ru": "RWoM: Эфирный бастион — контент",
+            "zh": "RWoM：以太堡垒 — 内容",
+            "ja": "RWoM：エーテル砦 — コンテンツ",
+            "pt": "RWoM: Bastião de Éter — Conteúdo",
+            "pt-BR": "RWoM: Bastião de Éter — Conteúdo",
+            "es": "RWoM: Bastión de Éter — Contenido",
+            "tr": "RWoM: Eter Kalesi — İçerik",
+            "uk": "RWoM: Ефірний бастіон — контент"
           }
         }
       ]
@@ -1230,7 +1384,9 @@
           "source": "TM_AC_Abilities.xml",
           "labels": {
             "en": "resonant shard"
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "HediffDef",
@@ -1701,7 +1857,10 @@
           },
           "descriptions": {
             "en": "Refines raw Resonant Crystal into Crysteel using pressurized Aether pipes instead of electricity. Immune to solar flares; reacts to all 5 Aether fluid aspects."
-          }
+          },
+          "icon": "icons/CrysteelRefinery_b828bd.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -1722,7 +1881,10 @@
           },
           "descriptions": {
             "en": "Draws flexible Crystalsilk filaments from raw Resonant Crystal using pressurized Aether pipes instead of electricity. Immune to solar flares."
-          }
+          },
+          "icon": "icons/StrandExtractor_d44af5.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -1743,7 +1905,10 @@
           },
           "descriptions": {
             "en": "Condenses raw Resonant Crystal directly from pressurized Aether pipes without electrical power. Feeding Void Haze grants a 12% chance to precipitate a bonus Ekrian Shard at the cost of ambient Void Haze leakage."
-          }
+          },
+          "icon": "icons/SynthesisTubes_88b3b2.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -1764,7 +1929,10 @@
           },
           "descriptions": {
             "en": "Converts live ambient Aether currents (and optional pressurized pipe boosts) straight into steady electrical power. Replaces standalone psionic field generators."
-          }
+          },
+          "icon": "icons/ResonanceGenerator_bf56cb.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -1786,7 +1954,10 @@
           },
           "descriptions": {
             "en": "Massive crystalline collector array that turns dense ambient Aether and conduit pressure into immense colony electricity. Explodes violently if destroyed."
-          }
+          },
+          "icon": "icons/ResonanceSpire_7a7b0e.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -1807,7 +1978,10 @@
           },
           "descriptions": {
             "en": "Compact crystalline sensor reporting the live ambient Aether density and dominant fluid aspect at its cell."
-          }
+          },
+          "icon": "icons/ResonanceLens_f315d4.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -1821,7 +1995,9 @@
           },
           "descriptions": {
             "en": "Faceted architectural wall designed for Crysteel and Resonant Crystal. Angled panels deflect bullets harmlessly away, though explosions still crack them."
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Building",
@@ -1842,7 +2018,10 @@
           },
           "descriptions": {
             "en": "Aether-fed defensive station maintaining up to three Micro Prisms. If Aether pressure drops, tethered constructs enter stasis rather than shattering. Inherits fluid aspect bonuses from its connected conduit."
-          }
+          },
+          "icon": "icons/ConstructHub_671376.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -1863,7 +2042,10 @@
           },
           "descriptions": {
             "en": "Heavy Aether-fed construct cradle that sustains a single elite Preserver defender. Applies aspect infusions based on the connected fluid."
-          }
+          },
+          "icon": "icons/PreserverStation_7719b1.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -1884,7 +2066,10 @@
           },
           "descriptions": {
             "en": "Peaceful alternative to flesh slicing: grows a docile Anima Prism over 2 days from 30 Resonant Crystal and pressurized Aether (50% faster on Anima Grace). Warning: Void Haze or Necrotic Miasma births a hostile Prism!"
-          }
+          },
+          "icon": "icons/AnimaIncubator_d1183c.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -1900,7 +2085,10 @@
           },
           "descriptions": {
             "en": "Single-use crystalline scalpel that lifts a non-fatal tissue sample from a Silica Matrix carrier or Anima Prism to seed a growing Anima Bud."
-          }
+          },
+          "icon": "icons/AnimaCultivator_a84040.png",
+          "hasRecipe": true,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -1916,7 +2104,10 @@
           },
           "descriptions": {
             "en": "A living crystalline sample rapidly maturing into a docile Anima Prism."
-          }
+          },
+          "icon": "icons/AnimaBud_1e48ec.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -1927,7 +2118,9 @@
           "source": "TM_AC_ConstructBuildings.xml",
           "labels": {
             "en": "collective siege hub (incoming)"
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Building",
@@ -1943,7 +2136,10 @@
           },
           "descriptions": {
             "en": "Hostile Ekrian Collective drop-station that poisons ambient Aether with Void Haze while manufacturing attacking crystalline constructs. Destroy it promptly!"
-          }
+          },
+          "icon": "icons/CollectiveSiegeHub_38604c.png",
+          "hasRecipe": false,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -1963,7 +2159,10 @@
           },
           "descriptions": {
             "en": "A tall resonant crystal spire acting as a powerful natural/artistic meditation focus for Crystalloids and psycasters."
-          }
+          },
+          "icon": "icons/AnimusCrystal_953a02.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -1983,7 +2182,10 @@
           },
           "descriptions": {
             "en": "An imposing monolith forged from Ekrian Shards. Grants exceptional meditation focus and serves as the ceremonial anchor for aspiring Ascendants."
-          }
+          },
+          "icon": "icons/EkrianMonolith_3ab288.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -1997,7 +2199,10 @@
           },
           "descriptions": {
             "en": "Crystalline projectile-repulsion field belt. Recharges up to +65% faster when bathed in dense ambient Aether flows."
-          }
+          },
+          "icon": "icons/ShieldBelt_9b75d6.png",
+          "hasRecipe": true,
+          "itemKind": "Apparel"
         },
         {
           "kind": "Item",
@@ -2011,7 +2216,9 @@
           },
           "descriptions": {
             "en": "Form-fitting underlayer tailored for crystalline weaves such as Crystalsilk. Lightweight and resilient."
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Apparel"
         },
         {
           "kind": "Item",
@@ -2025,7 +2232,10 @@
           },
           "descriptions": {
             "en": "Faceted outer mantle reinforced with Crysteel or metallic plates. Signature attire of Ekrian troops."
-          }
+          },
+          "icon": "icons/ArmorMantle_438ee4.png",
+          "hasRecipe": false,
+          "itemKind": "Apparel"
         },
         {
           "kind": "Item",
@@ -2041,7 +2251,10 @@
           },
           "descriptions": {
             "en": "Lightweight organomineralized silica crystal attuned to ambient Aether. Shed in small quantities when Silica Matrix carriers die, and refined in later stages into Crysteel, Crystalsilk, and Ekrian Shards."
-          }
+          },
+          "icon": "icons/Crystal_aead24.png",
+          "hasRecipe": true,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -2055,7 +2268,9 @@
           },
           "descriptions": {
             "en": "A dense mineral seam of organomineralized silica crystal that hums faintly in ambient Aether."
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -2071,7 +2286,10 @@
           },
           "descriptions": {
             "en": "Chemically and aetherically aligned panels of resonant crystal. Lightweight, non-flammable, sharply armored, and prized for fast crystalline doors and constructs."
-          }
+          },
+          "icon": "icons/Crysteel_ea1564.png",
+          "hasRecipe": true,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -2087,7 +2305,10 @@
           },
           "descriptions": {
             "en": "Ultra-fine crystalline filaments drawn under Aether pressure and woven into shimmering, resilient fabric."
-          }
+          },
+          "icon": "icons/Crystalsilk_520471.png",
+          "hasRecipe": true,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -2103,7 +2324,10 @@
           },
           "descriptions": {
             "en": "A rare hyper-resonant crystal catalyst reacting violently with psychic and Void Haze currents. Used in high-tier Ekrian devices, monoliths, and construct stations."
-          }
+          },
+          "icon": "icons/EkrianShard_90d3ae.png",
+          "hasRecipe": true,
+          "itemKind": "Material"
         },
         {
           "kind": "RecipeDef",
@@ -2157,7 +2381,10 @@
           },
           "descriptions": {
             "en": "A volatile cluster of condensed Aether crystal manifested by a Resonant caster. Detonate it with Detonate Crystal for a focused shatter blast, or let it dissipate back into ambient Aether."
-          }
+          },
+          "icon": "icons/Crystal_aead24.png",
+          "hasRecipe": false,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -2168,7 +2395,9 @@
           "source": "TM_AC_Weapons.xml",
           "labels": {
             "en": "crystal shard"
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -2179,7 +2408,9 @@
           "source": "TM_AC_Weapons.xml",
           "labels": {
             "en": "heavy shard"
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -2190,7 +2421,9 @@
           "source": "TM_AC_Weapons.xml",
           "labels": {
             "en": "psicharge beam"
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -2201,7 +2434,9 @@
           "source": "TM_AC_Weapons.xml",
           "labels": {
             "en": "heavy psicharge beam"
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -2212,7 +2447,9 @@
           "source": "TM_AC_Weapons.xml",
           "labels": {
             "en": "aetheric barrage"
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -2226,7 +2463,10 @@
           },
           "descriptions": {
             "en": "Compact sidearm propelling razor slivers of resonant crystal. Tears through unarmored foes."
-          }
+          },
+          "icon": "icons/ShardPistol_e630c4.png",
+          "hasRecipe": false,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2240,7 +2480,10 @@
           },
           "descriptions": {
             "en": "Reliable crystal-shard repeater firing rapid three-round bursts."
-          }
+          },
+          "icon": "icons/ShardRifle_e09191.png",
+          "hasRecipe": false,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2254,7 +2497,10 @@
           },
           "descriptions": {
             "en": "Close-quarters shard projector blanketing targets in crystalline shrapnel."
-          }
+          },
+          "icon": "icons/ShardScatterer_0568c7.png",
+          "hasRecipe": false,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2268,7 +2514,10 @@
           },
           "descriptions": {
             "en": "Heavy shard marksman rifle launching dense piercing crystal spikes."
-          }
+          },
+          "icon": "icons/ShardCaster_e8a3c7.png",
+          "hasRecipe": false,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2282,7 +2531,10 @@
           },
           "descriptions": {
             "en": "Standard Ekrian energy rifle firing armor-sundering resonant beams."
-          }
+          },
+          "icon": "icons/PsichargeRifle_e3db62.png",
+          "hasRecipe": true,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2296,7 +2548,10 @@
           },
           "descriptions": {
             "en": "Focused long-barrel beam rifle designed to fracture armored targets from range."
-          }
+          },
+          "icon": "icons/PsichargeLancer_931d44.png",
+          "hasRecipe": true,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2310,7 +2565,10 @@
           },
           "descriptions": {
             "en": "Masterwork Ekrian beam sniper requiring an Ekrian Shard focusing lens."
-          }
+          },
+          "icon": "icons/PsichargeHeavyLancer_1067de.png",
+          "hasRecipe": true,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2324,7 +2582,10 @@
           },
           "descriptions": {
             "en": "Rotary crystalline beam emitter built to suppress dense assault waves."
-          }
+          },
+          "icon": "icons/CycleCannon_b8a28d.png",
+          "hasRecipe": true,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2338,7 +2599,10 @@
           },
           "descriptions": {
             "en": "Formerly Biotech-exclusive beam emitter reimagined for universal Aetheric use. Inflicts severe Sundered Armor."
-          }
+          },
+          "icon": "icons/PsiBeamCaster_ae4ee1.png",
+          "hasRecipe": true,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2352,7 +2616,10 @@
           },
           "descriptions": {
             "en": "Rare Ekrian ceremonial staff projecting concussive aetheric blasts across a wide area."
-          }
+          },
+          "icon": "icons/AnnihilationStaff_dec51b.png",
+          "hasRecipe": true,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2366,7 +2633,10 @@
           },
           "descriptions": {
             "en": "Integrated crystalline emitter mounted on Prism constructs."
-          }
+          },
+          "icon": "icons/PsichargeRifle_e3db62.png",
+          "hasRecipe": false,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2380,7 +2650,10 @@
           },
           "descriptions": {
             "en": "Integrated beam array mounted on Preserver constructs."
-          }
+          },
+          "icon": "icons/PsichargeLancer_931d44.png",
+          "hasRecipe": false,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -2394,7 +2667,10 @@
           },
           "descriptions": {
             "en": "Heavy artillery emitter mounted on Colossus siege constructs."
-          }
+          },
+          "icon": "icons/CycleCannon_b8a28d.png",
+          "hasRecipe": false,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Creature",
@@ -2410,7 +2686,9 @@
           },
           "descriptions": {
             "en": "Tiny autonomous crystal drone manifested by a Construct Hub to skirmish intruders."
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -2426,7 +2704,9 @@
           },
           "descriptions": {
             "en": "Light levitating crystalline construct deployed en masse by the Ekrian Collective or corrupted incubators."
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -2442,7 +2722,9 @@
           },
           "descriptions": {
             "en": "Docile living crystalline entity that feeds on ambient Aether and periodically sheds raw Resonant Crystal. Grows 40% faster inside Anima Grace flows."
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -2458,7 +2740,9 @@
           },
           "descriptions": {
             "en": "Heavy armored crystalline brawler deployed to anchor Ekrian Collective assault formations."
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -2474,7 +2758,9 @@
           },
           "descriptions": {
             "en": "Swift void-attuned construct capable of closing distances rapidly through dense Aether."
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -2490,7 +2776,9 @@
           },
           "descriptions": {
             "en": "Elite heavy ranged construct maintained by a Preserver Station. Wields a heavy psicharge siphon."
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -2506,7 +2794,9 @@
           },
           "descriptions": {
             "en": "Towering crystalline siege construct fielded only by the Ekrian Collective. Armed with devastating aetheric artillery."
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -2522,7 +2812,9 @@
           },
           "descriptions": {
             "en": "A compact levitating crystalline construct condensed from ambient Aether by a Resonant caster. Defends its summoner with sharp shard strikes before dissolving back into the flow."
-          }
+          },
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "TraitDef",
@@ -2566,6 +2858,72 @@
           "source": "TM_AC_Traits.xml",
           "labels": {
             "en": "Biolith"
+          }
+        }
+      ],
+      "summaries": {
+        "en": "3 Biotech xenotypes, 3 racial magic classes (18 spells), Aether symbiosis (+80% safe density), industry fluid profiles (12% Void Ekrian Shard), Panel Wall (0× bullet dmg), and constructs.",
+        "ru": "3 ксенотипа Biotech, 3 расовых класса (18 заклинаний), симбиоз с эфиром (+80% порог), 12% Void-бонус Ekrian Shard, пуленепробиваемые стены и конструкты.",
+        "zh": "3 大 Biotech 异种、3 个种族职业（18 法术）、以太共生、虚空 12% Ekrian Shard 与防弹墙。",
+        "ja": "Biotech 3ゼノタイプ、3種族クラス（18呪文）、防弾壁、Voidボーナス。",
+        "pt": "3 xenotipos Biotech, 3 classes raciais (18 magias) e paredes à prova de balas.",
+        "pt-BR": "3 xenótipos Biotech, 3 classes raciais (18 magias) e paredes à prova de balas.",
+        "es": "3 xenotipos Biotech, 3 clases raciales (18 hechizos) y muros antibalas.",
+        "tr": "3 Biotech ksenotip, 3 ırk sınıfı (18 büyü) ve kurşun geçirmez duvar.",
+        "uk": "3 ксенотипи Biotech, 3 расові класи (18 заклинань) і куленепробивні стіни."
+      },
+      "titles": {
+        "en": "RWoM: Aetheric Crystalloid",
+        "ru": "RWoM: Эфирные кристаллоиды",
+        "zh": "RWoM：以太晶灵",
+        "ja": "RWoM：エーテル晶霊",
+        "pt": "RWoM: Cristaloides Etéreos",
+        "pt-BR": "RWoM: Cristaloides Etéreos",
+        "es": "RWoM: Cristaloides Etéreos",
+        "tr": "RWoM: Eterik Kristaloitler",
+        "uk": "RWoM: Ефірні кристалоїди"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Aether-Crystalloid/Arsenal_Armor_and_Constructs",
+          "titles": {
+            "en": "Arsenal, Armor, Constructs & Factions",
+            "ru": "Арсенал, броня, конструкты и фракции",
+            "zh": "军火库、护甲、构装体与派系",
+            "ja": "武装・防具・構築体・派閥",
+            "pt": "Arsenal, Armadura, Construtos e Facções",
+            "pt-BR": "Arsenal, Armadura, Construtos e Facções",
+            "es": "Arsenal, Armadura, Constructos y Facciones",
+            "tr": "Cephanelik, Zırh, Yapılar ve Fraksiyonlar",
+            "uk": "Арсенал, броня, конструкти та фракції"
+          }
+        },
+        {
+          "id": "Addons/RWOM-Aether-Crystalloid/Industry_and_Cultivation",
+          "titles": {
+            "en": "Crystal Industry, Research & Cultivation",
+            "ru": "Кристаллическая промышленность, исследования и культивация",
+            "zh": "晶体工业、研究与培育",
+            "ja": "結晶産業・研究・培養",
+            "pt": "Indústria de Cristal, Pesquisa e Cultivo",
+            "pt-BR": "Indústria de Cristal, Pesquisa e Cultivo",
+            "es": "Industria de Cristal, Investigación y Cultivo",
+            "tr": "Kristal Endüstrisi, Araştırma ve Yetiştirme",
+            "uk": "Кристалічна промисловість, дослідження та культивація"
+          }
+        },
+        {
+          "id": "Addons/RWOM-Aether-Crystalloid/Xenotypes_and_Classes",
+          "titles": {
+            "en": "Xenotypes, Genes & Racial Classes",
+            "ru": "Ксенотипы, гены и расовые классы",
+            "zh": "异种人、基因与种族职业",
+            "ja": "ゼノタイプ・遺伝子・種族クラス",
+            "pt": "Xenótipos, Genes e Classes Raciais",
+            "pt-BR": "Xenótipos, Genes e Classes Raciais",
+            "es": "Xenotipos, Genes y Clases Raciales",
+            "tr": "Ksenotipler, Genler ve Irksal Sınıflar",
+            "uk": "Ксенотипи, гени та расові класи"
           }
         }
       ]
@@ -2646,7 +3004,10 @@
             "es": "Frondas luminosas de helecho impregnadas con Gracia de Ánima. Se usa como reactivo calmante y mejora las recetas de RWoM: Aether Medicine.",
             "tr": "Anima Lütfu sinmiş parlayan eğrelti otu yaprakları. Yatıştırıcı bir reaktif olarak kullanılır ve RWoM: Aether Medicine tariflerini geliştirir.",
             "uk": "Світні вайї папороті, просякнуті благодаттю Аніми. Використовується як заспокійливий реагент і покращує рецепти RWoM: Aether Medicine."
-          }
+          },
+          "icon": "icons/AnimaFrond_e82253.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -2676,7 +3037,10 @@
             "es": "Crece más rápido en Gracia de Ánima (+65%) y purifica suavemente el Miasma necrótico cercano. Produce frondas de ánima.",
             "tr": "Anima Lütfu içinde daha hızlı büyür (+%65) ve çevresindeki Nekrotik Miazmayı nazikçe temizler. Anima yaprağı verir.",
             "uk": "Росте швидше в благодаті Аніми (+65%) і м’яко очищує некротичні міазми довкола. Дає листя Аніми."
-          }
+          },
+          "icon": "icons/AnimaFern_f5bb6a.png",
+          "hasRecipe": false,
+          "itemKind": "Plant"
         },
         {
           "kind": "Item",
@@ -2706,7 +3070,10 @@
             "es": "Una flor púrpura que acelera su crecimiento en Éter salvaje (+75%). Al cosecharse produce magicita en bruto; durante oleadas fuertes puede soltar chispas.",
             "tr": "Vahşi Eterde daha hızlı büyüyen mor çiçek (+%75). Hasat edildiğinde ham majisit verir; güçlü dalgalanmalarda kıvılcımlar çıkabilir.",
             "uk": "Пурпурова квітка, що прискорює ріст у дикому ефірі (+75%). Під час збору дає сирий магицит; за сильного сплеску можливі іскри."
-          }
+          },
+          "icon": "icons/Wildbloom_681d0d.png",
+          "hasRecipe": false,
+          "itemKind": "Plant"
         },
         {
           "kind": "Item",
@@ -2736,7 +3103,10 @@
             "es": "Un hongo necrótico que se alimenta de miasma en lugar de luz (+80%). Al cosecharse produce un cristal de maná necrótico.",
             "tr": "Işık yerine miazmayla beslenen nekrotik mantar (+%80). Hasat edildiğinde Nekrotik Mana Kristali verir.",
             "uk": "Некротичний гриб, що живиться міазмами замість світла (+80%). Під час збору дає некротичний кристал мани."
-          }
+          },
+          "icon": "icons/MiasmaCap_77df1d.png",
+          "hasRecipe": false,
+          "itemKind": "Plant"
         },
         {
           "kind": "Item",
@@ -2766,7 +3136,10 @@
             "es": "Un arbusto cristalino que prospera en Bruma del vacío o en vacío antimágico (+75%). Produce un cristal de maná del vacío.",
             "tr": "Hiçlik Sisi veya antibüyü vakumunda yetişen kristalimsi çalı (+%75). Hiçlik Mana Kristali verir.",
             "uk": "Кристалічний чагарник, що росте в серпанку Порожнечі або антимагічному вакуумі (+75%). Дає кристал мани Порожнечі."
-          }
+          },
+          "icon": "icons/VoidTendril_a168e1.png",
+          "hasRecipe": false,
+          "itemKind": "Plant"
         },
         {
           "kind": "Building",
@@ -2801,7 +3174,10 @@
             "es": "Macetero de piedra grabado con runas de latón que acelera el crecimiento de la flora etérea en un +25% en un radio de 2 casillas.",
             "tr": "2 kare yarıçapında Eter bitki örtüsünün büyümesini +%25 hızlandıran pirinç rünlü taş saksı.",
             "uk": "Кам’яна діжка з латунними рунами, що прискорює ріст ефірної флори на +25% у радіусі 2 клітинок."
-          }
+          },
+          "icon": "icons/ResonancePlanter_bb7a5a.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -2833,7 +3209,10 @@
             "es": "Vainas violeta oscuro que crecen en bruma del vacío o éter débil. Se usan en Aether Medicine contra parásitos de éter, amargos y ginebra del vacío.",
             "tr": "Boşluk sisinde veya zayıf eterde yetişen koyu mor kabuklar. Aether Medicine'de eter parazitlerine, acı iksire ve boşluk cinine karşı kullanılır.",
             "uk": "Темно-фіолетові стручки, що ростуть у серпанку Порожнечі або слабкому ефірі. Використовуються в Aether Medicine проти ефірних паразитів, для гіркої настоянки та порожнечного джину."
-          }
+          },
+          "icon": "icons/VoidPod_96862c.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -2865,7 +3244,10 @@
             "es": "Racimos dorados cálidos del lúpulo de ámbar. Calman energía inestable; se usan contra infección de éter salvaje, cerveza y vino de éter.",
             "tr": "Kehribar şerbetçiotundan toplanan sıcak altın salkımlar. Düzensiz enerjiyi sakinleştirir; vahşi eter enfeksiyonu, bira ve eter şarabında kullanılır.",
             "uk": "Теплі золотисто-бурштинові грона бурштинового хмелю. Заспокоюють нестабільну енергію; використовуються проти ефірного зараження, для ефірного елю та вина."
-          }
+          },
+          "icon": "icons/AmberBerry_d67982.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -2897,7 +3279,10 @@
             "es": "Brotes esmeralda luminosos ricos en gracia de Anima. Se usan contra plaga necrótica, té de Anima y brandy de éter.",
             "tr": "Anima lütfu bakımından zengin parlak zümrüt tomurcuklar. Nekrotik çürüklüğe, Anima çayına ve eter brendisine karşı kullanılır.",
             "uk": "Сяйливі смарагдово-бірюзові пуп'янки з м'якою благодаттю Аніми. Використовуються для настою світлолиста проти некротичної хвороби, чаю Аніми та ефірного бренді."
-          }
+          },
+          "icon": "icons/LightleafBud_c9876d.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -2929,7 +3314,10 @@
             "es": "Gotas azul plateado recogidas del musgo de azogue en éter denso. Se usan para curar la enfermedad del vacío.",
             "tr": "Yoğun eterdeki cıva yosunundan toplanan gümüş-mavi damlalar. Boşluk hastalığını iyileştirmede kullanılır.",
             "uk": "Сріблясто-блакитні краплі зі ртутного моху в щільному ефірі. Використовуються в Aether Medicine для лікування порожнечної хвороби."
-          }
+          },
+          "icon": "icons/QuicksilverDew_33c99d.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -2961,7 +3349,10 @@
             "es": "Savia cristalina dorado-turquesa que disuelve los depósitos de cristalosis arcana.",
             "tr": "Arkaik kristalloz birikintilerini çözen yarı saydam altın-turkuaz kristal özsuyu.",
             "uk": "Напівпрозора золотисто-бірюзова кристалічна смола плакучого смолоцвіту. Використовується для розчинення відкладень арканного кристалозу."
-          }
+          },
+          "icon": "icons/SolventResin_94b700.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -2991,7 +3382,10 @@
             "es": "Vid violeta resistente que prospera en bruma del vacío (+65% crecimiento). Produce vainas amargas del vacío.",
             "tr": "Boşluk sisinde veya düşük eterde gelişen dayanıklı mor asma (+%65 büyüme). Acı boşluk kabuğu verir.",
             "uk": "Витривала обсидіаново-фіолетова лоза, що росте в серпанку Порожнечі (+65% ріст). Дає гіркі стручки порожнечі."
-          }
+          },
+          "icon": "icons/BitterVoidvine_bc1f15.png",
+          "hasRecipe": false,
+          "itemKind": "Plant"
         },
         {
           "kind": "Item",
@@ -3021,7 +3415,10 @@
             "es": "Trepadora dorada que prefiere éter equilibrado (40-140%, +60% crecimiento). Produce bayas de ámbar.",
             "tr": "Dengeli eteri (%40-140, +%60 büyüme) seven altın tırmanıcı bitki. Kehribar böğürtleni verir.",
             "uk": "В'юнкий золотий хміль, що полюбляє спокійний ефір (40-140%, +60% ріст). Дає бурштинові ягоди для стабілізатора, елю та вина."
-          }
+          },
+          "icon": "icons/AmberHop_4f13b4.png",
+          "hasRecipe": false,
+          "itemKind": "Plant"
         },
         {
           "kind": "Item",
@@ -3051,7 +3448,10 @@
             "es": "Arbusto medicinal luminoso que prospera en gracia de Anima (+65% crecimiento) y purifica el miasma necrótico.",
             "tr": "Anima lütfunda gelişen (+%65 büyüme) ve nekrotik miyazmayı arındıran şifalı çalı. Işıkyaprak tomurcuğu verir.",
             "uk": "Сяйливий м'ятно-смарагдовий лікарський кущ, що росте в благодаті Аніми (+65% ріст) і очищує некротичну міазму. Дає пуп'янки світлолиста."
-          }
+          },
+          "icon": "icons/Lightleaf_6cac5e.png",
+          "hasRecipe": false,
+          "itemKind": "Plant"
         },
         {
           "kind": "Item",
@@ -3081,7 +3481,10 @@
             "es": "Musgo azul plateado que prospera en éter denso (115%+, +70% crecimiento). Produce rocío de azogue.",
             "tr": "Yoğun eterde (%115+, +%70 büyüme) gelişen gümüş-mavi yosun. Cıva çiyi verir.",
             "uk": "Мерехтливий сріблясто-блакитний мох для щільного ефіру (115%+, +70% ріст). Дає росу живого срібла від порожнечної хвороби."
-          }
+          },
+          "icon": "icons/QuicksilverMoss_ce00a3.png",
+          "hasRecipe": false,
+          "itemKind": "Plant"
         },
         {
           "kind": "Item",
@@ -3111,6 +3514,47 @@
             "es": "Flor de crecimiento lento que exuda resina disolvente capaz de disolver cristales en los canales de maná.",
             "tr": "Mana kanallarındaki kristalleri çözen altın-turkuaz çözücü reçine salgılayan yavaş büyüyen çiçek.",
             "uk": "Повільно росла квітка з бронзовим стеблом, що виділяє золотисто-бірюзову смолу для розчинення кристалів у каналах мани."
+          },
+          "icon": "icons/WeepingResin_8536e3.png",
+          "hasRecipe": false,
+          "itemKind": "Plant"
+        }
+      ],
+      "summaries": {
+        "en": "9 Aether-reactive crops (RawMagicyte, Necrotic/Void crystals, and 6 medicine reagents), exact affinity growth formula, Resonance Planter (5×5), and subtle mechanics.",
+        "ru": "9 эфирно-зависимых растений (RawMagicyte, кристаллы Necrotic/Void и 6 реагентов для Medicine), формула роста, Резонансная клумба (5×5) и тонкости.",
+        "zh": "9 种以太作物（魔石、死灵/虚空结晶与 6 种药材）、精确生长公式与共振花槽（5×5）。",
+        "ja": "9種のエーテル作物、正確な成長式、共鳴プランター（5×5）。",
+        "pt": "9 plantas reativas ao Éter, fórmula de crescimento e Floreira de Ressonância (5×5).",
+        "pt-BR": "9 plantas reativas ao Éter, fórmula de crescimento e Floreira de Ressonância (5×5).",
+        "es": "9 cultivos reactivos al Éter, fórmula de crecimiento y Macetero de Resonancia (5×5).",
+        "tr": "9 eter bitkisi, büyüme formülü ve Rezonans Saksısı (5×5).",
+        "uk": "9 ефірних рослин, формула росту та Резонансна клумба (5×5)."
+      },
+      "titles": {
+        "en": "RWoM: Aether Ecology",
+        "ru": "RWoM: Эфирная экология",
+        "zh": "RWoM：以太生态",
+        "ja": "RWoM：エーテル生態",
+        "pt": "RWoM: Ecologia de Éter",
+        "pt-BR": "RWoM: Ecologia de Éter",
+        "es": "RWoM: Ecología de Éter",
+        "tr": "RWoM: Eter Ekolojisi",
+        "uk": "RWoM: Ефірна екологія"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Aether-Ecology/RWoM_Aether_Ecology_Content",
+          "titles": {
+            "en": "RWoM: Aether Ecology Content",
+            "ru": "RWoM: Эфирная экология — контент",
+            "zh": "RWoM：以太生态 — 内容",
+            "ja": "RWoM：エーテル生態 — コンテンツ",
+            "pt": "RWoM: Ecologia Etérea — Conteúdo",
+            "pt-BR": "RWoM: Ecologia Etérea — Conteúdo",
+            "es": "RWoM: Ecología Etérea — Contenido",
+            "tr": "RWoM: Eter Ekolojisi — İçerik",
+            "uk": "RWoM: Ефірна екологія — контент"
           }
         }
       ]
@@ -3403,7 +3847,10 @@
             "es": "Poción violeta amarga que expulsa parásitos de éter y otorga 15 días de inmunidad.",
             "tr": "Eter parazitlerini temizleyen ve 15 gün bağışıklık kazandıran acı mor iksir.",
             "uk": "Гіркий фіолетовий еліксир, що виганяє ефірних паразитів і дає 15 днів імунітету."
-          }
+          },
+          "icon": "icons/VoidVermifuge_f856f5.png",
+          "hasRecipe": true,
+          "itemKind": "Consumable"
         },
         {
           "kind": "Item",
@@ -3433,7 +3880,10 @@
             "es": "Tónico dorado cálido que cura la infección de éter salvaje.",
             "tr": "Vahşi eter enfeksiyonunu iyileştiren sıcak altın tonik.",
             "uk": "Теплий золотистий тонік, що лікує ефірне зараження."
-          }
+          },
+          "icon": "icons/AmberStabilizer_2a62ed.png",
+          "hasRecipe": true,
+          "itemKind": "Consumable"
         },
         {
           "kind": "Item",
@@ -3463,7 +3913,10 @@
             "es": "Infusión esmeralda que limpia la plaga necrótica del cuerpo.",
             "tr": "Nekrotik çürüklüğü vücuttan temizleyen zümrüt şifalı içecek.",
             "uk": "Смарагдовий відвар, що очищує організм від некротичної хвороби."
-          }
+          },
+          "icon": "icons/LightleafInfusion_f616da.png",
+          "hasRecipe": true,
+          "itemKind": "Consumable"
         },
         {
           "kind": "Item",
@@ -3493,7 +3946,10 @@
             "es": "Tónico azul plateado que restaura maná y cura la enfermedad del vacío.",
             "tr": "Mana yenileyen ve boşluk hastalığını iyileştiren gümüş-mavi tonik.",
             "uk": "Сріблясто-блакитний тонік, що відновлює ману та лікує порожнечну хворобу."
-          }
+          },
+          "icon": "icons/AetherTideTonic_67fdc2.png",
+          "hasRecipe": true,
+          "itemKind": "Consumable"
         },
         {
           "kind": "Item",
@@ -3523,7 +3979,10 @@
             "es": "Disolvente dorado-turquesa que disuelve depósitos de cristalosis arcana.",
             "tr": "Arkaik kristalloz birikintilerini çözen keskin altın-turkuaz çözücü.",
             "uk": "Золотисто-бірюзовий розчин, що розчиняє відкладення арканного кристалозу."
-          }
+          },
+          "icon": "icons/CrystalSolvent_3ce6d9.png",
+          "hasRecipe": true,
+          "itemKind": "Consumable"
         },
         {
           "kind": "RecipeDef",
@@ -3755,7 +4214,10 @@
             "es": "Té herbal relajante que mejora el ánimo y ofrece 12h de profilaxis etérica (45%).",
             "tr": "Ruh halini yükselten ve 12 saat eter koruması (%45) sağlayan yatıştırıcı bitki çayı.",
             "uk": "Заспокійливий смарагдовий трав'яний чай із 12 годинами профілактики ефірних хвороб (45%)."
-          }
+          },
+          "icon": "icons/AnimaTea_062469.png",
+          "hasRecipe": true,
+          "itemKind": "Consumable"
         },
         {
           "kind": "Item",
@@ -3787,7 +4249,10 @@
             "es": "Hierba aromática con magicita. Restaura maná y ofrece 12h de profilaxis (45%).",
             "tr": "Büyülü taşlı aromatik ot sarması. Mana yeniler ve 12 saat koruma (%45) sağlar.",
             "uk": "Ароматна трав'яна самокрутка з магіцитом. Розслабляє, відновлює трохи мани й дає 12 годин профілактики (45%)."
-          }
+          },
+          "icon": "icons/SparkJoint_0abf9c.png",
+          "hasRecipe": true,
+          "itemKind": "Consumable"
         },
         {
           "kind": "Item",
@@ -3819,7 +4284,10 @@
             "es": "Tintura herbal fuerte que alivia el estrés y ofrece 24h de profilaxis (60%).",
             "tr": "Stresi azaltan ve 24 saat eter koruması (%60) sağlayan sert bitkisel tentür.",
             "uk": "Міцна фіолетова трав'яна настоянка. Знімає стрес і дає 24 години профілактики (60%)."
-          }
+          },
+          "icon": "icons/VoidBitters_a1baad.png",
+          "hasRecipe": true,
+          "itemKind": "Consumable"
         },
         {
           "kind": "Item",
@@ -3851,7 +4319,10 @@
             "es": "Cerveza herbal espumosa brillante con 12h de profilaxis etérica (40%).",
             "tr": "Köpüklü, hafifçe parlayan ve 12 saat eter koruması (%40) veren bitkisel bira.",
             "uk": "Пінистий світлий трав'яний ель із 12 годинами профілактики ефірних хвороб (40%)."
-          }
+          },
+          "icon": "icons/AetherAle_d4f75d.png",
+          "hasRecipe": true,
+          "itemKind": "Consumable"
         },
         {
           "kind": "RecipeDef",
@@ -4028,7 +4499,10 @@
             "es": "Estanque de piedra alimentado por cristales puros o de Ánima. Elimina gradualmente el agotamiento mágico, la sobrecarga de éter, el frío necrótico, el terror del vacío y el silencio arcano de los aliados en un radio de 2.9 casillas.",
             "tr": "Saf veya Anima kristalleriyle çalışan taş havuz. 2.9 kare yarıçapındaki dostlardan büyülü bitkinliği, Eter aşırı yüklenmesini, nekrotik soğuğu, Hiçlik dehşetini ve susturulmayı kademeli olarak giderir.",
             "uk": "Кам’яний басейн, що працює на чистих кристалах або кристалах Аніми. Поступово знімає магічне виснаження, перевантаження ефіру, некротичний холод, жах Порожнечі та німоту в союзників у радіусі 2.9 клітинок."
-          }
+          },
+          "icon": "icons/StabilizationPod_08f1c7.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -4060,7 +4534,10 @@
             "es": "Implante neuronal que reduce el daño del Miasma necrótico, el terror del vacío y la sobrecarga. Otorga a los peones comunes una suave claridad antimágica fuera del vacío.",
             "tr": "Nekrotik Miazma, Hiçlik dehşeti ve aşırı yüklenme zararını azaltan nöro-implant. Vakum dışında sıradan piyonlara hafif Antibüyü Berraklığı verir.",
             "uk": "Нейроімплант, що зменшує шкоду від некротичних міазм, жаху Порожнечі та перевантаження. Дарує звичайним пішакам м’яку антимагічну ясність поза вакуумом."
-          }
+          },
+          "icon": "icons/AntimagicDamper_ee1254.png",
+          "hasRecipe": true,
+          "itemKind": "Prosthetic"
         },
         {
           "kind": "HediffDef",
@@ -4122,7 +4599,10 @@
             "es": "Compresa calmante. Alivia el agotamiento mágico y la sobrecarga de éter, otorgando una leve Gracia de Ánima.",
             "tr": "Yatıştırıcı kompres. Hafif Anima Lütfu verirken büyülü bitkinliği ve Eter aşırı yüklenmesini giderir.",
             "uk": "Заспокійливий компрес. Знімає магічне виснаження та перевантаження ефіру, даруючи легку благодать Аніми."
-          }
+          },
+          "icon": "icons/AnimaCompress_aa4027.png",
+          "hasRecipe": true,
+          "itemKind": "Consumable"
         },
         {
           "kind": "Item",
@@ -4154,7 +4634,10 @@
             "es": "Elixir purificador que elimina el frío necrótico, el terror del vacío y el silencio etéreo leve.",
             "tr": "Nekrotik soğuğu, Hiçlik dehşetini ve hafif Eter susturulmasını gideren arındırıcı iksir.",
             "uk": "Очисний еліксир, що знімає некротичний холод, жах Порожнечі та легку ефірну німоту."
-          }
+          },
+          "icon": "icons/MiasmaPurifierVial_989518.png",
+          "hasRecipe": true,
+          "itemKind": "Consumable"
         },
         {
           "kind": "RecipeDef",
@@ -4192,6 +4675,44 @@
           },
           "descriptions": {
             "en": "Brew an elixir that flushes Necrotic Chill and Void Dread."
+          }
+        }
+      ],
+      "summaries": {
+        "en": "5 magical diseases, exact exposure/pain formulas, 5 potions (Ecology crops or Luciferium fallback), 4 relaxants + 4 VBrewE drinks with prophylaxis, Stabilization Pod, and Antimagic Damper.",
+        "ru": "5 магических болезней, формулы боли, 5 зелий (травы Ecology или люциферий), 4 релаксанта + 4 напитка VBrewE с профилактикой, капсула стабилизации и демпфер.",
+        "zh": "5 种魔法疾病、5 种药剂、4 种放松饮品 + 4 种 VBrewE 酒类与稳定舱。",
+        "ja": "5種の魔法病・5種の特効薬・VBrewE酒類・安定ポッド。",
+        "pt": "5 doenças mágicas, 5 poções, bebidas VBrewE e Cápsula de Estabilização.",
+        "pt-BR": "5 doenças mágicas, 5 poções, bebidas VBrewE e Cápsula de Estabilização.",
+        "es": "5 enfermedades mágicas, 5 pociones, bebidas VBrewE y Cápsula de Estabilización.",
+        "tr": "5 büyülü hastalık, 5 iksir, VBrewE içecekleri ve Stabilizasyon Kapsülü.",
+        "uk": "5 магічних хвороб, 5 зілль, напої VBrewE та капсула стабілізації."
+      },
+      "titles": {
+        "en": "RWoM: Aether Medicine",
+        "ru": "RWoM: Эфирная медицина",
+        "zh": "RWoM：以太医疗",
+        "ja": "RWoM：エーテル医療",
+        "pt": "RWoM: Medicina de Éter",
+        "pt-BR": "RWoM: Medicina de Éter",
+        "es": "RWoM: Medicina de Éter",
+        "tr": "RWoM: Eter Tıbbı",
+        "uk": "RWoM: Ефірна медицина"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Aether-Medicine/RWoM_Aether_Medicine_Content",
+          "titles": {
+            "en": "RWoM: Aether Medicine Content",
+            "ru": "RWoM: Эфирная медицина — контент",
+            "zh": "RWoM：以太医疗 — 内容",
+            "ja": "RWoM：エーテル医療 — コンテンツ",
+            "pt": "RWoM: Medicina Etérea — Conteúdo",
+            "pt-BR": "RWoM: Medicina Etérea — Conteúdo",
+            "es": "RWoM: Medicina Etérea — Contenido",
+            "tr": "RWoM: Eter Tıbbı — İçerik",
+            "uk": "RWoM: Ефірна медицина — контент"
           }
         }
       ]
@@ -4277,7 +4798,10 @@
           },
           "descriptions": {
             "en": "A fractured magicyte crystal archway that opens pocket-dimension expeditions powered by pressurized Aether pipes. The fluid fed into the gate determines the destination Realm — Pure Mana (Azure Sanctuary), Anima Grace (Verdant Grove), Wild Surge (Tempest Shard), Necrotic Miasma (Ashen Reliquary), or Void Haze (Abyssal Fold)."
-          }
+          },
+          "icon": "icons/AetherRiftGate_45681c.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -4293,7 +4817,10 @@
           },
           "descriptions": {
             "en": "The return crystal archway leading safely back to your colony map."
-          }
+          },
+          "icon": "icons/AetherRiftGate_45681c.png",
+          "hasRecipe": false,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -4307,7 +4834,10 @@
           },
           "descriptions": {
             "en": "A luminous cluster of magicyte crystals saturated with this Realm's aspect. Glows in a 5-cell radius and yields raw magicyte plus one aspect mana crystal when mined."
-          }
+          },
+          "icon": "icons/AetherCrystalOutcrop_f49e69.png",
+          "hasRecipe": false,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -4323,7 +4853,10 @@
           },
           "descriptions": {
             "en": "An arcane vault bound to the life force of this Realm's guardian boss. Shatters open once the boss is slain, spilling guaranteed Colony Atlas relics and rare treasures."
-          }
+          },
+          "icon": "icons/AetherCrystalOutcrop_f49e69.png",
+          "hasRecipe": false,
+          "itemKind": "Building"
         },
         {
           "kind": "HediffDef",
@@ -4465,6 +4998,58 @@
             "en": "Creeping dread from a void-tainted beast clouds sight and focus."
           }
         }
+      ],
+      "summaries": {
+        "en": "Rift Gate lifecycle (2,000u / 24h / 5% Twin-Boss), 5 pocket realms (200×200), 85% clear threshold, 5.0-tile safe zone, bosses, rare books (45%), and auto-extraction.",
+        "ru": "Жизненный цикл Врат Разлома (2 000 ед., 24ч, 5% двойной босс), 5 карманных измерений 200×200, порог 85%, безопасная зона, боссы и авто-эвакуация лута.",
+        "zh": "裂隙门周期（2000u/24h/5%双首领）、5 大 200×200 秘境、85% 清理阈值与自动撤离战利品。",
+        "ja": "裂け目の門（2000u/24h/5%双ボス）、5つの200×200秘境、85%撃破条件、自動回収。",
+        "pt": "Portal (2000u/24h/5% chefe duplo), 5 reinos 200×200, limiar 85% e extração automática.",
+        "pt-BR": "Portal (2000u/24h/5% chefe duplo), 5 reinos 200×200, limiar 85% e extração automática.",
+        "es": "Portal (2000u/24h/5% jefe doble), 5 reinos 200×200, umbral 85% y extracción automática.",
+        "tr": "Yarık Kapısı (2000u/24sa/%5 ikiz boss), 5 diyar 200×200 ve otomatik ganimet çekimi.",
+        "uk": "Брама Розлому (2000u/24г/5% подвійний бос), 5 світів 200×200 і авто-евакуація луту."
+      },
+      "titles": {
+        "en": "RWoM: Aether Realms",
+        "ru": "RWoM: Эфирные миры",
+        "zh": "RWoM：以太领域",
+        "ja": "RWoM：エーテル領域",
+        "pt": "RWoM: Reinos de Éter",
+        "pt-BR": "RWoM: Reinos de Éter",
+        "es": "RWoM: Reinos de Éter",
+        "tr": "RWoM: Eter Diyarları",
+        "uk": "RWoM: Ефірні світи"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Aether-Realms/Realms_and_Anomalies",
+          "titles": {
+            "en": "Pocket Realms & Anomalies",
+            "ru": "Карманные миры и аномалии",
+            "zh": "袖珍位面与异常",
+            "ja": "ポケット領域とアノマリー",
+            "pt": "Reinos de Bolso e Anomalias",
+            "pt-BR": "Reinos de Bolso e Anomalias",
+            "es": "Reinos de Bolsillo y Anomalías",
+            "tr": "Cep Alemleri ve Anomaliler",
+            "uk": "Кишенькові світи та аномалії"
+          }
+        },
+        {
+          "id": "Addons/RWOM-Aether-Realms/Bosses_and_Loot",
+          "titles": {
+            "en": "Stabilization, Bosses & Twin Rifts",
+            "ru": "Стабилизация, боссы и двойные разломы",
+            "zh": "稳定化、首领与双生裂隙",
+            "ja": "安定化・ボス・双子リフト",
+            "pt": "Estabilização, Chefes e Fendas Gémeas",
+            "pt-BR": "Estabilização, Chefes e Fendas Gêmeas",
+            "es": "Estabilización, Jefes y Grietas Gemelas",
+            "tr": "Sabitleme, Patronlar ve İkiz Yarıklar",
+            "uk": "Стабілізація, боси та подвійні розломи"
+          }
+        }
       ]
     },
     {
@@ -4543,7 +5128,10 @@
             "es": "Artefacto antiguo envuelto en cadenas de contención. Ábrelo en un relicario para obtener una de las 4 reliquias.",
             "tr": "Sınırlama zincirleriyle bağlanmış kadim eser. 4 yadigârdan birini elde etmek için emanetlik tezgâhında mührünü açın.",
             "uk": "Стародавній артефакт у ланцюгах стримування. Розпечатайте на релікварії, щоб отримати одну з 4 реліквій."
-          }
+          },
+          "icon": "icons/SealedRelic_b95dd7.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -4573,7 +5161,10 @@
             "es": "Irradia Éter salvaje: nutre la flor salvaje y potencia la magia, pero aumenta el riesgo de sobrecarga.",
             "tr": "Vahşi Eter yayar: aşırı yüklenme riskini artırırken vahşi çiçeği ve büyü gücünü besler.",
             "uk": "Випромінює дикий ефір: живить дикоцвіт і силу магії, підвищуючи ризик перевантаження."
-          }
+          },
+          "icon": "icons/AwakenedRelic_d5e738.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -4603,7 +5194,10 @@
             "es": "Drena el éter: otorga claridad a los peones comunes, pero debilita a los magos cercanos.",
             "tr": "Eteri emer: sıradan piyonlara berraklık verir ancak yakındaki büyücüleri zayıflatır.",
             "uk": "Викачує ефір: дарує ясність звичайним пішакам, але ослаблює магів поруч."
-          }
+          },
+          "icon": "icons/AwakenedRelic_d5e738.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -4633,7 +5227,10 @@
             "es": "Irradia Gracia de Ánima y calma a los colonos cercanos.",
             "tr": "Anima Lütfu yayar ve yakındaki kolonistleri yatıştırır.",
             "uk": "Випромінює благодать Аніми й заспокоює колоністів поруч."
-          }
+          },
+          "icon": "icons/AwakenedRelic_d5e738.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -4663,7 +5260,10 @@
             "es": "Irradia Miasma necrótico: cura a los tambaleantes y no muertos aliados mientras enfría a los vivos.",
             "tr": "Nekrotik Miazma yayar: canlıları üşütürken dost şamblerleri ve ölümsüzleri iyileştirir.",
             "uk": "Випромінює некротичні міазми: лікує союзних шамблерів і нежить, охолоджуючи живих."
-          }
+          },
+          "icon": "icons/AwakenedRelic_d5e738.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Building",
@@ -4700,7 +5300,10 @@
             "es": "Mesa diseñada para descifrar y abrir reliquias selladas de forma segura.",
             "tr": "Mühürlü yadigârların şifresini güvenle çözmek için kullanılan tezgâh.",
             "uk": "Стіл для безпечного розшифрування запечатаних реліквій."
-          }
+          },
+          "icon": "icons/ReliquaryBench_7c7b94.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -4735,6 +5338,47 @@
             "es": "Suprime el aura de cualquier reliquia de éter en un radio de 2 casillas.",
             "tr": "2 kare yarıçapındaki herhangi bir Eter Yadigârının aurasını bastırır.",
             "uk": "Пригнічує ауру будь-якої ефірної реліквії в радіусі 2 клітинок."
+          },
+          "icon": "icons/LeadCasket_f5a3a3.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        }
+      ],
+      "summaries": {
+        "en": "Sealed Relics (20% Voyages survey drop), 4 awakened relics with exact aura pulses (500t), Reliquary Bench, Lead Casket suppression (d²<=4), and Blight Idol caveat.",
+        "ru": "Запечатанные реликвии (20% с Voyages), 4 ауры (500t), свинцовый саркофаг (d²<=4) и важная деталь про Blight Idol.",
+        "zh": "封印遗物（Voyages 20% 掉落）、4 种觉醒遗物光环与铅棺压制范围。",
+        "ja": "封印遺物（Voyages 20%）・4種のオーラ・鉛の棺（d²<=4）。",
+        "pt": "Relíquias seladas (20% em Voyages), 4 auras e Caixão de Chumbo.",
+        "pt-BR": "Relíquias seladas (20% em Voyages), 4 auras e Caixão de Chumbo.",
+        "es": "Reliquias selladas (20% en Voyages), 4 auras y Ataúd de Plomo.",
+        "tr": "Mühürlü kalıntılar (Voyages %20), 4 aura ve Kurşun Tabut.",
+        "uk": "Запечатані реліквії (20% з Voyages), 4 аури та Свинцевий саркофаг."
+      },
+      "titles": {
+        "en": "RWoM: Aether Relics",
+        "ru": "RWoM: Эфирные реликвии",
+        "zh": "RWoM：以太遗物",
+        "ja": "RWoM：エーテル遺物",
+        "pt": "RWoM: Relíquias de Éter",
+        "pt-BR": "RWoM: Relíquias de Éter",
+        "es": "RWoM: Reliquias de Éter",
+        "tr": "RWoM: Eter Kalıntıları",
+        "uk": "RWoM: Ефірні реліквії"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Aether-Relics/RWoM_Aether_Relics_Content",
+          "titles": {
+            "en": "RWoM: Aether Relics Content",
+            "ru": "RWoM: Эфирные реликвии — контент",
+            "zh": "RWoM：以太遗物 — 内容",
+            "ja": "RWoM：エーテル遺物 — コンテンツ",
+            "pt": "RWoM: Relíquias Etéreas — Conteúdo",
+            "pt-BR": "RWoM: Relíquias Etéreas — Conteúdo",
+            "es": "RWoM: Reliquias Etéreas — Contenido",
+            "tr": "RWoM: Eter Emanetleri — İçerik",
+            "uk": "RWoM: Ефірні реліквії — контент"
           }
         }
       ]
@@ -4814,7 +5458,10 @@
             "es": "Cilindro hermético de éter puro comprimido. Rentable para la venta o para abrirlo en una habitación.",
             "tr": "Sıkıştırılmış saf Eter içeren hava geçirmez tüp. Satmak veya bir odada açıp salmak için uygundur.",
             "uk": "Герметичний балон зі стисненим чистим ефіром. Вигідний для продажу або розгерметизації в приміщенні."
-          }
+          },
+          "icon": "icons/AetherCanister_14f1ba.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -4846,7 +5493,10 @@
             "es": "Éter comprimido impregnado con Gracia de Ánima. Calma a los colonos y nutre la flora de ánima.",
             "tr": "Anima Lütfu sinmiş sıkıştırılmış Eter. Kolonistleri yatıştırır ve anima bitki örtüsünü besler.",
             "uk": "Стиснений ефір, насичений благодаттю Аніми. Заспокоює колоністів і живить аніма-флору."
-          }
+          },
+          "icon": "icons/AetherCanister_14f1ba.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -4878,7 +5528,10 @@
             "es": "Éter salvaje comprimido. Amplifica el poder de los hechizos y acelera el crecimiento de la flor salvaje.",
             "tr": "Sıkıştırılmış Vahşi Eter. Büyü gücünü artırır ve vahşi çiçeğin büyümesini hızlandırır.",
             "uk": "Стиснений дикий ефір. Посилює міць заклинань і прискорює ріст дикоцвіту."
-          }
+          },
+          "icon": "icons/AetherCanister_14f1ba.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -4910,7 +5563,10 @@
             "es": "Enfría a los enemigos vivos y cura a los tambaleantes y no muertos aliados al liberarse.",
             "tr": "Salındığında canlı düşmanları üşütür ve dost şamblerler ile ölümsüzleri iyileştirir.",
             "uk": "Після випуску охолоджує живих ворогів і лікує союзних шамблерів та нежить."
-          }
+          },
+          "icon": "icons/AetherCanister_14f1ba.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -4942,7 +5598,10 @@
             "es": "Densa Bruma del vacío bajo presión. Apreciada por ocultistas y nutre la enredadera del vacío.",
             "tr": "Basınç altında yoğun Hiçlik Sisi. Okültistlerce değer görür ve hiçlik sarmaşığını besler.",
             "uk": "Щільний серпанок Порожнечі під тиском. Цінується окультистами й живить порожнечну лозу."
-          }
+          },
+          "icon": "icons/AetherCanister_14f1ba.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Building",
@@ -4978,7 +5637,10 @@
             "es": "Extrae el éter ambiental y su impureza para envasarlos en cilindros portátiles.",
             "tr": "Çevredeki Eteri ve safsızlığı taşınabilir tüplere pompalar.",
             "uk": "Відкачує довколишній ефір і домішки у переносні балони."
-          }
+          },
+          "icon": "icons/AetherBottlingPress_582a34.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -5015,6 +5677,47 @@
             "es": "Publica contratos para suministrar cilindros según los frentes de éter activos. Con Metamagic activo otorga una probabilidad de obtener un Aspecto desconocido.",
             "tr": "Mevcut Eter cephelerine uygun tüp teslimatı sözleşmeleri yayınlar. Metamagic etkinken Bilinmeyen Aspekt şansı sunar.",
             "uk": "Виставляє контракти на постачання балонів відповідно до поточних фронтів ефіру. За активного Metamagic дає шанс отримати Невідомий аспект."
+          },
+          "icon": "icons/GuildContractBoard_fe3f1f.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        }
+      ],
+      "summaries": {
+        "en": "5 Aether canisters, passive Bottling Press (6.0h), Contract Board payouts (130 / 165 silver + 25% Metamagic drop), and real-code notes.",
+        "ru": "5 канистр эфира, пассивный пресс розлива (6.0ч), награды контрактов (130 / 165 серебра + 25% Metamagic) и реальное поведение кода.",
+        "zh": "5 种以太罐、6.0h 灌装机与合同板奖励公式。",
+        "ja": "5種のキャニスター、6.0hボトリング機、契約報酬式。",
+        "pt": "5 recipientes, prensa de 6.0h e contratos de guilda.",
+        "pt-BR": "5 recipientes, prensa de 6.0h e contratos de guilda.",
+        "es": "5 recipientes, prensa de 6.0h y contratos.",
+        "tr": "5 kanister, 6.0sa dolum presi ve lonca sözleşmeleri.",
+        "uk": "5 каністр, прес 6.0г і винагороди контрактів."
+      },
+      "titles": {
+        "en": "RWoM: Aether Trade & Guilds",
+        "ru": "RWoM: Торговля эфиром и гильдии",
+        "zh": "RWoM：以太贸易与公会",
+        "ja": "RWoM：エーテル交易とギルド",
+        "pt": "RWoM: Comércio de Éter e Guildas",
+        "pt-BR": "RWoM: Comércio de Éter e Guildas",
+        "es": "RWoM: Comercio de Éter y Gremios",
+        "tr": "RWoM: Eter Ticareti ve Loncalar",
+        "uk": "RWoM: Торгівля ефіром і гільдії"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Aether-Trade/RWoM_Aether_Trade_Guilds_Content",
+          "titles": {
+            "en": "RWoM: Aether Trade & Guilds Content",
+            "ru": "RWoM: Эфирная торговля и гильдии — контент",
+            "zh": "RWoM：以太贸易与公会 — 内容",
+            "ja": "RWoM：エーテル交易とギルド — コンテンツ",
+            "pt": "RWoM: Comércio e Guildas Etéreas — Conteúdo",
+            "pt-BR": "RWoM: Comércio e Guildas Etéreas — Conteúdo",
+            "es": "RWoM: Comercio y Gremios Etéreos — Contenido",
+            "tr": "RWoM: Eter Ticareti ve Loncalar — İçerik",
+            "uk": "RWoM: Ефірна торгівля та гільдії — контент"
           }
         }
       ]
@@ -5100,7 +5803,10 @@
             "es": "Baliza de cristal portátil para expediciones. Estabiliza la densidad del éter y apacigua las oleadas salvajes en un radio de 6.5 casillas.",
             "tr": "Seferler için taşınabilir kristal fener. 6.5 kare yarıçapında Eter yoğunluğunu dengeler ve vahşi dalgalanmaları bastırır.",
             "uk": "Переносний кристалічний маяк для експедицій. Стабілізує щільність ефіру й гасить дикі сплески в радіусі 6.5 клітинок."
-          }
+          },
+          "icon": "icons/FieldManaBeacon_7a076c.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -5137,6 +5843,47 @@
             "es": "Rastrea los frentes de éter activos en el mapa mundial y realiza una exploración diaria con recompensas.",
             "tr": "Dünya haritasındaki etkin Eter cephelerini izler ve ödüllü günlük tarama gerçekleştirir.",
             "uk": "Відстежує активні фронти ефіру на мапі світу та проводить щоденне сканування з нагородами."
+          },
+          "icon": "icons/AstralDirectionFinder_f7a6b8.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        }
+      ],
+      "summaries": {
+        "en": "Portable Field Mana Beacon (r=6.5) and Astral Direction Finder (1d CD, front crystal drop, 20% Relic / 16% eff. Metamagic aspect).",
+        "ru": "Переносной полевой маяк маны (r=6.5) и Астральный пеленгатор (КД 1д, кристалл фронта, 20% реликвия / 16% аспект).",
+        "zh": "便携魔力信标（r=6.5）与星界寻向仪（1d CD、20% 遗物 / 16% 方面）。",
+        "ja": "携帯マナビーコン（r=6.5）と星界探知儀（1日CD・20%遺物）。",
+        "pt": "Baliza portátil (r=6.5) e Localizador Astral (1d, 20% relíquia).",
+        "pt-BR": "Baliza portátil (r=6.5) e Localizador Astral (1d, 20% relíquia).",
+        "es": "Baliza portátil (r=6.5) y Buscador Astral (1d, 20% reliquia).",
+        "tr": "Taşınabilir işaret (r=6.5) ve Yıldız Bulucu (1g, %20 kalıntı).",
+        "uk": "Переносний маяк (r=6.5) і Астральний пеленгатор (1д, 20% реліквія)."
+      },
+      "titles": {
+        "en": "RWoM: Aether Voyages",
+        "ru": "RWoM: Эфирные странствия",
+        "zh": "RWoM：以太远航",
+        "ja": "RWoM：エーテル航海",
+        "pt": "RWoM: Viagens de Éter",
+        "pt-BR": "RWoM: Viagens de Éter",
+        "es": "RWoM: Viajes de Éter",
+        "tr": "RWoM: Eter Yolculukları",
+        "uk": "RWoM: Ефірні мандри"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Aether-Voyages/RWoM_Aether_Voyages_Content",
+          "titles": {
+            "en": "RWoM: Aether Voyages Content",
+            "ru": "RWoM: Эфирные странствия — контент",
+            "zh": "RWoM：以太远航 — 内容",
+            "ja": "RWoM：エーテル航海 — コンテンツ",
+            "pt": "RWoM: Viagens Etéreas — Conteúdo",
+            "pt-BR": "RWoM: Viagens Etéreas — Conteúdo",
+            "es": "RWoM: Viajes Etéreos — Contenido",
+            "tr": "RWoM: Eter Yolculukları — İçerik",
+            "uk": "RWoM: Ефірні мандри — контент"
           }
         }
       ]
@@ -5237,7 +5984,10 @@
             "es": "Un atril compacto 1x1 que cataloga las 50 criaturas etéreas, su botín, usos en fabricación y contratos de gremio, reproducción y enlaces a la Wiki del Grimorio RWoM.",
             "tr": "50 eterik yaratığın tümünü, ganimetlerini, üretim ve lonca sözleşmesi kullanımlarını, üreme biçimlerini ve RWoM Büyü Kitabı Wiki bağlantılarını kataloglayan 1x1 bir kürsü.",
             "uk": "Компактна кафедра 1×1 із довідником усіх 50 ефірних істот: дроп, використання ресурсів, розмноження, біоми та посилання на внутрішню Вікі RWoM."
-          }
+          },
+          "icon": "icons/TM_AB_BestiaryStand_4ad867.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "HediffDef",
@@ -5299,7 +6049,10 @@
             "es": "Majestuoso ciervo del bosque en cuyas astas brotan ramas verdes y hongos luminosos. Su presencia acelera sutilmente el crecimiento vegetal.",
             "tr": "Boynuzlarından yeşil filizler ve ışıldayan küçük mantarlar çıkan görkemli orman geyiği. Çevresindeki bitkilerin büyümesini hafifçe hızlandırır.",
             "uk": "Статний лісовий олень, на чиїх рогах ростуть зелені пагони та дрібні сяючі гриби. Своєю присутністю прискорює ріст рослин поруч."
-          }
+          },
+          "icon": "bestiary/AB_LeshyStag_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5331,7 +6084,10 @@
             "es": "Ágil conejo de largas orejas coronado con pequeñas astas. Se reproduce rápido, se domestica fácil y produce suave pelaje.",
             "tr": "Minyatür geyik boynuzlu çevik uzun kulaklı tavşan. Hızlı ürer, çiftlik hayvanı olarak kolay evcilleştirilir ve yumuşak kürk verir.",
             "uk": "Жвавий довговухий кролик із мініатюрними оленячими ріжками. Швидко розмножується, легко приручається та дає м'яке хутро."
-          }
+          },
+          "icon": "bestiary/AB_Jackalope_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5363,7 +6119,10 @@
             "es": "Ave sagrada de llama vital. Al morir deja un huevo cálido de ceniza (con largo enfriamiento) y los sanadores valoran su plumón.",
             "tr": "Canlı alevin kutsal kuşu. Öldüğünde sıcak bir kül yumurtası bırakır (uzun yeniden doğuş süresiyle) ve yumuşak tüyleri şifacılarca değerlidir.",
             "uk": "Священний вогняно-життєвий птах. Після загибелі лишає тепле попелясте яйце (з довгим відновленням) і цінується цілителями за пух."
-          }
+          },
+          "icon": "bestiary/AB_Phoenix_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5395,7 +6154,10 @@
             "es": "León alado de perfil regio y mirada serena. Se solea sobre las dunas de día y solo ataca a los intrusos.",
             "tr": "Asil profilli ve sakin bakışlı kanatlı aslan. Gündüzleri çöl kumullarında güneşlenir ve yalnızca bölgesine girenleri saldırır.",
             "uk": "Крилатий лев із царственим профілем і спокійним поглядом. Удень гріється на дюнах; атакує лише порушників своєї території."
-          }
+          },
+          "icon": "bestiary/AB_Sphinx_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5427,7 +6189,10 @@
             "es": "Robusto jabalí coronado de corteza viva y lianas. Desentierra trufas y raíces con entusiasmo y embiste si se le provoca.",
             "tr": "Canlı kabuk ve sarmaşık yeleli tıknaz yaban domuzu. Trüf mantarı ve kök çıkarır; kışkırtıldığında düşmanları devirir.",
             "uk": "Кремезний кабан із гребенем із живої кори та лоз. Вправно риє трюфелі й коріння, а в гніві збиває ворогів тараном."
-          }
+          },
+          "icon": "bestiary/AB_DryadBoar_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5459,7 +6224,10 @@
             "es": "Constructo canino tejido de raíces vivas, hojas y brotes amarillos. Corre en manada y deja caer una vaina de esporas al morir.",
             "tr": "Canlı kökler, yapraklar ve sarı tomurcuklardan örülmüş köpek benzeri varlık. Sürü halinde koşar, ölünce spor kapsülü düşürür.",
             "uk": "Собакоподібна істота з живого коріння, листя та жовтих пуп'янків. Бігає зграєю, а після смерті кидає споровий стручок."
-          }
+          },
+          "icon": "bestiary/AB_MandrakeHound_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5491,7 +6259,10 @@
             "es": "Enorme tortuga pacífica que lleva una arboleda en miniatura sobre el caparazón. Sus pesadas placas sirven para armaduras y escudos.",
             "tr": "Sırtında minyatür bir koru taşıyan devasa barışçıl kaplumbağa. Ağır plakalarından sağlam zırhlar ve kalkanlar yapılır.",
             "uk": "Велетенська мирна черепаха з мініатюрним гаєм на спині. Надзвичайно живуча — її пластини йдуть на важкі обладунки й щити."
-          }
+          },
+          "icon": "bestiary/AB_TurtleIsland_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5523,7 +6294,10 @@
             "es": "Masivo híbrido de búho y oso que anida en bosques boreales profundos. Feroz y territorial, capaz de destrozar armaduras de un zarpazo.",
             "tr": "Derin kuzey ormanlarında yuva yapan iri baykuş-ayı melezi. Bölgeci ve yırtıcıdır; tek pençe darbesiyle zırh kırabilir.",
             "uk": "Масивний гібрид сови та ведмедя з глухих борів. Різкий і територіальний хижак із потужним ударом лапи."
-          }
+          },
+          "icon": "bestiary/AB_SirinOwl_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5555,7 +6329,10 @@
             "es": "Elegante liebre translúcida de ojos de jade. Bajo la luna llena destila gotas de rocío etéreo valiosas para la alquimia.",
             "tr": "Yeşim gözlü, yarı saydam zarif tavşan. Dolunayda simya için değerli eter çiyi damlaları biriktirir.",
             "uk": "Витончений напівсяючий заєць із нефритовими очима. У повню виділяє краплі ефірної роси, цінної в алхімії."
-          }
+          },
+          "icon": "bestiary/AB_MoonHare_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5587,7 +6364,10 @@
             "es": "Juguetona bestia costera y pantanosa que se desliza por agua y barro. Su piel confecciona capas inigualables contra lluvia y frío.",
             "tr": "Suda ve çamurda zahmetsizce kayan oyuncu kıyı-bataklık yaratığı. Kürkü yağmur ve soğuğa karşı eşsiz pelerinler verir.",
             "uk": "Грайливий прибережно-болотний звір, що легко ковзає водою й багном. Із його шкіри шиють найкращі плащі від дощу й холоду."
-          }
+          },
+          "icon": "bestiary/AB_SelkieSeal_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5619,7 +6399,10 @@
             "es": "Cruel sabueso necrótico de costillas humeantes y ojos ardientes. Caza en manadas por cementerios y tierras calcinadas.",
             "tr": "Tüten kaburgalı ve yanan gözlü acımasız nekrotik tazı. Mezarlıklar ve yanık topraklarda sürü halinde avlanır.",
             "uk": "Злісний некротичний пес із тліючими ребрами й палаючими очима. Полює зграями на цвинтарях і випалених землях."
-          }
+          },
+          "icon": "bestiary/AB_Hellhound_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5651,7 +6434,10 @@
             "es": "Pesado oso impregnado del miasma de túmulos antiguos. Placas pálidas de hueso acorazan su pecho y hombros.",
             "tr": "Kadim höyüklerin zehirli sisini emmiş ağır ayı. Göğsünü ve omuzlarını soluk kemik plakalar korur.",
             "uk": "Важкий ведмідь, просякнутий міазмами давніх курганів. Його груди й плечі вкриті білими кістяними пластинами."
-          }
+          },
+          "icon": "bestiary/AB_BarrowBear_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5683,7 +6469,10 @@
             "es": "Escarabajo carroñero brillante del tamaño de un perro. Pone huevos en cadáveres frescos: quémalos antes de que surja un enjambre.",
             "tr": "Köpek boyutunda parlak leş böceği. Taze ete çekilir ve cesetlere yumurta bırakır — sürü patlamadan bedenleri yakın.",
             "uk": "Блискучий падальщик завбільшки з собаку. Відкладає яйця прямо в трупи — спаліть тіло, перш ніж розростеться рій."
-          }
+          },
+          "icon": "bestiary/AB_CarrionBeetle_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5715,7 +6504,10 @@
             "es": "Enjuto depredador astado de la taiga boreal. Acecha en silencio entre ventiscas buscando rezagados.",
             "tr": "Kuzey taygasının sıska boynuzlu yırtıcısı. Tipi içinde sessizce süzülüp geride kalanları avlar.",
             "uk": "Худий рогатий хижак північної тайги. Безшумно крадеться крізь хуртовину й полює на подорожніх."
-          }
+          },
+          "icon": "bestiary/AB_BoneStalker_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5747,7 +6539,10 @@
             "es": "Gran cuervo de pico óseo pálido y bruma verdosa entre las plumas. Bandadas enteras descienden sobre campos de batalla.",
             "tr": "Soluk kemik gagalı, tüylerinden yeşilimsi sis tüten büyük kuzgun. Sürüleri savaş alanlarına hızla iner.",
             "uk": "Великий ворон із блідим кістяним дзьобом і зеленкуватим туманом довкола пір'я. Зграї злітаються на поля битв."
-          }
+          },
+          "icon": "bestiary/AB_PlagueRaven_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5779,7 +6574,10 @@
             "es": "Hiena carroñera cobarde pero osada de pelaje grisáceo. Se alimenta de carroña y hostiga a los heridos.",
             "tr": "Gri benekli, dağınık yeleli korkak ama yüzsüz sürü sırtlanı. Leş yer ve yaralıları rahatsız eder.",
             "uk": "Боягузлива, але нахабна зграйна гієна з сірими плямами. Живиться падаллю й атакує поранених."
-          }
+          },
+          "icon": "bestiary/AB_GraveHyena_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5811,7 +6609,10 @@
             "es": "Flaco caballo pantanoso cubierto de crines como algas negras. Difícil de ver entre la niebla, arrastra incautos al lodazal.",
             "tr": "Siyah yosun gibi yeleli zayıf bataklık atı. Siste fark edilmesi zordur; dikkatsiz yolcuları balçığa çeker.",
             "uk": "Худа болотна конячка з гривою з чорних водоростей. Непомітна в тумані й затягує жертв у трясовину."
-          }
+          },
+          "icon": "bestiary/AB_MireKelpie_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5843,7 +6644,10 @@
             "es": "Cazador nocturno sin pelo y con espinas que se alimenta de sangre de ganado. Salta cercas bajas con facilidad.",
             "tr": "Sürü kanıyla beslenen tüysüz, dikenli gece avcısı. Alçak çitlerden kolayca atlar ve sürüleri paniğe sürükler.",
             "uk": "Безшерстий шипастий нічний хижак, що живиться кров'ю худоби. Легко перестрибує низькі паркани й лякає стада."
-          }
+          },
+          "icon": "bestiary/AB_Chupacabra_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5875,7 +6679,10 @@
             "es": "Gran polilla nocturna con dibujo de calavera en el dorso. Sus alas susurran un lamento que inquieta a los enemigos.",
             "tr": "Sırtında soluk kafatası deseni bulunan iri gece güvesi. Kanatları yakın düşmanları huzursuz eden kederli bir fısıltı yayar.",
             "uk": "Великий нічний метелик із візерунком черепа на спині. Його крила шепочуть тужливу пісню, пригнічуючи ворогів поруч."
-          }
+          },
+          "icon": "bestiary/AB_BansheeMoth_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5907,7 +6714,10 @@
             "es": "Enorme escolopendra acorazada de cuevas y ciénagas. Sus mandíbulas gotean toxina y sus crías maduran rápido en la carroña.",
             "tr": "Mağara ve bataklıklarda yaşayan zırhlı dev kırkayak. Çenelerinden zehir damlar ve larvaları leş içinde hızla olgunlaşır.",
             "uk": "Довга броньована сколопендра з печер і боліт. Її щелепи отруюють здобич, а кладка швидко визріває в падалі."
-          }
+          },
+          "icon": "bestiary/AB_CryptCentipede_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5939,7 +6749,10 @@
             "es": "Corcel alado nacido en corrientes de Éter Puro. Prefiere praderas abiertas y rara vez ataca primero, pero se alza para golpear con sus cascos al defender la manada.",
             "tr": "Saf Eter akımlarında doğmuş kanatlı bir küheylan. Açık çayırları tercih eder, nadiren ilk saldıran olur ama sürüsünü savunurken yükselip toynaklarıyla vurur.",
             "uk": "Крилатий жеребець, народжений у потоках чистого ефіру. Віддає перевагу відкритим полям і рідко нападає першим, але захищаючи табун б'є копитами."
-          }
+          },
+          "icon": "bestiary/AB_Pegasus_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -5971,7 +6784,10 @@
             "es": "Bestia rarísima cuyo cuerno espiral purifica el agua y frena la corrupción del éter. Aparece en parejas en bosques tranquilos; tímido, pero peligroso cuerpo a cuerpo.",
             "tr": "Sarmal boynuzu suyu arındıran ve çevredeki eter bozulmasını yavaşlatan nadir bir yaratık. Sakin ormanlarda çiftler halinde görülür; ürkektir ama yakın dövüşte tehlikelidir.",
             "uk": "Рідкісний звір, чий витий ріг очищає воду й уповільнює псування ефіру. Трапляється парами в тихих лісах, лякливий, але небезпечний у ближньому бою."
-          }
+          },
+          "icon": "bestiary/AB_Unicorn_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6003,7 +6819,10 @@
             "es": "Poderoso depredador con cuerpo de león y cabeza de águila que anida en riscos. Defiende su territorio en parejas; los gremios valoran su cuero y plumas.",
             "tr": "Aslan gövdeli ve kartal başlı, kayalık çıkıntılara yuva yapan güçlü bir yırtıcı. Bölgesini çiftler halinde korur; sağlam postu ve tüyleri loncalar için değerlidir.",
             "uk": "Могутній хижак із тілом лева й головою орла, що в'є гнізда на скелях. Охороняє територію парами; цінується гільдіями за міцну шкіру та пір'я."
-          }
+          },
+          "icon": "bestiary/AB_Griffin_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6035,7 +6854,10 @@
             "es": "Pariente más dócil del grifo, fácil de domesticar y excelente montura veloz para caravanas. Prospera en praderas templadas.",
             "tr": "Grifonun daha uysal akrabası; kolay evcilleştirilir ve hızlı kervan bineği olarak uygundur. Ilıman çayırlarda rahat yaşar.",
             "uk": "Більш лагідний родич грифона: легше приручається й підходить як швидкий караванний скакун на помірних луках."
-          }
+          },
+          "icon": "bestiary/AB_Hippogriff_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6067,7 +6889,10 @@
             "es": "Noble criatura con astas de ciervo y escamas de carpa. Su presencia anuncia Éter Puro cercano; apenas deja huellas al caminar.",
             "tr": "Geyik boynuzlu ve sazan pullu asil yaratık. Varlığı yakındaki Saf Eter'i müjdeler; toynakları toprakta neredeyse hiç iz bırakmaz.",
             "uk": "Шляхетне створіння з оленячими рогами та лускою коропа. Його поява віщує чистий ефір поруч; копита майже не лишають слідів."
-          }
+          },
+          "icon": "bestiary/AB_Kirin_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6099,7 +6924,10 @@
             "es": "Antigua ave gigante con cola de pavo real y pecho radiante. Resiste bien los disparos comunes y sus plumas tejen túnicas magistrales.",
             "tr": "Tavus kuşu kuyruklu ve ışıldayan göğüslü kadim dev kuş. Sıradan ateşli silahlara iyi dayanır; tüyleri usta işi cüppelere dokunur.",
             "uk": "Давній велетенський птах із павичевим хвостом і сяючими грудьми. Добре витримує звичайну стрільбу, а його пір'я йде на найкращі мантії."
-          }
+          },
+          "icon": "bestiary/AB_Simurgh_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6131,7 +6959,10 @@
             "es": "Descendiente del mítico corcel de ocho patas, capaz de cruzar nieve y aguas someras sin frenar. Una montura extraordinariamente resistente.",
             "tr": "Efsanevi sekiz bacaklı atın soyundan gelen, kar ve sığ sularda yavaşlamadan koşabilen olağanüstü dayanıklı binek.",
             "uk": "Нащадок міфічного восьминогого коня, здатний бігти снігом та мілководдям без сповільнення. Надзвичайно витривалий їздовий звір."
-          }
+          },
+          "icon": "bestiary/AB_SleipnirColt_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6163,7 +6994,10 @@
             "es": "Astuto zorro de múltiples colas con llamas etéreas en las puntas. Caza presas pequeñas y huye al primer indicio de peligro.",
             "tr": "Kuyruk uçları eter alevleriyle parlayan kurnaz çok kuyruklu tilki. Küçük avları yakalar ve tehlike anında hızla kaçar.",
             "uk": "Хитрий багатохвостий лис з ефірними вогниками на кінчиках хвостів. Полює на дрібну дичину та миттєво тікає при небезпеці."
-          }
+          },
+          "icon": "bestiary/AB_StarFox_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6195,7 +7029,10 @@
             "es": "Ave del paraíso con alas de suave fulgor. Su canto calma a animales y colonos cercanos; sus plumas se usan en encantamientos.",
             "tr": "Kanatları yumuşakça parlayan cennet kuşu. Şarkısı çevredeki hayvanları ve kolonicileri sakinleştirir; tüyleri büyüleme işlerinde kullanılır.",
             "uk": "Райський птах із м'яким сяйвом на крилах. Його спів заспокоює тварин і колоністів поруч, а пір'я цінується для зачарувань."
-          }
+          },
+          "icon": "bestiary/AB_Alkonost_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6227,7 +7064,10 @@
             "es": "Elegante mantarraya etérea que planea sobre los campos. Se alimenta de Éter Puro tenue y rara vez combate.",
             "tr": "Açık ovaların üzerinde deniz vatozu gibi süzülen zarif eterik vatoz. Seyrek Saf Eter ile beslenir ve nadiren savaşır.",
             "uk": "Ширяючий над полями ефірний скат. Живиться розрідженим чистим ефіром і рідко вступає в бій."
-          }
+          },
+          "icon": "bestiary/AB_AetherManta_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6259,7 +7099,10 @@
             "es": "Pantera de seis patas con tentáculos dorsales. Distorsiona la luz para dificultar disparos y acorta distancia con saltos.",
             "tr": "Sırtında ikiz dokungaç bulunan altı bacaklı panter. Ateşli silahları şaşırtmak için ışığı büker ve kısa sıçrayışlarla saldırır.",
             "uk": "Шестинога пантера з двома щупальцями на спині. Спотворює світло довкола, збиваючи приціл стрільців, і нападає стрибками."
-          }
+          },
+          "icon": "bestiary/AB_VoidStalker_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6291,7 +7134,10 @@
             "es": "Esfera flotante con un ojo descomunal y corona de tallos. Mantiene a raya a los enemigos con rayos del Vacío.",
             "tr": "Tek dev gözlü ve sap tacına sahip süzülen küre. Odaklı Hiçlik ışınlarıyla düşmanları uzakta tutar.",
             "uk": "Левітуюча куля з одним велетенським оком і короною стебел. Тримає ворогів на відстані променями Порожнечі."
-          }
+          },
+          "icon": "bestiary/AB_BeholderKin_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6323,7 +7169,10 @@
             "es": "Cambiaformas emboscador que imita un viejo cofre con runas del Vacío. Se abalanza de golpe al acercarse una presa.",
             "tr": "Hiçlik rünleriyle kazılı eski bir sandığı taklit eden pusu şekil değiştiricisi. Av yaklaşınca aniden fırlar.",
             "uk": "Хижий перевертень, що прикидається старою скринею з рунами Порожнечі. Різко кидається на здобич."
-          }
+          },
+          "icon": "bestiary/AB_MimicCrab_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6355,7 +7204,10 @@
             "es": "Serpiente colosal de escamas negras salpicadas de estrellas. Absorbe el éter cercano dejando un silencio inquietante.",
             "tr": "Yıldız benekli siyah pullarla kaplı devasa yılan. Çevresindeki eteri emerek ürkütücü bir sessizlik bırakır.",
             "uk": "Колосальний змій із чорної луски з білими зірками. Поглинає навколишній ефір і приносить дзвінку тишу."
-          }
+          },
+          "icon": "bestiary/AB_NullSerpent_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6387,7 +7239,10 @@
             "es": "Alta mantis depredadora con guadañas centelleantes. Da breves embestidas y corta fácilmente armaduras ligeras.",
             "tr": "Parıldayan tırpan bıçaklı uzun yırtıcı peygamberdevesi. Kısa atılışlarla hafif zırhları kolayca yarar.",
             "uk": "Високий хижий богомол із мерехтливими серповидними клинками. Короткими ривками легко розтинає легку броню."
-          }
+          },
+          "icon": "bestiary/AB_RiftMantis_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6419,7 +7274,10 @@
             "es": "Medusa silenciosa flotante con tentáculos bioluminiscentes. Vaga sobre llanuras frías iluminando suavemente la noche.",
             "tr": "Biyolüminesanslı dokungaçları sarkan sessiz uçan denizanası. Soğuk ovalar üzerinde süzülüp geceyi hafifçe aydınlatır.",
             "uk": "Безмовна ширяюча медуза зі світними щупальцями. Повільно дрейфує над холодними рівнинами, м'яко освітлюючи ніч."
-          }
+          },
+          "icon": "bestiary/AB_AstralJelly_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6451,7 +7309,10 @@
             "es": "Sabueso cristalino de líneas angulosas y fuego azul frío en las fauces. Surge de grietas abruptas en la realidad.",
             "tr": "Çenelerinde soğuk mavi ateş titreşen köşeli kristal tazı. Gerçeklikteki keskin yarıklardan çıkar.",
             "uk": "Сухий, майже гранований звір із кристалічним хребтом і холодним синім вогнем у пащі. Виходить із різких розломів."
-          }
+          },
+          "icon": "bestiary/AB_StarHound_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6483,7 +7344,10 @@
             "es": "Masa iridiscente repleta de ojos errantes. Se arrastra sobre carroña y se divide en especímenes menores al alimentarse.",
             "tr": "Gezinen gözlerle bezeli yanardöner kütle. Leşlerin üzerinde ağır ağır sürünür ve beslenince küçük balçıklara bölünür.",
             "uk": "Мінлива маса з десятком блукаючих очей. Повільно повзе по падалі й ділиться на менші особини."
-          }
+          },
+          "icon": "bestiary/AB_ShoggothSlime_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6515,7 +7379,10 @@
             "es": "Tejedora silenciosa de ocho patas con marcas violetas. Su seda del Vacío es tela suprema para túnicas arcanas.",
             "tr": "Karnında mor işaretler olan sessiz sekiz bacaklı dokuyucu. Hiçlik ipeği büyücü cüppeleri için üstün kumaş sağlar.",
             "uk": "Безшумний восьминогий ткач із фіолетовими візерунками. Його порожнечий шовк — чудова тканина для мантій."
-          }
+          },
+          "icon": "bestiary/AB_WhisperSpider_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6547,7 +7414,10 @@
             "es": "Depredador supremo del Vacío: un elegante dragón alado del color de la medianoche. Dispara energía de eclipse y otorga trofeos invaluables.",
             "tr": "Hiçliğin zirve yırtıcısı — gece gökyüzü renginde zarif kanatlı ejderha. Tutulma enerjisi fırlatır ve paha biçilmez ganimetler bırakır.",
             "uk": "Верховний хижак Порожнечі — витончений крилатий дракон кольору нічного неба. Кидає згустки затемнення й дає безцінні трофеї."
-          }
+          },
+          "icon": "bestiary/AB_UmbralDrake_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6579,7 +7449,10 @@
             "es": "Reptil alado bípedo con aguijón venenoso en la cola. Sobrevolando páramos áridos, acecha manadas errantes.",
             "tr": "Kuyruğunda zehirli iğnesi olan iki ayaklı kanatlı sürüngen. Kurak bozkırlar üzerinde döner ve gezgin sürüleri avlar.",
             "uk": "Двоногий крилатий ящір з отруйним жалом на хвості. Кружляє над посушливими пустками й полює на стада."
-          }
+          },
+          "icon": "bestiary/AB_Wyvern_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6611,7 +7484,10 @@
             "es": "Dragón cuadrúpedo sin alas que exhala descargas de Éter Salvaje. Inmune al calor, deja huellas calcinadas tras combatir.",
             "tr": "Vahşi Eter alevleri püskürten kanatsız dört ayaklı ejderha. Sıcaktan etkilenmez ve savaş alanında kavrulmuş izler bırakır.",
             "uk": "Безкрилий чотириногий дракон, що видихає згустки дикого ефіру. Не боїться спеки й лишає розпечені сліди в бою."
-          }
+          },
+          "icon": "bestiary/AB_Drake_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6643,7 +7519,10 @@
             "es": "Largo dragón serpentino del norte helado que excava la nieve buscando calor. Sus escamas son valiosísimas contra el frío.",
             "tr": "Donmuş kuzeyde sıcaklık arayıp karları yaran kanatsız uzun yılan-ejderha. Soğuk koruması sağlayan pulları çok değerlidir.",
             "uk": "Довгий безкрилий змієдракон півночі, що пробиває замети в пошуках тепла. Його луска безцінна для захисту від холоду."
-          }
+          },
+          "icon": "bestiary/AB_FrostWyrm_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6675,7 +7554,10 @@
             "es": "Feroz híbrido de león, cabra y cola de serpiente. Un letal depredador solitario capaz de lanzar ráfagas abrasadoras.",
             "tr": "Aslan, keçi ve yılan kuyruğunun vahşi melezi. Yakıcı alev püskürtebilen ölümcül yalnız avcı.",
             "uk": "Лютий гібрид лева, козла й зміїного хвоста. Вкрай небезпечний одинак із потужною вогняною атакою."
-          }
+          },
+          "icon": "bestiary/AB_Chimera_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6707,7 +7589,10 @@
             "es": "León alado leonado con cola de escorpión que arroja púas venenosas. Uno de los emboscadores más mortales del desierto.",
             "tr": "Zehirli dikenler fırlatan akrep kuyruklu kanatlı aslan. Çölün en ölümcül pusu yırtıcılarından biridir.",
             "uk": "Крилатий рудий лев зі скорпіонячим хвостом, що метає отруйні голки. Один із найпідступніших хижаків пустель."
-          }
+          },
+          "icon": "bestiary/AB_Manticore_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6739,7 +7624,10 @@
             "es": "Reptil crestado de mirada paralizante y mordedura tóxica. Acecha tanto en espesuras húmedas como en arenas ardientes.",
             "tr": "Uyuşturan bakışlı ve zehirli ısırıklı ibikli sürüngen. Hem nemli çalılıklarda hem kavurucu kumlarda pusuya yatar.",
             "uk": "Гребенястий ящір із паралізуючим поглядом і токсичним укусом. Мешкає в сирих хащах і пісках."
-          }
+          },
+          "icon": "bestiary/AB_Basilisk_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6771,7 +7659,10 @@
             "es": "Pequeño pero fieramente agresivo gallo con cola de serpiente. En bandada puede derribar rivales mucho mayores.",
             "tr": "Küçük ama son derece saldırgan yılan kuyruklu horoz. Sürü halindeyken kendinden çok büyük düşmanları devirebilir.",
             "uk": "Малий, але надзвичайно задиристий півень зі зміїним хвостом і гострим гребенем. Зграєю здатен закльовувати великих ворогів."
-          }
+          },
+          "icon": "bestiary/AB_Cockatrice_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6803,7 +7694,10 @@
             "es": "Colosal águila cuyas alas chisporrotean con rayos y Éter Salvaje. Aparece antes de tormentas en praderas y estepas frías.",
             "tr": "Kanat çırpışları şimşek ve Vahşi Eter saçan devasa kartal. Kuzey bozkırları ve çayırlarda fırtınadan önce belirir.",
             "uk": "Велетенський орел, чиї помахи породжують блискавки та дикий ефір. З'являється перед бурями на півночі й у преріях."
-          }
+          },
+          "icon": "bestiary/AB_Thunderbird_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6835,7 +7729,10 @@
             "es": "Horror pantanoso de tres cabezas con asombrosa regeneración. Alquimistas y gremios pagan fortunas por su sangre.",
             "tr": "Şaşırtıcı yenilenme gücüne sahip üç başlı bataklık dehşeti. Simyacılar ve loncalar kanı için yüksek bedel öder.",
             "uk": "Триголове болотне чудовисько з неймовірною регенерацією. Кров гідри високо цінується алхіміками й гільдіями."
-          }
+          },
+          "icon": "bestiary/AB_Hydra_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Creature",
@@ -6867,7 +7764,10 @@
             "es": "Ave legendaria capaz de levantar un elefante. Recorre desiertos inmensos; obtener sus trofeos es una hazaña para toda la colonia.",
             "tr": "Bir fili kaldırabilecek kadar büyük efsanevi kuş. Uçsuz bucaksız çöllerde yaşar; ganimetlerini almak tüm koloni için büyük bir başarıdır.",
             "uk": "Легендарний птах завбільшки з дім, здатний підняти слона. Мешкає у безкрайніх пустелях; здобути його трофеї — подвиг."
-          }
+          },
+          "icon": "bestiary/AB_Roc_east.png",
+          "hasRecipe": false,
+          "itemKind": "Creature"
         },
         {
           "kind": "Item",
@@ -6899,7 +7799,10 @@
             "es": "Carne ligera y reluciente de criaturas impregnadas de Éter Puro.",
             "tr": "Saf Eter ile dolu yaratıklardan elde edilen hafif, parıltılı et.",
             "uk": "Легке мерехтливе м'ясо істот, просякнутих чистим ефіром."
-          }
+          },
+          "icon": "icons/TM_AB_Meat_2b3752.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -6931,7 +7834,10 @@
             "es": "Carne revitalizante de criaturas del bosque y espíritus vitales.",
             "tr": "Orman ve yaşam ruhu yaratıklarından alınan canlılık verici et.",
             "uk": "Підбадьорливе м'ясо лісових створінь і духів життя."
-          }
+          },
+          "icon": "icons/TM_AB_Meat_2b3752.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -6963,7 +7869,10 @@
             "es": "Carne densa y sabrosa de bestias tormentosas y dracónidos.",
             "tr": "Fırtına ve ejder soyu canavarlardan alınan yoğun ve aromatik et.",
             "uk": "Щільне пряне м'ясо штормових звірів і родичів драконів."
-          }
+          },
+          "icon": "icons/TM_AB_Meat_2b3752.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -6995,7 +7904,10 @@
             "es": "Carne oscura y acre de bestias necróticas. Conviene cocinarla bien.",
             "tr": "Nekrotik yaratıklardan alınan koyu, keskin kokulu et. İyice pişirilmelidir.",
             "uk": "Темне їдке м'ясо некротичних істот. Краще ретельно просмажувати."
-          }
+          },
+          "icon": "icons/TM_AB_Meat_2b3752.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7027,7 +7939,10 @@
             "es": "Carne fría y tenuemente brillante de aberraciones del Vacío.",
             "tr": "Hiçlik anomalilerinden alınan soğuk ve hafifçe titreşen et.",
             "uk": "Холодна, тьмяно мерехтлива плоть аберацій Порожнечі."
-          }
+          },
+          "icon": "icons/TM_AB_Meat_2b3752.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7059,7 +7974,10 @@
             "es": "Piel clara y sedosa impregnada de Éter Puro.",
             "tr": "Saf Eter ile işlenmiş ipeksi, soluk post.",
             "uk": "Шовковиста світла шкіра, просякнута чистим ефіром."
-          }
+          },
+          "icon": "icons/TM_AB_Hide_443d0f.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7091,7 +8009,10 @@
             "es": "Piel flexible de tono vivo, muy apreciada por druidas y guardianes.",
             "tr": "Druidler ve koruyucular tarafından değer verilen esnek, canlı tonlu kürk.",
             "uk": "Еластична шкіра з живим відтінком, цінована друїдами та вартовими."
-          }
+          },
+          "icon": "icons/TM_AB_Hide_443d0f.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7123,7 +8044,10 @@
             "es": "Escamas resistentes superpuestas de dragones, dracos e hidras.",
             "tr": "Ejderha, drake ve hidralardan elde edilen sert üst üste binen pullar.",
             "uk": "Міцна черепичаста луска драконів, дрейків і гідр."
-          }
+          },
+          "icon": "icons/TM_AB_Scales_29f83d.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7155,7 +8079,10 @@
             "es": "Quitina oscura y rígida de insectos de tumba y bestias no muertas.",
             "tr": "Mezar böcekleri ve ölümsüz yaratıklardan alınan sert koyu kitin.",
             "uk": "Жорсткий темний хітин могильних комах і нежиті."
-          }
+          },
+          "icon": "icons/TM_AB_Chitin_5b8891.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7187,7 +8114,10 @@
             "es": "Escamas oscuras que absorben la luz, de horrores y draconidos del Vacío.",
             "tr": "Hiçlik dehşetleri ve ejderciklerinden alınan ışığı yutan yıldızsız pullar.",
             "uk": "Луска жахів Порожнечі та тіньових драконідів, що поглинає світло."
-          }
+          },
+          "icon": "icons/TM_AB_Scales_29f83d.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7219,7 +8149,10 @@
             "es": "Hueso denso de bestias míticas grandes o colosales.",
             "tr": "Büyük veya devasa efsanevi yaratıklardan alınan yoğun kemik.",
             "uk": "Щільна кістка великих і велетенських міфічних істот."
-          }
+          },
+          "icon": "icons/TM_AB_AetherBone_42875b.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7251,7 +8184,10 @@
             "es": "Pluma radiante, perla o cresta de una criatura de Éter Puro.",
             "tr": "Saf Eter yaratığından alınan ışıldayan tüy, inci veya ibik.",
             "uk": "Сяюче перо, перлина або гребінь істоти чистого ефіру."
-          }
+          },
+          "icon": "icons/TM_AB_Trophy_eba97c.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7283,7 +8219,10 @@
             "es": "Reliquia botánica o espiritual viva obtenida de bestias de Ánima.",
             "tr": "Anima yaratıklarından toplanan canlı bitkisel veya ruhani kalıntı.",
             "uk": "Живий рослинний або духовний трофей звірів аніми."
-          }
+          },
+          "icon": "icons/TM_AB_Trophy_eba97c.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7315,7 +8254,10 @@
             "es": "Colmillo, púa o glándula venenosa volátil de un monstruo Salvaje.",
             "tr": "Vahşi canavardan alınan uçucu diş, diken veya zehir bezi.",
             "uk": "Нестабільне ікло, шип або отруйна залоза дикого монстра."
-          }
+          },
+          "icon": "icons/TM_AB_Trophy_eba97c.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7347,7 +8289,10 @@
             "es": "Cuenta, icor o resina maldita valorada por nigromantes y gremios.",
             "tr": "Nekromanserler ve loncalar tarafından aranan lanetli boncuk, özsu veya reçine.",
             "uk": "Проклята намистина, іхор або смола, цінована некромантами та гільдіями."
-          }
+          },
+          "icon": "icons/TM_AB_Trophy_eba97c.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7379,7 +8324,10 @@
             "es": "Fragmento cambiante arrancado de una entidad del Vacío.",
             "tr": "Hiçlik varlığından koparılmış değişken parça.",
             "uk": "Мерехтливий уламок, вирваний із сутності Порожнечі."
-          }
+          },
+          "icon": "icons/TM_AB_Trophy_eba97c.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7411,7 +8359,10 @@
             "es": "Un cuerno nacarado en espiral que irradia Éter Puro calmante.",
             "tr": "Sakinleştirici Saf Eter yayan sarmal sedefli boynuz.",
             "uk": "Витий перламутровий ріг, що випромінює заспокійливий чистий ефір."
-          }
+          },
+          "icon": "icons/TM_AB_UnicornHorn_2a3b3d.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7443,7 +8394,10 @@
             "es": "Ceniza cálida carmesí dorada de un Fénix de Ánima.",
             "tr": "Bir Anima Ankasından alınan sıcak kızıl-altın kül.",
             "uk": "Теплий багряно-золотий попіл фенікса аніми."
-          }
+          },
+          "icon": "icons/TM_AB_PhoenixAsh_cdda83.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7475,7 +8429,10 @@
             "es": "Icor regenerativo potente buscado por alquimistas y gremios.",
             "tr": "Simyacıların ve loncaların aradığı güçlü yenileyici özsu.",
             "uk": "Потужний регенеруючий іхор, цінований алхіміками та гільдіями."
-          }
+          },
+          "icon": "icons/TM_AB_PhoenixAsh_cdda83.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7507,7 +8464,10 @@
             "es": "Seda ingrávida salpicada de estrellas hilada por una Tejedora del Vacío.",
             "tr": "Hiçlik Dokuyucusu tarafından örülen hafif, yıldız benekli ipek.",
             "uk": "Невагомий зірчастий шовк, сплетений павуком-шептуном."
-          }
+          },
+          "icon": "icons/TM_AB_Chitin_5b8891.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7539,7 +8499,10 @@
             "es": "Un corazón frío y resonante tomado de un Draconido del Vacío.",
             "tr": "Hiçlik Ejderciğinden alınan soğuk, yankılanan kalp.",
             "uk": "Холодне гулке серце тіньового драконіда."
-          }
+          },
+          "icon": "icons/TM_AB_Trophy_eba97c.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Item",
@@ -7571,7 +8534,10 @@
             "es": "Brota en un Sabueso de Mandrágora sobre suelo fértil.",
             "tr": "Verimli toprakta bir Adamotu Tazısı olarak filizlenir.",
             "uk": "Проростає у корінь-гончу на родючому ґрунті."
-          }
+          },
+          "icon": "icons/TM_AB_MandrakePod_95b68c.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7601,7 +8567,10 @@
             "es": "Huevo fertilizado de grifo celeste. Se incuba en una cría.",
             "tr": "gök grifonu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «небесний грифон». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7631,7 +8600,10 @@
             "es": "Huevo fertilizado de hipogrifo etéreo. Se incuba en una cría.",
             "tr": "eter hipogrifi döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «гіпогриф». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7661,7 +8633,10 @@
             "es": "Huevo fertilizado de simurgh etéreo. Se incuba en una cría.",
             "tr": "eter simurgu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «симург». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7691,7 +8666,10 @@
             "es": "Huevo fertilizado de alkonost del alba. Se incuba en una cría.",
             "tr": "şafak alkonostu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «алконост». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7721,7 +8699,10 @@
             "es": "Huevo fertilizado de fénix de ánima. Se incuba en una cría.",
             "tr": "anima ankası döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «фенікс». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7751,7 +8732,10 @@
             "es": "Huevo fertilizado de tortuga del bosque. Se incuba en una cría.",
             "tr": "koru kaplumbağası döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «панцирний тортойз». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7781,7 +8765,10 @@
             "es": "Huevo fertilizado de oso-búho de ánima. Se incuba en una cría.",
             "tr": "anima baykuş-ayısı döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «сововедмідь». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7811,7 +8798,10 @@
             "es": "Huevo fertilizado de guiverno salvaje. Se incuba en una cría.",
             "tr": "vahşi vayvern döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «штормова віверна». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7841,7 +8831,10 @@
             "es": "Huevo fertilizado de draco de brasas. Se incuba en una cría.",
             "tr": "kor ejderi döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «вогняний дрейк». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7871,7 +8864,10 @@
             "es": "Huevo fertilizado de lindworm glacial. Se incuba en una cría.",
             "tr": "buz lindwormu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «крижаний ліндворм». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7901,7 +8897,10 @@
             "es": "Huevo fertilizado de basilisco pétreo. Se incuba en una cría.",
             "tr": "taş basiliski döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «василіск». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7931,7 +8930,10 @@
             "es": "Huevo fertilizado de cocatriz salvaje. Se incuba en una cría.",
             "tr": "vahşi kokatris döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «кокатрис». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7961,7 +8963,10 @@
             "es": "Huevo fertilizado de ave del trueno etérea. Se incuba en una cría.",
             "tr": "eter gök gürültüsü kuşu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «громова птиця». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -7991,7 +8996,10 @@
             "es": "Huevo fertilizado de hidra etérea. Se incuba en una cría.",
             "tr": "eter hidrası döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «болотяна гідра». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -8021,7 +9029,10 @@
             "es": "Huevo fertilizado de ave roc gigante. Se incuba en una cría.",
             "tr": "dev anka kuşu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «птиця рух». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -8051,7 +9062,10 @@
             "es": "Huevo fertilizado de cuervo de la peste. Se incuba en una cría.",
             "tr": "veba kuzgunu döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «чумний ворон». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -8081,7 +9095,10 @@
             "es": "Huevo fertilizado de serpiente nula. Se incuba en una cría.",
             "tr": "hiçlik yılanı döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «змій безмов'я». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -8111,9 +9128,35 @@
             "es": "Huevo fertilizado de draconido del vacío. Se incuba en una cría.",
             "tr": "hiçlik ejderciği döllenmiş yumurtası. Kuluçkada yavruya dönüşür.",
             "uk": "Запліднене яйце істоти «тіньовий драконід». Вилуплюється в дитинча."
-          }
+          },
+          "icon": "icons/TM_AB_Egg_d17116.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         }
-      ]
+      ],
+      "summaries": {
+        "en": "50 Vanilla-style creatures (E/N/S sprites), exact reproduction counts (22/18/5/4/1), unique drops, Bestiary Stand, modded biome fallback, and 45% Aether Trade contracts.",
+        "ru": "50 существ в стиле Vanilla RimWorld (150 E/N/S спрайтов), точные типы размножения (22/18/5/4/1), уникальный дроп, стенд и контракты Aether Trade (45%).",
+        "zh": "50 种原版风格生物（E/N/S）、繁殖计数（22/18/5/4/1）、独特掉落与 45% 公会订单。",
+        "ja": "バニラ風50種（E/N/S）、繁殖（22/18/5/4/1）、固有ドロップ、45%交易依頼。",
+        "pt": "50 criaturas vanilla (E/N/S), reprodução (22/18/5/4/1), espólios e 45% contratos.",
+        "pt-BR": "50 criaturas vanilla (E/N/S), reprodução (22/18/5/4/1), espólios e 45% contratos.",
+        "es": "50 criaturas vanilla (E/N/S), reproducción (22/18/5/4/1) y 45% contratos.",
+        "tr": "50 vanilla yaratık (E/N/S), üreme (22/18/5/4/1) ve %45 sözleşme.",
+        "uk": "50 істот (E/N/S), розмноження (22/18/5/4/1), унікальний дроп і 45% контрактів."
+      },
+      "titles": {
+        "en": "RWoM: Aetheric Bestiary",
+        "ru": "RWoM: Эфирный бестиарий",
+        "zh": "RWoM：以太兽典",
+        "ja": "RWoM：エーテル魔獣図鑑",
+        "pt": "RWoM: Bestiário Etéreo",
+        "pt-BR": "RWoM: Bestiário Etéreo",
+        "es": "RWoM: Bestiario Etéreo",
+        "tr": "RWoM: Eterik Yaratık Külliyatı",
+        "uk": "RWoM: Ефірний бестіарій"
+      },
+      "subPages": []
     },
     {
       "id": "RWOM-Arcane-Academy",
@@ -8225,7 +9268,10 @@
             "es": "Otorga a los colonos cercanos una bonificación de investigación, aprendizaje y experiencia en Intelecto. Se potencia con archivos y Aspectos desconocidos de RWoM: Metamagic.",
             "tr": "Yakındaki kolonistlere araştırma, öğrenme ve Zekâ deneyimi bonusu verir. Arşivler ve RWoM: Metamagic'teki Bilinmeyen Aspektlerle güçlenir.",
             "uk": "Надає найближчим колоністам бонус до досліджень, навчання та досвіду в Інтелекті. Підсилюється архівами та Невідомими аспектами з RWoM: Metamagic."
-          }
+          },
+          "icon": "icons/MentorLectern_52e350.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Building",
@@ -8261,7 +9307,10 @@
             "es": "Refuerza el atril de mentor más cercano y embellece la sala de estudio.",
             "tr": "Yakındaki eğitmen kürsüsünü güçlendirir ve çalışma salonunu süsler.",
             "uk": "Підсилює найближчу кафедру наставника та прикрашає навчальну залу."
-          }
+          },
+          "icon": "icons/ArchiveBookcase_76a0f0.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -8293,7 +9342,10 @@
             "es": "Reliquia de conocimiento. Al estudiarlo otorga «Perspicacia ancestral» y experiencia en Intelecto.",
             "tr": "Bilgi yadigârı. İncelendiğinde «Yadigâr Sezgisi» ve Zekâ deneyimi kazandırır.",
             "uk": "Реліквія знань. Під час вивчення дає «Родинне осяяння» та досвід в Інтелекті."
-          }
+          },
+          "icon": "icons/HeirloomGrimoire_59d530.png",
+          "hasRecipe": true,
+          "itemKind": "Material"
         },
         {
           "kind": "RecipeDef",
@@ -8312,6 +9364,44 @@
           },
           "descriptions": {
             "en": "Bind an Heirloom Grimoire using Manaweave and Raw Magicyte to preserve colony knowledge."
+          }
+        }
+      ],
+      "summaries": {
+        "en": "Mentor Lectern lecture formula (radius 5.5, max 2 bookcases), Heirloom Grimoire (+1,800 XP), and instant Ascended Mage Mentor Initiation.",
+        "ru": "Формула лекций (радиус 5.5, макс. 2 шкафа), Фамильный гримуар (+1 800 XP) и мгновенное наставничество возвышенного мага.",
+        "zh": "讲坛公式（半径 5.5、最多 2 个书柜）、传承魔导书（+1800 XP）与飞升导师传授。",
+        "ja": "講壇の講義式（半径5.5・本棚最大2）、家宝魔導書（+1800 XP）、昇華導師の伝授。",
+        "pt": "Fórmula de aula (raio 5.5, máx 2 estantes), Grimório (+1800 XP) e iniciação de mentor.",
+        "pt-BR": "Fórmula de aula (raio 5.5, máx 2 estantes), Grimório (+1800 XP) e iniciação de mentor.",
+        "es": "Fórmula de clases (radio 5.5, máx 2 estanterías), Grimorio (+1800 XP) e iniciación.",
+        "tr": "Ders formülü (yarıçap 5.5, maks 2 kitaplık), Grimoire (+1800 XP) ve eğitmenlik.",
+        "uk": "Формула лекцій (радіус 5.5, макс 2 шафи), Гримуар (+1800 XP) і наставництво."
+      },
+      "titles": {
+        "en": "RWoM: Arcane Academy",
+        "ru": "RWoM: Арканная академия",
+        "zh": "RWoM：奥术学院",
+        "ja": "RWoM：魔導学院",
+        "pt": "RWoM: Academia Arcana",
+        "pt-BR": "RWoM: Academia Arcana",
+        "es": "RWoM: Academia Arcana",
+        "tr": "RWoM: Gizem Akademisi",
+        "uk": "RWoM: Арканна академія"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Arcane-Academy/RWoM_Arcane_Academy_Content",
+          "titles": {
+            "en": "RWoM: Arcane Academy Content",
+            "ru": "RWoM: Тайная академия — контент",
+            "zh": "RWoM：奥术学院 — 内容",
+            "ja": "RWoM：秘術学院 — コンテンツ",
+            "pt": "RWoM: Academia Arcana — Conteúdo",
+            "pt-BR": "RWoM: Academia Arcana — Conteúdo",
+            "es": "RWoM: Academia Arcana — Contenido",
+            "tr": "RWoM: Gizemli Akademi — İçerik",
+            "uk": "RWoM: Таємна академія — контент"
           }
         }
       ]
@@ -8391,7 +9481,10 @@
             "es": "Maná puro condensado en éter ígneo (por fuego o salas a 45°C o más). Se utiliza en recetas alternativas de varitas y bastones de fuego, y pergaminos de bola de fuego.",
             "tr": "Ateşli Eterde (yangından veya 45°C+ odalardan) yoğunlaşmış Saf Mana. Ateş değnekleri, asaları ve ateş topu parşömenlerinin alternatif tariflerinde kullanılır.",
             "uk": "Чиста мана, сконденсована у вогняному ефірі (від вогню або приміщень 45°C+). Використовується в альтернативних рецептах вогняних жезлів, посохів і сувоїв вогняної кулі."
-          }
+          },
+          "icon": "icons/Crystal_Fire_e4ae67.png",
+          "hasRecipe": true,
+          "itemKind": "Artifact"
         },
         {
           "kind": "Item",
@@ -8421,7 +9514,10 @@
             "es": "Maná puro condensado en éter frío (salas a −10°C o menos, o nevadas intensas). Se utiliza para varitas de hielo, Winter's Reign y pergaminos/bastones de fragmento de escarcha.",
             "tr": "Soğuk Eterde (−10°C ve altı odalar veya yoğun kar yağışı) yoğunlaşmış Saf Mana. Buz değnekleri, Winter's Reign ve buz parçası parşömen/asaları için kullanılır.",
             "uk": "Чиста мана, сконденсована в холодному ефірі (приміщення −10°C і нижче або сильний снігопад). Використовується для крижаних жезлів, Winter's Reign та сувоїв/посохів крижаного уламка."
-          }
+          },
+          "icon": "icons/Crystal_Frost_38df45.png",
+          "hasRecipe": true,
+          "itemKind": "Artifact"
         },
         {
           "kind": "Item",
@@ -8451,7 +9547,10 @@
             "es": "Maná puro condensado tras impactos de rayos o cerca de un pararrayos. Se utiliza para varitas, pergaminos y bastones de rayo.",
             "tr": "Yıldırım düşmelerinden sonra veya bir paratoner yakınında yoğunlaşmış Saf Mana. Yıldırım değnekleri, parşömenleri ve asaları için kullanılır.",
             "uk": "Чиста мана, сконденсована після ударів блискавок або поруч із блискавковідводом. Використовується для грозових жезлів, сувоїв і посохів блискавки."
-          }
+          },
+          "icon": "icons/Crystal_Lightning_b65d60.png",
+          "hasRecipe": true,
+          "itemKind": "Artifact"
         },
         {
           "kind": "Item",
@@ -8481,7 +9580,10 @@
             "es": "Maná puro condensado en vientos fuertes. Se utiliza para fabricar pergaminos y bastones de ráfaga de vendaval.",
             "tr": "Güçlü rüzgârda yoğunlaşmış Saf Mana. Rüzgâr patlaması parşömen ve asalarının üretiminde kullanılır.",
             "uk": "Чиста мана, сконденсована на сильному вітрі. Використовується для створення сувоїв і посохів пориву вітру."
-          }
+          },
+          "icon": "icons/Crystal_Gale_171122.png",
+          "hasRecipe": true,
+          "itemKind": "Artifact"
         },
         {
           "kind": "HediffDef",
@@ -8637,7 +9739,10 @@
             "es": "Aguja de cobre y acero conectada a tierra que atrae rayos durante las tormentas (65% de probabilidad en un radio de 22 casillas) y acumula una nube de éter de tormenta. Colócalo cerca de un cristalizador de éter.",
             "tr": "Fırtınada yıldırımları çeken (22 kare yarıçapında %65 şans) ve Fırtına Eteri bulutu biriktiren topraklanmış bakır-çelik kule. Eter kristalleştiricisinin yanına yerleştirin.",
             "uk": "Заземлений мідно-сталевий шпиль, що притягує блискавки в грозу (65% шанс у радіусі 22 клітинок) і накопичує хмару грозового ефіру. Ставте поруч із кристалізатором ефіру."
-          }
+          },
+          "icon": "icons/LightningRod_338ce6.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "Item",
@@ -8648,7 +9753,10 @@
           "source": "ElementalAether_Defs.xml",
           "labels": {
             "en": "frost shard"
-          }
+          },
+          "icon": "icons/Crystal_Frost_38df45.png",
+          "hasRecipe": false,
+          "itemKind": "Item"
         },
         {
           "kind": "Item",
@@ -8678,7 +9786,10 @@
             "es": "Pergamino desechable imbuido en éter crio. Lanza un fragmento de escarcha (16 de daño por congelación, enfriamiento y una nube de éter crio). No requiere maná ni aprendizaje.",
             "tr": "Kriyo Eter tabanlı tek kullanımlık parşömen. Bir buz parçası fırlatır (16 donma hasarı, üşütme ve Kriyo Eter bulutu). Mana veya öğrenme gerektirmez.",
             "uk": "Одноразовий сувій на кріо-ефірі. Запускає крижаний уламок (16 шкоди обмороженням, охолодження та хмара кріо-ефіру). Не потребує мани чи вивчення."
-          }
+          },
+          "icon": "icons/Scroll_Frost_92acbc.png",
+          "hasRecipe": true,
+          "itemKind": "Scroll"
         },
         {
           "kind": "Item",
@@ -8708,7 +9819,10 @@
             "es": "Bastón con 10 cargas de fragmento de escarcha. No requiere maná ni aprendizaje.",
             "tr": "10 buz parçası şarjına sahip asa. Mana veya öğrenme gerektirmez.",
             "uk": "Посох на 10 зарядів крижаного уламка. Не потребує мани чи вивчення."
-          }
+          },
+          "icon": "icons/Staff_Frost_b47b74.png",
+          "hasRecipe": true,
+          "itemKind": "Weapon"
         },
         {
           "kind": "Item",
@@ -8738,7 +9852,10 @@
             "es": "Pergamino desechable imbuido en éter de vendaval. Empuja a los enemigos, apaga fuegos y dispersa el miasma. No requiere maná ni aprendizaje.",
             "tr": "Rüzgâr Eteri tabanlı tek kullanımlık parşömen. Düşmanları geri iter, yangınları söndürür ve miazmayı dağıtır. Mana veya öğrenme gerektirmez.",
             "uk": "Одноразовий сувій на вітровому ефірі. Відкидає ворогів, гасить пожежі та розсіює міазми. Не потребує мани чи вивчення."
-          }
+          },
+          "icon": "icons/Scroll_Gale_e82bb0.png",
+          "hasRecipe": true,
+          "itemKind": "Scroll"
         },
         {
           "kind": "Item",
@@ -8768,7 +9885,10 @@
             "es": "Bastón con 10 cargas de ráfaga de vendaval. No requiere maná ni aprendizaje.",
             "tr": "10 rüzgâr patlaması şarjına sahip asa. Mana veya öğrenme gerektirmez.",
             "uk": "Посох на 10 зарядів пориву вітру. Не потребує мани чи вивчення."
-          }
+          },
+          "icon": "icons/Staff_Gale_704de1.png",
+          "hasRecipe": true,
+          "itemKind": "Weapon"
         },
         {
           "kind": "RecipeDef",
@@ -9121,6 +10241,44 @@
             "en": "Alternative charged Lightning staff recipe using Storm Aether Crystals."
           }
         }
+      ],
+      "summaries": {
+        "en": "Fire, Frost, Lightning, and Gale Aether (answers 'What is Gale Aether?'), real C# thresholds (40°C / -5°C), Frost food preservation, Lightning Rod (65%), and 10-charge staves.",
+        "ru": "Огонь, Мороз, Молния и Штормовой (Gale) эфир, реальные пороги (40°C / -5°C), консервация еды морозом, Громоотвод (65%) и свитки/посохи.",
+        "zh": "火/霜/雷/烈风（Gale）以太、真实阈值（40°C / -5°C）、寒霜保鲜与避雷针（65%）。",
+        "ja": "火・氷・雷・疾風（Gale）、実際の閾値（40°C/-5°C）、凍結保存、避雷針（65%）。",
+        "pt": "Fogo, Gelo, Raio e Gale (limiares reais 40°C / -5°C), conservação e para-raios (65%).",
+        "pt-BR": "Fogo, Gelo, Raio e Gale (limiares reais 40°C / -5°C), conservação e para-raios (65%).",
+        "es": "Fuego, Escarcha, Rayo y Gale (40°C / -5°C), conservación y pararrayos (65%).",
+        "tr": "Ateş, Don, Yıldırım ve Gale (40°C / -5°C), gıda koruma ve paratoner (%65).",
+        "uk": "Вогонь, Мороз, Блискавка та Gale (40°C / -5°C), консервація їжі та громовідвід (65%)."
+      },
+      "titles": {
+        "en": "RWoM: Elemental Aether",
+        "ru": "RWoM: Стихийный эфир",
+        "zh": "RWoM：元素以太",
+        "ja": "RWoM：エレメンタルエーテル",
+        "pt": "RWoM: Éter Elemental",
+        "pt-BR": "RWoM: Éter Elemental",
+        "es": "RWoM: Éter Elemental",
+        "tr": "RWoM: Elementsel Eter",
+        "uk": "RWoM: Стихійний ефір"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Elemental-Aether/Elements_Reactions_and_Crafting",
+          "titles": {
+            "en": "Elemental Aether: Channels, Reactions & Crafting",
+            "ru": "Стихийный эфир: каналы, реакции и крафт",
+            "zh": "元素以太：通道、反应与制作",
+            "ja": "元素エーテル：チャンネル・反応・製作",
+            "pt": "Éter Elemental: Canais, Reações e Fabrico",
+            "pt-BR": "Éter Elemental: Canais, Reações e Fabricação",
+            "es": "Éter Elemental: Canales, Reacciones y Fabricación",
+            "tr": "Elemental Eter: Kanallar, Tepkimeler ve Üretim",
+            "uk": "Стихійний ефір: канали, реакції та крафт"
+          }
+        }
       ]
     },
     {
@@ -9206,7 +10364,10 @@
             "es": "Una enigmática impronta mágica sellada en runas cambiantes. Llévala al Altar de Aspectos para descifrarla y añadir permanentemente el aspecto descubierto a la biblioteca de la colonia.",
             "tr": "Değişken rünlerle mühürlenmiş gizemli bir büyü izi. Çözmek ve açılan aspekti kalıcı olarak koloni kütüphanesine eklemek için Aspekt Sunağına götürün.",
             "uk": "Загадковий магічний відбиток, запечатаний у мінливих рунах. Принесіть його до Вівтаря Аспектів, щоб розшифрувати та назавжди додати відкритий аспект до бібліотеки поселення."
-          }
+          },
+          "icon": "icons/UnknownAspect_d0c87e.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
         },
         {
           "kind": "Building",
@@ -9243,7 +10404,10 @@
             "es": "Un altar mágico cubierto de runas que resguarda la biblioteca compartida de aspectos de la colonia. Aquí se pueden descifrar Aspectos desconocidos y enviar a cualquier peón para arrastrar aspectos desbloqueados a las ranuras de sus habilidades.",
             "tr": "Koloninin ortak aspekt kütüphanesini saklayan rünlerle kaplı büyülü sunak. Burada Bilinmeyen Aspektler çözülebilir ve herhangi bir piyon açılmış aspektleri yetenek yuvalarına sürükleyebilir.",
             "uk": "Вкритий рунами магічний вівтар, що зберігає спільну бібліотеку аспектів поселення. Тут можна розшифровувати Невідомі аспекти й відправляти будь-якого пішака перетягувати відкриті аспекти в слоти його здібностей."
-          }
+          },
+          "icon": "icons/AltarOfAspects_2e9d26.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
         },
         {
           "kind": "JobDef",
@@ -9260,6 +10424,58 @@
           "description": "",
           "extra": {},
           "source": "MetamagicBuildingsAndItems.xml"
+        }
+      ],
+      "summaries": {
+        "en": "5 rarity tiers (1.00× to 1.75×), exact exponential reduction formula, all 18 aspects (Element/Impact/Aether), Altar of Aspects, and cross-addon drops.",
+        "ru": "5 уровней редкости (1.00×..1.75×), экспоненциальная формула снижений, все 18 аспектов и Алтарь аспектов.",
+        "zh": "5 级稀有度（1.00×–1.75×）、指数缩减公式与 18 个方面（Element/Impact/Aether）。",
+        "ja": "5段階レア度（1.00×〜1.75×）、指数短縮式、全18アスペクト。",
+        "pt": "5 raridades (1.00×–1.75×), fórmula exponencial e 18 aspetos.",
+        "pt-BR": "5 raridades (1.00×–1.75×), fórmula exponencial e 18 aspectos.",
+        "es": "5 rarezas (1.00×–1.75×), fórmula exponencial y 18 aspectos.",
+        "tr": "5 nadirlik (1.00×–1.75×), üstel formül ve 18 görünüm.",
+        "uk": "5 рідкостей (1.00×–1.75×), експоненційна формула і 18 аспектів."
+      },
+      "titles": {
+        "en": "RWoM: Metamagic",
+        "ru": "RWoM: Метамагия",
+        "zh": "RWoM：超魔",
+        "ja": "RWoM：メタマジック",
+        "pt": "RWoM: Metamagia",
+        "pt-BR": "RWoM: Metamagia",
+        "es": "RWoM: Metamagia",
+        "tr": "RWoM: Metamaji",
+        "uk": "RWoM: Метамагія"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Metamagic/Altar_and_Aspects",
+          "titles": {
+            "en": "Altar of Aspects & Metamagic Aspects",
+            "ru": "Алтарь аспектов и аспекты метамагии",
+            "zh": "位面祭坛与超魔法位面",
+            "ja": "アスペクトの祭壇とメタマジック・アスペクト",
+            "pt": "Altar dos Aspetos e Aspetos de Metamagia",
+            "pt-BR": "Altar dos Aspectos e Aspectos de Metamagia",
+            "es": "Altar de Aspectos y Aspectos de Metamagia",
+            "tr": "Veçhe Sunağı ve Metamagic Veçheleri",
+            "uk": "Вівтар аспектів і аспекти метамагії"
+          }
+        },
+        {
+          "id": "Addons/RWOM-Metamagic/Rarity_and_Visuals",
+          "titles": {
+            "en": "Aspect Rarity, Filters & VFX",
+            "ru": "Редкость аспектов, фильтры и визуальные эффекты",
+            "zh": "位面稀有度、筛选与视觉特效",
+            "ja": "アスペクトのレアリティ・フィルター・VFX",
+            "pt": "Raridade de Aspetos, Filtros e VFX",
+            "pt-BR": "Raridade de Aspectos, Filtros e VFX",
+            "es": "Rareza de Aspectos, Filtros y VFX",
+            "tr": "Veçhe Nadirliği, Filtreler ve VFX",
+            "uk": "Рідкісність аспектів, фільтри та візуальні ефекти"
+          }
         }
       ]
     },
@@ -9346,6 +10562,44 @@
           },
           "descriptions": {
             "en": "Innate RWoM racial and xenotype modifiers active for this colony. Exact values are determined when a new game starts and remain fixed across saves and loads unless manually changed in Mod Settings."
+          }
+        }
+      ],
+      "summaries": {
+        "en": "Universal runtime framework for Biotech xenotypes & HAR races: 11 archetypes, point-buy balance, 21 multipliers, per-colony seed, RWOM-RS1 preset sharing, and FantasyCE bridge.",
+        "ru": "Универсальный фреймворк для любых ксенотипов Biotech и рас HAR: 11 архетипов, point-buy баланс, 21 множитель, обмен пресетами RWOM-RS1 и мост FantasyCE.",
+        "zh": "通用 Biotech/HAR 运行时框架：11 种原型、点数平衡、21 项倍率与 RWOM-RS1 预设。",
+        "ja": "汎用Biotech/HARフレームワーク：11原型、ポイントバイ、21倍率、RWOM-RS1共有。",
+        "pt": "Framework universal Biotech/HAR: 11 arquétipos, 21 multiplicadores e presets RWOM-RS1.",
+        "pt-BR": "Framework universal Biotech/HAR: 11 arquétipos, 21 multiplicadores e presets RWOM-RS1.",
+        "es": "Framework universal Biotech/HAR: 11 arquetipos, 21 multiplicadores y presets RWOM-RS1.",
+        "tr": "Evrensel Biotech/HAR çerçevesi: 11 arketip, 21 çarpan ve RWOM-RS1 ön ayarları.",
+        "uk": "Універсальний фреймворк Biotech/HAR: 11 архетипів, 21 множник і пресети RWOM-RS1."
+      },
+      "titles": {
+        "en": "RWoM: Xenotype & Race Support",
+        "ru": "RWoM: Поддержка ксенотипов и рас",
+        "zh": "RWoM：异种与种族支持",
+        "ja": "RWoM：ゼノタイプ・種族サポート",
+        "pt": "RWoM: Suporte a Xenotipos e Raças",
+        "pt-BR": "RWoM: Suporte a Xenótipos e Raças",
+        "es": "RWoM: Soporte de Xenotipos y Razas",
+        "tr": "RWoM: Ksenotip ve Irk Desteği",
+        "uk": "RWoM: Підтримка ксенотипів і рас"
+      },
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Race-Support/Supported_Races_and_Presets",
+          "titles": {
+            "en": "Supported Races, Presets & Compatibility",
+            "ru": "Поддерживаемые расы, пресеты и совместимость",
+            "zh": "支持种族、预设与兼容性",
+            "ja": "対応種族・プリセット・互換性",
+            "pt": "Raças Suportadas, Predefinições e Compatibilidade",
+            "pt-BR": "Raças Suportadas, Predefinições e Compatibilidade",
+            "es": "Razas compatibles, preajustes y compatibilidad",
+            "tr": "Desteklenen Irklar, Ön Ayarlar ve Uyumluluk",
+            "uk": "Підтримувані раси, пресети та сумісність"
           }
         }
       ]
