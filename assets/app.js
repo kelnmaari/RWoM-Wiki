@@ -76,9 +76,11 @@
       `<a href="#/${state.lang}/calculator" class="${activeRoute.view === "calculator" ? "active" : ""}">${esc(t("nav_calc"))}</a>`
     ].join("");
 
-    const sysLinks = bySec("Systems").map((p) =>
-      `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}">${esc(p.title)}</a>`
-    ).join("");
+    const sysLinks = bySec("Systems").map((p) => {
+      const lbl = (p.titles && p.titles[state.lang]) || p.title;
+      const mark = p.localized ? `<span class="nav-ver" style="color:var(--aether);">●</span>` : "";
+      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span>${mark}</a>`;
+    }).join("");
 
     const addonLinks = addons.map((a) =>
       `<a href="#/${state.lang}/addon/${a.id}" class="${activeRoute.rest === a.id ? "active" : ""}">
@@ -87,9 +89,11 @@
       </a>`
     ).join("");
 
-    const worldLinks = bySec("World & Factions").concat(bySec("Core")).concat(bySec("Integrations")).map((p) =>
-      `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}">${esc(p.title)}</a>`
-    ).join("");
+    const worldLinks = bySec("World & Factions").concat(bySec("Core")).concat(bySec("Integrations")).map((p) => {
+      const lbl = (p.titles && p.titles[state.lang]) || p.title;
+      const mark = p.localized ? `<span class="nav-ver" style="color:var(--aether);">●</span>` : "";
+      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span>${mark}</a>`;
+    }).join("");
 
     const clsLinks = bySec("Classes").slice(0, 40).map((p) =>
       `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}">${esc(p.title)}</a>`
@@ -314,9 +318,9 @@
             <label>Dominant Impurity</label>
             <select id="c-imp" style="width:100%;padding:7px;border-radius:7px;background:var(--bg);color:var(--text);border:1px solid var(--border);">
               <option value="Pure">Pure Mana (-1)</option>
-              <option value="Anima">Anima Grace (0)</option>
-              <option value="Wild">Wild Aether (1)</option>
-              <option value="Necrotic">Necrotic Miasma (2)</option>
+              <option value="Necrotic">Necrotic Miasma (0)</option>
+              <option value="Wild">Wild Surge (1)</option>
+              <option value="Anima">Anima Grace (2)</option>
               <option value="Void">Void Haze (3)</option>
             </select>
             <div class="calc-out" id="c-out"></div>
@@ -362,12 +366,16 @@
     updateCalc();
   }
 
-  async function loadPage(pid) {
-    if (state.pageCache.has(pid)) return state.pageCache.get(pid);
-    const res = await fetch(`data/pages/${pid}.json`);
-    if (!res.ok) throw new Error("Page not found: " + pid);
+  async function loadPage(pid, lang = state.lang) {
+    const key = `${lang}:${pid}`;
+    if (state.pageCache.has(key)) return state.pageCache.get(key);
+    let res = await fetch(`data/pages/${lang}/${pid}.json`);
+    if (!res.ok) {
+      res = await fetch(`data/pages/${pid}.json`);
+      if (!res.ok) throw new Error("Page not found: " + pid);
+    }
     const data = await res.json();
-    state.pageCache.set(pid, data);
+    state.pageCache.set(key, data);
     return data;
   }
 
@@ -376,11 +384,15 @@
     const tocEl = document.getElementById("toc");
     content.innerHTML = `<div class="loading">Loading…</div>`;
     try {
-      const p = await loadPage(pid);
-      const fallback = state.lang !== "en" ? `<div class="notice">${esc(t("fallback_note"))}</div>` : "";
-      const srcLinks = [{ label: `wiki/${pid}.md`, url: `https://github.com/kelnmaari/RWoM-Wiki/blob/main/wiki/${pid}.md` }];
-      for (const s of (p.sources || [])) srcLinks.push(s);
-      content.innerHTML = `<article class="article">${fallback}${p.html}${renderSourcesFooter(srcLinks)}</article>`;
+      const p = await loadPage(pid, state.lang);
+      const isLoc = Boolean(p.localized && p.lang === state.lang);
+      const fallback = (state.lang !== "en" && !isLoc) ? `<div class="notice">${esc(t("fallback_note"))}</div>` : "";
+      const srcLinks = p.localized ? [...(p.sources || [])] : [
+        { label: `wiki/${pid}.md`, url: `https://github.com/kelnmaari/RWoM-Wiki/blob/main/wiki/${pid}.md` },
+        ...(p.sources || [])
+      ];
+      const heading = p.localized && !/^\s*<h1[\s>]/i.test(p.html) ? `<h1>${esc(p.title)}</h1>` : "";
+      content.innerHTML = `<article class="article">${fallback}${heading}${p.html}${renderSourcesFooter(srcLinks)}</article>`;
       // Rewrite wikilinks inside page to preserve active language
       content.querySelectorAll("a.wikilink").forEach((a) => {
         const href = a.getAttribute("href") || "";
@@ -451,8 +463,10 @@
       // Pages
       for (const p of state.searchIndex) {
         if (!ql && p.s !== "Systems") continue;
-        if (!ql || `${p.t} ${p.s} ${p.d} ${p.id}`.toLowerCase().includes(ql)) {
-          hits.push({ href: `#/${state.lang}/page/${p.id}`, title: p.t, sec: p.s, desc: p.d });
+        const locTitle = (p.tt && p.tt[state.lang]) || p.t;
+        const allTitles = p.tt ? Object.values(p.tt).join(" ") : p.t;
+        if (!ql || `${locTitle} ${allTitles} ${p.s} ${p.d} ${p.id}`.toLowerCase().includes(ql)) {
+          hits.push({ href: `#/${state.lang}/page/${p.id}`, title: locTitle, sec: p.deep ? `${p.s} ★` : p.s, desc: p.d });
         }
         if (hits.length >= 40) break;
       }
