@@ -1,0 +1,1326 @@
+{
+  "TM_ApothecaryAntitoxin": {
+    "label": "Antitoksin",
+    "description": "Temasta gıda zehirlenmesini %20 azaltır. Her hastalık için bir kez kullanılabilir. Maksimum otların %20’sini harcar. Bekleme süresi 40 saniye."
+  },
+  "TM_ApothecaryGoldenHour": {
+    "label": "Altın Saat seti",
+    "description": "Sabit durarak sekiz hücre içindeki en fazla dört müttefiki 20 saniye boyunca tedavi eder. Her müttefikte en fazla 20 puanlık yeni yarayı iyileştirir ve kanamayı yarıya indirir. Otların %60’ını ve taşınan ya da erişilebilir dört şifalı otu harcar. Bekleme süresi iki gün."
+  },
+  "TM_Artifact_Conviction": {
+    "label": "İkna",
+    "description": "Bir piyonu davanıza katılmaya ikna edin. Bu güç büyüyü yapana ağır hasar verir.\n\nİkna'yı kullanmak küreyi yok eder."
+  },
+  "TM_Weapon_WintersFury": {
+    "label": "Kışın Öfkesi",
+    "description": "Haritayı, kışın yakıcı küçümsemesini taşıyan karanlık ve öfkeli bulut dalgalarıyla kaplar."
+  },
+  "TM_CompVerb": {
+    "label": "ikincil hedef belirleyici",
+    "description": "ikincil hedef belirlemede kullanılan öğe"
+  },
+  "TM_BladePassage": {
+    "label": "kılıç geçişi",
+    "description": "6/8/10 hücre içindeki bir düşmana doğru açık bir yolu aşar ve yakın dövüş silah hasarının %90’ıyla bir kez vurur. Hedefin yanında boş bir iniş hücresi gerektirir. Dayanıklılık: %20. Bekleme süresi: 30 saniye. Temel toparlanma: 1 saniye."
+  },
+  "TM_BladeSevenSteps": {
+    "label": "Yedi Adım Formu",
+    "description": "En fazla 12 hücre uzunluğunda düz ve yürünebilir bir rota seçer. Beş saniyelik hazırlığın ardından en fazla 14 saniye boyunca rotayı kat eder. En fazla üç düşmana, düşman başına en fazla üç olmak üzere silah hasarının %55’iyle toplam yedi yakın dövüş darbesi indirir. Form sırasında alınan hasar %15 artar. Sonrasında hareket hızı altı saniye boyunca %20 düşer. %60 dayanıklılık harcar ve iki günde yenilenir. Hazırlığın kesintiye uğraması %6 dayanıklılık harcatır ve kısa bir bekleme süresi başlatır."
+  },
+  "TM_CommanderWorkCrew": {
+    "label": "İş Ekibi",
+    "description": "Yakındaki en fazla üç müttefike çalışma emri verir. Kabul edilen emirler, işlerine devam ederken 30 saniye boyunca %10/15/20 çalışma hızı sağlar. %20 dayanıklılık harcar. Bekleme süresi 45 saniye."
+  },
+  "TM_CommanderRally": {
+    "label": "Toplanma Noktası",
+    "description": "12 hücre içinde bir nokta belirler. Üç hücrelik yarıçapındaki kabul eden en fazla 2/3/4 müttefik, sekiz saniye boyunca 15 koruma kazanır. %25 dayanıklılık harcar. Bekleme süresi 40 saniye."
+  },
+  "TM_CommanderOperationEvac": {
+    "label": "Herkes Eve: tahliye",
+    "description": "Beş saniyelik hazırlığın ardından kabul eden en fazla dört müttefik, 20 saniye boyunca %20 hız ve 25 koruma kazanır. Komutan konumunu ve görüş hattını korumalıdır. %60 dayanıklılık harcar. Her iki operasyon modu da iki günlük ortak bekleme süresini paylaşır."
+  },
+  "TM_CommanderOperationAid": {
+    "label": "Herkes Eve: acil çalışma",
+    "description": "Beş saniyelik hazırlığın ardından kabul eden en fazla dört kurtarma, tedavi veya onarım işçisini 20 saniye boyunca güçlendirir. Tüm malzemeler normal şekilde tüketilir. Her iki mod da komuta yorgunluğu verir ve iki günlük ortak bekleme süresini paylaşır."
+  },
+  "TM_FacelessEcho": {
+    "label": "Ödünç teknik",
+    "description": "Son taklit edilen tekniği 18 menzilde yankılar. Element ve dövüş yankıları 12 hasar verir. Tıbbi yankı bir yaradan 4 puan iyileştirir. %20 dayanıklılık harcar; 30 saniye bekleme süresi."
+  },
+  "TM_GladiatorManeuver": {
+    "label": "manevra",
+    "description": "Hareket hızını 8 saniye boyunca %8 artırır."
+  },
+  "TM_GladiatorSweep": {
+    "label": "süpürme darbesi",
+    "description": "Seçilen bitişik düşmana ve onun yanındaki en fazla bir düşmana, her birine silah hasarının %65’i kadar vurur."
+  },
+  "TM_MonkPalmSeal": {
+    "label": "Avuç mührü",
+    "description": "Bitişik bir düşmana silahsız olarak 16/22/28 ruhsal hasar verir ve bir saniyeliğine kesintiye uğratır. Temel bedel 20 chi; bekleme süresi 30 saniye."
+  },
+  "TM_MonkSilentMeridian": {
+    "label": "Sessiz meridyen",
+    "description": "Silahsız ve sabit kalır. Beş saniye sonra on iki saniye boyunca üç dalga, beş hücre içindeki görüş alanında bulunan en fazla dört düşmana her biri 12 ruhsal hasar verir. İlk dalga iki saniye sersemletir ve bir kaynağın en fazla %15’ini emer. %60 chi harcar; bekleme süresi iki gün."
+  },
+  "TM_PsionicKineticCrucible": {
+    "label": "kinetik pota",
+    "description": "16 saniye boyunca odaklanır. Dört dalga en fazla üç düşmana vurur. Paylaşılan 60 puanlık bir bariyer en fazla üç müttefiki korur. %60 psi enerjisi ve %30 dayanıklılık harcar."
+  },
+  "TM_RangerBreakthrough": {
+    "label": "Yarma Avı",
+    "description": "Bağlı hayvanınız 12 hücre içindeyken yay menzilindeki (en fazla 30 hücre) bir düşmanı ve yakınındaki en fazla iki düşmanı işaretler. 5 saniye nişan alır ve 20 saniye boyunca yay hasarının %70’iyle 6 ok atar. Hayvan, her biri en fazla 25 hasar emecek şekilde iki düşman silah darbesini karşılar. Yaylım sırasında hareket hızı %20 düşer. Temel bedel: %60 dayanıklılık, bekleme süresi: iki gün. Hazırlığın kesilmesi %6 dayanıklılık harcar."
+  },
+  "TM_RangerSafeTrail": {
+    "label": "Güvenli İz",
+    "description": "Sekiz saniye boyunca en fazla sekiz hücre uzunluğunda görünür, yürünebilir bir rota işaretler. Giren ilk iki müttefik rota üzerindeyken %15 hareket hızı kazanır. Kapalı bir kapı veya engel izi bozar. Temel bedel: %20 dayanıklılık. Bekleme süresi: 40 saniye."
+  },
+  "TM_SniperArmorFracture": {
+    "label": "zırh kırma",
+    "description": "Tek bir normal mermi ateşler. İsabet halinde ekibiniz için altı saniye süren bir gedik açarak etkili zırhı rütbeye göre 10, 15 veya 20 yüzde puanı azaltır. Her isabet ayrı ayrı birikir ve sona erer. 20 dayanıklılık harcar. Bekleme süresi: 30 saniye."
+  },
+  "TM_SniperAimedShot": {
+    "label": "nişanlı atış",
+    "description": "Silahın menzil, isabet ve siper kurallarını kullanarak bir düşmana tek bir normal mermi ateşler. Mermi hasarı %110/125/140, temel bedel 25 dayanıklılık, bekleme süresi 30 saniye."
+  },
+  "TM_SniperSingleOpening": {
+    "label": "tek açık",
+    "description": "Nişan alırken konumunu korur ve tek bir düşman hedefi görüş alanında tutar. 5 saniyelik hazırlığın ardından 9 saniye boyunca silah hasarının %120’siyle üç tekli mermi ateşler. Menzil, hangisi daha kısaysa 45 hücre veya silahın menziliyle sınırlıdır. Nişan alırken %20 daha fazla hasar alır. Temel bedel: %60 dayanıklılık. Bekleme süresi: iki gün. Hazırlığın kesilmesi %6 dayanıklılık harcatır ve daha kısa bir bekleme süresi başlatır."
+  },
+  "TM_Herbalist": {
+    "label": "Şifacı",
+    "description": "Bitkisel tıp eğitimi, eczacının karışımları için gerekli malzemeleri tanımasını ve verimli şekilde toplamasını sağlar."
+  },
+  "TM_PoisonFlask": {
+    "label": "Zehir Şişesi",
+    "description": "Yoğun bir zehirli gaz bulutu hâlinde patlayan zehirli bir karışım fırlatın. Zehirli gaz dağılmadan önce kısa bir süre çevrede kalır. Buharı soluyan herkesin boğazında ve akciğerlerinde yakıcı hasar oluşur."
+  },
+  "TM_Elixir": {
+    "label": "İksir",
+    "description": "Bitkisel iksirler güçlü şifalı otlar, bitki özleri ve diğer organik maddelerin karışımından oluşturulur. Bitkisel iksirin etkinliği, bileşenler birleştirildiğinde ortaya çıkan ani tepkimeden kaynaklanır. Kimyasal tepkimenin yarı ömrü kısadır, bu da onu seri üretim ve dağıtım için kullanışsız ve ekonomik olmayan bir hâle getirir. Derhal tüketildiğinde iksirin güçlü sağlık etkisi, bir piyonu ölümün eşiğinden döndürecek kadar büyüktür. İksirin etkisi neredeyse bir gün sürer."
+  },
+  "TM_SoothingBalm": {
+    "label": "Yatıştırıcı Merhem",
+    "description": "Eczacının yatıştırıcı merhemi enfeksiyonla savaşmak, kan pıhtılaşmasını desteklemek ve acıyı azaltmak için açık yaralara uygulanabilir. Yan etkileri arasında halüsinasyonlar, öfori hissi ve bilinç kaybı yer alabilir."
+  },
+  "TM_FireSuppressionFlask": {
+    "label": "Yangın Söndürme Şişesi",
+    "description": "Alevleri hızla söndüren yangın söndürücü sıvı dolu bir tüp fırlatın.\n\nMenzil: 20\nBekleme: 30\nYarıçap: 6"
+  },
+  "TM_HerbalClarity": {
+    "label": "Berraklık",
+    "description": "Kullanan kişinin gizemli olana açılmasına yardımcı olan bir karışım uygular. Mana yenilenmesi %300'e kadar artar ve psişik duyarlılık %50 yükselir. Etkileri zihinsel dayanıklılığı azaltır. Berraklık birkaç gün sürer ancak zamanla etkisini yitirir. Bu ilacın bir mana sızıntısı olayıyla birlikte kullanımı bir büyücü için riskli, hatta ölümcül olabilir — dikkatli kullanın.\n\n*Yetenek, yakındaki bir büyücünün manası 20'nin altına düştüğünde otomatik olarak kullanılabilir."
+  },
+  "TM_HerbalBliss": {
+    "label": "Saadet",
+    "description": "Bölgede bilinen en tehlikeli maddelerden birini uygular; muhtemelen yalnızca lüsiferumdan sonra gelir. Madde, kullanıcıyı neredeyse tüm duyguları ve acıyı maskeleyebilen bir saadet hâline sokar. Bu ilacı üretmek için yerel bitki özleri ve malzemelerin yaratıcı bir karışımı kullanılabilir. \"Cehalet mutluluktur\" sözüne sadık kalarak bu ilaç kullanıcının edinilmiş becerilerini yavaşça kaybetmesine yol açar ve etki altındayken edinilmiş beceriler ağır şekilde bastırılır.\n\n* Yetenek, yakındaki bir piyonun ruh hâli %5'in altına düştüğünde otomatik olarak kullanılabilir."
+  },
+  "TM_Shadow": {
+    "label": "Gölge",
+    "description": "Sürdürmek için 40 mana gerektirir ve mana yenilenmesini %30 azaltır. Tekrar kullanmak büyüyü kapatır. Bir müttefik her güçlendirme aldığında büyücü deneyim kazanır."
+  },
+  "TM_MagicMissile": {
+    "label": "Büyülü Ok",
+    "description": "Düşmanlara büyülü ok yaylımı fırlatır.\n\nŞaşırtma şansı: %3\nKullanım süresi: 2,5sn\nMenzil: 24\nMermiler: 2,8sn içinde 14\nHasar: 4"
+  },
+  "TM_Teleport": {
+    "label": "Işınlanma",
+    "description": "Toplu ışınlanma büyüsü. Uzun mesafeli ulaşım için geçici bir yöntem oluşturur; uyarı: geçit kısa bir süre sonra çöker ve oluşturulduğu noktada bir geri tepme patlamasına neden olur."
+  },
+  "TM_Blink": {
+    "label": "Göz Kırpma",
+    "description": "Büyücüyü anında hedef konuma taşır.\n\nHazırlık: 0,5sn\nBekleme: 10sn\nMenzil: 30"
+  },
+  "TM_Summon": {
+    "label": "Çağırma",
+    "description": "Eşyaları büyücünün konumuna çağırın.\n\nHazırlık: 3sn\nBekleme: 20sn\nMenzil: 70"
+  },
+  "TM_FoldReality": {
+    "label": "Geçit",
+    "description": "Oyuncunun kontrol ettiği başka bir konuma geçit açmak için gerçekliği büker ve hedef hücrenin 7 kare yarıçapındaki tüm piyonları ve eşyaları anında büyücünün yanına taşır."
+  },
+  "TM_BardTraining": {
+    "label": "Ozan Eğitimi",
+    "description": "Gösteri sanatları, komedi, iletişim ve ilham verme konularında eğitim alarak ozanlık ustalığınızı geliştirin. Her seviye, ozanın ustalık düzeyini yansıtmak için ozan özelliğini günceller.\n\nSeviyeler:\nSunucu: Sosyal etki +%10, Pazarlık +%20, Ticaret +%10,\nAcı eşiği -%10, Taşıma kapasitesi -10, Çalışma hızı -%10\n\nSanatçı: Sosyal etki +%20, Pazarlık +%30, Ticaret +%15,\nAcı eşiği -%12, Taşıma kapasitesi -15, Çalışma hızı -%12\n\nÂşık: Sosyal etki +%30, Pazarlık +%35, Ticaret +%20,\nAcı eşiği -%14, Taşıma kapasitesi -18, Çalışma hızı -%14\n\nOzan: Sosyal etki +%35, Pazarlık +%40, Ticaret +%25,\nAcı eşiği -%15, Taşıma kapasitesi -20, Çalışma hızı -%15"
+  },
+  "TM_Entertain": {
+    "label": "Eğlendir",
+    "description": "Çeşitli yöntemler kullanarak diğer yerleşimcileri eğlendirin. Bu yetenek iki bileşenden oluşur: pasif yetenek ve aktif yetenek. Pasif yetenek, ozanın kısa sohbetlerle diğer yerleşimcileri eğlendirmesini sağlar.\n\nBu komut aktif yeteneği açar veya kapatır.\n\nYeteneği etkinleştirmek koloniye bir ağ atar ve ozanın sorunlu piyonları tespit edip onları eğlendirmeye çalışmasını sağlar. Aktif eğlence başarılı olduğunda ozan deneyim puanı kazanır. Bu yeteneği aktif tutmak maksimum manayı 30 azaltır. Ozan eğlendirmeyi bir iş türü olarak yapar ve \"gardiyan\" iş önceliğine göre gerçekleştirir."
+  },
+  "TM_Inspire": {
+    "label": "İlham Ver",
+    "description": "Ozan yakındaki diğer piyonlara ilham verir. Bu yetenek her zaman aktiftir."
+  },
+  "TM_Lullaby": {
+    "label": "Ninni",
+    "description": "Endişeleri alıp götüren duygusal olarak yatıştırıcı bir dalga yayar. Hedef alandaki herhangi bir yaratığı uyutabilir. Mekanoidler üzerinde çalışmaz."
+  },
+  "TM_BattleHymn": {
+    "label": "Savaş İlahisi",
+    "description": "Yakındaki müttefikleri motive etmek ve güçlendirmek için coşkulu bir Savaş İlahisi çalar. İlahinin her kıtası etkiyi güçlendirir ve müttefiklerin savaş gücünü daha da artırır. Her kıta %9 ek mana tüketir (eğitimle azalır).\n\nSavaş İlahisi, savaş yeteneklerini daha da artıran bir ilham tetikleme şansına sahiptir.\n\nBu yeteneği etkinleştirmek veya devre dışı bırakmak için beceriyi kullanın."
+  },
+  "TM_BladeFocus": {
+    "label": "Kılıç Eğitimi",
+    "description": "Yakın dövüş silahlarıyla teknik ve beceriyi geliştiren ve kılıç dansçısının statüsünü yükselten eğitim. Her seviye, ustalık düzeyini yansıtmak için Kılıç Dansçısı özelliğini günceller.\n\nRütbeler:\nKılıçlı: Hız +0,15 k/sn, MBT -%3, İsabet +%3, Kaçınma +%5, Atış İsabeti -%20, Genel Çalışma Hızı -%10\nKılıç Ustası: Hız +0,2 k/sn, MBT -%5, İsabet +%6, Kaçınma +%10, Atış İsabeti -%25, Genel Çalışma Hızı -%8\nKılıç Dansçısı: Hız +0,3 k/sn, MBT -%8, İsabet +%10, Kaçınma +%15, Atış İsabeti -%28, Genel Çalışma Hızı -%6, Acı Eşiği +%5\nEfsanevi Kılıç Dansçısı: Hız +0,4 k/sn, MBT -%10, İsabet +%15, Kaçınma +%20, Atış İsabeti -%30, Genel Çalışma Hızı -%5, Acı Eşiği +%10"
+  },
+  "TM_BladeArt": {
+    "label": "Beden Eğitimi",
+    "description": "Fiziksel yetenekleri geliştiren eğitim.\n\nSeviye 0: Hareket +%10, El Hâkimiyeti +%10\nSeviye 1: Hareket +%15, El Hâkimiyeti +%15\nSeviye 2: Hareket +%20, El Hâkimiyeti +%20, Solunum +%10\nSeviye 3: Hareket +%25, El Hâkimiyeti +%25, Solunum +%15, Kan Pompalama +%10, Kan Filtrasyonu +%10"
+  },
+  "TM_BladeSpin": {
+    "label": "Kılıç Dönüşü",
+    "description": "Kılıç ustası saniyenin kesri kadar bulanıklaşarak yakındaki tüm hedefleri bir çelik fırtınasıyla vurur."
+  },
+  "TM_SeismicSlash": {
+    "label": "Sismik Kesiş",
+    "description": "Kılıcın duygusuz ruhunu dizginleyen kılıç dansçısı, bir çizgi boyunca uzayın dokusunu yırtan bir darbe indirir."
+  },
+  "TM_PhaseStrike": {
+    "label": "Faz Darbesi",
+    "description": "Kılıç dansçısı odağını keskinleştirerek gerçeklik arasından kayar ve seçilen konumda belirerek habersiz düşmanlara acımasız bir darbe indirir.\n\nHazırlık: 0,3sn\nBekleme: 25sn\nMenzil: 30"
+  },
+  "TM_BloodGift": {
+    "label": "Kan Kurbanı",
+    "description": "Kan ve Manayı, kan büyüsü yapmak için kullanılan hibrit bir güç biçiminde birleştirir. Kan kurbanını kullanmak kana erişmek için birkaç derin kesik açar ve onu mana ile birleştirerek anında kan büyüsü gücü üretir.\n\nKan büyücüleri mana kullanmadan açık, kanayan yaralardan yavaşça kan büyüsü gücü üretebilir ve ayrıca yakınlarındaki taze, açık kanı kan büyüsünü beslemek için kullanmayı öğrenebilirler.\n\nBir kan büyücüsü artık kanamıyorsa kan büyüsü gücünü yavaşça kaybeder."
+  },
+  "TM_IgniteBlood": {
+    "label": "Kanı Tutuştur",
+    "description": "Açıkta bulunan her türlü kanı ateşli bir patlamayla tutuşturur ve yakar. Ateş yakındaki kana yayılmaya devam eder."
+  },
+  "TM_BloodForBlood": {
+    "label": "Kana Kan",
+    "description": "Hedefin kanını, kurbanının her gözeneğinden sızana kadar ısınıp hızlanması için lanetler. Bu lanetin birkaç etkisi vardır.\n\nHedeften dışarı atılan kan, büyücünün onarıcı enerji olarak emdiği ve yaralarını iyileştirmek ve kan depolarını yenilemek için kullandığı bir sise dönüşür. Bu yetenek büyücünün yara izlerini ve diğer kalıcı yaralanmalarını yavaşça iyileştirir.\n\nKan bedenden çıktıkça hedefin yaraları ve hasarları da iyileşir. Hedef her atımda kanının bir kısmını kaybeder ve herhangi bir yara gibi çok fazla kan kaybederse aciz kalabilir veya ölebilir.\n\nAktarım ve iyileşme hızı, kurbanın ne kadar şiddetli kanadığına bağlı olarak hem büyücü hem de kurban için artar. Bu etkiler dost veya düşman piyonlarda kullanıldığında aynıdır ancak müttefik veya tarafsız bir piyonu bastırmak veya öldürmek için kullanılırsa öfkeye yol açar."
+  },
+  "TM_BloodShield": {
+    "label": "Kan Kalkanı",
+    "description": "Hedefi, büyücünün kan enerjisinden oluşan bir bariyerle çevreler. Kalkanın enerjisi koruduğu piyonu yavaşça iyileştirir. Kalkana verilen her hasar bu enerjinin bir kısmını dağıtır, ancak aynı zamanda korunan piyonda bir iyileşme dalgası tetikler.\n\nKalkan tarafından emilen hasarın bir kısmı kan bağı nedeniyle büyücüye yansır — buna kademeli iyileştirme de dahildir. Kalkanı sürdüren kan büyücüsünün kan büyüsü gücü olduğu sürece yansıyan hasar kan gücünden düşer; ancak kan büyüsü gücü yoksa yansıyan hasar kan büyücüsüne fiziksel zarar verir.\n\nKan büyücüleri kendi üzerlerinde kan kalkanı oluşturamaz."
+  },
+  "TM_Rend": {
+    "label": "Parçalama",
+    "description": "Kurbanın kanının kendi sahibini şiddetle reddetmesine ve sayısız yaradan fışkırmasına neden olarak devasa kanamaya yol açar.\n\nMenzil: 35\nYarıçap: 3\nMaksimum hedef: 3\nBekleme: 40\nKullanım süresi: 1,5sn"
+  },
+  "TM_BloodMoon": {
+    "label": "Kanlı Ay",
+    "description": "Alanı kan büyüsüyle çevreleyerek çember içindeki düşmanları avlamak üzere öfke ve dehşet iblisleri çağırır."
+  },
+  "TM_LightLance": {
+    "label": "Işık Mızrağı",
+    "description": "Işığı yolundaki her şeyi yakan yoğun bir ışına odaklayın. Bu yetenek depolanmış ışıkla güçlenir."
+  },
+  "TM_Sunfire": {
+    "label": "Güneş Ateşi",
+    "description": "Hedef alan yanan ışık şeritleriyle delinip geçilir. Bu yetenek depolanmış ışıkla güçlenir.\n\nHazırlık: 3sn\nMenzil: 50\nBekleme: 60sn\nYarıçap: 5\nMiktar: 13"
+  },
+  "TM_LightBurst": {
+    "label": "Işık Patlaması",
+    "description": "Patlamaya yakalanan piyonları kör eden ve şaşırtan ışık parlamaları yaratır. Şaşırmış piyonlar dostu düşmandan ayırt edemez ve yakındaki dost piyonlara ateş edebilirler. Bu yetenek depolanmış ışıkla güçlenir."
+  },
+  "TM_LightSkip": {
+    "label": "Işık Sıçrayışı",
+    "description": "Büyücü neredeyse anlık hareket etmek için bir ışık dalgasını yönetir. Ne büyücünün ne de hedefin konumu engelli olamaz."
+  },
+  "TM_LightSkipMass": {
+    "label": "Toplu Işık Sıçrayışı",
+    "description": "Büyücü ve 5 kare yarıçapındaki tüm müttefikler neredeyse anında ışık dalgaları üzerinde taşınır. Çatı altındaki piyonlar taşınmaz."
+  },
+  "TM_LightSkipGlobal": {
+    "label": "Küresel Işık Sıçrayışı",
+    "description": "Büyücü ve 5 kare yarıçapındaki tüm müttefikler neredeyse anında ışık dalgaları üzerinde taşınır. Çatı altındaki piyonlar taşınmaz."
+  },
+  "TM_Refraction": {
+    "label": "Kırılma",
+    "description": "Mermiler içinden geçerken onları etkileyen bir ışık duvarı oluşturur. Düşman mermileri hedeflerinden sapabilir. Dost mermiler ışık enerjisinin bir kısmını kullanarak merminin ayna yansımasını oluşturabilir. Duvar yaklaşık 25 saniye veya enerjisi bitene kadar dayanır. Bu yetenek depolanmış ışıkla güçlenir."
+  },
+  "TM_SpiritOfLight": {
+    "label": "Işık Ruhu",
+    "description": "Büyücüye yardım eden ve onu koruyan bir Işık Ruhu çağırır. Bu yetenek sürdürmek için 60 mana gerektirir ve mana yenilenmesini %75 azaltır. Ruhu göndermek için bu yeteneği tekrar kullanın. Işık Ruhu ışık enerjisi depolayabilir ve eylemlerini gerçekleştirmek için ışık enerjisini kullanır.\n\nIşık Ruhu büyücüye yardımcı olmak için otonom çalışır ve şu eylemleri gerçekleştirir:\no Saldırıları saptırır\no Yere düşmüş piyonların yaralarını dağlar\no Düşmanlara saldırır (yalnızca çağrıldığında)\no Yakındaki müttefiklerin ruh hâlini iyileştirir\no Bir neşe patlaması yaratır\no Büyücünün rüyalarını korur"
+  },
+  "TM_SoL_CreateLight": {
+    "label": "Işık Oluştur",
+    "description": "Işık Ruhu'nu belirli bir alanda ışık oluşturması için yönlendirir. Bu, Ruh'un ışık yenilenmesini %70 azaltır. Işığı kapatmak için bu yeteneği herhangi bir yerde tekrar kullanın."
+  },
+  "TM_SoL_Equalize": {
+    "label": "Dengele",
+    "description": "Işık Ruhu ile büyücü arasındaki ışık enerjisini eşitler."
+  },
+  "TM_ChaosTradition": {
+    "label": "Kaos Geleneği",
+    "description": "Kaos Geleneği, kaos büyücülerinin kendi zihin yapılarını yeniden şekillendirerek mevcut büyü yeteneklerini yenileriyle değiştirmelerine olanak tanır. Tahmin edilebileceği gibi sonuç tamamen kontrol edilemez: yeni yetenekler rastgele seçilir. Her biri ayrıca öngörülemeyen gizemli bir mutasyonun etkisiyle ek olarak değişebilir."
+  },
+  "TM_Prediction": {
+    "label": "Öngörü",
+    "description": "Gelecek olayları çözmeye yönelik bilinçli bir çaba olan öngörüyü etkinleştirir. Öngörü iki bileşenden oluşur.\n\nİlk bileşen, kronomanta zarar vermeyi doğaüstü derecede zorlaştıran öz farkındalık ve sezgidir; ancak bu kronomantın dikkatini böler ve fiziksel keskinliği ile hızını azaltır.\n\nİkinci bileşen anlamlı olayları tahmin etmeye odaklanır. Kuşların uçuşu, toz bulutu, rüzgârın sesi gibi göstergeler kronomant tarafından seçilir ve olası geleceği betimleyen bir duvar halısı gibi bir araya dokunur.\n\nBu yöntemlerin hiçbiri hatasız değildir, ancak pratik öngörünün doğruluğunu artırabilir ve sürdürmek için gereken odağı azaltabilir.\n\nBu yetenek mana yenilenmesini %50 azaltır."
+  },
+  "TM_AlterFate": {
+    "label": "Kaderi Değiştir",
+    "description": "Öngörülen felaketlerden kaçınmak için zamanın akışını değiştirin. Bu yetenek geleceği şekillendirmek için doğru öngörülere bağlıdır. Çok yetenekli kronomantlar çevresel koşulları oluştuktan sonra bile değiştirebilirler.\n\nKaderi Değiştir en çok çevresel koşullarda etkilidir. Ancak bu yetenek ters tepebilir; olayın değişmesine, daha ciddi hâle gelmesine veya meşhur \"kelebek etkisine\" yol açmasına neden olabilir."
+  },
+  "TM_AccelerateTime": {
+    "label": "Zamanı Hızlandır",
+    "description": "Zamanı Hızlandır, hedefin etrafında tüm fiziksel maddenin hızla yaşlandığı bir alan yaratır.\n\nCansız eşyalara uygulandığında etki anında gerçekleşir ve eşyaların durumunu önemli ölçüde bozar; eşyanın temel bileşenlerine ayrılmasına yol açabilir. Bu işlevin etki alanı yoktur, yalnızca merkezdeki nesneler etkilenir.\n\nCanlı doku ani değişikliklere direnir ve daha kademeli bir yaklaşım gerektirir. Etkilenen herhangi bir canlı piyon artan hareket ve el hâkimiyeti hızına sahip olur. Tarafsız öğeler (bitkiler) hızlı büyüme yaşar.\n\nBir alanda veya düşman üzerinde kullanıldığında bölgedeki tüm düşmanlar hızlı yaşlanmayla lanetlenir. Bu, hedefin dinlenme ve enerjisini tüketir, diğer sağlık durumlarını hızlandırır ve yaşa bağlı rahatsızlıklara yol açabilir.\n\nDost piyonlarda kullanıldığında etki alanı yoktur, yalnızca ana hedef etkilenir. Dost piyonlar için yaşlanma süreci çok daha kademelidir ve zamanı geri alarak tersine çevrilebilir."
+  },
+  "TM_ReverseTime": {
+    "label": "Zamanı Geri Al",
+    "description": "Zamanı Geri Al, hedefin etrafında tüm fiziksel maddenin doğal çürümesini tersine çevirdiği bir alan oluşturur. Zamanın etkisini tersine çevirmek çok daha zordur — zamanı hızlandırmaktan daha fazla enerji gerektirir ve aynı anda yalnızca tek bir hedefe uygulanabilir.\n\nCansız eşyalara uygulandığında etki anında gerçekleşir ve eşyaların yenilenmesine ve malzemenin eski durumuna dönmesine neden olur. Zamanı Geri Al, çürüyen yiyecekleri, bozulan ekipmanı ve yıpranmış malzemeyi onarmak için kullanılabilir.\n\nCanlı doku ani değişikliklere direnir ve daha kademeli bir yaklaşım gerektirir. Etkilenen herhangi bir canlı piyon azalan hareket ve el hâkimiyeti hızına sahip olur ve biyolojik yaşlanması tersine döner. Bu, doku hastalıktan önceki durumuna dönerken yakın zamanda ortaya çıkan pek çok rahatsızlığı ortadan kaldırabilir; buna zamanı geri alma süresi içinde meydana gelen yaralar, hastalıklar ve yaşa bağlı rahatsızlıklar dahildir.\n\nZamanı Geri Al, etkiyi Zamanı Hızlandır ile karşılayarak dağıtılabilir."
+  },
+  "TM_ChronostaticField": {
+    "label": "Kronostatik Alan",
+    "description": "Kronostatik alan (zaman balonu olarak da adlandırılır), etkilenen alandaki tüm canlıları zamanın akışının dışına çıkarır. Etkilenen yaratıklarla, doğal zaman akışına dönene kadar etkileşim kurulamaz.\n\nYarıçap: 3\nMenzil: 40\nKullanım süresi: 1sn"
+  },
+  "TM_TimeMark": {
+    "label": "Zaman İşareti",
+    "description": "Kronomant kendi durumunu belirli bir zaman noktasında sabitleyebilir ve kendini o noktaya geri döndürebilir. Bu yetenek zamanı değiştirmez ve kronomant dışında hiçbir şeyi etkilemez. Kronomant işaret etkinleştirildiği anda sahip olduğu tüm anıları saklar; ölümcül bir darbeden otomatik tetiklenme, kronomant ölümünü hatırlayacağı için zihinsel kırılmalara yol açabilir.\n\nGeri çağrının sınırlı bir süresi (~1 gün) vardır; süre dolduğunda zaman işaretinin yeniden uygulanması gerekir. Zaman işareti aktifken maksimum mana 40, mana yenilenmesi ise %30 azalır.\n\nOtomatik kullanım açıldığında kronomant her zaman geri çağrı işaretini korumaya çalışır — bu, yetenek öğrenildiyse ve zaman işaretlendiyse her zaman tetiklenen aktivasyon koşullarını (yere düşme/ölüm) etkilemez.\n\nGeri çağrı sırasında fiziksel bütünlüğü korumak için büyücü tüm kalıcı durumları (eksik veya eklenmiş vücut parçaları, kalıcı yaralanmalar) korur. Geri çağrı dışındaki tüm kronomant büyüleri geri çağrı sonrasında sıfırlanır."
+  },
+  "TM_Recall": {
+    "label": "Geri Dönüş",
+    "description": "Büyücüyü önceki bir zaman noktasına geri döndürür. Aktif bir zaman işareti olmadan kullanılamaz."
+  },
+  "TM_ProvisionerAura": {
+    "label": "İkmalci",
+    "description": "İkmalci aurasını açıp kapatır. Yakındaki piyonların dinlenmesini iyileştirir ve açlık artışını yavaşlatır. Geliştikçe ayrıca teçhizatı onarabilir, doğal iyileşmeyi hızlandırabilir ve enerji yenilenmesini güçlendirebilir. Aurayı sürdürmek için 60 kudret gerekir."
+  },
+  "TM_TaskMasterAura": {
+    "label": "İşbaşı",
+    "description": "İşbaşı aurasını açıp kapatır. Çalışma, yemek yeme ve yük taşıma hızını artırır ancak piyonları daha az sosyal hâle getirir. Etkisi altındakiler ruh hâli cezası alır. Aurayı sürdürmek için 70 kudret gerekir."
+  },
+  "TM_CommanderAura": {
+    "label": "Komutan",
+    "description": "Komutan aurasını açıp kapatır. Yakındaki piyonların ruh hâlini iyileştirir ancak verimliliklerini düşürür. Aura aktifken komutan, zihinsel gerilim nedeniyle çöküş yaşayan piyonları arar ve motivasyon konuşmasıyla onları çöküşten çıkarmaya çalışır. Bu şekilde kendine gelen piyonlar pişmanlık duymaz. Aurayı sürdürmek için %80 dayanıklılık gerekir."
+  },
+  "TM_StayAlert": {
+    "label": "Tetikte Olun!",
+    "description": "Yakındaki tüm piyonlara yüksek teyakkuzda kalma emri verir. Etkilenen hedefler anında kendine gelir ve görüş bonusu kazanır.\n\nBekleme: 120sn\nMaksimum hedef: 10\nMenzil: 14\n\nKomutanın sosyal becerisi 10'un altındaysa piyonlar uymayı reddedebilir. Sosyal beceri 5 iken her hedef için reddetme olasılığı %50'dir.\nBu tür her emir ruh hâline olumsuz bir etki uygular; tekrarlanan emirler şiddetini artırır.\nBu emir komutanın kendisini etkilemez."
+  },
+  "TM_MoveOut": {
+    "label": "Harekete Geçin!",
+    "description": "Yakındaki tüm piyonlara derhal harekete geçme emri verir. Etkilenen hedefler geçici olarak artan hareket hızı ve sendeleme ile sersemlemeye karşı koruma kazanır. Etki bittikten sonra güçlerini toparlarken hızları düşer.\n\nBekleme: 120sn\nMaksimum hedef: 10\nMenzil: 14\n\nKomutanın sosyal becerisi 10'un altındaysa piyonlar uymayı reddedebilir. Sosyal beceri 5 iken her hedef için reddetme olasılığı %50'dir.\nBu tür her emir ruh hâline olumsuz bir etki uygular; tekrarlanan emirler şiddetini artırır.\nBu emir komutanın kendisini etkilemez."
+  },
+  "TM_HoldTheLine": {
+    "label": "Hattı Tutun!",
+    "description": "Yakındaki tüm piyonlara düzeni koruma emri verir. Etkilenen hedefler hasar direnci, acı dayanıklılığı, zihinsel metanet ve artırılmış atış hızı kazanır, ancak daha yavaş hareket ederler.\n\nBekleme: 200sn\nMaksimum hedef: 7\nMenzil: 10\n\nKomutanın sosyal becerisi 10'un altındaysa piyonlar uymayı reddedebilir. Sosyal beceri 5 iken her hedef için reddetme olasılığı %50'dir.\nBu tür her emir ruh hâline olumsuz bir etki uygular; tekrarlanan emirler şiddetini artırır.\nBu emir komutanın kendisini etkilemez."
+  },
+  "TM_Shroud": {
+    "label": "Karanlık Kefeni",
+    "description": "Karanlık Kefeni, yakındaki tüm enerjiyi emen, elle tutulur bir kin ve korku pelerinidir.\n\nKefenin birçok farklı işlevi vardır ve Ölüm Şövalyesi eğitiminin en önemli bileşenidir. Her şeyden önce pelerin, tüm hasar türlerine karşı savunma bonusu sağlar ve silah hasarını bir miktar artırır.\n\nAyrıca sertleşerek ruh hasarı ile saldırılara misilleme yapabilir.\n\nSon olarak, kefen Ölüm Şövalyesi'nin yakınındaki mermileri boşlukta emerek yok edebilir. 6 kareden daha kısa mesafeden fırlatılan mermiler asla etkisiz hâle getirilmez.\n\nTüm bu işlevler nefret seviyesi yükseldikçe güçlenir ve çalışabilmeleri için yeterli nefret seviyesine sahip olunması gerekir."
+  },
+  "TM_WaveOfFear": {
+    "label": "Korku Dalgası",
+    "description": "Düşmanları korkudan sinmeye zorlayan bir dehşet dalgası yayar. Ayrıca karanlığa ve ışığa karşı savunmayı ciddi ölçüde azaltır, hareketi yavaşlatır ve saldırı hızını düşürür."
+  },
+  "TM_Spite": {
+    "label": "Kin",
+    "description": "Dizginlenmiş nefreti serbest bırakın ve hedefe bir kin dalgası yansıtın. Kin kullanmak için nefret gerekir.\n\nKullanım süresi: 1sn\nBekleme: 5sn\nMenzil: 21"
+  },
+  "TM_LifeSteal": {
+    "label": "Can Çalma",
+    "description": "Ölüm Şövalyesi'ne can ve enerji geri kazandırmak için yakın dövüşte vurulan düşmanların ruhunu emer."
+  },
+  "TM_GraveBlade": {
+    "label": "Mezar Kılıcı",
+    "description": "Ruh kılıçları mezardan fırlayarak vurur.\n\nMenzil: 30\nKullanım süresi: 1,6sn\nYarıçap: 3,0"
+  },
+  "TM_SoulBond": {
+    "label": "Ruh Bağı",
+    "description": "İblisler veya iblis gücüne sahip olanlar, bağı sürdürecek (veya kabul edecek) başka bir piyonla bir ruh bağı (ruh sözleşmesi) kurabilirler. Bu bağ iblise konağın ruhundan enerji verir; karşılığında konağın duyguları mutluluk içinde silinir. Ruh bağı ayrıca iblis varlıklarının konağa gitmesine veya onu çağırmasına olanak tanıyan bir bağlantı oluşturur.\n\nRuh bağı sözleşmesi, iblis soyu tarafından mevcut konak üzerinde yeteneği tekrar kullanarak herhangi bir zamanda iptal edilebilir. Başka bir konakla ruh bağı kurmak önceki tüm sözleşmeleri iptal eder. Taraflardan biri öldüğünde de sözleşme sona erer.\n\nSukkubuslar ve büyücüler farklı türde ruh bağları kurarlar — kara büyücü bağları zihinsel olarak karşılıklıdır, sukkubus bağları ise fiziksel doğadadır. Bir iblis soyu yalnızca bir bağ sürdürebilir; konaklar her türden (zihinsel / fiziksel) bir bağ sürdürebilir."
+  },
+  "TM_ShadowCall": {
+    "label": "Gölge Çağrısı",
+    "description": "Ruh bağı olan piyonun ruhuna sizin konumunuza gelmesini emreder."
+  },
+  "TM_ShadowStep": {
+    "label": "Gölge Adımı",
+    "description": "Gölgenin içinden adım atarak ruh bağı kurduğunuz konağın konumuna geçin."
+  },
+  "TM_ShadowBolt": {
+    "label": "Gölge Oku",
+    "description": "Bir gölge oku fırlatır. Yoluna çıkan herhangi bir yaratık gölgenin dokunuşuna maruz kalır. Çarpma anında gölge enerjisi şiddetli bir karanlık dalgası hâlinde açığa çıkar.\n\nKullanım süresi: 2sn\nBekleme: 20sn\nMenzil: 40"
+  },
+  "TM_Dominate": {
+    "label": "Hükmetme",
+    "description": "Gölgeye, düşmanlarınızı en büyük korkularıyla kuşatan canlı bir kâbusla sarmalarını emredin. Hükmedilen piyondaki korkuyu görebilecek kadar yakın düşmanlar da korkuya kapılıp gölgenin kendi zihinlerine hükmetmesine izin verebilirler.\n\nKara büyücüler ve sukkubuslar düşmanlarına farklı şekillerde hükmeder. Kara büyücüler düşmanlarının zihnini kırmaya çalışırken sukkubuslar kurbanlarının fiziksel becerilerini düşürür."
+  },
+  "TM_Attraction": {
+    "label": "Çekim",
+    "description": "Yakındaki tüm piyonları merkezine çeken büyük bir gölge çeşmesi oluşturur. Gölgeler çekime kapılan her yaratığa yapışarak kısa süreliğine hareket hızlarını ciddi ölçüde düşürür.\n\nKullanım süresi: 3sn\nMenzil: 40\nBekleme: 60"
+  },
+  "TM_Repulsion": {
+    "label": "İtme",
+    "description": "Kara büyücü, belirtilen karede yakındaki yaratıkları merkezden uzaklaştıracak kadar güçlü bir enerji patlaması yaratır.\n\nKullanım süresi: 1sn\nMenzil: 40\nBekleme: 30sn\nYarıçap: 5"
+  },
+  "TM_Scorn": {
+    "label": "Hor Görme",
+    "description": "Sukkubus iblis güçlerini kullanarak kısmen kanatlı bir iblise dönüşür ve düşmanlarını karanlık bir öfke seli içinde ezmek için uzak bir konuma atılır.\n\nSukkubus bu yeteneği kullandıktan sonra kısa bir süre kısmi iblis formunu koruyarak gelişmiş fiziksel yetenekler ve hasara karşı koruyucu bir kalkan kazanır."
+  },
+  "TM_PsychicShock": {
+    "label": "Psişik Şok",
+    "description": "Kara büyücü tüm zihinsel bariyerlerini kaldırır ve güçlü bir psişik enerji dalgası yansıtır. Dalgaya yakalanan tüm piyonlar psişik güç bombardımanına tutulur ve kısa bir süreliğine kara büyücünün iradesine boyun eğer.\n\nKara büyücü psişik dalgayı yaymak için başkalarının zihinlerini kullanır. Ayrıca psişik enerjinin dokunduğu her düşmanın zihnini yok etmeye çalışır. Bu zihinsel saldırıya uğrayan piyonlar kısa süreliğine sersemler; yansıyan psişik enerjiden etkilenirse kara büyücünün kendisi bile sersemleyebilir. Psişik şok, kara büyücünün psişik duyarlılığına dayalı bir bonus alır ve düşük psişik duyarlılığa sahip piyonları etkilemeyebilir."
+  },
+  "TM_SummonDemon": {
+    "label": "İblis Çağır",
+    "description": "Hem fiziksel hem de zihinsel ruh bağlarının manipülasyonu yoluyla gerçek iblis gücünü tezahür ettirin. Bu karanlık güç ağır kayıplara yol açar ve yalnızca vahim koşullarda düşünülmelidir.\n\nÇağırma, sukkubus fiziksel bir sunu yerleştirdiğinde başlar ve kara büyücü iblis sözleşmesinin şartlarını yerine getirdiğinde tamamlanır."
+  },
+  "TM_Poison": {
+    "label": "Zehir",
+    "description": "Hedefin kan dolaşımına giren hızlı etkili bir toksin. Hedef ne kadar çok hareket ederse zehir o kadar ölümcül olur. Zehir mekanoidlere karşı pek etkili değildir."
+  },
+  "TM_SootheAnimal": {
+    "label": "Hayvanı Yatıştır",
+    "description": "Doğa üzerindeki gücünü kullanan druid, hayvanların duygusal durumunu bastırabilir. Bu yeteneğin ikili bir amacı vardır: hayvan sakinse onu avcı öfkesiyle kışkırtır; zaten öfkeliyse hayvanı sakinleştirir. Herhangi bir gruba ait olan hayvanlarda çalışmaz.\n\nMenzil: 65\nBekleme: 80sn\nMaksimum hedef: 3\nYarıçap: 5"
+  },
+  "TM_Regenerate": {
+    "label": "Yenilenme",
+    "description": "Yenilenme, zamanla doğal bir iyileştirici olarak etki eder ve uzun süreli kullanımda ağır yaraları bile onarır. Temel yenilenme her 5 saniyede en fazla 1 yaraya 4 can kazandırır. Yalnızca fiziksel yaralanmaları iyileştirir ve yok olmuş vücut parçalarını onarmaz veya geri getirmez."
+  },
+  "TM_CureDisease": {
+    "label": "Hastalık Tedavisi",
+    "description": "Çoğu hastalığı ve enfeksiyonu iyileştirme yeteneği."
+  },
+  "TM_RegrowLimb": {
+    "label": "Uzuv Yeniden Büyütme",
+    "description": "Vücut parçalarını yenilemek için gerekli olan yaşam tohumunu oluşturur. Yeniden büyütme ameliyatları yalnızca tüm bileşenler kaynak bölgelerinde bulunduğunda görünür: 1x yaşam tohumu, 1x mana iksiri, 1x ilaç; ardından hastanın ameliyatlar sekmesinden yenilenecek vücut parçasını seçin. Bu druidin (veya bu büyüye sahip başka bir druidin) ameliyatı gerçekleştirdiğinden ve ameliyat sırasında %90 veya daha fazla manaya sahip olduğundan emin olun."
+  },
+  "TM_CallAnimalsSkill": {
+    "label": "Hayvan Çağrısı",
+    "description": "Büyücünün konumuna az sayıda hayvan çağırır."
+  },
+  "TM_Elemental_Icebolt": {
+    "label": "elemental buz oku",
+    "description": "Çarptığında parçalara ayrılmak üzere özel olarak oluşturulmuş, küçük bir alanda şiddetli kanamaya ve hasara yol açan bir buz küresi."
+  },
+  "TM_Elemental_Firebolt": {
+    "label": "Ateş Oku",
+    "description": "Büyülü bir ateş patlaması. Hedefi ateşe verir."
+  },
+  "TM_Empathy": {
+    "label": "Empati",
+    "description": "Empat, çevresindekilerin duygularını hissetme, başkalarının hislerini daha iyi anlamak için duygularını yansıtma veya kendi duygularını aktarma yeteneğine sahiptir. Bu doğuştan gelen yetenekler, empatinin etkisini artıran gizemli bir güçle pekiştirilmiştir. Empatın yakınındaki piyonlar zaman zaman empatın iyi ya da kötü solgunlaşmış duygularını hisseder. Empat ne kadar çok olumlu duygu yaşarsa, yakındaki piyonların olumlu empatik hisler alma olasılığı o kadar artar. Empatik yeteneklerde ustalaşmak bunu etkili bir ruh hâli yönetim aracına dönüştürebilir, ancak hazırlıksız ve stresli bir empat tüm koloniyi umutsuzluğa sürükleyebilir."
+  },
+  "TM_MindKiller": {
+    "label": "Zihin Katili",
+    "description": "Yakındaki tüm piyonları duygularla dolduran empatik bir çığlık atar. Tepkiler değişebilir ancak çoğu canlı organizma bu ezici duygu patlamasıyla başa çıkmakta zorlanır. Düşman piyonların öfkeye kapılmasına neden olabilir. Etkilenen piyonun ruh hâli ne kadar yüksekse o kadar fazla duygusal enerji açığa çıkar. Hazırlıksız kullanıldığında bu yetenek yakındaki müttefikleri de etkileyebilir."
+  },
+  "TM_SuppressiveAura": {
+    "label": "Bastırıcı Aura",
+    "description": "Empatın etrafında diğer piyonların duygularını bastıran ve yalnızca empatın hissetmelerini istediği şeyleri hissetmelerine izin veren bir aura oluşturur. Eğitimle empat olumlu duygulara izin verip olumsuz duyguları bastırabilir. Auranın yan etkileri empatın duygularının aktarılmasına neden olabilir. Duygusal olarak bastırılmış piyonlar zihinsel çöküş yaşamaz."
+  },
+  "TM_HarvestPassion": {
+    "label": "Tutku Hasadı",
+    "description": "Hedef piyondan bir iş tutkusunu çalmaya çalışır. Bu yeteneği etkinleştirmek için büyücünün aktif bir ilhamı feda etmesi gerekir. Hedef piyondan tüm neşe alındığında, etki tutkuyu büyücüye aktarmayı dener. Her yinelemede büyücünün neşesi de tüketilir. Tutku, büyücünün neşesi tükenmeden aktarılamazsa yetenek sona erer. Etki aktif olduğu sürece hem büyücü hem de hedef şok edici yaralanmalar alır. Toplanan tutku her zaman rastgeledir."
+  },
+  "TM_IncitePassion": {
+    "label": "Tutku Uyandır",
+    "description": "Büyücüden hedefe bir iş tutkusu aktarır. Bu yetenek her zaman başarılı olur. Bu yetenek köleler üzerinde kullanılamaz. Aktarılan tutku her zaman rastgeledir."
+  },
+  "TM_Symbiosis": {
+    "label": "Ortakyaşam",
+    "description": "Empatın kaderini hedefe dokur. Empat, hedef piyonun iradesini güçlendirmek için kendi iradesini yansıtırken kendi bedenini kontrol edemeyecek şekilde zihinsel olarak boşalmış bir duruma girer. Empat önceden var olan etkileri veya auraları sürdürmeye devam eder. Hedef ise bunun karşılığında duygusal dayanıklılık ve zihinsel güç kazanır. Ortakyaşamcı, konağının aldığı yaralanmaların fiziksel etkilerini hissedebilir. Empat ortakyaşam hâlindeyken konak ölürse empat da ölür. Ortakyaşam yalnızca empatın ruh hâli bozulduğunda sona erer."
+  },
+  "TM_FadeEmotions": {
+    "label": "Duyguları Soldur",
+    "description": "Hedefi olumsuz anılardan kurtarmak için hem empatın hem de hedefin ruh hâlini düşürür. İlk anıdan sonra her ek olumsuz anı hedefin %30'unu tüketir. Etki, hedefin ruh hâli 30'un altına düştüğünde veya hiç olumsuz anı kalmadığında sona erer. İlk anı her zaman hedefin %30'unu tüketir. Bu yetenek durumsal ruh hâli değiştiricilerini etkilemez."
+  },
+  "TM_EnchantedBody": {
+    "label": "Büyülü Beden",
+    "description": "El hâkimiyetini iyileştirmek ve savaş hızını artırmak için ek uzuvlar büyütür. Bu büyü büyücünün oldukça korkunç görünmesine neden olma eğilimindedir ve diğer piyonları rahatsız edebilir. Bu büyü sürdürülebilir ve maksimum manayı 20, mana yenilenmesini ise %50 azaltır.\n\nBir büyü aktifken bu yeteneği kullanmak büyüyü dağıtır. Belirli bir anda yalnızca tek bir büyü türü aktif olabilir.\n\n*Büyülü Beden'in tüm becerileri Büyülü Aura için de geçerlidir."
+  },
+  "TM_EnchantedAura": {
+    "label": "Büyülü Aura",
+    "description": "Sosyal engelleri kaldıran ve sosyal etkileşim ile görüşleri iyileştiren büyülü bir aura yayar. Bu büyü sürdürülebilir ve maksimum manayı 20, mana yenilenmesini ise %50 azaltır.\n\nBir büyü aktifken bu yeteneği kullanmak büyüyü dağıtır. Belirli bir anda yalnızca tek bir büyü türü aktif olabilir."
+  },
+  "TM_Transmutate": {
+    "label": "Dönüştürme",
+    "description": "Bir malzemeyi eşit veya daha yüksek değere sahip başka bir malzemeye dönüştürür. Eski malzemeden oluşturulan yeni malzemenin miktarı eski malzemenin değerine dayanır; dönüşüm sürecinde bir miktar malzeme tüketilir.\n\nBu yetenek varsayılan olarak yalnızca ham kaynaklarda (gümüş, çelik, kürk, kumaş vb.) ve tuğlalarda çalışır, ancak diğer malzemeleri dönüştürmek için geliştirilebilir.\n\nEk bilgi için yetenek açıklamalarını kontrol edin."
+  },
+  "TM_EnchanterStone": {
+    "label": "Büyücü Taşı",
+    "description": "Ham maddelerden bir eser yaratır ve ona büyülü özellikler kazandırır. Büyücü istediği kadar esere sahip olabilir, ancak her eser maksimum manayı 20 azaltır.\n\nEserin avantajları, bu eşyaya sahip olan piyona sağlanır. Eserlerin benzersiz ekipman yuvaları vardır.\n\nBu yetenek taş, çelik veya gümüş parçaları gibi işlenmemiş kaynaklar üzerinde kullanılır — büyücü taşı oluşturmak için kullanılabilecek kaynakların tam listesi için yetenek açıklamasına bakın."
+  },
+  "TM_DismissEnchanterStones": {
+    "label": "Büyücü Taşını Dağıt",
+    "description": "En eski büyücü taşını yok eder."
+  },
+  "TM_EnchantWeapon": {
+    "label": "Silah Büyüsü",
+    "description": "Bir piyonun kuşandığı yakın dövüş silahını büyüler. Büyülü silah elemental özellikler kazanır.\n\nAteş ek ateş hasarı verir ve ateşe verebilir.\nBuz büyüsü vurulan vücut parçasının verimliliğini düşürür.\nYıldırım büyüsü düşmanı sersemletebilir.\nKaranlık büyü düşmanı kör edebilir.\n\nBüyülü silah, sürdürmek için büyü maliyetine eşit mana ayrılmasını gerektirir. Silah büyülerinin sayısı yalnızca büyücünün mana kapasitesiyle sınırlıdır.\n\nBüyü yalnızca piyon büyülü silahı tuttuğu sürece etki eder. Düşürülürse veya başka bir silahla değiştirilirse büyü dağılır. Silah büyüleri yalnızca yakın dövüş silahlarında çalışır."
+  },
+  "TM_DispelEnchantWeapon": {
+    "label": "Silah Büyüsünü Kaldır",
+    "description": "Bu büyücü tarafından sürdürülen tüm silah büyülerini kaldırır."
+  },
+  "TM_Polymorph": {
+    "label": "Şekil Değiştirme",
+    "description": "Hedef alandaki piyonları rastgele canavarlara dönüştürür. Şekil değiştirmiş yaratık, zor durumunun farkına varıp öfkelenmeye yetecek kadar ilk benliğini korur. Müttefikler kontrol edilebilir (çağrılabilir), ancak belirli bir görev olmadan yine de \"hayvani\" davranışlar sergilerler.\n\nMüttefikler de şekil değiştirebilir ancak çoğu bundan rahatsız olur. Büyücüler bu yöntemi kendilerini dönüştürmek için kullanamaz.\n\nZaten bu etkide olan bir yaratığa Şekil Değiştirme uygulamak mevcut büyüyü sonlandırır. Dönüştürülmüş yaratık ölürse büyü bozulur.\n\nHedef şekil değiştirdiğinde yeni formu önceden var olan hasarları taşımaz; ancak eski hâline döndüğünde dönüşüm sırasında aldığı hasarlara ek olarak tüm eski hasarlarına da sahip olur.\n\nMaksimum hedef: 4\nYarıçap: 3\nMenzil: 36\nKullanım süresi: 3sn"
+  },
+  "TM_Shapeshift": {
+    "label": "Biçim Değiştirme",
+    "description": "Rastgele bir yaratığa dönüşme. Büyücü benlik duygusunu ve eylemleri üzerindeki kontrolünü korur. Biçim değiştirmişken alınan hasar, eski hâline döndüğünde eşit oranlarda büyücüye aktarılır.\n\nHayvana dönüşmek küçük yan etkiler olmadan gerçekleşmez; hayvana dönüşmek, büyücünün hayvanın içgüdülerini ve davranışlarını miras almasına yol açar; özel talimat verilmezse dolaşır veya hayvanın normalde yaptığı diğer rastgele işleri yaparlar."
+  },
+  "TM_ShapeshiftDW": {
+    "label": "Biçim Değiştirme: Ulu Kurt",
+    "description": "Bir ulu kurda dönüşme. Büyücü benlik duygusunu ve çoğu eylemi üzerindeki kontrolünü korur. Biçim değiştirmişken alınan hasar, eski hâline döndüğünde eşit oranlarda büyücüye aktarılır.\n\nHayvana dönüşmek küçük yan etkiler olmadan gerçekleşmez; hayvana dönüşmek, büyücünün hayvanın içgüdülerini ve davranışlarını miras almasına yol açar; özel talimat verilmezse dolaşır veya hayvanın normalde yaptığı diğer rastgele işleri yaparlar.\n\nUlu kurtlar büyüyle özel bir bağı olan benzersiz hayvanlardır. Ulu kurt formundayken büyücüler az miktarda büyü kullanarak ulu kurdun kısa süreliğine gerçekliğe girip çıkmasını sağlayabilirler."
+  },
+  "TM_Disguise": {
+    "label": "Kılık Değiştirme",
+    "description": "Yüzsüz, biçiminin herhangi bir gözlemciye anlamsız görünmesi için ışığı ve hareketi manipüle eder; bilinçaltı düzeyde her gözlemci Yüzsüz'ü önemsiz, zararsız bir nesne olarak zihinsel olarak reddeder ve onu esasen görünmez kılar.\n\nKılık değiştirme, Yüzsüz'ü zaten bir tehdit olarak gören hiçbir piyonu kandıramaz."
+  },
+  "TM_Mimic": {
+    "label": "Taklit",
+    "description": "Yüzsüz, bir büyücü veya savaşçıdan rastgele bir yeteneği kopyalar. Aynı anda yalnızca tek bir yetenek saklanabilir. Bu yetenek kullanıldıktan sonra da kalır; Taklit'i tekrar kullanmak saklanan yeteneği değiştirir."
+  },
+  "TM_Reversal": {
+    "label": "Tersine Çevirme",
+    "description": "Kısa bir süre boyunca tüm yakın dövüş saldırılarının ve mermilerin kinetik enerjisini tersine çevirir. Yüzsüz bu saldırılardan hiçbir hasar almaz. Doğrudan uygulanan ve patlayıcı saldırılar iptal edilemez."
+  },
+  "TM_Transpose": {
+    "label": "Yer Değiştirme",
+    "description": "Hedef piyonla yer değiştirin. Yer değiştirmeden sonra Yüzsüz ve hedef sersemler. Yüzsüz kısa bir süreliğine Tersine Çevirme yeteneğini kazanır.\nKullanım süresi: 0,8sn\nMenzil: 40\nBekleme: 15"
+  },
+  "TM_Possess": {
+    "label": "Ele Geçirme",
+    "description": "Bir kuklacı gibi, Yüzsüz zihnini ve bedenini kullanarak hedef piyonda aşırı bir özgüven eksikliği uyandırır; böylece zihinsel telkin ve zorlama yoluyla hedefini kontrol edebilir.\n\nŞüpheli bir etkinlik fark edilmediği sürece yakındaki düşmanların bu ele geçirmeyi hemen fark etmesi pek olası değildir. Fark edilirse, tarafsız ve dost gruplar ele geçirilmiş piyonun saldırgan eylemlerini düşmanlık göstergesi olarak değerlendirir.\n\nYalnızca kendinden şüphe edebilen, insan zihnine sahip varlıklar ele geçirilebilir."
+  },
+  "TM_MedicalSupply": {
+    "label": "İkmal",
+    "description": "Saha Sıhhiyecisi'nin tıbbi malzeme stoklarını yeniler.\n\nSaha Sıhhiyecisi hedef yığından bir eşya kullanır ve onu yeteneklerini beslemek için kullanabileceği kişisel tıbbi malzemelere dönüştürür.\n\nElde edilen stok miktarı, eşyanın tıbbi gücünün karesinin 20 katına eşittir:\nilaç - 20 tıbbi malzeme\nşifalı bitki - 4,9 tıbbi malzeme\nışıltı dünyası ilacı - 51,2 tıbbi malzeme\n\nSaha Sıhhiyecisi, ekipmanını tekrar normal ilaca nasıl dönüştüreceğini öğrenebilir."
+  },
+  "TM_Emergency": {
+    "label": "Acil Durum",
+    "description": "Saha Sıhhiyecisi hastalarının yardımına koşar.\n\nSaha Sıhhiyecisi 30 saniyeliğine artan temel hareket hızı, tedavi hızı ve kalitesi ile azalan acı kazanır."
+  },
+  "TM_Medigel": {
+    "label": "Medijel",
+    "description": "Hedefin yaralarına iyileşmeyi hızlandıran ve enfeksiyonla savaşan bir iyileştirici jel uygular. Yaralar zamanla yavaşça iyileşir. Medijel yaralardan kaynaklanan acıyı biraz azaltır."
+  },
+  "TM_CombatDrugs": {
+    "label": "Savaş İlaçları",
+    "description": "Bir müttefike savaş ilaçları verir.\n\nSaha Sıhhiyecisi bir müttefike doğaçlama savaş uyarıcıları içeren bir şırınga fırlatır.\nEtki her zaman olumludur ancak farklılık gösterebilir."
+  },
+  "TM_RayofHope": {
+    "label": "İç Ateş",
+    "description": "Sürdürmek için 40 mana gerektirir ve mana yenilenmesini %30 azaltır. Tekrar kullanmak büyüyü kapatır. Bir müttefik her güçlendirme aldığında büyücü deneyim kazanır."
+  },
+  "TM_Firebolt": {
+    "label": "Ateş Oku",
+    "description": "Hasar veren ve hedefi ateşe veren kızgın bir magma kütlesi fırlatır."
+  },
+  "TM_Fireball": {
+    "label": "Ateş Topu",
+    "description": "Devasa, yavaş hareket eden bir ateş topu fırlatır. Hedef alanda yıkım yaratır ve ateşli bir patlama oluşturur."
+  },
+  "TM_Fireclaw": {
+    "label": "Ateş Pençesi",
+    "description": "Düşmanlarınızın arasından geçerek ardında yıkım ve ateş bırakan akan alev dalgaları oluşturun."
+  },
+  "TM_Firestorm": {
+    "label": "Ateş Fırtınası",
+    "description": "Ölüm ve yıkım dolu bir meteor fırtınasında elemental ateşin tüm öfkesini çağırır."
+  },
+  "TM_Stoneskin": {
+    "label": "Taş Deri",
+    "description": "Hedef piyona taş deri uygular. Taş derinin her yükü, saldırının ne kadar güçlü veya zayıf olduğuna bakılmaksızın tek bir saldırıyı emer. Taş deri maddesel olmayan bir savunmadır; yani uyguladığı savunma önlemleri fiziksel değildir ve koruduğu piyonun savaş yeteneklerine engel olmaz.\n\nTaş deri sürdürmek için sürekli bir mana rezervi gerektirir; her uygulama büyücünün maksimum manasını 15 azaltır. Büyücü, ne kadar manaya sahip olursa olsun yalnızca sınırlı sayıda taş deri örneği sürdürebilir.\n\nZaten taş derisi olan bir hedefe taş deri uygulamak, hedefteki tüm taş deri yüklerini kaldırır ve büyüyü dağıtır (mana rezervlerini büyücüye geri döndürür)."
+  },
+  "TM_DispelStoneskin": {
+    "label": "Taş Deriyi Dağıt",
+    "description": "Bu piyon tarafından sürdürülen tüm taş deri örneklerini dağıtır."
+  },
+  "TM_Encase": {
+    "label": "Kuşatma",
+    "description": "Hedef alanı taş bir halkayla çevreleyerek savaş alanının bir bölümünü etkili şekilde izole eder.\n\nYarıçap: 3\nMenzil: 50\nKullanım süresi: 1,5sn"
+  },
+  "TM_EarthSprites": {
+    "label": "Toprak Perileri",
+    "description": "Araziyi dönüştürmek için toprak perilerini çağırır. Periler küçük ışık benekleri olarak görünür ve dikkatsiz gözlerden kolayca kaçabilir; ancak kayayı veya taşı temel bileşenine ayırabilen ya da toprağın verimliliğini artırabilen çalışkan işçilerdir.\n\nÇağrıldıktan sonra jeomant tarafından gönderilene kadar komşu alanlara bile geçerek arazi üzerinde çalışmaya devam ederler. Toprak perileri yalnızca temel talimatları anlar ve çalışmaya devam etmek için rastgele yeni bir alana geçerler; yakınlarda çalışılması gereken bir alan kalmazsa çağırma sona erer. Toprak perileri \"toprak perileri\" adlı bir alana çağrılırsa yalnızca bu alan içindeki komşu hücrelere hareket ederler.\n\nÇabalarının karşılığında toprak perileri sürekli ve önemli miktarda mana tedariki bekler. Jeomant bu talebi karşılayamazsa toprak perileri kaybolur. Her jeomant, ne kadar manaya sahip olursa olsun yalnızca bir kez yardım isteyebilir."
+  },
+  "TM_DismissEarthSprites": {
+    "label": "Toprak Perilerini Gönder",
+    "description": "Mevcut toprak perilerini geri gönderir."
+  },
+  "TM_EarthernHammer": {
+    "label": "Toprak Çekici",
+    "description": "Jeomant, çevredeki topraktan devasa taşları fırlatmak için yerçekimi yasalarını manipüle eder. Tersine çevrilen yerçekimi enerjisi miktarı sınırlıdır; yakındaki yüzey taşları az enerji gerektirirken yeraltı taşları önemli ölçüde daha fazlasını gerektirir.\n\nİlk ve ondan sonraki her üçüncü taş, yeterli yerçekimi enerjisi olduğu sürece her zaman yeraltından gelir; yeterli enerji yoksa jeomant kalan enerjiyi yakındaki taşları fırlatarak kullanmaya çalışır. Aşırı yerçekimi değişimi jeomantı geçici olarak sersemletir."
+  },
+  "TM_Sentinel": {
+    "label": "Taş Nöbetçi",
+    "description": "Bölgeyi savunmak için bir taş muhafız oluşturur. Muhafızlar, bir düşman etki alanına girene kadar pasif kalır; ardından taş kabuklarını kırarak savaşa girerler.\n\nYeteneği pasif bir muhafız üzerinde kullanmak onu yok eder. Her muhafız maksimum mana rezervinin 20 azalmasına neden olur.\n\n*Not: muhafızlar her zaman büyücüye sırtını döner."
+  },
+  "TM_ShatterSentinel": {
+    "label": "Nöbetçiyi Parçala",
+    "description": "Bu piyon tarafından sürdürülen tüm nöbetçiler şiddetli bir patlamayla parçalanır."
+  },
+  "TM_Meteor": {
+    "label": "Meteor",
+    "description": "Atmosferden ve uzaydan kaya, toz ve enkaz toplayarak bunları bir göktaşı hâline getirir. Jeomant, hedef konumu gömmek için inişini yönlendirir.\n\nGöktaşının çekirdeği her zaman değerli bir malzemeden oluşur.\n\nYarıçap: 2\nKullanım süresi: 5sn"
+  },
+  "TM_Sprint": {
+    "label": "Depar",
+    "description": "Sürdürülebilir savaş yeteneği olan Depar'ı etkinleştirir veya devre dışı bırakır - hareket hızını büyük ölçüde artırır ancak yorgunluğa neden olur. Sürdürmek için 30 dayanıklılık gerektirir."
+  },
+  "TM_Fortitude": {
+    "label": "Metanet",
+    "description": "Her darbede hasarı belirli bir miktarda azaltır.\nTemel azaltım: 2"
+  },
+  "TM_Grapple": {
+    "label": "Kanca",
+    "description": "Bir rakibi güçle kancalayıp Gladyatör'e doğru çeker, ardından sert bir çelme takarak rakibi yere serer.\n\nKullanım süresi: 1sn\nMenzil: 12"
+  },
+  "TM_Cleave": {
+    "label": "Yarma",
+    "description": "Hedefin yanındaki birden fazla düşmanı vurabilen güçlü ve geniş bir darbe indirir. Gladyatör'ün yeterli dayanıklılığı olduğu sürece, yakın dövüş saldırısı yaptığında bu yetenek otomatik olarak tetiklenir. Yarma şansı silah kütlesinden hesaplanır — daha ağır silahların yarma olasılığı daha yüksektir."
+  },
+  "TM_Whirlwind": {
+    "label": "Kasırga",
+    "description": "Gladyatör çılgın bir saldırıya atılır, öfkeli bir çelik ve ölüm kasırgası içinde ileri doğru dans eder."
+  },
+  "TM_Golemancy": {
+    "label": "Golemcilik",
+    "description": "Golemcilik, büyücüyle bir bağ oluşturan rünler veya işaretler aracılığıyla bir nesneye büyülü enerji aktarma sanatıdır. Bu enerji bağı genellikle nesneyi canlandırmak, enerji dönüştürmek veya bilgi toplamak için kullanılır.\n\nHem golem hem de golemci eşleştirildiklerinde yeteneklerinde artış kazanır. Bir golem yalnızca tek bir piyona atanabilir, ancak birden fazla golem tek bir piyona atanabilir. Golemcilik avantajları yalnızca atanan goleme uygulanır.\n\nGolemler, ilgili araştırmalar tamamlandıktan sonra kendi tezgâhlarında üretilebilir. Her golem türü ve karşılık gelen iş istasyonu için araştırma sekmesine bakın."
+  },
+  "TM_RuneCarving": {
+    "label": "Rün Oymacılığı",
+    "description": "Rün oymacılığı, bir eşyaya kalıcı olarak büyülü güç kazandırmak için kullanılan bir büyü sanatıdır. Bu işlem uzun zamandır teçhizat ve silahlara büyülü özellikler kazandırmak için rün işlemek amacıyla kullanılmıştır. Golemci, vücut parçalarının verimliliğini artırmak için rünleri kullanan benzer ama daha hassas bir süreç uygular. Rün oymacılığıyla yalnızca belirli parçalar geliştirilebilir, ancak bu parçaların her çeşidi geliştirilebilir.\n\nRün oymacılığı işaretli depoda ek malzeme gerektirir: 100 Majisit, 1 mana iksiri ve 1 ilaç. Başarılı rün oymacılığı, golemcinin zanaat, sanat ve el becerisindeki ustalığına göre belirlenir. Rün oymacılığı bir tür tıbbi ameliyat olduğundan büyücü için doktorluk işi de açık olmalıdır. Zanaat veya sanat becerilerinden herhangi biri devre dışıysa rün oymacılığı asla başarılı olmaz.\n\nRün uygulamak için yazıt işlemek istediğiniz piyonu seçin ve sağlık sekmesinde bir rün oymacılığı ameliyatı oluşturun. Ameliyat seçeneği görünmeden önce tüm bileşenlerin mevcut olması gerekir."
+  },
+  "TM_Branding": {
+    "label": "Damgalama",
+    "description": "Damgalama, büyücü ile damgalanan arasında bir bağ oluşturan geçici büyülü damgaların piyonlara uygulanmasını sağlar. Her biri farklı türde olmak üzere tek bir piyonda birden fazla damga bulunabilir. Büyücü istediği kadar damga sürdürebilir, ancak her biri enerji yenilenmesini azaltır. Büyücünün manası biterse damgalar uykuya geçer. Damgalar özel bir büyü türüdür ve her biri ayrı ayrı öğrenilir. Damgalama becerisi tüm damga türlerini güçlendirir."
+  },
+  "TM_SiphonBrand": {
+    "label": "Damga: Sifon",
+    "description": "Sifon damgası, manasını düzenli olarak büyücüye aktarmak için başka bir büyücüye uygulanabilir.\n\nDamgalar, genellikle işaretler veya oymalarla oluşturulan ve doğası gereği iki piyonu birbirine bağlayan büyülü bir dövmeye benzeyen yarı kalıcı bir büyü biçimidir. Damgayı sürdürmek sürekli bir mana akışı gerektirir; büyücü büyüyü artık sürdüremezse damga uykuya geçer. Büyücü ölürse veya kaldırmaya karar verirse damga kaybolur."
+  },
+  "TM_FitnessBrand": {
+    "label": "Damga: Zindelik",
+    "description": "Zindelik damgası başka bir piyona uygulanır ve hareketliliğini ve çevikliğini artırır.\n\nDamgalar, genellikle işaretler veya oymalarla oluşturulan ve doğası gereği iki piyonu birbirine bağlayan büyülü bir dövmeye benzeyen yarı kalıcı bir büyü biçimidir. Damgayı sürdürmek sürekli bir mana akışı gerektirir; büyücü büyüyü artık sürdüremezse damga uykuya geçer. Büyücü ölürse veya kaldırmaya karar verirse damga kaybolur."
+  },
+  "TM_EmotionBrand": {
+    "label": "Damga: Duygu",
+    "description": "Duygu damgası başka bir piyona uygulanır ve ruh hâlini daha hızlı toparlamasına ve zihinsel sarsıntıları daha kolay atlatmasına yardımcı olur.\n\nDamgalar, genellikle işaretler veya oymalarla oluşturulan ve doğası gereği iki piyonu birbirine bağlayan büyülü bir dövmeye benzeyen yarı kalıcı bir büyü biçimidir. Damgayı sürdürmek sürekli bir mana akışı gerektirir; büyücü büyüyü artık sürdüremezse damga uykuya geçer. Büyücü ölürse veya kaldırmaya karar verirse damga kaybolur."
+  },
+  "TM_VitalityBrand": {
+    "label": "Damga: Canlılık",
+    "description": "Canlılık damgası başka bir piyona uygulanır ve sağlığını, iyileşmesini ve hastalıklara karşı direncini artırır.\n\nDamgalar, genellikle işaretler veya oymalarla oluşturulan ve doğası gereği iki piyonu birbirine bağlayan büyülü bir dövmeye benzeyen yarı kalıcı bir büyü biçimidir. Damgayı sürdürmek sürekli bir mana akışı gerektirir; büyücü büyüyü artık sürdüremezse damga uykuya geçer. Büyücü ölürse veya kaldırmaya karar verirse damga kaybolur."
+  },
+  "TM_ProtectionBrand": {
+    "label": "Damga: Koruma",
+    "description": "Koruma damgası başka bir piyona uygulanır ve saldırıları saptırmaya yardımcı olur. Koruyucu rünü yükünü düzenli olarak yeniler.\n\nDamgalar, genellikle işaretler veya oymalarla oluşturulan ve doğası gereği iki piyonu birbirine bağlayan büyülü bir dövmeye benzeyen yarı kalıcı bir büyü biçimidir. Damgayı sürdürmek sürekli bir mana akışı gerektirir; büyücü büyüyü artık sürdüremezse damga uykuya geçer. Büyücü ölürse veya kaldırmaya karar verirse damga kaybolur."
+  },
+  "TM_AwarenessBrand": {
+    "label": "Damga: Farkındalık",
+    "description": "Farkındalık damgası başka bir piyona uygulanır ve görme, işitme, konuşma ve zekâsını güçlendirir.\n\nDamgalar, genellikle işaretler veya oymalarla oluşturulan ve doğası gereği iki piyonu birbirine bağlayan büyülü bir dövmeye benzeyen yarı kalıcı bir büyü biçimidir. Damgayı sürdürmek sürekli bir mana akışı gerektirir; büyücü büyüyü artık sürdüremezse damga uykuya geçer. Büyücü ölürse veya kaldırmaya karar verirse damga kaybolur."
+  },
+  "TM_DispelBranding": {
+    "label": "Damgaları Dağıt",
+    "description": "Tüm aktif damgaları dağıtır."
+  },
+  "TM_SigilSurge": {
+    "label": "Mühür Dalgası",
+    "description": "Bu yeteneği etkinleştirmek tüm damgaları aşırı yük moduna geçirir. Golemciye orta düzeyde acı verir ve her damganın enerji tüketimini üç katına çıkarır. Dalgayı durdurmak için yeteneği tekrar kullanın."
+  },
+  "TM_SigilDrain": {
+    "label": "Mühür Sömürüsü",
+    "description": "Bu yeteneği etkinleştirmek tüm damgaların etkisini tersine çevirir ve bonusları damgalanan yerine büyücüye uygulanır. Yetenek damgalanan kişiye orta düzeyde acı verir ve büyücüye sürdürülen her damga için güçlendirme sağlar. Akışı durdurmak için tekrar kullanın."
+  },
+  "TM_LivingWall": {
+    "label": "Canlı Duvar",
+    "description": "Bir duvarı belirli bir amaçla büyüleyerek yarı zeki hâle gelmesini sağlar. Canlı duvar menzilindeki düşmanlara saldırır ve hasar aldığında kendini onarır. Duvarın içindeki canlanmış varlık bitişik herhangi bir duvar parçasına geçebilir ve tüm bağlı duvar bölümünü kendisinin bir uzantısı olarak görür. Canlı duvar en yakın düşmanın en yakın duvar parçasına doğru hareket etmeye çalışır. Bağlantısız duvar parçaları arasında geçemez ve yalnızca ana yönlerde bitişik olan başka bir parçaya hareket edebilir. Büyücü, kapladığı duvarın büyüklüğünden bağımsız olarak yalnızca tek bir canlı duvar sürdürebilir. Tek bir duvarda birden fazla canlı duvar bulunabilir."
+  },
+  "TM_DispelLivingWall": {
+    "label": "Canlı Duvarı Dağıt",
+    "description": "Canlı duvarı dağıtır."
+  },
+  "TM_Soothe": {
+    "label": "Yatıştırıcı Esinti",
+    "description": "Sürdürmek için 40 mana gerektirir ve mana yenilenmesini %30 azaltır. Tekrar kullanmak büyüyü kapatır. Bir müttefik her güçlendirme aldığında büyücü deneyim kazanır."
+  },
+  "TM_FrostRay": {
+    "label": "Ayaz Işını",
+    "description": "Hedeflere hasar veren ve onları donduran, hızla yayılan aşırı soğutulmuş parçacık ışını.\n\nHazırlık: 12sn\nMenzil: 28\nVuruş: 1"
+  },
+  "TM_Snowball": {
+    "label": "Kar Topu",
+    "description": "Çarptığında geniş bir alana hasar veren ve donduran devasa bir buz ve kar küresi fırlatın."
+  },
+  "TM_Icebolt": {
+    "label": "Buz Oku",
+    "description": "Çarptığında cam gibi parçalara ayrılmak üzere özel olarak oluşturulmuş, hasara ve şiddetli kanamaya neden olan bir buz yükü fırlatır."
+  },
+  "TM_Rainmaker": {
+    "label": "Yağmur Getiren",
+    "description": "Yağmur yağdırmak için atmosferdeki koşulları değiştirir. Zaten yağmur yağıyorsa, bu yetenek yağmuru durdurur."
+  },
+  "TM_Blizzard": {
+    "label": "Kar Fırtınası",
+    "description": "Düşmanlarınızı buza gömmek için ölümcül bir kar fırtınası çağırır."
+  },
+  "TM_AMP": {
+    "label": "AMP",
+    "description": "Kutsama: Büyü Gücüyle Artırım — kısaca \"AMP\". Vücut üzerindeki stresi artırmak pahasına fiziksel kapasiteyi ciddi ölçüde yükselten kısa süreli güçlendirme.\n\nSüre: 30-40sn\nFiziksel kapasite: ~+%30\nFiziksel ihtiyaç: +%40\nAcı: -%20"
+  },
+  "TM_LightningCloud": {
+    "label": "Şimşek Bulutu",
+    "description": "Yıldırım boşalmalarıyla dolu bir alan oluşturur. Ölümcül bulutlarının içindeki her şeye hasar verir ve sersemletir."
+  },
+  "TM_LightningBolt": {
+    "label": "Yıldırım Oku",
+    "description": "Hedefinizi vurmak için bir yıldırım fırlatın."
+  },
+  "TM_LightningStorm": {
+    "label": "Yıldırım Fırtınası",
+    "description": "Hedef bölgenin üzerinde şiddetli ama kontrolsüz bir yıldırım fırtınası oluşturur."
+  },
+  "TM_EyeOfTheStorm": {
+    "label": "Fırtınanın Gözü",
+    "description": "Yolundaki her şeyi yok eden saf elektrik enerjisinden bir küre fırlatın."
+  },
+  "TM_Chi": {
+    "label": "Ki",
+    "description": "Ki ya da ruh, tüm canlı varlıklarda bulunan yaşam gücüdür. Keşişler sanatlarını icra etmek için bu gücü geliştirir ve kullanırlar. Ki'nin ritmini ve akışını dengelemek zaman alır ve genellikle özel meditasyon yoluyla sağlanır."
+  },
+  "TM_ChiBurst": {
+    "label": "Ki Patlaması",
+    "description": "Hedef alana muazzam miktarda Ki yansıtarak etki alanındaki tüm piyonların enerjisini aşırı yükler ve bozar.\n\nKi patlaması savaşçı ve büyücü yeteneklerini kesintiye uğratır ve bozulan enerji miktarına bağlı olarak hasar verir. Ki, Mana, kan büyüsü, dayanıklılık, nefret ve psiyonik enerjiyi etkiler.\n\nHerhangi bir piyonun zihinsel durumunu bozma ihtimali düşüktür. Direnç gösterilebilir."
+  },
+  "TM_MindOverBody": {
+    "label": "Zihnin Bedene Hâkimiyeti",
+    "description": "Keşişin bedeni üzerindeki kontrolünü güçlendiren ve fiziksel ile zihinsel gerilime karşı direncini artıran zihinsel bir disiplin. Hasar azaltımı giyilen zırhın ağırlığına bağlıdır.\n\n\"Zihnin Bedene Hâkimiyeti\"; bilinci, hareket hızını, beceriyi (el hâkimiyetini), yakın dövüş isabet ve kaçınmasını, zırh delme gücünü, zihinsel çöküş eşiğini ve acı direncini artıran pasif bir güçlendirmedir."
+  },
+  "TM_Meditate": {
+    "label": "Meditasyon",
+    "description": "Meditasyon keşişin yaşam gücünü yeniler ve yüksek Ki seviyesini korumanın hayati bir bileşenidir.\n\nMeditasyonun Ki üretebilmesi için önce her türlü fiziksel veya zihinsel rahatsızlık temizlenmelidir. Keşiş acı çekiyorsa (yaralar, hastalıklar, kötü ruh hâli, bağımlılık), meditasyon bu rahatsızlığı gidermek için Ki'ye odaklanır. Rahatsızlıklar yalnızca meditasyon hâlindeyken temizlenebilir."
+  },
+  "TM_TigerStrike": {
+    "label": "Kaplan Darbesi",
+    "description": "Tek bir rakibe karşı birden fazla hızlı darbe indiren bir yakın dövüş saldırısıdır. Bu saldırıyı gerçekleştirmek için yakın dövüş menzilinde ve silahsız olunmalıdır.\n\nEtkinleştirilen yetenek (12 Ki): art arda hızla 4 saldırı yapar. Kaplan Darbesi; sersemletebilen, enerji tüketebilen veya hayati organları yok eden hassas vuruşlar yapabilen ek saldırılar eklemek için ayrıca eğitilebilir.\n\nPasif yetenek (8 dayanıklılık): rakibe birden fazla darbe indirir; saldırılar eğitilmiş olan herhangi bir türde (fiziksel, sersemletici, enerji tüketen, hayati) olabilir. Kaplan Darbesi herhangi bir normal saldırıyı veya kendisini tetikleme şansına sahiptir."
+  },
+  "TM_DragonStrike": {
+    "label": "Ejderha Darbesi",
+    "description": "Keşişin düşmanla aradaki mesafeyi hızla kapatmasını sağlayan bir atılma saldırısıdır.\n\nAktif yetenek (8 Ki): uzaktaki bir hedefe güçlü bir uçan tekme/darbe ile sıçrayış. Rakip ne kadar yakınsa Ejderha Darbesi o kadar fazla hasar verir. Hedef 5 kare içindeyse saldırı onu geriye de savurur.\n\nPasif yetenek (10 dayanıklılık): birden fazla rakibe vuran dairesel bir saldırı gerçekleştirir. Ejderha Darbesi, hedefin yakınında başka düşmanlar varsa herhangi bir normal saldırıyı tetikleyebilir."
+  },
+  "TM_ThunderStrike": {
+    "label": "Gök Gürültüsü Darbesi",
+    "description": "Saldırıyı şimşek üretecek kadar Ki ile şarj eder."
+  },
+  "TM_RaiseUndead": {
+    "label": "Ölümsüz Kaldır",
+    "description": "Cesetlerden ölümsüz kaldırın. Yalnızca bir zamanlar canlı olan biyolojik yaratıklarda çalışır.\n\nÖlümsüzler süresiz olarak Ölü Diriltici'nin kontrolünde kalır. Her ölümsüz, temel mana yenilenmesinin %30'u kadar bakım maliyeti gerektirir. Ölümsüz hayvanlar her 100 savaş gücü için %15 bakım maliyeti gerektirir.\n\nÖlü Diriltici'nin kontrol edebileceği ölümsüz sayısında bir sınır yoktur; ancak ölümsüzleri sürdürecek manası kalmadığında, aktif ölümsüz sayısı yönetilebilir bir seviyeye inene kadar otomatik olarak tüketilirler."
+  },
+  "TM_DismissUndead": {
+    "label": "Ölümsüzleri Gönder",
+    "description": "Tüm ölümsüzleri serbest bırakır."
+  },
+  "TM_DeathMark": {
+    "label": "Ölüm İşareti",
+    "description": "Kurbanı, hayatının gözlerinin önünden geçmesine neden olan bir lanetle işaretleyin. Lanetli kurbanlar odaklarını ve savaşma iradelerini kaybederek saldırı hızlarını düşürür. İşaretlenen hedefler Ölüm Oku'ndan daha fazla hasar alır. Mekanoidler üzerinde çalışmaz.\n\nMaksimum hedef: 4\nKullanım süresi: 3sn\nBekleme: 120sn\nMenzil: 34"
+  },
+  "TM_FogOfTorment": {
+    "label": "Azap Sisi",
+    "description": "İçindeki her canlı yaratığa acı ve ızdırap veren bir sis oluşturur. Sisin içindeki ölümsüzler yavaşça iyileşir ve sisten hiçbir ceza almazlar."
+  },
+  "TM_ConsumeCorpse": {
+    "label": "Ceset Tüket",
+    "description": "Mana rezervini yenilemek için bir cesedi veya ölümsüzü tüketir. Giysiler, eşyalar ve ekipman geride kalır, ancak cesede ait tüm malzemeler (et / deri) tüketilir.\n\nMana yenileme: %3\nMenzil: 50\nBekleme: 20sn\nKullanım süresi: 2 sn"
+  },
+  "TM_ConsumeCorpse_Mass": {
+    "label": "Toplu Ceset Tüketimi",
+    "description": "Manayı yenilemek için bir grup cesedi veya ölümsüzü tüketir. Giysiler, eşyalar ve ekipman geride kalır, ancak cesede ait tüm malzemeler (et/deri) tüketilir."
+  },
+  "TM_CorpseExplosion": {
+    "label": "Ceset Patlatma",
+    "description": "Kısa bir gecikmenin ardından bedenin patlaması için bir cesedin veya ölümsüzün içindeki kimyasal maddelerle gizemli enerjiyi karıştırır. Ekipman patlama tarafından otomatik olarak yok edilmez, ancak patlama sonucunda parçalanabilir.\n\nMana maliyeti: %20\nMenzil: 40\nBekleme: 10 sn\nKullanım süresi: 2 sn"
+  },
+  "TM_LichForm": {
+    "label": "Liç Formu",
+    "description": "Ölü Diriltici'yi ölümsüz bir varoluş ve gizemli güç kazanan bir Liç'e dönüştürür. Bir kez kullanıldıktan sonra geri dönüş yoktur.\n\nAvantajlar:\nMaksimum Mana: +50\nMana Yenilenmesi: +%50\nHastalıklara karşı doğal olmayan bağışıklık, hasara karşı direnç ve sağlık yenilenmesi kazanır; artık yiyeceğe veya dinlenmeye ihtiyaç duymaz.\nYetenek kazanır: uçuş\nYetenek kazanır: Ölüm Oku\n\nCezalar:\nArtık bakım, sosyal, hayvancılık, yangınla mücadele, sanat veya basit işlerle ilgili görevleri yapamaz.\nSavaş ve araştırma dışındaki tüm işlere karşı tutkusunu kaybeder.\nÖğrenme hızı %40 ve genel çalışma hızı %75 azalır.\nHareket hızı: -2,0 k/sn"
+  },
+  "TM_DeathBolt": {
+    "label": "Ölüm Oku",
+    "description": "Ölülerin acısını taşıyan güç yükleri fırlatır; patlama alanına yakalanan tüm canlılara şiddetli acı verir.\n\nPatlama yarıçapı: 1,6m\nBekleme: 15sn\nOk sayısı: 2\nMenzil: 40"
+  },
+  "TM_P_RayofHope": {
+    "label": "Umut Işığı",
+    "description": "Sürdürmek için 40 mana gerektirir ve mana yenilenmesini %30 azaltır. Tekrar kullanmak büyüyü kapatır. Bir müttefik her güçlendirme aldığında büyücü deneyim kazanır."
+  },
+  "TM_Heal": {
+    "label": "İyileştirme",
+    "description": "Hedefin yaralarını iyileştirmek için kutsal güç çağırır. Temel iyileştirme en fazla 3 yara için 8 can kazandırır. Eksik vücut parçalarını yeniden büyütemez."
+  },
+  "TM_Shield": {
+    "label": "Kalkan",
+    "description": "Paladini 50 saniye boyunca veya kalkan kırılana kadar hasardan korur.\n100'e kadar hasarı emer."
+  },
+  "TM_ValiantCharge": {
+    "label": "Yiğit Hücum",
+    "description": "Paladin bir meleğin kanatlarıyla uzak bir noktaya uçar ve inişte kutsal güçle yeri parçalar."
+  },
+  "TM_Overwhelm": {
+    "label": "Ezici Darbe",
+    "description": "Paladinden kutsal güç serbest bırakılarak yakındaki tüm yaratıkların fiziksel ve zihinsel duyularını alt üst eder."
+  },
+  "TM_HolyWrath": {
+    "label": "Kutsal Gazap",
+    "description": "Yeryüzüne kutsal gazap çağırır."
+  },
+  "TM_SpiritPossession": {
+    "label": "Ele Geçir",
+    "description": "Ölü ya da diri fiziksel bir bedeni ele geçirmek, ruh enerjisi kayıp hızını azaltır. Ölü bedenler veya hayvanlar serbestçe ele geçirilebilir ancak kendi başlarına ruh enerjisi üretmezler; yalnızca mevcut bir ruh taşıyıcısına sahip başka bir beden ruh enerjisi üretir. Ancak zaten dolu olan bir bedeni ele geçirmek daha zordur ve ele geçiren ruh, konağın orijinal ruhuyla mücadele edebilir. Ruhun hâlâ enerjisi varsa bedenden çıkıp tekrar gezgin bir ruha dönüşür. Ruh enerjisi tamamen tükenirse varlığı sona erer. Ruh bedenden ayrıldığında beden ilk hâline veya sahibine döner. Ruh enerjisi, fiziksel zarar vererek, Ruh Tüketme ile veya meditasyonla elde edilebilir. Başka bir piyonu ruh emerek öldürmek büyük miktarda ruh soğurur. Ele geçirilmiş piyonun bedeni doğal olarak iyileşmez; yaraları ve hastalıkları yalnızca ruh enerjisi aldığında iyileştirir."
+  },
+  "TM_SpiritDrain": {
+    "label": "Ruh Tüketme",
+    "description": "Başarılı bir emişten sonra ruh enerjisini tamamen yeniler. Bir gün boyunca hedefin hareket kabiliyetini ve bilincini %30 azaltır. İyileşmeden önce yeniden emmek hedefi 30 günlüğüne komaya sokar."
+  },
+  "TM_DistortSpirit": {
+    "label": "Ruhu Çarpıt (I)",
+    "description": "Geniş bir alandaki canlı piyonların ruhu ve bedeni arasındaki dengeyi bozar. Ruh çarpıtmasından etkilenen piyonlar tüm kaynaklardan %20 daha fazla hasar alır.\n\nMenzil: 35\nKullanım süresi: 3sn\nBekleme: 60sn"
+  },
+  "TM_SummonSpiritAnimalMass": {
+    "label": "Ruh Hayvanları",
+    "description": "Kısa bir süreliğine her hayvandan 1 ruh çağırır."
+  },
+  "TM_SpiritRally": {
+    "label": "Ruh Çağrısı (I)",
+    "description": "Yakın zamanda ölmüş piyonların ruhlarını bir ruh kurdu biçimine bürünüp büyücüye kısa süreliğine yardım etmeleri için çağırır. Ruh çağrısı yalnızca cesetlerin yakınında kullanıldığında etkilidir. Her ceset bir ruh doğurabilir.\n\nKullanım süresi: 2sn\nBekleme: 45sn"
+  },
+  "TM_SpiritStorm": {
+    "label": "Ruh Fırtınası",
+    "description": "Kayıp, kin ve intikam ruhlarını çeken bir ruh feneri oluşturun. Öfkeli ruh sürüsü hızla gerçekliği ve umudu süpüren bir girdaba dönüşür. Bu fırtınadaki kötücül ruhlar, acı çektirmek için canlıların ruhlarını arar. Ruh fırtınasının yönü oluşturulduktan sonra kısa bir süre kontrol edilebilir."
+  },
+  "TM_ControlSpiritStorm": {
+    "label": "Ruh Fırtınasını Yönet",
+    "description": "Ruh fırtınasını belirtilen konuma yönlendirir."
+  },
+  "TM_AdvancedHeal": {
+    "label": "İleri İyileştirme",
+    "description": "Hedefin yaralarını güçlü şekilde iyileştirmek için kutsal güç çağırır. Temel iyileştirme en fazla 3 yaraya 14 can kazandırır. Eksik vücut parçalarından kaynaklanan kanayan yaraları anında kapatır."
+  },
+  "TM_Purify": {
+    "label": "Arındırma",
+    "description": "Beden, zihin ve ruhtaki yara izlerini temizlemek için kutsal güç çağırır."
+  },
+  "TM_HealingCircle": {
+    "label": "İyileştirme Çemberi",
+    "description": "İçindeki dost piyonları iyileştiren bir ışık alanı oluşturur. Temel yetenek iyileştirilen her piyon için 1 yarayı 10 can kadar iyileştirir. Eksik vücut parçalarındaki yaralanmaları iyileştiremez.\n\nÇember yarıçapı: 3\nMenzil: 30"
+  },
+  "TM_BestowMight": {
+    "label": "Kudret Bahşet",
+    "description": "Tek bir hedefi kutsar ve fiziksel gücünü büyük ölçüde artırır.\n\nSüre: 30-40sn\nFiziksel kapasite: +%40\nFiziksel ihtiyaç: +%50\nAcı: -%40"
+  },
+  "TM_Resurrection": {
+    "label": "Diriltme",
+    "description": "Diriltme, yakın zamanda ölmüş bir piyonun hayatını geri getirir. Bu, rahip ve diriltilen piyon üzerinde muazzam bir stres yaratır ve her ikisi de güçleri geri gelene kadar birkaç gün boyunca zayıf düşer. Diriltmenin bir bedeli vardır; diriltilen piyon becerilerinin %20'sine kadarını kaybeder ve olumsuz sağlık durumları geliştirebilir."
+  },
+  "TM_PsionicAugmentation": {
+    "label": "Psiyonik Güçlendirme",
+    "description": "Psiyonik güç, zihinsel enerjinin kinetik veya potansiyel enerji biçiminde fiziksel tezahürüdür. Psiyonik, fiziksel eylemlerini güçlendirmek için bu gücü tüm bedenine yönlendirerek en verimli şekilde kullanabilir.\n\nİyi eğitimli bir psiyonik, psiyonik ve fiziksel gücün birleşimini kullanarak inanılmaz fiziksel başarılar elde edebilir. Psiyonik artırım ikinci bir doğa hâline gelir ve hem savaşta hem de savaş dışında doğal olarak gerçekleşir."
+  },
+  "TM_PsionicBarrier": {
+    "label": "Psiyonik Bariyer",
+    "description": "Psiyonik, kullanıcının etrafındaki küçük bir alanda kinetik enerjiyi iten zihinsel bir bariyer oluşturur. Bu yeteneğin kullanımı bariyeri sürdürmek için sürekli konsantrasyon gerektirir ve aktif olduğu sürece psiyonik başka hiçbir eylem gerçekleştiremez.\n\nBu yeteneği geliştirmek için 2 puan gerekir."
+  },
+  "TM_PsionicBarrier_Projected": {
+    "label": "Psiyonik Bariyer",
+    "description": "Psiyonik, kullanıcının etrafındaki küçük bir alanda kinetik enerjiyi iten zihinsel bir bariyer oluşturur. Bu yeteneğin kullanımı bariyeri sürdürmek için sürekli konsantrasyon gerektirir ve aktif olduğu sürece psiyonik başka hiçbir eylem gerçekleştiremez.\n\nBu bariyer belirli bir hedef konuma yansıtılabilir."
+  },
+  "TM_PsionicBlast": {
+    "label": "Psiyonik Patlama",
+    "description": "Fiziksel bir nesneyle çarpıştığında küçük bir patlama yaratan uçucu psiyonik enerji yansıtır. Psiyonikte ne kadar enerji bulunduğuna bağlı olarak en fazla beş patlama yansıtılabilir.\n\nKullanım süresi: 2sn\nBekleme: 12sn\nMenzil: 28"
+  },
+  "TM_PsionicDash": {
+    "label": "Psiyonik Atılma",
+    "description": "Psiyonik, vücudunu muazzam miktarda enerjiyle doldurur ve bunu kendini hızla hareket ettirmek için kullanır. Her adım şok enerji dalgaları yayar."
+  },
+  "TM_PsionicStorm": {
+    "label": "Psiyonik Fırtına",
+    "description": "Psiyonik tüm zihinsel bariyerlerini yıkarak dizginlenmemiş psiyonik gücünü serbest bırakır. Bu saldırının doğası gereği psiyonik muazzam miktarda enerji harcar ve saldırıyı takip eden süreçte psiyonik güç kullanamayarak savunmasız kalır."
+  },
+  "TM_RangerTraining": {
+    "label": "Kolcu Eğitimi",
+    "description": "Kolcunun mesleki beceri eğitimi. Her seviye, kolcunun ustalığını yansıtmak için kolcu özelliğini geliştirir.\n\nRütbeler:\nOrmancı: Hız +0,15 k/sn, Nişan alma gecikmesi -%15, Bağışıklık kazanımı +%20, Konforlu sıcaklık +/-10°C, Toksin duyarlılığı -%10\nHayvan evcilleştirme ve eğitme +%5, kasaplık hızı +%5, eritme ve inşaat hızı -%10\n\nAvcı: Hız +0,2 k/sn, Nişan alma gecikmesi -%20, Bağışıklık kazanımı +%25, Konforlu sıcaklık +/-15°C, Toksin duyarlılığı -%15\nHayvan evcilleştirme ve eğitme +%8, kasaplık hızı +%10, eritme ve inşaat hızı -%15\n\nGözcü: Hız +0,25 k/sn, Nişan alma gecikmesi -%30, Bağışıklık kazanımı +%30, Konforlu sıcaklık +/-18°C, Toksin duyarlılığı -%20\nHayvan evcilleştirme ve eğitme +%10, kasaplık hızı +%15, eritme ve inşaat hızı -%18\n\nKolcu: Hız +0,3 k/sn, Nişan alma gecikmesi -%40, Bağışıklık kazanımı +%35, Konforlu sıcaklık +/-25°C, Toksin duyarlılığı -%25\nHayvan evcilleştirme ve eğitme +%12, kasaplık hızı +%20, eritme ve inşaat hızı -%20"
+  },
+  "TM_BowTraining": {
+    "label": "Yay Eğitimi",
+    "description": "Yay kullanırken hasarı ve isabeti artıran eğitim.\n\nSeviye 0: İşitme ve görme +%20, yay hasarı +%20\nSeviye 1: İşitme ve görme +%40, yay hasarı +%40\nSeviye 2: İşitme ve görme +%60, Solunum +%15, yay hasarı +%60\nSeviye 3: İşitme ve görme +%80, Solunum +%25, Kan filtrasyonu +%10, yay hasarı +%80"
+  },
+  "TM_PoisonTrap": {
+    "label": "Zehirli Tuzak",
+    "description": "Kolcu, ahşap bir tuzak kurmak için bir doz druid zehri kullanır. Tuzaklar süresiz olarak etkin kalır, ancak kolcu aynı anda yalnızca sınırlı sayıda tuzak yerleştirebilir.\n\nZehre yakalanan düşmanlar her 0,66 saniyede 1-8 hasar alır. Zehir kurbanları da yavaşlatır. Hayvanlar bu tuzakları asla tetiklemez."
+  },
+  "TM_AnimalFriend": {
+    "label": "Hayvan Bağı",
+    "description": "Vahşi doğada evinde gibi olan kolcu, vahşi yaratıklarla bağ kurabilir.\n\nKolcular yalnızca tek bir bağ kurabilir ve bu bağı sürdürmek kolcunun maksimum dayanıklılığını 30 azaltır; yeni bir bağ kurmak mevcut bağı koparır ve bağı kopan hayvanın büyük olasılıkla sonsuza dek gitmesine neden olur.\n\nFiziksel kapasite artışı yalnızca bağlı hayvanlar için geçerlidir; karşılığında bağlı hayvan, yapabileceği her konuda kolcuya yardımcı olur.\nBağ, bu yetenek bağlı yaratık üzerinde kullanılarak kaldırılabilir."
+  },
+  "TM_ArrowStorm": {
+    "label": "Ok Yağmuru",
+    "description": "Hedefe 5 okluk bir yaylım atışı yapın.\nMenzil: 32"
+  },
+  "TM_ShadowWalk": {
+    "label": "Gölge Yürüyüşü",
+    "description": "Başka bir piyonun gölgesinde anında belirivermek için fark edilmeden hareket edin."
+  },
+  "TM_ShadowStrike": {
+    "label": "Gölge Darbesi",
+    "description": "Saldırganı anında hedefin arkasına taşır ve tek bir hedefe yıkıcı bir saldırı indirir. Saldırgan 5 saniye boyunca hız kazanır. Saldırgan 5 saniye sonra saldırıyı başlattığı konuma geri döner. Bu saldırı 3 kat hasar veren kritik vuruşlar yapabilir - silah ağırlaştıkça şans azalır. Menzilli silahlar asla kritik vuruş yapmaz."
+  },
+  "TM_Nightshade": {
+    "label": "Gece Gölgesi",
+    "description": "Silahlarınıza veya mermilerinize gece gölgesi toksini sürün. Her saldırı bir miktar gece gölgesi toksini bulaştırır. Menzilli saldırılar toksini yakın dövüş saldırılarına göre %40 daha etkili uygular. Etkilenen kurbanlar halüsinasyon ve nefes darlığı çeker, toksisite seviyesi ciddileşirse organ hasarı alabilirler.\n\nBu yetenek sürdürmek için 30 dayanıklılık gerektirir ve dayanıklılık yenilenmesini %50 azaltır."
+  },
+  "TM_VeilOfShadows": {
+    "label": "Gölgeler Perdesi",
+    "description": "Kullananı ve çevredeki alanı duman ve gölgelerle saran bir karışım fırlatın. Kullanan Gölge Pelerini (görünmezlik) kazanır. Gölge bulutu otomatik hedefleme sistemlerini engeller ve menzilli saldırıların isabetini %60 azaltır."
+  },
+  "TM_Totems": {
+    "label": "Totemler",
+    "description": "Totemler, bir elemental ruhu fiziksel dünyaya bağlayarak totemin yakınındaki nesneleri etkilemesine olanak tanıyan bir büyü biçimidir. Bu yetenek tüm totem türleri üzerindeki kontrolü artırır."
+  },
+  "TM_SummonTotemLightning": {
+    "label": "Totem: Yıldırım",
+    "description": "Hedef alanda bir yıldırım totemi oluşturur. 1 oyun saati sürer ve her 2-3 saniyede bir 40 metre yarıçapındaki düşmanlara elektrik boşaltır."
+  },
+  "TM_SummonTotemEarth": {
+    "label": "Totem: Toprak",
+    "description": "Hedef alanda bir toprak totemi oluşturur. 1 oyun saati sürer ve her 3-4 saniyede bir 5 kare içindeki tüm piyonları sendeleten sarsıntılar yayar."
+  },
+  "TM_SummonTotemHealing": {
+    "label": "Totem: İyileştirme",
+    "description": "Hedef konumda bir iyileştirme totemi oluşturur. 1 oyun saati sürer ve yakındaki piyonları düzenli olarak iyileştirir."
+  },
+  "TM_ChainLightning": {
+    "label": "Zincirleme Yıldırım",
+    "description": "İlk hedefine çarptıktan sonra dallanan güçlü bir yıldırım boşalması."
+  },
+  "TM_Enrage": {
+    "label": "Öfkelendir",
+    "description": "Hedefe, duygularının (ruh hâlinin) savaş öfkesi için yakıt olmasını sağlayan bir büyü yapar. Tüm duygular tükendiğinde büyü kendiliğinden söner. Zihni açıksa düşman hedefler anında çılgına döner.\n\nÖfkelenmiş piyon gelişmiş hareket ve el hâkimiyeti ile artırılmış acı direnci kazanır, sersemletilemez ve yakın dövüş hasarı öfke gücüne eşit bir yüzde kadar artar (%20-50 hasar bonusu)."
+  },
+  "TM_Hex": {
+    "label": "Uğursuzluk",
+    "description": "Uğursuzluk (I) - piyonlara uğursuzluk yükler, lanetli hedeflere ek etkiler uygulanabilir. 6 oyun saati sonra geçer.\n\nMaksimum hedef sayısı: 4\nYarıçap: 3\nMenzil: 36\nHazırlık: 1 sn."
+  },
+  "TM_Hex_Pain": {
+    "label": "Acı (Uğursuzluk)",
+    "description": "Uğursuzluk altındaki tüm piyonlar şiddetli acı hisseder."
+  },
+  "TM_Hex_CriticalFail": {
+    "label": "Kritik Başarısızlık (Uğursuzluk)",
+    "description": "Uğursuzluk altındaki tüm hedeflere aşırı şanssızlık getiren kısa süreli bir lanet uygular."
+  },
+  "TM_Hex_MentalAssault": {
+    "label": "Zihinsel Baskı (Uğursuzluk)",
+    "description": "Uğursuzluk altındaki tüm hedeflerin dramatik ve muhtemelen ezici bir duygu patlaması yaşamasına neden olur."
+  },
+  "TM_SpiritWolves": {
+    "label": "Ruh Kurtları",
+    "description": "Bir ruh kurdu sürüsü çağırır. Ruh kurtları zırhı yok sayan ve sersemleten zihinsel hasar verir.\n\nMenzil: 50\nHazırlık: 3 saniye\nBekleme: 120 saniye"
+  },
+  "TM_GuardianSpirit": {
+    "label": "Koruyucu Ruh",
+    "description": "Bir koruyucu ruh çağırır. Koruyucu ruhlar benzersiz güçlere ve yeteneklere sahip kudretli hayvanlar olarak tezahür eder.\n\nAyı Ruhu - korumayı ve metaneti simgeler; bu tehlikeli yaratığı görmezden gelmeyi düşünen herkese meydan okuyan bir kükreme çıkarır.\n\nFiravun Faresi Ruhu - kurnazlığı ve çevikliği simgeler; ölümcül bir gizli saldırı gerçekleştirmek için ruhlar diyarından süzülüp geçebilir.\n\nKuzgun Ruhu - büyüyü ve sezgiyi simgeler; düşmanlara lanet okur ve efendisinin bilgeliğini artırır.\n\nBir kez belirlendikten sonra koruyucu ruhun türü aynı kalır, ancak bir ruh bağlama parşömeni ile zorla değiştirilebilir."
+  },
+  "TM_DismissGuardianSpirit": {
+    "label": "Koruyucu Ruhu Gönder",
+    "description": "Koruyucu ruhu ruhlar diyarına dönmesi için serbest bırakır."
+  },
+  "TM_SniperFocus": {
+    "label": "Keskin Nişancı Eğitimi",
+    "description": "Keskin nişancının tekniğini ve statüsünü geliştiren eğitim. Her seviye, ustalık düzeyini yansıtmak için keskin nişancı özelliğini günceller.\n\nSeviyeler:\nNişancı: Hız +0,1 k/sn, Nişan alma gecikmesi -%10, Atış isabeti +%2, Çalışma ve araştırma hızı -%10, Hayvan evcilleştirme ve eğitme -%10\nKeskin Nişancı: Hız +0,15 k/sn, Nişan alma gecikmesi -%15, Atış isabeti +%4, Çalışma ve araştırma hızı -%13, Hayvan evcilleştirme ve eğitme -%13\nUsta Keskin Nişancı: Hız +0,2 k/sn, Nişan alma gecikmesi -%22, Atış isabeti +%6, Çalışma ve araştırma hızı -%15, Hayvan evcilleştirme ve eğitme -%15\nEfsanevi Keskin Nişancı: Hız +0,25 k/sn, Nişan alma gecikmesi -%30, Atış isabeti +%8, Çalışma ve araştırma hızı -%16, Hayvan evcilleştirme ve eğitme -%16"
+  },
+  "TM_Headshot": {
+    "label": "Kafadan Vuruş",
+    "description": "Baş veya kalp gibi hayati bir vücut parçasını hedef alan ölümcül atış. Hem insansılarda hem de insansı olmayanlarda etkilidir. Hayati organlarını koruyan kalın zırha sahip hedeflere karşı başarı şansı azalır."
+  },
+  "TM_DisablingShot": {
+    "label": "Etkisizleştirici Atış",
+    "description": "Rakibi öldürmek yerine devre dışı bırakmayı amaçlayan bir atış. Keskin nişancı, hedefi kısa süreliğine felç eden elektrik boşalması yayan ölümcül olmayan mermiler ateşler. Zırhlı hedefler etkilenmez.\n\nMenzil: 20\nAtış gecikmesi: 2,5sn\nYenilenme: 45sn"
+  },
+  "TM_AntiArmor": {
+    "label": "Zırh Delici",
+    "description": "Keskin nişancı özel durumlar için zırh delici mermiler taşır. Bu mühimmat parçalandığında temas ettiği her türlü zırhı parçalayan nanitler salar. Zırhsız hedeflere karşı görece etkisizdir ancak diğer her şeye çift hasar verir."
+  },
+  "TM_ShadowSlayer": {
+    "label": "Gölge Katili",
+    "description": "Deneyimli bir keskin nişancı gizlilik ve konumlanmada uzmandır ve saldırmak için doğru zamanı ve yeri bilir.\n\nGölge katili gizlenme alanı uzun süreli bir görünmezlik biçimidir. Sıradan gizlenme teknolojisinin aksine, bu gizlilik alanı büyük ölçüde öngörücü kamuflaja dayanır ve kullanıcı hızlı veya şiddetli eylemler gerçekleştirdiğinde (silah ateşlemek gibi) hızla kaybolur."
+  },
+  "TM_Heater": {
+    "label": "Büyülü Isıtıcı",
+    "description": "Ateş Diyarına bir geçit açarak sınırlı bir alanda sürekli sıcaklık sağlar. Büyücünün konsantrasyonunu gerektirir - maksimum mana rezervini 25 birim azaltır."
+  },
+  "TM_DismissHeater": {
+    "label": "Isıtıcıyı Dağıt",
+    "description": "Büyülü ısıtıcıyı dağıtır."
+  },
+  "TM_Cooler": {
+    "label": "Buz Çekirdeği",
+    "description": "Buz Uçurumuna bir geçit açarak sonsuz soğuk bir bölge yaratır. Büyücünün sürekli kontrolünü gerektirir - mana rezervini 25 birim azaltır."
+  },
+  "TM_DismissCooler": {
+    "label": "Soğutucuyu Dağıt",
+    "description": "Büyülü soğutucuyu dağıtır."
+  },
+  "TM_AetherBreeze": {
+    "label": "Eter Esintisi",
+    "description": "Zemine, mana akışlarını seçilen yönde 6 hücre boyunca sürekli iten ve tükenmiş hava ceplerini dengeleyen rünlü bir eter dolaşım düğümü çağırır. Kapalı dağ tünellerini havalandırmak ve elektriksiz eter değirmenlerini döndürmek için idealdir. Sürdürüldüğü sürece 15 azami mana ayırır."
+  },
+  "TM_DismissAetherBreeze": {
+    "label": "Eter Esintisini Dağıt",
+    "description": "Sürdürülen eter esintisi düğümünü dağıtır ve ayrılmış manayı serbest bırakır."
+  },
+  "TM_PowerNode": {
+    "label": "Arkana Enerji Düğümü",
+    "description": "Elektrik boşalmaları biçiminde büyülü enerji yayan bir odak noktası oluşturur. Makinelere güç sağlayabilir. Büyücüden sürekli besleme gerektirir - maksimum manayı 25 ve yenilenme hızını %25 azaltır."
+  },
+  "TM_DismissPowerNode": {
+    "label": "Enerji Düğümünü Dağıt",
+    "description": "Arkana enerji düğümünü dağıtır."
+  },
+  "TM_Sunlight": {
+    "label": "Güneş Feneri",
+    "description": "Bitkilerin büyümesi için yeterli bir güneş ışığı kaynağı oluşturur. Büyücünün sürekli konsantrasyonunu gerektirir - maksimum mana rezervini 40 ve yenilenme hızını %40 azaltır."
+  },
+  "TM_DismissSunlight": {
+    "label": "Güneş Işığını Dağıt",
+    "description": "Güneş ışığını dağıtır."
+  },
+  "TM_DryGround": {
+    "label": "Toprağı Kurut",
+    "description": "Toprağı ısıyla doldurarak bir toprak parçasındaki nemin çoğunu buharlaştırır. Yalnızca çamurlu toprakta çalışır."
+  },
+  "TM_WetGround": {
+    "label": "Toprağı Nemlendir",
+    "description": "Kumu suyla doldurarak kullanılabilir toprak oluşturur."
+  },
+  "TM_ChargeBattery": {
+    "label": "Pili Şarj Et",
+    "description": "Büyülü enerjiyi elektrik enerjisine dönüştürür. Bu büyü yalnızca piller üzerinde kullanılabilir. 400 birim enerji üretir."
+  },
+  "TM_SmokeCloud": {
+    "label": "Duman Bulutu",
+    "description": "Alanı geçici olarak gizleyen bir duman perdesi oluşturmak için havadaki su ve kir parçacıklarını çeker ve tutuşturur."
+  },
+  "TM_Extinguish": {
+    "label": "Söndürme",
+    "description": "Hedef konumdan ateş elementini uzaklaştırarak istenmeyen yangınları anında söndürür."
+  },
+  "TM_EMP": {
+    "label": "EMP",
+    "description": "Hedef alanda bir elektromanyetik darbe patlaması oluşturarak mekanoidleri kısa süreliğine devre dışı bırakır."
+  },
+  "TM_TransferMana": {
+    "label": "Mana Aktarımı",
+    "description": "Bir büyücüden diğerine büyülü enerji aktarır. Büyücü olmayan alıcılar kısa süreliğine önemli, ancak rastgele fiziksel güçlendirme alırlar. Aşırı seviyelerde zararlı, hatta ölümcül olabilir."
+  },
+  "TM_SiphonMana": {
+    "label": "Mana Sifonu",
+    "description": "Başka bir büyücüden büyülü enerji çeker. Büyücü olmayan alıcıların bunun yerine fiziksel kapasiteleri tükenir. Çok fazla yaşam gücü çekilirse ölümcül olabilir."
+  },
+  "TM_ManaShield": {
+    "label": "Mana Kalkanı",
+    "description": "Gücünü büyücünün manasından alan koruyucu bir bariyer çağırır. Hasar emilim oranı 1 hasar başına 1 manadır. Büyücünün saldırıyı emecek yeterli manası olmadığında bariyer kırılır.\n\nBir bariyer aktifken büyüyü kullanmak bariyeri kaldırır. Kalkan kemerleriyle birlikte kullanılabilir. Hiçbir tür büyü yapımına engel olmaz."
+  },
+  "TM_ArcaneBarrier": {
+    "label": "Arkana Bariyeri",
+    "description": "Seçilen konumda büyücüye göre yatay olarak hizalanmış büyülü bir engel oluşturur. Bariyer 60 saniye dayanır."
+  },
+  "TM_Flight": {
+    "label": "Uçuş",
+    "description": "Hedef konuma hızla uçun."
+  },
+  "TM_FertileLands": {
+    "label": "Verimli Topraklar",
+    "description": "Bir toprak parçasını druid gücüyle doldurarak verimliliğini artırır. Bu yetenek sürdürülmelidir ve mana yenilenmesini %40 azaltır. Druid tek bir alanla sınırlıdır."
+  },
+  "TM_DismissFertileLands": {
+    "label": "Verimli Toprakları Sonlandır",
+    "description": "Toprağı verimli kılan gücü serbest bırakır."
+  },
+  "TM_SpellMending": {
+    "label": "Büyülü Onarım",
+    "description": "Bir kişiye ekipmanını moleküler düzeyde yavaşça yeniden yapılandıran bir büyü yapar. Büyülü onarım, yeniden yapılandırmayı gerçekleştirmek amacıyla kullanan kişiden \"anıları\" çıkarmak için ekipmanın giyilmesini gerektirir. Bu, etkilenen piyon üzerinde fiziksel bir yük oluşturur ve fiziksel faaliyetlerini yavaşlatır. Büyülü onarım birkaç saat sonra dağılır."
+  },
+  "TM_CauterizeWound": {
+    "label": "Yara Dağlama",
+    "description": "Ateş büyücüsü, bir hastadaki yaraları anında dağlamak için elemental ateş çağırır. Ancak bu işlem büyük olasılıkla yanık izleri bırakır."
+  },
+  "TM_TeachMagic": {
+    "label": "Büyü Eğitmenliği",
+    "description": "Büyü becerisini artırmak için daha düşük seviyeli bir büyücüye rehberlik eder.\n\nRehberlik edilen büyücüler sınıf deneyimi kazanır. Kazanılan deneyim miktarı, sosyal statüye ve iki büyücü arasındaki seviye farkına bağlıdır."
+  },
+  "TM_TeachMight": {
+    "label": "Savaş Eğitimi",
+    "description": "Savaş ustalığını artırmak için daha düşük seviyeli bir savaşçıyı eğitin.\n\nEğitilen savaşçılar sınıf deneyimi kazanır. Kazanılan deneyim miktarı, sosyal statüye ve iki savaşçı arasındaki seviye farkına bağlıdır."
+  },
+  "TM_Blur": {
+    "label": "Bulanıklık",
+    "description": "Büyücünün etrafındaki ışığı bozarak tüm saldırılardan kaçınmak için ek %20 şans sağlar. Sürdürmek için 20 mana gerektirir. Tekrar kullanmak bulanıklığı devre dışı bırakır."
+  },
+  "TM_BlankMind": {
+    "label": "Boş Zihin",
+    "description": "Bir piyonun anılarını siler ve onu herhangi bir zihinsel durumdan çıkarır, ancak düşüncelerini toparlarken kısa süreli bir kafa karışıklığına neden olur. Düşmanlar üzerinde kullanıldığında zihinsel donma uygulayarak düşmanı kısa süreliğine sersemletir.\n\nAlan etkisi yalnızca birincil hedef dost olmayan bir piyon olduğunda uygulanır. Dost piyonlar hem iyi hem de kötü anılarını kaybeder."
+  },
+  "TM_DirtDevil": {
+    "label": "Toz Şeytanı",
+    "description": "Kiri ve enkazı arayıp buharlaştıran küçük bir vakum elementali oluşturun."
+  },
+  "TM_MechaniteReprogramming": {
+    "label": "Mekanit Yeniden Programlama",
+    "description": "Konağın biyolojik sistemleriyle uyum sağlamaları için lifli veya duyusal mekanitleri yeniden programlar. Sonuç, mekanitler aktifken konak üzerindeki yükü önemli ölçüde azaltır."
+  },
+  "TM_ArcaneBolt": {
+    "label": "Arkana Oku",
+    "description": "Ham arkana enerjisinden bir ok fırlatır. Bu yetenek, büyücünün büyü seviyesine bağlı olarak zamanla güçlenir.\n\nArkana Oku büyünün işlenmemiş doğası nedeniyle verimsizdir, ancak şiddet uygulayabilen herhangi bir büyücü tarafından öğrenilip kullanılabilir."
+  },
+  "TM_ThrowingKnife": {
+    "label": "Fırlatma Bıçağı",
+    "description": "Kuşanılan herhangi bir silah sistemini tamamlamak üzere tasarlanmış, gizli bir fırlatma bıçağı kullanan menzilli saldırı."
+  },
+  "TM_PommelStrike": {
+    "label": "Kabza Vuruşu",
+    "description": "Küçük hasar veren ve hedefi kısa süreliğine sersemleten ölümcül olmayan bir yakın dövüş saldırısı.\n\nBu yetenek hedef piyonu anında yere serebilir; hedef ne kadar çok acı çekiyorsa darbenin sersemletmek yerine yere serme olasılığı o kadar artar.\n\nOtomatik kullanım yalnızca hedefin bu saldırıyla yere serilme şansı %80 veya daha yüksek olduğunda tetiklenir."
+  },
+  "TM_LightningTrap": {
+    "label": "Yıldırım Tuzağı",
+    "description": "Elemental yıldırım sertleştirilmiş bir arkana kabuğu içinde şarj edilir ve tuzak olarak yerleştirilir. Büyüyü etkinleştiren gizemli iplikler tuzağın etrafına uzanır ve düşmanlar tarafından rahatsız edildiğinde tetiklenir. Tuzaklar süresiz dayanır, ancak bir büyücü yalnızca tek bir tuzak sürdürebilir."
+  },
+  "TM_DismissLightningTrap": {
+    "label": "Tuzağı Dağıt",
+    "description": "Yıldırım tuzağını dağıtır."
+  },
+  "TM_Invisibility": {
+    "label": "Görünmezlik",
+    "description": "20 saniyeliğine görünmez olun. Herhangi bir açık etkileşim büyüyü anında bozar. Büyücüyü tüm düşman hedeflerinden temizler."
+  },
+  "TM_BriarPatch": {
+    "label": "Dikenli Çalı",
+    "description": "Dikenli sarmaşıklardan oluşan bir tehlike yaratır. Etkilenen alan üzerindeki her türlü hareket yavaşlar ve dikenli çalılıkların içinden geçen yaratıklar küçük hasar alabilir."
+  },
+  "TM_MageLight": {
+    "label": "Büyü Işığı",
+    "description": "Karanlığı kovan küçük bir ışık küresi oluşturur. Büyü ışığı büyüyü yapan büyücünün yakınında kalır. Bu büyünün 10 mana ve %5 mana yenilenmesi bakım maliyeti vardır.\n\nIşık %20 görüş bonusu verir; bu bonustan yalnızca büyücü yararlanır.\n\nBüyü ışığı, bu yetenek büyücü üzerinde kullanılarak dağıtılabilir."
+  },
+  "TM_Legion": {
+    "label": "Ödünç Al",
+    "description": "Başka bir savaşçının yeteneğini kopyalar. Kopyalanan yeteneğin tüm bonusları ve kısıtlamaları geçerlidir. Aynı anda yalnızca tek bir yetenek saklanabilir."
+  },
+  "TM_TempestStrike": {
+    "label": "Fırtına Darbesi",
+    "description": "Art arda hızla birden fazla saldırı başlatın. Her saldırı 20 dayanıklılık tüketir. Fırtına Darbesi, savaşçının yeterli dayanıklılığı kalmadığında veya 5 saldırıdan sonra sona erer.\n\nYakın dövüş silahları enerji bıçakları üretir.\n\nBu saldırı yalnızca kuşanılan silah normalde kullanım sonrası tüketilmediğinde çalışır."
+  },
+  "TM_Ignite": {
+    "label": "Tutuşturma",
+    "description": "Bir odak noktasında muazzam miktarda ısı toplar ve ardından serbest bırakır. Açığa çıkan ısı yakındaki yaratıkları tutuşturabilir ve cesetleri her zaman ateşe verir. Ayrıca kapalı alanlarda oda sıcaklığını da önemli ölçüde artırır."
+  },
+  "TM_SnapFreeze": {
+    "label": "Ani Dondurma",
+    "description": "Bir odak noktasındaki neredeyse tüm ısıyı uzaklaştırarak canlı nesnelerin aniden donmasına neden olur. Yaratıklar donma ısırığından etkilenebilir ve bitkilerin çoğu ölür. Isının uzaklaştırılması ayrıca kapalı alanlarda oda sıcaklığını da ciddi şekilde düşürür."
+  },
+  "TM_Discord": {
+    "label": "Uyumsuzluk",
+    "description": "Kurbanın duyularını keskin ve kaotik sinyallerle sürekli bombardımana tutan yönlendirmeli bir yetenek. Bu duyusal aşırı yüklenme hedefin zihinsel istikrarını giderek zayıflatır ve sonunda zihinsel dengesini tamamen çökertir. Etki her yeni darbeyle daha da güçlenir.\n\nSonuçları arasında baş dönmesi, mide bulantısı, görme ve işitme kaybı, kusma, dostu düşmandan ayırt edememe, matematik yapamama, diğer piyonlardan hoşlanmama, motor beceri kaybı, akıl kaybı, siyaset tartışma dürtüsü, kriz, beyin kanaması ve kafatası patlaması bulunur. Dost piyonları hedef alırken sonuçlar farklılık gösterebilir. Kullanmadan önce terapist kanalınıza danışın."
+  },
+  "TM_MagicWardrobe": {
+    "label": "Büyülü Gardırop",
+    "description": "Giyilen tüm kıyafetleri boyutsal bir cebe yerleştirmeye olanak tanıyan basit bir yetenek. Tekrar kullanıldığında kayıtlı takım geri giyilir ve mevcut kıyafetler onun yerini alır. Yalnızca giysilerle çalışır: silahlar ve elde tutulan eşyalar bu şekilde saklanamaz. Ekipman setleri arasında hızla geçiş yapmak için kullanışlıdır."
+  },
+  "TM_HeatShield": {
+    "label": "Isı Kalkanı",
+    "description": "Müttefiklerin üzerine ısı hasarına karşı %75 ek koruma sağlayan ve tutuşmayı önleyen bir ısı bariyeri yerleştirir. En fazla 6 hedefi etkiler ve yaklaşık 30 saniye sürer."
+  },
+  "TM_AlterStorm": {
+    "label": "Değişken Fırtına",
+    "description": "Yeni koşullar oluşturmak için havayı değiştirir. Yağmurlu fırtınalar iyileştirici yağmura dönüşür. Kar dolu fırtınasına dönüşür. Dolu fırtınası, doluyu haritadaki düşmanlara yönlendirerek kısmen kontrol edilebilir; ancak bu hava olayı bir kez başladığında kendi seyrini tamamlamalıdır ve yağmur getiren tarafından etkilenemez."
+  },
+  "TM_Explosion": {
+    "label": "Patlama!",
+    "description": "Işıkla sarılı karanlık, geceyle bürünmüş çılgın alev, kızıl iblislerin adına kökeninin çöküşü tezahür etsin. Önüme yıkımın çiçek açan krallığında gizli gücün kökünü çağır. Patlama!"
+  },
+  "TM_Taunt": {
+    "label": "Kışkırtma",
+    "description": "Yakındaki hedefleri bu piyona saldırmaları için kışkırtır."
+  },
+  "TM_ShieldOther": {
+    "label": "Kalkan",
+    "description": "Hedefi 60 saniye boyunca veya kalkan kırılana kadar hasardan korur.\n80'e kadar hasarı emer.\nKalkan, büyücünün her seviyesi için 0,5 ek hasar emer."
+  },
+  "TM_SummonMinion": {
+    "label": "Hizmetkâr Çağır",
+    "description": "Günlük görevlerde yardımcı olmaları için hizmetkârlar çağırın."
+  },
+  "TM_DismissMinion": {
+    "label": "Hizmetkârı Gönder",
+    "description": "Çağrılmış bir hizmetkârı geri gönderir."
+  },
+  "TM_SummonPylon": {
+    "label": "Savunma Pilonu Çağır",
+    "description": "Fiziksel bir konuma bağlı otomatik bir savunma kulesi oluşturmak için büyülü enerjiyi çağırıp tezahür ettirir. Kule, arkana akımını ham enerji patlamaları yayan bir odak noktasına yönlendirir. Kuleyi fiziksel dünyada tutan bağ dağıldığında, kule zararsızca büyülü enerjiye geri dönüşür. Kule yok edilirse bu olay çok daha yıkıcı olabilir."
+  },
+  "TM_SummonExplosive": {
+    "label": "Mayın Çağır",
+    "description": "Sıkıştırılmış, ham manadan bir mayın yaratır ve onu fiziksel bir konuma bağlar. Mayını tutan bağın enerjisi tükendiğinde mayın zararsızca dağılır."
+  },
+  "TM_SummonElemental": {
+    "label": "Elemental Çağır",
+    "description": "Düşmanlarınızı ezmek için güç düzleminden devasa bir elemental çağırır. Bu yaratıklar bir bölgeyi savunur ve yakında düşman varsa derhal çatışmaya girerler. Ancak düşman yoksa oldukça çabuk sıkılırlar ve çağrıldıkları konumdan uzaklaşıp gezinirler. \"Taşıma\" veya \"temizleme\" gibi işlerle uğraşmazlar, çünkü bunlar aşağı varlıkların işidir. Çağırma büyüsünün doğası gereği elemental bu diyarda yalnızca kısa bir süre var olabilir. Element türü rastgeledir."
+  },
+  "TM_SummonPoppi": {
+    "label": "Poppi Çağır",
+    "description": "Deliliğin kapılarından doğrudan vahşi bir Poppi sürüsü çağırın. Bu Poppi sürüsü kudurmuştur ve açgözlülükle düşman saflarına atılır."
+  },
+  "TM_PistolSpec": {
+    "label": "Tabanca Uzmanlığı",
+    "description": "Tabanca Uzmanlığı.\n\nBu uzmanlık tabancaların tüm özelliklerini geliştirir: isabet, hasar, atış gecikmesi, mermi sayısı, menzil ve daha fazlası. Bir süper asker kendi uzmanlık kategorisindeki bir silahı kuşandığında otomatik olarak uygulanır. Bu tür silahlar eşya adından sonra \"++\" işaretiyle belirtilir.\n\nUygun bir tabanca kuşanan süper asker benzersiz bir \"çift atış\" tekniği kazanır: bazen bekleme süresini yok sayıp hemen yeni bir seri başlatır. Bu etki tetiklendiğinde dayanıklılık harcar."
+  },
+  "TM_PistolWhip": {
+    "label": "Kabza Darbesi",
+    "description": "Tabanca kabzasını künt bir silah olarak kullanan ani bir saldırı; başarılı saldırılar hedefi sersemleterek kısa süreliğine şaşırtır ve silahsızlandırabilir."
+  },
+  "TM_RifleSpec": {
+    "label": "Tüfek Uzmanlığı",
+    "description": "Tüfek Uzmanlığı.\n\nBu uzmanlık tüfeklerin tüm özelliklerini geliştirir: isabet, hasar, atış gecikmesi, mermi sayısı, menzil ve daha fazlası. Bir süper asker kendi uzmanlık kategorisindeki bir silahı kuşandığında otomatik olarak uygulanır. Bu tür silahlar eşya adından sonra \"++\" işaretiyle belirtilir."
+  },
+  "TM_SuppressingFire": {
+    "label": "Bastırma Ateşi",
+    "description": "Düşman mevzilerini mermi yağmuruyla bastırın."
+  },
+  "TM_Mk203GL": {
+    "label": "Mk203 Namlu Altı Bombaatar",
+    "description": "Mk203 namlu altı bombaatarı kullanarak bir el bombası fırlatır."
+  },
+  "TM_ShotgunSpec": {
+    "label": "Pompalı Uzmanlığı",
+    "description": "Silah Uzmanlığı: Pompalı Tüfek\n\nBu uzmanlık pompalı tüfeklerin tüm özelliklerini geliştirir: isabet, hasar, atış gecikmesi, atış sayısı, menzil ve daha fazlası.\nSilah uzmanlığı, bir süper asker kendi uzmanlık kategorisindeki bir silahı kuşandığında otomatik olarak uygulanır. Uzmanlaşmış silahlar eşya adından sonra \"++\" ile işaretlenir."
+  },
+  "TM_Buckshot": {
+    "label": "Saçma",
+    "description": "Birden fazla saçma ateşleyen bir pompalı fişeği. Atılan saçma miktarı kısa mesafede yıkıcı olabilir, ancak hızla dağılır."
+  },
+  "TM_BreachingCharge": {
+    "label": "Giriş Patlayıcısı",
+    "description": "Özellikle yapılara ve sıkışık düşman gruplarına karşı etkili olan özel bir patlayıcı fırlatır. Yapılara 30 kat hasar verir."
+  },
+  "TM_CQC": {
+    "label": "Yakın Çatışma",
+    "description": "Yakın çatışma eğitimi, askerin kısa mesafedeki bir düşmana hızlı ve akıcı bir şekilde acımasız bir darbe serisi indirmesini sağlar."
+  },
+  "TM_FirstAid": {
+    "label": "İlk Yardım",
+    "description": "Süper asker, serumdan edindiği genetik geliştirmeler sayesinde kendine ilk yardım uygulayabilir. Bu yetenek, yaraları hızla tedavi etmek için enerjiyi bilinçli olarak yönlendirmesine olanak tanır. Uzuv kaybı gibi ağır yaralanmalarda etkisizdir."
+  },
+  "TM_60mmMortar": {
+    "label": "60mm Havan",
+    "description": "Kişisel bir havan sistemiyle çatışma başlamadan önce düşman hedeflerini yumuşatın. 60mm havan bir süper asker tarafından kolayca taşınabilir ve 3 atışlık dolaylı ateş açmak üzere hızla kurulabilir."
+  },
+  "TM_GearRepair": {
+    "label": "Teçhizat Onarımı",
+    "description": "Sürdürülebilir savaş yeteneği olan teçhizat onarımını etkinleştirir veya devre dışı bırakır - kuşanılan kıyafet ve silahları yavaşça onarır. Sürdürmek için 20 dayanıklılık gerektirir."
+  },
+  "TM_InnerHealing": {
+    "label": "İçsel İyileşme",
+    "description": "Sürdürülebilir savaş yeteneği olan içsel iyileşmeyi etkinleştirir veya devre dışı bırakır - iyileşme hızını ve hastalıklara karşı bağışıklığı artırmak için fiziksel enerjiyi feda eder. Sürdürmek için 10 dayanıklılık gerektirir."
+  },
+  "TM_HeavyBlow": {
+    "label": "Ağır Darbe",
+    "description": "Sürdürülebilir savaş yeteneği olan ağır darbeyi etkinleştirir veya devre dışı bırakır - tüm saldırılardan gelen hasarı %20 artırır. Sürdürmek için 30 dayanıklılık gerektirir."
+  },
+  "TM_StrongBack": {
+    "label": "Güçlü Sırt",
+    "description": "Sürdürülebilir savaş yeteneği olan güçlü sırtı etkinleştirir veya devre dışı bırakır - taşıma kapasitesini %40 ve kervan kapasitesini %30 artırır, ancak açlık/yorgunluk hızında %10 artışa neden olur. Sürdürmek için 10 dayanıklılık gerektirir."
+  },
+  "TM_ThickSkin": {
+    "label": "Kalın Deri",
+    "description": "Sürdürülebilir savaş yeteneği olan kalın deriyi etkinleştirir veya devre dışı bırakır - tüm zırh değerlerini %10 artırır ve sıcaklık eşiklerini biraz yükseltir. Sürdürmek için 30 dayanıklılık gerektirir."
+  },
+  "TM_FightersFocus": {
+    "label": "Savaşçı Odağı",
+    "description": "Sürdürülebilir savaş yeteneği olan savaşçı odağını etkinleştirir veya devre dışı bırakır - zihinsel çöküş eşiğini %5 ve acı eşiğini %20 artırır. Sürdürmek için 15 dayanıklılık gerektirir."
+  },
+  "TM_BurningFury": {
+    "label": "Yakıcı Öfke",
+    "description": "Sürdürülebilir savaş yeteneği olan yakıcı öfkeyi etkinleştirir veya devre dışı bırakır.\n\nYakıcı öfke, yakındaki düşmanlara ve ayrıca yeteneği kullanana düzenli ateş hasarı verir. Ayrıca kanayan yaraları dağlar ve kullanan kişiye bir savaş güçlendirmesi uygular.\n\nYakıcı Öfke:\nHareket +%10\nSolunum +%40\nKan dolaşımı +%40\nAcı eşiği +%40\nZırh (ısı) +%100\n\nEtkin olduğu sürece kullanan sendeletilemez ve gelen tüm hasarı %35 azaltır.\n\nBu yetenek aktif olarak dayanıklılık tüketir ve kullananın dayanıklılığı 0'a ulaştığında otomatik olarak iptal edilir."
+  },
+  "TM_TechnoBit": {
+    "label": "Tekno-Bit",
+    "description": "Tekno-Bit, teknomanta pek çok görevde yardımcı olan ve ek destek sağlayan küçük, otonom bir küredir. Tekno-Bit asistanı açılıp kapatılabilir ve kapalıyken hiçbir görev gerçekleştirmez.\n\nÇağrılmamış: Tekno-Bit zanaat, madencilik ve inşaatta yardımcı olur. Ayrıca yakındaki binaları, androidleri ve mekanoidleri onarır.\n\nÇağrılmış: Teknomantın hedefi üzerinde küçük gecikmeli patlayıcılar kullanmak için yerçekimi karşıtı sistemini kullanır. Yakındaki robotik piyonları veya binaları hızlandırılmış şekilde onarır."
+  },
+  "TM_TechnoTurret": {
+    "label": "Mark-IV Tareti",
+    "description": "Bir Mark-IV tareti konuşlandırır ve onunla sinirsel bir bağ kurar. Mark-IV büyücü tarafından uzaktan kontrol edilir. Taret konuşlandırıldıktan sonra büyücünün herhangi bir eylemi veya hareketi sinirsel bağı koparır ve Mark-IV savaş sistemini devre dışı bırakır. Füzeler ve havanlar atış başına mana tüketir.\n\nMark-IV kritik hasar aldığında otomatik olarak küçülür ve sistemi yöneten teknomanta sinirsel geri tepme verebilir."
+  },
+  "TM_TechnoWeapon": {
+    "label": "Mühendislik Silahı",
+    "description": "Teknomant, teknoloji ve büyü bilgisini kullanarak mevcut bir silahın değiştirilmiş bir sürümünü yaratır. Bu silah ham manadan şekillendirilir ve teknomantın bedeninin bir uzantısı olarak ona fiziksel olarak bağlanır.\nBu nedenle silah teknomanttan ayrılırsa parçalanır. Bu silah oluşturulduğunda teknomant tarafından otomatik olarak kuşanılır.\n\nSilah uzmanları ayrıca savaş yeteneklerini artırmak için değiştirilmiş mühimmat ve nanostimülanlara erişebilir.\n\nTekno-silah oluşturmak için: yerdeki bir silahı hedefleyin. Hedef silah endüstriyel veya daha yüksek teknoloji seviyesinde menzilli bir silah olmalı ve standart ateşleme eylemini kullanmalıdır."
+  },
+  "TM_NanoStimulant": {
+    "label": "Nano Stimülan",
+    "description": "Kullanıcının savaş yeteneklerini geçici olarak artıran bir nanit enjeksiyonu. Bu uyarıcı teknomant tarafından kendi benzersiz biyolojik ve genetik yapısına göre özel olarak sentezlenir. Kimyasal bağımlılık yapmaz ancak diğer tüm piyonlar için zararlıdır.\n\nNanitler vücuttaki mana ve enerjiyle beslenir ve hızla yorgunluğa neden olur.\n\nNanitler yandıklarında kanamayı dağlayıp durdurmak ve küçük yaraları iyileştirmek için trombosit oluştururlar. Nanostimülan kullanımı aktif hastalıkları veya enfeksiyonları hızlandırır."
+  },
+  "TM_TechnoShield": {
+    "label": "Kinetik Kalkan",
+    "description": "Hedefi yaklaşan mermileri geri iten kinetik bir alanla çevreler. Kinetik kalkan mermileri kinetik enerjilerine bağlı olarak saptırabilir; daha ağır mermileri saptırmak daha zordur ve düşük güçlü kalkanları deler.\n\nSaptırmada kullanılan kinetik enerji miktarı, merminin vereceği hasar miktarıyla belirlenir."
+  },
+  "TM_Sabotage": {
+    "label": "Sabotaj",
+    "description": "Sabotaj, küçük bir alandaki mekanik emniyetleri, mantık işlevlerini ve diğer tüm istismar edilebilir sistemleri hedef alır. Sabotajın etkileri mekanik performans düşüşü, geçici devre dışı kalma, kendini imha, felaket niteliğinde arıza ve hatta dost ile düşmanı ayırt etme yeteneğinin kaybına kadar değişebilir.\n\nAkülere, güç jeneratörlerine, taretlere, robotlara, androidlere ve mekanoidlere uygulanabilir."
+  },
+  "TM_Overdrive": {
+    "label": "Aşırı Yükleme",
+    "description": "Hedef mekanik, elektrikli veya yapay sistemi sınırlarının ötesine iten üretilmiş nanonitlerle aşırı yükler. Aşırı yükleme sisteme düzenli olarak hasar verir.\n\nGüç jeneratörlerine, taretlere, robotlara, androidlere ve mekanoidlere uygulanabilir."
+  },
+  "TM_OrbitalStrike": {
+    "label": "Yörünge Saldırısı",
+    "description": "Yörünge bombardıman uyduları ağına sızın ve hedef koordinatlarını girin. Teknomantlar etkinliklerini gizlemek için rastgele ve gizli imzalar kullanarak, kesin olarak tespit edilip engellenmeden gelişmiş sistemleri sürekli olarak manipüle edebilirler.\n\nMenzil: 70\nHazırlık: 3sn\nYarıçap: 2,5"
+  },
+  "TM_WandererCraft": {
+    "label": "Gezgin",
+    "description": "Sıkı çalışma ve yaratıcılık sayesinde özelliklerinizi geliştirin. Daha fazla ayrıntı için yetenekler bölümüne bakın."
+  },
+  "TM_Cantrips": {
+    "label": "Basit Büyüler",
+    "description": "Gezgin büyücüler sınıfa özgü yeteneklere sahip değildir; bunun yerine genel büyülerde ustalaşırlar.\n\nÇoğu büyücü basit büyüleri ek eğitim gerektirmeyen küçük kolaylıklar olarak öğrenir, ancak Gezgin farklı bir yaklaşım benimser. Basit büyüleri anlamaya zaman ve çaba harcayarak Gezgin, neredeyse tüm genel yetenekleri kullanışlılık, güç ve verimlilik açısından geliştirebilir.\n\nDaha fazla ayrıntı için yetenekler bölümüne bakın."
+  },
+  "TM_WayfarerCraft": {
+    "label": "Yolcu",
+    "description": "Eğitim ve sıkı çalışma yoluyla niteliklerinizi artırın. Daha fazla ayrıntı için yetenekler bölümüne bakın."
+  },
+  "TM_FieldTraining": {
+    "label": "Saha Eğitimi",
+    "description": "Yolcular sınıfa özgü yeteneklere sahip değildir; bunun yerine genel çatışmada diğerlerinden üstündürler.\n\nGenel dövüş teknikleri çoğu savaşçı tarafından ek hazırlık gerektirmeyen yan beceriler olarak öğrenilir. Yolcu farklı bir yaklaşım benimser; bu dövüş becerilerini anlamaya zaman ve çaba harcayarak Yolcu, neredeyse tüm genel yetenekleri kullanışlılık, güç ve verimlilik açısından geliştirebilir.\n\nDaha fazla ayrıntı için yetenekler bölümüne bakın."
+  },
+  "TM_SuperSoldierFieldDressing": {
+    "label": "saha sargısı",
+    "description": "Taze bir yarayı sarmak için kişisel envanterden bir ilaç harcayın. Sargı kalitesi en fazla %50’dir."
+  },
+  "TM_WeatherClearSkies": {
+    "label": "Açık gökyüzü",
+    "description": "Yerel yağmur, sis, kar ve fırtınayı dağıtır ve aktif büyülü yağmuru veya cepheyi kaldırır. Gelişimle müttefiklere arkadan esen bir hızlandırma verir, zehirli yağmuru dağıtır, gazı temizler ve açık havayı daha uzun korur. Senaryo zorunlu hava durumu korunur."
+  },
+  "TM_WeatherFertileRain": {
+    "label": "Bereketli yağmur",
+    "description": "8 saatliğine büyülü yağmur çağırır ve açık gökyüzü altındaki bitki büyümesini %20 (gelişimle %50’ye kadar) hızlandırır. Geliştirmeler yağmuru uzatır, hasat verimini artırır, bitki küfünü (Blight) yakıp temizler ve açık hava yangınlarını söndürür."
+  },
+  "TM_WeatherWarmFront": {
+    "label": "Sıcak cephe",
+    "description": "Haritadaki sıcaklığı 8 saat boyunca 8 °C (gelişimle 20 °C’ye kadar, ayrıca soğuk dalgasına karşı ek kalkanla) artırır. Serin cephenin yerini alır; aktif sıcak cepheyi tekrar kullanmak veya «Büyülü cepheyi kaldır» düğmesi sıcaklığı nötre döndürür. Gelişimle açık havadaki müttefiklerin çalışmasını ve koşmasını hızlandırır."
+  },
+  "TM_WeatherCoolFront": {
+    "label": "Serin cephe",
+    "description": "Haritadaki sıcaklığı 8 saat boyunca 8 °C (gelişimle 20 °C’ye kadar, ayrıca sıcak dalgasına karşı ek kalkanla) düşürür. Sıcak cephenin yerini alır; aktif serin cepheyi tekrar kullanmak veya «Büyülü cepheyi kaldır» düğmesi sıcaklığı nötre döndürür. Gelişimle açık havadaki düşmanlara dondurucu karşı rüzgârla vurarak onları yavaşlatır ve atış isabetini düşürür."
+  },
+  "TM_WeatherDisperseFallout": {
+    "label": "Felaket dağıtma",
+    "description": "Yerel zehirli serpintinin kalan süresini yarıya indirir (temel seviyede en az 6 saat kalana dek). Güç geliştirmeleri sürenin %80’ine kadarını keser ve 12 saat veya daha az kalmış felaketleri tamamen sonlandırır; çok yönlülük ise etkiyi yerel soğuk ve sıcak dalgalarına, volkanik kışa, fırtınalara ve sise genişletir. Görev ve nesne kaynaklı koşullar korunur."
+  },
+  "TM_WeatherAurora": {
+    "label": "Büyülü şafak",
+    "description": "Moral bonusuyla harita üzerinde 8 saat boyunca gökyüzü ışığı çağırır. Gelişimle gökyüzünü eterle doyurur (müttefik büyücülere +mana yenilenmesi ve +sınıf deneyimi), alacakaranlıkta ve gündüz de şafak çağırmaya olanak tanır ve açık havadaki düşman nişancıların gözünü kamaştırır."
+  },
+  "TM_WeatherSovereignSky": {
+    "label": "Gökyüzü üzerinde hâkimiyet",
+    "description": "Hava Büyücüsünün yüce yükselmiş sanatı: aktif yerel doğal afeti (görev bağlantısı olmayan uzun süreli zehirli serpinti, volkanik kış, soğuk veya sıcak dalgası dahil) anında kaldırır ve 16 saat boyunca sıcaklığı 21 °C’ye dengeleyen, ekin büyümesini hızlandıran, bitki küfünü temizleyen ve koloni büyücülerini güçlendiren «Göksel örtü»yü açar."
+  },
+  "TM_MeleeBrand": {
+    "label": "Damga: Yakın Dövüş",
+    "description": "Yakın dövüş damgası, golemcinin yakın dövüş ustalığını paylaşmak için golemler dahil başka bir piyona uygulanabilir: isabet ve sıyrılma şansı golemcinin Yakın Dövüş seviyesi başına %1 artar ve Damga yoğunluğuyla x2 ila x5 çarpılarak +%70'e kadar çıkar.\n\nDamgalar iki piyonu bağlayan yarı kalıcı bir büyü türüdür. Sürekli mana akışı gerektirir; büyücü sürdüremezse uykuya geçer, ölürse veya kaldırırsa silinir."
+  },
+  "TM_ArcaneBrand": {
+    "label": "Damga: Arkana",
+    "description": "Arkana damgası, büyüsünü güçlendirmek için bir büyücüye veya büyü yapan goleme uygulanabilir: büyü gücü (hasar, iyileştirme, kalkanlar ve çağrılar) golemcinin Zekâ seviyesi başına %1 artar ve Damga yoğunluğuyla x2 ila x5 çarpılarak +%100'e kadar çıkar. Büyüsü olmayan piyonlarda etkisi yoktur.\n\nDamgalar iki piyonu bağlayan yarı kalıcı bir büyü türüdür. Sürekli mana akışı gerektirir; büyücü sürdüremezse uykuya geçer, ölürse veya kaldırırsa silinir."
+  }
+}

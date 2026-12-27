@@ -1,0 +1,1326 @@
+{
+  "TM_ApothecaryAntitoxin": {
+    "label": "Antídoto",
+    "description": "Alivia la intoxicación alimentaria en un 20% al tocar al paciente. Una vez por episodio. Cuesta un 20% de las hierbas máximas. Recarga: 40 segundos."
+  },
+  "TM_ApothecaryGoldenHour": {
+    "label": "Botiquín de la hora dorada",
+    "description": "Sin moverte, trata hasta cuatro aliados a ocho casillas durante 20 segundos. Cura hasta 20 puntos de heridas recientes por paciente y reduce el sangrado a la mitad. Consume el 60% de hierbas y cuatro medicinas herbales en el inventario o al alcance. Recarga: dos días."
+  },
+  "TM_Artifact_Conviction": {
+    "label": "Convicción",
+    "description": "Doblega a un peón con tu convicción para que se una a tu causa. Este poder le pasará una factura muy alta a quien lo lance.\n\nUsar la Convicción destruirá el orbe."
+  },
+  "TM_Weapon_WintersFury": {
+    "label": "Furia del invierno",
+    "description": "Cubre el mapa con oleadas de nubes oscuras y furiosas que traen el gélido desdén del invierno."
+  },
+  "TM_CompVerb": {
+    "label": "objetivo secundario",
+    "description": "Se usa para seleccionar un objetivo secundario."
+  },
+  "TM_BladePassage": {
+    "label": "paso de la hoja",
+    "description": "Avanza en línea recta hacia un enemigo a un máximo de 6/8/10 casillas y asesta un golpe con el 90% del daño del arma cuerpo a cuerpo. Requiere una casilla libre junto al objetivo. Aguante: 20%. Recarga: 30 s. Recuperación base: 1 s."
+  },
+  "TM_BladeSevenSteps": {
+    "label": "Forma de los siete pasos",
+    "description": "Elige una ruta recta y transitable de hasta 12 casillas. Tras cinco segundos de preparación, la recorres durante un máximo de 14 segundos. Asesta hasta siete golpes al 55% del daño del arma a un máximo de tres enemigos, hasta tres golpes por enemigo. Recibes un 15% más de daño durante la forma. Después te mueves un 20% más despacio durante seis segundos. Cuesta un 60% de aguante y tarda dos días en recargarse. Interrumpir la preparación consume un 6% e inicia una recarga breve."
+  },
+  "TM_CommanderWorkCrew": {
+    "label": "Cuadrilla de trabajo",
+    "description": "Hasta tres aliados que acepten trabajan un 10/15/20% más rápido durante 30 segundos. Coste 20%, recarga 45 segundos."
+  },
+  "TM_CommanderRally": {
+    "label": "Punto de reunión",
+    "description": "Alcance 12. Hasta 2/3/4 aliados en un radio de tres casillas reciben 15 de protección durante 8 segundos. Coste 25%, recarga 40 segundos."
+  },
+  "TM_CommanderOperationEvac": {
+    "label": "Todos a casa: evacuación",
+    "description": "Tras 5 segundos, hasta cuatro aliados ganan 20% de velocidad y 25 de protección durante 20 segundos. Requiere línea de visión. Coste 60%, recarga compartida de dos días."
+  },
+  "TM_CommanderOperationAid": {
+    "label": "Todos a casa: trabajo urgente",
+    "description": "Tras 5 segundos, hasta cuatro aliados rescatan, curan o reparan más rápido durante 20 segundos. Se consumen materiales. Recarga compartida de dos días."
+  },
+  "TM_FacelessEcho": {
+    "label": "Técnica prestada",
+    "description": "Repite la última técnica imitada a 18 casillas. Los ecos elementales y marciales infligen 12 de daño. El eco médico cura 4 puntos de una herida. Consume un 20% de aguante; recarga de 30 segundos."
+  },
+  "TM_GladiatorManeuver": {
+    "label": "maniobra",
+    "description": "Aumenta la velocidad de movimiento un 8% durante 8 segundos."
+  },
+  "TM_GladiatorSweep": {
+    "label": "barrido",
+    "description": "Golpea a un enemigo adyacente y hasta a otro a su lado con un 65% del daño del arma."
+  },
+  "TM_MonkPalmSeal": {
+    "label": "Sello de la palma",
+    "description": "Golpea sin armas a un enemigo adyacente. Inflige 16/22/28 de daño espiritual e interrumpe un segundo. Coste base: 20 de chi. Recarga: 30 segundos."
+  },
+  "TM_MonkSilentMeridian": {
+    "label": "Meridiano silencioso",
+    "description": "Permanece inmóvil y sin armas. Tras cinco segundos, tres pulsos en doce segundos infligen 12 de daño espiritual cada uno a cuatro enemigos visibles a cinco casillas. El primero aturde dos segundos y consume hasta un 15% de un recurso. Coste: 60% de chi. Recarga: dos días."
+  },
+  "TM_PsionicKineticCrucible": {
+    "label": "crisol cinético",
+    "description": "Canaliza durante 16 segundos. Cuatro pulsos golpean hasta tres enemigos. Una barrera compartida de 60 puntos protege hasta tres aliados. Consume un 60% de energía psiónica y un 30% de aguante."
+  },
+  "TM_RangerBreakthrough": {
+    "label": "Caza de ruptura",
+    "description": "Con el animal vinculado a 12 casillas o menos, marca al enemigo elegido y hasta dos enemigos cercanos dentro del alcance del arco (máximo 30 casillas). Tras apuntar 5 segundos, dispara 6 flechas en 20 segundos al 70% del daño del arco. Durante la andanada, el animal bloquea hasta 25 de daño en cada uno de dos impactos de arma enemigos y la velocidad del guardabosques baja un 20%. Coste base: 60% de aguante. Recarga: dos días. Interrumpir la preparación consume un 6% de aguante."
+  },
+  "TM_RangerSafeTrail": {
+    "label": "Senda segura",
+    "description": "Marca durante 8 segundos una ruta visible y transitable de hasta 8 casillas. Los dos primeros aliados que entren se mueven un 15% más rápido mientras permanezcan en ella. Una puerta cerrada o un obstáculo corta la senda. Coste base: 20% de aguante. Recarga: 40 segundos."
+  },
+  "TM_SniperArmorFracture": {
+    "label": "fractura de armadura",
+    "description": "Dispara una bala normal. Al acertar, abre una brecha durante 6 segundos para todo el escuadrón. La armadura efectiva se reduce en 10, 15 o 20 puntos porcentuales según el rango. Las brechas se acumulan y caducan por separado. Cuesta 20 de aguante. Recarga: 30 segundos."
+  },
+  "TM_SniperAimedShot": {
+    "label": "disparo apuntado",
+    "description": "Una bala normal con el alcance y precisión del arma y las reglas de cobertura. Daño 110/125/140%, coste base 25 de aguante, recarga de 30 s."
+  },
+  "TM_SniperSingleOpening": {
+    "label": "única oportunidad",
+    "description": "Mantén la posición y la línea de visión sobre un enemigo. Tras 5 segundos de preparación, dispara tres balas en 9 segundos. Cada bala inflige el 120% del daño del arma. El alcance se limita al del arma y a 45 casillas. Mientras apunta, el tirador recibe un 20% más de daño. Coste base: 60% de aguante. Recarga: dos días. Interrumpir la preparación consume el 6% de aguante e inicia una recarga más corta."
+  },
+  "TM_Herbalist": {
+    "label": "Herbolario",
+    "description": "La formación en herbolaria permite al boticario identificar y cosechar con eficiencia los ingredientes de sus brebajes."
+  },
+  "TM_PoisonFlask": {
+    "label": "Frasco de veneno",
+    "description": "Lanza un brebaje nocivo que estalla en una densa nube de gas venenoso. El gas permanece en la zona durante un breve tiempo antes de dispersarse. Quien inhale los vapores sufrirá daños corrosivos en la garganta y los pulmones."
+  },
+  "TM_Elixir": {
+    "label": "Elixir",
+    "description": "Los elixires herbales se crean mezclando hierbas potentes, extractos herbales y otra materia orgánica. La potencia del elixir proviene de la reacción inmediata de los ingredientes al combinarse. Esa reacción química tiene una vida media corta, lo que la hace poco práctica y poco rentable para la producción y distribución en masa. Si se consume de inmediato, los potentes beneficios del elixir para la salud bastan para traer a un peón de vuelta del borde de la muerte. Sus efectos duran casi un día."
+  },
+  "TM_SoothingBalm": {
+    "label": "Bálsamo calmante",
+    "description": "El bálsamo calmante del boticario se aplica sobre heridas abiertas para combatir la infección, favorecer la coagulación y reducir el dolor. Entre los efectos secundarios pueden aparecer alucinaciones, sensación de euforia y pérdida del conocimiento."
+  },
+  "TM_FireSuppressionFlask": {
+    "label": "Frasco extintor",
+    "description": "Lanza un recipiente con líquido supresor de fuego que sofoca rápidamente las llamas.\n\nAlcance: 20\nEnfriamiento: 30\nRadio: 6"
+  },
+  "TM_HerbalClarity": {
+    "label": "Claridad",
+    "description": "Administra un preparado que ayuda a quien lo consume a abrirse a lo arcano. La regeneración de maná aumenta hasta un 300 % y la sensibilidad psíquica hasta un 50 %. Los efectos reducen la estabilidad mental. La claridad dura varios días, pero pierde potencia con el tiempo. El uso de esta droga puede ser arriesgado, incluso mortal para un mago, si coincide con un evento de drenaje de maná: úsala con precaución.\n\n*La habilidad puede activarse automáticamente cuando un mago cercano tiene menos de 20 de maná."
+  },
+  "TM_HerbalBliss": {
+    "label": "Éxtasis",
+    "description": "Administra una de las drogas más peligrosas de la región, quizá solo superada por la luciferum. El éxtasis sumerge al usuario en un estado de dicha que enmascara casi todas las emociones y el dolor. Se elabora con una mezcla creativa de extractos de plantas locales y otros ingredientes. Fiel al dicho «la ignorancia es la felicidad», esta droga hace que el usuario pierda poco a poco sus habilidades aprendidas, y la ganancia de habilidades bajo su influencia queda muy reducida.\n\n*La habilidad puede activarse automáticamente cuando un peón cercano tiene menos de un 5 % de ánimo."
+  },
+  "TM_Shadow": {
+    "label": "Sombra",
+    "description": "Crea un aura de sombra alrededor del lanzador que potencia periódicamente a un aliado.\n\nSombra: aumento arcano que ayuda al trabajador a mejorar su capacidad física, pero reduce su ánimo.\n\nFrecuencia de aplicación: 80-90 s\nDuración: 500-600 s\nManipulación, vista, oído, filtración de sangre: +10 %\nMovimiento, consciencia: +5 %\nReducción de ánimo: -3\n\nRequiere 40 de maná para mantenerse y reduce la regeneración de maná un 30 %; vuelve a lanzarla para desactivarla. El lanzador gana experiencia cada vez que potencia a un aliado."
+  },
+  "TM_MagicMissile": {
+    "label": "Proyectil mágico",
+    "description": "Dispara una oleada de proyectiles mágicos contra los enemigos.\n\nProbabilidad de confundir: 3 %\nTiempo de lanzamiento: 2,5 s\nAlcance: 24\nProyectiles: 14 en 2,8 s\nDaño: 4"
+  },
+  "TM_Teleport": {
+    "label": "Teletransporte",
+    "description": "Hechizo de teletransporte masivo. Crea un medio temporal de transporte de largo alcance; ten cuidado: el portal se desmorona tras un breve periodo y provoca una explosión de retroalimentación en el punto donde se creó."
+  },
+  "TM_Blink": {
+    "label": "Parpadeo",
+    "description": "Mueve al instante al lanzador a la ubicación objetivo.\n\nTiempo de lanzamiento: 0,5 s\nTiempo de recarga: 10 s\nAlcance: 30"
+  },
+  "TM_Summon": {
+    "label": "Invocación",
+    "description": "Invoca objetos en la ubicación del lanzador.\n\nTiempo de lanzamiento: 3 s\nTiempo de recarga: 20 s\nAlcance: 70"
+  },
+  "TM_FoldReality": {
+    "label": "Portal",
+    "description": "Pliega la realidad para abrir un portal a otra ubicación controlada por el jugador y mueve al instante hasta el lanzador a todos los peones y objetos situados en un radio de 7 casillas alrededor de la casilla objetivo."
+  },
+  "TM_BardTraining": {
+    "label": "Formación de bardo",
+    "description": "Perfecciona las habilidades de un bardo mediante formación en artes escénicas, comedia, trato social e inspiración. Cada nivel cambia el rasgo del bardo para reflejar su nivel de habilidad.\n\nRangos:\nAnimador: Impacto social +10 %, Negociación +20 %, Comercio +10 %,\nUmbral de dolor -10 %, capacidad de carga -10, velocidad de trabajo -10 %\n\nIntérprete: Impacto social +20 %, Negociación +30 %, Comercio +15 %,\nUmbral de dolor -12 %, capacidad de carga -15, velocidad de trabajo -12 %\n\nJuglar: Impacto social +30 %, Negociación +35 %, Comercio +20 %,\nUmbral de dolor -14 %, capacidad de carga -18, velocidad de trabajo -14 %\n\nBardo: Impacto social +35 %, Negociación +40 %, Comercio +25 %,\nUmbral de dolor -15 %, capacidad de carga -20, velocidad de trabajo -15 %"
+  },
+  "TM_Entertain": {
+    "label": "Entretener",
+    "description": "Entretén a tus compañeros colonos de diversas maneras. Esta habilidad tiene dos componentes: uno pasivo y otro activo. El pasivo permite al bardo entretener a otros colonos en conversaciones casuales.\n\nEste comando activa o desactiva el componente activo.\n\nAl activar la habilidad, se extiende una red sobre la colonia que permite al bardo detectar a peones angustiados e intentar entretenerlos. El bardo gana puntos de experiencia como mago cuando el entretenimiento activo tiene éxito. Mantener esta habilidad activa reduce el maná máximo en 30. El bardo realiza el entretenimiento como un tipo de trabajo, según la prioridad del tipo de trabajo «Carcelero»."
+  },
+  "TM_Inspire": {
+    "label": "Inspirar",
+    "description": "El bardo inspira a otros peones cercanos. Esta habilidad siempre está activa."
+  },
+  "TM_Lullaby": {
+    "label": "Canción de cuna",
+    "description": "Proyecta una onda emocionalmente relajante que disipa las preocupaciones y la consciencia, y puede dormir a cualquier criatura en la zona objetivo. No funciona con mecanoides."
+  },
+  "TM_BattleHymn": {
+    "label": "Himno de batalla",
+    "description": "Interpreta un himno de batalla enardecedor para motivar y fortalecer a los aliados cercanos. Cada verso del himno suma efecto y refuerza aún más el poder de combate de los aliados. Cada verso consume un 9 % adicional de maná (se reduce con el entrenamiento).\n\nEl Himno de batalla tiene una pequeña probabilidad de provocar inspiraciones que potencian aún más las capacidades de combate.\n\nUsa la habilidad para activarla o desactivarla."
+  },
+  "TM_BladeFocus": {
+    "label": "Entrenamiento con espada",
+    "description": "Entrenamiento que mejora la técnica y la destreza con armas cuerpo a cuerpo y eleva la categoría del bailarín de espadas. Cada nivel cambia el rasgo del bailarín de espadas para reflejar su nivel de habilidad.\n\nRangos:\nEspadachín: Velocidad +0,15 c/s, TMB -3 %, Probabilidad de acierto +3 %, Esquiva +5 %, Precisión de disparo -20 %, Velocidad de trabajo global -10 %\nMaestro de la espada: Velocidad +0,2 c/s, TMB -5 %, Probabilidad de acierto +6 %, Esquiva +10 %, Precisión de disparo -25 %, Velocidad de trabajo global -8 %\nBailarín de espadas: Velocidad +0,3 c/s, TMB -8 %, Probabilidad de acierto +10 %, Esquiva +15 %, Precisión de disparo -28 %, Velocidad de trabajo global -6 %, Umbral de dolor +5 %\nBailarín de espadas legendario: Velocidad +0,4 c/s, TMB -10 %, Probabilidad de acierto +15 %, Esquiva +20 %, Precisión de disparo -30 %, Velocidad de trabajo global -5 %, Umbral de dolor +10 %"
+  },
+  "TM_BladeArt": {
+    "label": "Entrenamiento corporal",
+    "description": "Entrenamiento que mejora las capacidades físicas.\n\nNivel 0: Movimiento +10 %, Manipulación +10 %\nNivel 1: Movimiento +15 %, Manipulación +15 %\nNivel 2: Movimiento +20 %, Manipulación +20 %, Respiración +10 %\nNivel 3: Movimiento +25 %, Manipulación +25 %, Respiración +15 %, Bombeo de sangre +10 %, Filtración de sangre +10 %"
+  },
+  "TM_BladeSpin": {
+    "label": "Giro de espada",
+    "description": "El maestro de la espada parece desdibujarse por una fracción de segundo y golpea a todos los objetivos cercanos en un torbellino de acero."
+  },
+  "TM_SeismicSlash": {
+    "label": "Tajo sísmico",
+    "description": "Aprovechando el alma sin emociones de la hoja, el bailarín de espadas desata un golpe que desgarra el tejido del espacio a lo largo de una línea."
+  },
+  "TM_PhaseStrike": {
+    "label": "Golpe de fase",
+    "description": "Funde el enfoque afilado como una navaja del bailarín de espadas con el filo de la hoja para deslizarse entre realidades y aparecer en un lugar elegido para ejecutar un golpe despiadado contra enemigos desprevenidos.\n\nPreparación: 0,3 s\nEnfriamiento: 25 s\nAlcance: 30"
+  },
+  "TM_BloodGift": {
+    "label": "Sacrificio de sangre",
+    "description": "Combina sangre y maná en una forma híbrida de poder que se usa para practicar la magia de sangre. El sacrificio de sangre inflige varios cortes profundos para tener acceso inmediato a la sangre y la combina con maná para generar al instante una cantidad de poder de magia de sangre.\n\nLos magos de sangre pueden generar poco a poco poder de magia de sangre a partir de heridas abiertas que sangran, sin usar maná, y también pueden entrenarse para usar la sangre fresca y expuesta que haya cerca para alimentar la magia de sangre.\n\nUn mago de sangre perderá poco a poco su poder de magia de sangre cuando deje de sangrar."
+  },
+  "TM_IgniteBlood": {
+    "label": "Prender sangre",
+    "description": "Prende y quema cualquier sangre expuesta en un intenso fogonazo. El fuego seguirá propagándose a la sangre cercana."
+  },
+  "TM_BloodForBlood": {
+    "label": "Sangre por sangre",
+    "description": "Maldice la sangre de un objetivo para que se caliente y se acelere hasta brotar por todos los poros de su víctima. Esta maldición tiene varios efectos.\n\nLa sangre expulsada del objetivo se convierte en una bruma que el lanzador absorbe como energía restauradora y usa para curar heridas y reponer sus reservas de sangre. Esta habilidad curará poco a poco las cicatrices y otras lesiones permanentes del lanzador.\n\nLas heridas y lesiones del objetivo también se curan a medida que la sangre sale de su cuerpo. El objetivo pierde una parte de su sangre en cada pulso y, como con cualquier herida, puede quedar incapacitado o morir si pierde demasiada.\n\nLa velocidad de transferencia y curación aumenta tanto para el lanzador como para la víctima según cuánto sangre esta última. Los efectos son los mismos sobre peones aliados o enemigos, pero provocarán una indignación si se usa para derribar o matar a un peón aliado o neutral."
+  },
+  "TM_BloodShield": {
+    "label": "Escudo de sangre",
+    "description": "Rodea a un objetivo con una barrera formada por la energía de sangre del lanzador. La energía del escudo regenerará poco a poco al peón al que protege. Cualquier daño al escudo dispersa parte de esa energía, pero también provoca una ráfaga de curación en el peón protegido.\n\nUna parte del daño absorbido por el escudo se infligirá al lanzador debido al vínculo de sangre, incluida la curación gradual. Mientras el mago de sangre que sostiene el escudo tenga poder de magia de sangre, el daño devuelto restará de ese poder; si se queda sin él, el daño devuelto causará daño físico al mago de sangre.\n\nLos magos de sangre no pueden formar un escudo de sangre sobre sí mismos."
+  },
+  "TM_Rend": {
+    "label": "Desgarrar",
+    "description": "Hace que la sangre de la víctima rechace violentamente a su huésped y brote por múltiples heridas, causando una hemorragia masiva.\n\nAlcance: 35\nRadio: 3\nObjetivos máx.: 3\nEnfriamiento: 40\nTiempo de lanzamiento: 1,5 s"
+  },
+  "TM_BloodMoon": {
+    "label": "Luna de sangre",
+    "description": "Rodea un área con magia de sangre e invoca demonios de ira y terror que acechan a los enemigos que se encuentren en ella."
+  },
+  "TM_LightLance": {
+    "label": "Lanza de luz",
+    "description": "Concentra la luz en un haz intenso que quema todo a su paso. Esta habilidad se potencia con la luz almacenada."
+  },
+  "TM_Sunfire": {
+    "label": "Fuego solar",
+    "description": "La zona objetivo se llena de tajos ardientes de luz. Esta habilidad se potencia con la luz almacenada.\n\nTiempo de lanzamiento: 3 s\nAlcance: 50\nEnfriamiento: 60 s\nRadio: 5\nCantidad: 13"
+  },
+  "TM_LightBurst": {
+    "label": "Estallido de luz",
+    "description": "Crea destellos de luz que ciegan y desorientan a los peones atrapados en la explosión. Los peones desorientados no distinguen entre amigos y enemigos y pueden disparar a peones aliados cercanos. Esta habilidad se potencia con la luz almacenada."
+  },
+  "TM_LightSkip": {
+    "label": "Salto de luz",
+    "description": "El lanzador cabalga una ola de luz para viajar casi al instante. Ni la posición del lanzador ni la del objetivo pueden estar bajo techo."
+  },
+  "TM_LightSkipMass": {
+    "label": "Salto de luz masivo",
+    "description": "El lanzador y todos los aliados en un radio de 5 casillas cabalgan olas de luz para viajar casi al instante. Los peones que estén bajo techo no serán transportados."
+  },
+  "TM_LightSkipGlobal": {
+    "label": "Salto de luz global",
+    "description": "El lanzador y todos los aliados en un radio de 5 casillas cabalgan olas de luz para viajar casi al instante. Los peones que estén bajo techo no serán transportados."
+  },
+  "TM_Refraction": {
+    "label": "Refracción",
+    "description": "Crea un muro de luz que afecta a los proyectiles que lo atraviesan. Los proyectiles enemigos pueden desviarse de su objetivo. Los proyectiles aliados pueden usar parte de la energía de la luz para crear un reflejo especular del proyectil. El muro dura unos 25 segundos o hasta que se queda sin energía. Esta habilidad se potencia con la luz almacenada."
+  },
+  "TM_SpiritOfLight": {
+    "label": "Espíritu de luz",
+    "description": "Invoca a un Espíritu de luz que ayuda y protege al lanzador. Esta habilidad requiere 60 de maná para mantenerse y reduce la regeneración de maná un 75 %. Usa la habilidad de nuevo para despedir al espíritu. El EdL puede almacenar energía de luz y la usa para realizar acciones.\n\nEl Espíritu de luz trabaja de forma autónoma para ayudar al lanzador y realizará las siguientes acciones:\no Desvía ataques\no Cauteriza las heridas de peones abatidos\no Ataca a los enemigos (solo cuando está reclutado)\no Mejora el ánimo de los aliados cercanos\no Crea un estallido de alegría\no Protege los sueños del lanzador"
+  },
+  "TM_SoL_CreateLight": {
+    "label": "Crear luz",
+    "description": "Ordena al Espíritu de luz crear luz en una zona. Esto reduce un 70 % la regeneración de luz del Espíritu. Usa esta habilidad de nuevo en cualquier ubicación para disipar la luz."
+  },
+  "TM_SoL_Equalize": {
+    "label": "Igualar",
+    "description": "Iguala la energía de luz entre el Espíritu de luz y el lanzador."
+  },
+  "TM_ChaosTradition": {
+    "label": "Tradición del caos",
+    "description": "La Tradición del caos es la práctica mediante la cual los magos del caos redefinen su forma de pensar para intercambiar sus habilidades mágicas disponibles. Fiel a su nombre, las habilidades aprendidas no se pueden controlar y se eligen al azar. Cada habilidad lanzada por un mago del caos tiene una probabilidad de verse afectada por fluctuaciones arcanas."
+  },
+  "TM_Prediction": {
+    "label": "Predicción",
+    "description": "Activa la Predicción: un esfuerzo consciente dedicado a descifrar eventos futuros. La Predicción tiene dos componentes.\n\nEl primero es una autoconciencia e intuición que hacen al cronomante asombrosamente difícil de herir; sin embargo, esto divide su atención y reduce su agudeza física y su velocidad.\n\nEl segundo se centra en la predicción de eventos importantes. Indicios como el vuelo de las aves, una nube de polvo o un sonido en el viento se resaltan ante el cronomante y se entretejen en un tapiz que muestra un posible futuro.\n\nNingún método es infalible, pero la práctica puede mejorar la precisión de la predicción y reducir la concentración necesaria para mantenerla.\n\nEsta habilidad reduce la regeneración de maná un 50 %."
+  },
+  "TM_AlterFate": {
+    "label": "Alterar el destino",
+    "description": "Altera el flujo del tiempo para evitar desastres predichos. Esta habilidad depende de Predicciones precisas para moldear el futuro. Los cronomantes muy hábiles pueden revertir condiciones ambientales incluso después de que ocurran.\n\nAlterar el destino es más eficaz contra condiciones ambientales. Sin embargo, esta habilidad puede salir mal: el evento puede cambiar, volverse más grave o desencadenar el infame «efecto mariposa»."
+  },
+  "TM_AccelerateTime": {
+    "label": "Acelerar el tiempo",
+    "description": "Acelerar el tiempo aplica un campo alrededor del objetivo en el que toda la materia física envejece rápidamente.\n\nAl aplicarse a objetos inanimados, el efecto es instantáneo y los deteriora de forma considerable; puede incluso hacer que un objeto se desmonte en sus componentes básicos. Esta función no tiene área de efecto: solo se ve afectado el objeto del centro.\n\nEl tejido vivo resiste los cambios instantáneos y requiere un enfoque más gradual. Cualquier peón vivo afectado tendrá mayor velocidad de movimiento y manipulación. Los elementos neutrales (plantas) crecerán rápidamente.\n\nSi se usa sobre una ubicación o sobre un enemigo hostil, todos los enemigos de la zona sufrirán una maldición de envejecimiento rápido. Esto drenará el descanso y la energía del objetivo, acelerará otras afecciones de salud y puede provocar dolencias propias de la edad.\n\nSi se usa sobre peones aliados, no hay área de efecto: solo se ve afectado el objetivo principal. El envejecimiento de los peones aliados es mucho más gradual y puede cancelarse con Revertir el tiempo."
+  },
+  "TM_ReverseTime": {
+    "label": "Revertir el tiempo",
+    "description": "Revertir el tiempo aplica un campo alrededor del objetivo en el que toda la materia física invierte su deterioro natural. Revertir los efectos del tiempo es más difícil: requiere más energía que acelerarlo y solo puede aplicarse a un objetivo a la vez.\n\nAl aplicarse a objetos inanimados, el efecto es instantáneo y regenera los objetos y restaura el material a un estado anterior. Puede usarse para restaurar comida podrida, equipo deteriorado y material contaminado.\n\nEl tejido vivo resiste los cambios instantáneos y requiere un enfoque más gradual. Cualquier peón vivo afectado tendrá menor velocidad de movimiento y manipulación, y su envejecimiento biológico se invertirá. Esto puede eliminar muchas dolencias recientes, ya que el tejido se restaura a un estado anterior a la dolencia; incluye heridas, enfermedades y dolencias propias de la edad que ocurrieron dentro del margen de tiempo revertido.\n\nAdvertencia: si se usa para revertir una muerte, tanto el cronomante como el peón devuelto de la muerte sufrirán pérdida de memoria y de habilidades.\n\nRevertir el tiempo puede ser disipado o contrarrestado con Acelerar el tiempo."
+  },
+  "TM_ChronostaticField": {
+    "label": "Campo cronostático",
+    "description": "El Campo cronostático (también llamado burbuja de tiempo) deja a todas las criaturas vivas del área afectada fuera de fase con el flujo del tiempo. Es imposible interactuar con las criaturas afectadas hasta que vuelvan al flujo natural del tiempo.\n\nRadio: 3\nAlcance: 40\nTiempo de lanzamiento: 1 s"
+  },
+  "TM_TimeMark": {
+    "label": "Marca temporal",
+    "description": "El cronomante puede capturar su estado en un momento concreto y volver a ese punto. Esta habilidad no cambia el tiempo ni afecta a nada más que al cronomante. El cronomante conservará los recuerdos que tenga en el momento de activar la regresión; la activación automática por un golpe mortal puede provocar crisis mentales, ya que el cronomante recordará su muerte.\n\nLa Regresión tiene un alcance limitado (~1 día) antes de que la marca temporal caduque y deba volver a aplicarse. Mientras la marca está activa, el maná máximo se reduce en 40 y la regeneración de maná disminuye un 30 %.\n\nSi se configura en lanzamiento automático, el cronomante intentará mantener una marca de regresión en todo momento; esto no afecta a los activadores (derribado/muerto), que siempre se disparan si la habilidad está aprendida y el tiempo está marcado.\n\nPara mantener la cohesión física durante la regresión, el lanzador conservará todas las condiciones permanentes (partes del cuerpo perdidas o añadidas, lesiones permanentes). Todos los hechizos de cronomante se reinician tras una Regresión, excepto la propia Regresión."
+  },
+  "TM_Recall": {
+    "label": "Regresión",
+    "description": "Devuelve al lanzador a un momento anterior en el tiempo. No puede usarse sin una marca temporal activa."
+  },
+  "TM_ProvisionerAura": {
+    "label": "Proveedor",
+    "description": "Usa la habilidad para activar o desactivar el aura de Proveedor: mejora el descanso y reduce el hambre de los peones cercanos. Puede mejorarse para reparar equipo, aumentar la velocidad de curación natural y potenciar la regeneración de energía. Esta aura requiere 60 de aguante para mantenerse."
+  },
+  "TM_TaskMasterAura": {
+    "label": "Capataz",
+    "description": "Usa la habilidad para activar o desactivar el aura de Capataz: aumenta la velocidad de trabajo, la velocidad al comer y la capacidad de carga, pero vuelve a los peones menos sociables. Los peones bajo la vigilancia de un Capataz sufrirán una penalización de ánimo. Esta aura requiere 70 de aguante para mantenerse."
+  },
+  "TM_CommanderAura": {
+    "label": "Comandante",
+    "description": "Usa la habilidad para activar o desactivar el aura de Comandante: mejora el ánimo de todos los peones cercanos, pero reduce su productividad. Mientras el aura está activa, el Comandante buscará a los peones que hayan sufrido una crisis mental por estrés y les dará un discurso motivador para superarla. Los peones que superen una crisis mental de este modo no obtendrán Catarsis. Esta aura requiere 80 de aguante para mantenerse."
+  },
+  "TM_StayAlert": {
+    "label": "¡Alerta!",
+    "description": "Da la orden a todos los peones cercanos de mantenerse en alerta máxima. Los peones afectados recuperan descanso al instante y aumentan su vista.\n\nEnfriamiento: 120 s\nObjetivos máx.: 10\nAlcance: 14\n\nLos peones pueden rechazar las órdenes si la habilidad social del comandante es inferior a 10; con una habilidad social de 5, cada peón en el alcance tendría un 50 % de probabilidad de rechazarla.\nLas órdenes causan un penalizador de ánimo; cada orden aumenta la gravedad del penalizador.\nLas órdenes no afectan al comandante."
+  },
+  "TM_MoveOut": {
+    "label": "¡Adelante!",
+    "description": "Da la orden a todos los peones cercanos de avanzar. Los peones afectados aumentan al instante su movimiento y no pueden ser aturdidos ni desequilibrados. Al terminar la orden, los peones tienen un movimiento reducido mientras recuperan su energía.\n\nEnfriamiento: 120 s\nObjetivos máx.: 10\nAlcance: 14\n\nLos peones pueden rechazar las órdenes si la habilidad social del comandante es inferior a 10; con una habilidad social de 5, cada peón en el alcance tendría un 50 % de probabilidad de rechazarla.\nLas órdenes causan un penalizador de ánimo; cada orden aumenta la gravedad del penalizador.\nLas órdenes no afectan al comandante."
+  },
+  "TM_HoldTheLine": {
+    "label": "¡Mantengan la línea!",
+    "description": "Da la orden a todos los peones cercanos de mantener la línea. Los peones afectados ganan resistencia al daño, tolerancia al dolor, estabilidad mental y mayor cadencia de disparo, pero tienen un movimiento reducido.\n\nEnfriamiento: 200 s\nObjetivos máx.: 7\nAlcance: 10\n\nLos peones pueden rechazar las órdenes si la habilidad social del comandante es inferior a 10; con una habilidad social de 5, cada peón en el alcance tendría un 50 % de probabilidad de rechazarla.\nLas órdenes causan un penalizador de ánimo; cada orden aumenta la gravedad del penalizador.\nLas órdenes no afectan al comandante."
+  },
+  "TM_Shroud": {
+    "label": "Sudario de oscuridad",
+    "description": "El Sudario de oscuridad es una capa de malicia y miedo tangibles que consume la energía cercana.\n\nEl Sudario tiene muchas funciones distintas y es un componente fundamental del entrenamiento del caballero de la muerte. Ante todo, la capa otorga una bonificación defensiva contra todos los tipos de daño y aumenta ligeramente el daño de las armas.\n\nTambién puede solidificarse y tomar represalias contra un ataque usando daño espiritual.\n\nPor último, pero no menos importante, el Sudario puede anular los proyectiles cercanos al caballero de la muerte consumiéndolos en un vacío. Los proyectiles lanzados desde menos de 6 casillas de distancia nunca serán anulados.\n\nTodas estas funciones se potencian a medida que crece el nivel de odio y necesitan un nivel suficiente de odio para funcionar."
+  },
+  "TM_WaveOfFear": {
+    "label": "Ola de miedo",
+    "description": "Libera una ola de miedo que hace que los enemigos se encojan aterrorizados. La Ola de miedo también aplica un penalizador considerable a la defensa oscura/luminosa y al movimiento, y reduce la velocidad de ataque.\n\nNo se necesita odio para usar esta habilidad, pero su alcance aumenta enormemente con los niveles de odio."
+  },
+  "TM_Spite": {
+    "label": "Rencor",
+    "description": "Libera el odio acumulado y proyecta una ola de rencor contra un objetivo. El Rencor necesita odio para poder usarse.\n\nTiempo de lanzamiento: 1 s\nEnfriamiento: 5 s\nAlcance: 21"
+  },
+  "TM_LifeSteal": {
+    "label": "Robo de vida",
+    "description": "Absorbe espíritu de los enemigos golpeados en combate cuerpo a cuerpo para restaurar vida y energía al caballero de la muerte."
+  },
+  "TM_GraveBlade": {
+    "label": "Hoja sepulcral",
+    "description": "Hojas espirituales golpean desde la tumba.\n\nAlcance: 35\nTiempo de lanzamiento: 1,6 s\nRadio: 3,0"
+  },
+  "TM_SoulBond": {
+    "label": "Vínculo de alma",
+    "description": "Los demonios, o quienes poseen el poder de un demonio, pueden crear un vínculo de alma (contrato de alma) con otro peón que sostendrá (o hospedará) el vínculo. El vínculo transfiere energía del alma del anfitrión a la criatura demoníaca y, a cambio, las emociones del anfitrión se disuelven en la dicha. El vínculo de alma también crea un enlace que permite a la criatura demoníaca viajar hasta el anfitrión o invocarlo.\n\nLa criatura demoníaca puede cancelar el contrato de vínculo de alma en cualquier momento volviendo a usar la habilidad sobre el anfitrión actual. Crear un vínculo con otro anfitrión cancelará cualquier contrato anterior. El contrato también termina si cualquiera de las partes muere o es destruida.\n\nLas súcubos y los brujos forman tipos de vínculo distintos: los vínculos de los brujos son mentales y recíprocos, mientras que los de las súcubos son de naturaleza física. Una criatura demoníaca solo puede sostener un vínculo; los anfitriones solo pueden sostener un vínculo de cada tipo (mental/físico)."
+  },
+  "TM_ShadowCall": {
+    "label": "Llamada de sombra",
+    "description": "Ordena al alma de un anfitrión vinculado que viaje hasta tu ubicación."
+  },
+  "TM_ShadowStep": {
+    "label": "Paso de sombra",
+    "description": "Atraviesa la sombra hasta la ubicación de tu anfitrión vinculado por el alma."
+  },
+  "TM_ShadowBolt": {
+    "label": "Rayo de sombra",
+    "description": "Lanza un Rayo de sombra. Cualquier criatura atrapada en su trayectoria queda tocada por la sombra. Al impactar, la energía de sombra se libera en una violenta ola de oscuridad.\n\nTiempo de lanzamiento: 2 s\nEnfriamiento: 20 s\nAlcance: 40"
+  },
+  "TM_Dominate": {
+    "label": "Dominar",
+    "description": "Ordena a la sombra que envuelva a tus enemigos en una pesadilla viviente que los rodea con sus mayores miedos. Los enemigos cercanos que estén lo bastante cerca para presenciar el miedo de un peón dominado también pueden sucumbir al pavor y permitir que la sombra domine su propia mente.\n\nLos brujos y las súcubos dominan a sus enemigos de maneras distintas. Los brujos intentan quebrar la mente de sus enemigos, mientras que las súcubos reducen la capacidad física de sus víctimas."
+  },
+  "TM_Attraction": {
+    "label": "Atracción",
+    "description": "Crea un gran pozo de sombra que atrae a todos los peones cercanos hacia su centro. Las sombras se adhieren a cualquier criatura afectada por la Atracción y reducen drásticamente su velocidad de movimiento durante un breve tiempo.\n\nTiempo de lanzamiento: 3 s\nAlcance: 40\nEnfriamiento: 60"
+  },
+  "TM_Repulsion": {
+    "label": "Repulsión",
+    "description": "El Brujo genera una explosión de energía en una casilla objetivo con fuerza suficiente para lanzar lejos del centro a las criaturas cercanas.\n\nTiempo de lanzamiento: 1 s\nAlcance: 40\nEnfriamiento: 30 s\nRadio: 5"
+  },
+  "TM_Scorn": {
+    "label": "Desdén",
+    "description": "La súcubo usa sus poderes demoníacos para transformarse parcialmente en un demonio alado y lanzarse hacia un lugar lejano para aplastar a sus enemigos en un torrente de furia oscura.\n\nTras usar esta habilidad, la súcubo conservará su forma demoníaca parcial durante un breve periodo, lo que le otorga mejores capacidades físicas y un escudo contra el daño."
+  },
+  "TM_PsychicShock": {
+    "label": "Choque psíquico",
+    "description": "El Brujo elimina todas sus barreras mentales y proyecta una poderosa ola de energía psíquica. Los peones atrapados en la ola serán bombardeados por poder psíquico y quedarán brevemente sometidos a la voluntad del Brujo.\n\nEl Brujo usa las mentes de otros para propagar la ola psíquica e intenta destruir la mente de cualquier enemigo tocado por la energía psíquica. Sufrir este asalto mental desorienta a los peones durante un breve periodo e incluso puede desorientar al brujo si le afecta la energía psíquica reflejada. El Choque psíquico recibe una bonificación según la sensibilidad psíquica del brujo y puede fallar contra peones con sensibilidad psíquica reducida."
+  },
+  "TM_SummonDemon": {
+    "label": "Invocar demonio",
+    "description": "Manifiesta un verdadero poder demoníaco mediante la manipulación de los vínculos de alma, tanto físicos como mentales. Este oscuro poder exige un alto precio y solo debe considerarse en circunstancias desesperadas.\n\nLa invocación la inicia una Súcubo al anclar la ofrenda física y la completa un Brujo al ultimar los términos del contrato demoníaco."
+  },
+  "TM_Poison": {
+    "label": "Veneno",
+    "description": "Toxina de acción rápida que se abre paso hasta el torrente sanguíneo del objetivo. Cuanto más se mueve el objetivo, más letal se vuelve el veneno. El veneno es ineficaz contra los mecanoides."
+  },
+  "TM_SootheAnimal": {
+    "label": "Hechizar animal",
+    "description": "Gracias a su dominio de la naturaleza, el druida puede abrumar el estado emocional de los animales. Esta habilidad tiene doble propósito: si el animal está tranquilo, incitará a la bestia a una furia cazahombres; si ya está enfurecido, la apaciguará. No funciona con animales que pertenezcan a una facción.\n\nAlcance: 65\nRecarga: 80 s\nObjetivos máx.: 4\nTamaño del área: 7"
+  },
+  "TM_Regenerate": {
+    "label": "Regeneración",
+    "description": "La regeneración actúa como un curativo natural con el paso del tiempo y restaura incluso heridas graves si se aplica de forma continuada. La regeneración base restaura 4 puntos de salud a 1 herida cada 5 segundos. Solo cura lesiones físicas y no restaura ni cura partes del cuerpo destruidas."
+  },
+  "TM_CureDisease": {
+    "label": "Curar enfermedad",
+    "description": "Puede curar la mayoría de las enfermedades e infecciones."
+  },
+  "TM_RegrowLimb": {
+    "label": "Rebrote",
+    "description": "Crea la Semilla de vida necesaria para hacer rebrotar partes del cuerpo. Las cirugías de rebrote solo aparecerán como opción cuando todos los componentes estén en zonas de almacenamiento: 1 Semilla de vida, pociones de maná y medicina; después selecciona la parte del cuerpo que quieres regenerar en la pestaña de cirugía del paciente. Asegúrate de que este druida (u otro con este hechizo) realice la cirugía y de que tenga 90 de maná o más en el momento de operar."
+  },
+  "TM_CallAnimalsSkill": {
+    "label": "Llamar animales",
+    "description": "Invoca un pequeño grupo de animales salvajes hacia la ubicación del lanzador."
+  },
+  "TM_Elemental_Icebolt": {
+    "label": "rayo de hielo elemental",
+    "description": "Rayo de hielo creado especialmente para romperse en esquirlas similares al cristal al impactar, causando hemorragias graves y daño en un área pequeña."
+  },
+  "TM_Elemental_Firebolt": {
+    "label": "Rayo de fuego",
+    "description": "Rayo de fuego mágico. Prende fuego al objetivo."
+  },
+  "TM_Empathy": {
+    "label": "Empatía",
+    "description": "Un empático tiene la capacidad de experimentar las emociones de quienes lo rodean y hacerlas resonar para comprender mejor los sentimientos ajenos o transmitir los suyos. Estas habilidades innatas se han potenciado con poder arcano, magnificando los efectos de la empatía. Los peones cercanos al empático experimentarán de vez en cuando las emociones atenuadas de este, tanto buenas como malas. Cuantas más emociones positivas siente el empático, más probable es que los peones cercanos reciban sentimientos empáticos positivos. Dominar las habilidades empáticas puede convertirlo en una eficaz herramienta de gestión del ánimo, pero un empático sin entrenar y estresado puede sumir a toda una colonia en la desesperación."
+  },
+  "TM_MindKiller": {
+    "label": "Asesino de mentes",
+    "description": "Libera un lamento empático que inunda de emociones a todos los peones cercanos. Las reacciones pueden variar, pero a la mayoría de los organismos vivos les cuesta lidiar con la abrumadora oleada de emociones. Puede hacer que los peones hostiles se vuelvan berserk. Cuanto más alto es el ánimo de un peón afectado, más energía emocional se libera. Si no se ha entrenado, esta habilidad puede afectar a los aliados cercanos."
+  },
+  "TM_SuppressiveAura": {
+    "label": "Aura supresora",
+    "description": "Crea un aura alrededor del empático que suprime las emociones de los demás peones, permitiéndoles sentir solo lo que el empático desea que sientan. Con entrenamiento, el empático puede permitir las emociones positivas y suprimir las negativas. Los efectos secundarios del aura pueden provocar la transferencia de las emociones del empático. Los peones con las emociones suprimidas no sufrirán crisis mentales."
+  },
+  "TM_HarvestPassion": {
+    "label": "Cosechar pasión",
+    "description": "Intenta robar una pasión por el trabajo al peón objetivo. El lanzador debe sacrificar una inspiración activa para activar esta habilidad. Una vez que se ha eliminado toda la diversión del peón objetivo, el efecto intenta transferir una pasión al lanzador. La diversión del lanzador también se consume en cada iteración. Si no se transfiere una pasión al lanzador antes de que se agote su diversión, la habilidad termina. Tanto el lanzador como el objetivo sufrirán un trauma impactante mientras el efecto esté activo. La pasión cosechada siempre es aleatoria."
+  },
+  "TM_IncitePassion": {
+    "label": "Incitar pasión",
+    "description": "Transfiere una pasión por el trabajo del lanzador a un objetivo. Esta habilidad siempre tiene éxito. Los esclavos no pueden usarla. La pasión transferida puede seleccionarse haciendo clic derecho en el icono de la habilidad. Si no se especifica ninguna, se transfiere una pasión aleatoria."
+  },
+  "TM_Symbiosis": {
+    "label": "Simbiosis",
+    "description": "Entrelaza el destino del empático con el del objetivo. El empático entrará en un estado de vacío mental, incapaz de controlar su propio cuerpo mientras proyecta su voluntad para reforzar la de un peón objetivo. El empático conservará los efectos o auras preexistentes. El objetivo recibirá a cambio fortaleza emocional y fuerza mental. El simbionte puede sufrir secuelas físicas de las heridas que reciba su anfitrión. Si el anfitrión muere mientras el empático es simbionte, el empático también morirá. La simbiosis termina cuando se agota el ánimo del empático y puede finalizarse manualmente si el anfitrión y el simbionte están muy cerca."
+  },
+  "TM_FadeEmotions": {
+    "label": "Desvanecer emoción",
+    "description": "Reduce el ánimo del empático y del objetivo para librar a este último de recuerdos negativos. Tras el primer recuerdo, cada recuerdo negativo adicional consumirá 30 de ánimo del objetivo para eliminarse. El efecto termina cuando el objetivo tiene menos de 30 de ánimo o no le quedan recuerdos negativos. El primer recuerdo siempre consume 30 de ánimo del objetivo. Esta habilidad no tiene efecto sobre los modificadores de ánimo situacionales."
+  },
+  "TM_EnchantedBody": {
+    "label": "Cuerpo encantado",
+    "description": "Hace crecer extremidades adicionales para mejorar la manipulación y aumenta la velocidad de combate. Este encantamiento suele hacer que el encantador tenga un aspecto bastante horrible y puede alarmar a otros peones. Este hechizo es sostenido y reduce el maná máximo en 20 y la regeneración de maná un 30 %.\n\nUsar esta habilidad mientras el encantamiento está activo lo disipará. Solo puede haber un tipo de encantamiento activo a la vez.\n\n*Todas las habilidades de Cuerpo encantado se aplican también a Aura encantada."
+  },
+  "TM_EnchantedAura": {
+    "label": "Aura encantada",
+    "description": "Irradia un aura encantadora que derriba las barreras sociales y mejora la interacción social y las opiniones. Este hechizo es sostenido y reduce el maná máximo en 20 y la regeneración de maná un 30 %.\n\nUsar esta habilidad mientras el encantamiento está activo lo disipará. Solo puede haber un tipo de encantamiento activo a la vez."
+  },
+  "TM_Transmutate": {
+    "label": "Transmutar",
+    "description": "Transmuta un material en otro de valor igual o mayor. La cantidad de material nuevo creado a partir del antiguo depende del valor de este último; parte del material se consumirá durante el proceso de conversión.\n\nPor defecto, esta habilidad solo funciona con recursos en bruto (plata, acero, pieles, tela, etc.) y ladrillos, pero puede mejorarse para transmutar otros materiales.\n\nConsulta las descripciones de las habilidades para más detalles."
+  },
+  "TM_EnchanterStone": {
+    "label": "Piedra del encantador",
+    "description": "Crea un artefacto a partir de material en bruto y lo imbuye de propiedades mágicas. Un encantador puede tener tantos artefactos como quiera, pero cada artefacto reduce el maná máximo en 20.\n\nLos beneficios del artefacto se otorgan al peón que lo lleve equipado. Los artefactos tienen ranuras de equipo propias.\n\nEsta habilidad se usa sobre recursos en bruto como bloques de piedra, acero o plata; consulta las descripciones de las habilidades para ver la lista completa de recursos que se pueden usar para crear una piedra del encantador."
+  },
+  "TM_DismissEnchanterStones": {
+    "label": "Descartar piedra del encantador",
+    "description": "Destruye la piedra del encantador más antigua."
+  },
+  "TM_EnchantWeapon": {
+    "label": "Encantar arma",
+    "description": "Encanta un arma cuerpo a cuerpo equipada por un peón objetivo. Las armas encantadas adquieren propiedades elementales.\n\nEl encantamiento de fuego causa daño adicional por quemadura y puede prender fuego al objetivo.\nEl encantamiento de hielo reduce la eficiencia de la parte del cuerpo golpeada.\nEl encantamiento de rayo puede aturdir al enemigo.\nEl encantamiento oscuro puede cegar al enemigo.\n\nLas armas encantadas requieren una cantidad de maná igual al coste de lanzamiento para mantenerse. El número de encantamientos de armas solo está limitado por la capacidad de maná del encantador.\n\nEl encantamiento solo permanecerá activo mientras el peón sostenga el arma encantada. Si la suelta o la cambia por otra arma, el encantamiento se disipará. Los encantamientos de armas solo afectan a las armas cuerpo a cuerpo."
+  },
+  "TM_DispelEnchantWeapon": {
+    "label": "Disipar encantamiento de arma",
+    "description": "Elimina todos los encantamientos de armas mantenidos por este encantador."
+  },
+  "TM_Polymorph": {
+    "label": "Polimorfia",
+    "description": "Transforma a los peones de la zona objetivo en bestias aleatorias. La criatura polimorfizada conservará lo bastante de su ser original para reconocer su situación y enfurecerse por ella. Los aliados pueden controlarse (reclutarse), pero pueden seguir mostrando un comportamiento «animal» si no tienen una tarea concreta.\n\nSe puede polimorfizar a los aliados, pero la mayoría se molestará por el altercado. Los encantadores no pueden usar este método para polimorfizarse a sí mismos.\n\nUsar la polimorfia sobre una criatura que ya está polimorfizada pondrá fin al encantamiento de polimorfia existente. El encantamiento también se rompe si la criatura polimorfizada muere. Si muere un polimorfo, el peón encantado volverá a la normalidad, pero si muere un enemigo polimorfizado, el encantamiento se vuelve permanente.\n\nEl encantamiento de polimorfia oculta todas las heridas hasta que termina el efecto. Todas las heridas recibidas durante la polimorfia desaparecen cuando acaba el encantamiento.\n\nObjetivos máx.: 4\nRadio: 3\nAlcance: 36\nTiempo de lanzamiento: 3 s"
+  },
+  "TM_Shapeshift": {
+    "label": "Cambioforma",
+    "description": "Te transformas en una criatura aleatoria. El encantador conservará su identidad y el control de sus acciones. El daño sufrido mientras está transformado desaparece cuando termina el encantamiento de polimorfia. El encantamiento también terminará si se mata al polimorfo, pero el encantador no sufrirá daño.\n\nCambiar de forma no está exento de efectos secundarios leves: al transformarse en un animal, el encantador heredará los instintos y el comportamiento del animal; si no se le dan instrucciones concretas, deambulará o hará otras tareas aleatorias propias de un animal."
+  },
+  "TM_ShapeshiftDW": {
+    "label": "Cambioforma: lobo terrible",
+    "description": "Te transformas en un lobo terrible. El encantador conservará su identidad y el control de la mayoría de sus acciones. El daño sufrido mientras está transformado desaparece cuando termina el encantamiento de polimorfia. El encantamiento también terminará si se mata al polimorfo, pero el encantador no sufrirá daño.\n\nCambiar de forma no está exento de efectos secundarios leves: al transformarse en un animal, el encantador heredará los instintos y el comportamiento del animal; si no se le dan instrucciones concretas, deambulará o hará otras tareas aleatorias propias de un animal.\n\nLos lobos terribles son animales únicos con una conexión especial con la magia. En forma de lobo terrible, los encantadores pueden ejercer pequeñas cantidades de magia para que el lobo entre y salga brevemente de la realidad."
+  },
+  "TM_Disguise": {
+    "label": "Engaño",
+    "description": "El sin rostro manipula la luz y el movimiento para que su forma carezca de significado para cualquier observador; a nivel subconsciente, todo observador lo descartará cognitivamente como un objeto sin importancia e inofensivo, volviéndolo esencialmente invisible.\n\nEl Engaño no funciona con ningún peón que ya vea al sin rostro como una amenaza."
+  },
+  "TM_Mimic": {
+    "label": "Imitar",
+    "description": "El sin rostro copia una habilidad aleatoria de un mago o un luchador. Solo se puede almacenar una habilidad a la vez. La habilidad se conserva tras usarla; volver a usar Imitar sustituirá la habilidad almacenada."
+  },
+  "TM_Reversal": {
+    "label": "Inversión",
+    "description": "Invierte la energía cinética de todos los ataques cuerpo a cuerpo y de proyectiles durante un breve periodo. El sin rostro no recibirá daño de estos ataques. Los ataques de aplicación directa y los explosivos no pueden invertirse."
+  },
+  "TM_Transpose": {
+    "label": "Transponer",
+    "description": "Intercambia posiciones con un peón objetivo. El sin rostro y el objetivo quedarán desorientados tras la transposición. El sin rostro obtendrá Inversión durante un breve periodo.\nTiempo de lanzamiento: 0,8 s\nAlcance: 40\nEnfriamiento: 15"
+  },
+  "TM_Possess": {
+    "label": "Poseer",
+    "description": "Como un titiritero, el sin rostro aplica su dominio de la mente y del cuerpo para provocar una extrema inseguridad en un peón objetivo, lo que le permite controlarlo mediante sugestión mental y coacción.\n\nEs poco probable que los enemigos cercanos detecten la posesión de inmediato, a menos que vean actividad sospechosa. Si se detecta, las facciones neutrales y amistosas considerarán las acciones agresivas de un peón poseído como un acto de hostilidad.\n\nSolo se puede poseer a criaturas con una mente de tipo humano capaz de dudar de sí misma."
+  },
+  "TM_MedicalSupply": {
+    "label": "Reabastecer",
+    "description": "Reabastece los suministros médicos del Médico de campaña.\n\nEl Médico de campaña usará un objeto de la zona de almacenamiento objetivo y lo convertirá en suministros médicos personales que puede usar para alimentar sus habilidades.\n\nLa cantidad de suministros obtenidos es igual a 20 veces la potencia médica del objeto al cuadrado:\nmedicina: 20 suministros médicos\nmedicina herbal: 4,9 suministros médicos\nmedicina de mundo brillante: 51,2 suministros médicos\n\nEl Médico de campaña puede entrenarse para convertir su equipo de nuevo en medicina común."
+  },
+  "TM_Emergency": {
+    "label": "Emergencia",
+    "description": "El Médico de campaña corre en auxilio de sus pacientes.\n\nEl Médico de campaña gana mayor velocidad de movimiento base, velocidad de atención y calidad de atención, además de dolor reducido, durante 30 segundos."
+  },
+  "TM_Medigel": {
+    "label": "Medigel",
+    "description": "Aplica un gel curativo en las heridas de un objetivo que acelera la recuperación y combate la infección. Las heridas se curarán lentamente con el tiempo. El medigel reduce ligeramente el dolor de las heridas."
+  },
+  "TM_CombatDrugs": {
+    "label": "Drogas de combate",
+    "description": "Da drogas de combate a un aliado.\n\nEl Médico de campaña lanza a un aliado una jeringuilla con drogas de combate improvisadas.\nLos efectos siempre son positivos, pero pueden variar."
+  },
+  "TM_RayofHope": {
+    "label": "Fuego interior",
+    "description": "Crea un aura de calidez alrededor del lanzador que refuerza periódicamente el espíritu de un aliado.\n\nFuego interior: aumento arcano que enciende un fuego interno y mejora la resistencia y las defensas de un peón.\n\nFrecuencia de aplicación: 80-90 s\nDuración: 200-223 s\nNecesidades de descanso y hambre: -10 %\nCuración natural: +20 %\nResistencia a crisis mentales: +3 %\nResistencia al frío: +6 °C\n\nRequiere 40 de maná para mantenerse y reduce la regeneración de maná un 30 %; vuelve a lanzarla para desactivarla. El lanzador gana experiencia cada vez que potencia a un aliado."
+  },
+  "TM_Firebolt": {
+    "label": "Rayo de fuego",
+    "description": "Lanza un rayo de magma sobrecalentado que daña al objetivo y puede prenderle fuego."
+  },
+  "TM_Fireball": {
+    "label": "Bola de fuego",
+    "description": "Lanza una enorme bola de fuego de movimiento lento. Causa estragos y crea una explosión ardiente en la zona objetivo."
+  },
+  "TM_Fireclaw": {
+    "label": "Garra de fuego",
+    "description": "Crea zarcillos de fuego que desgarran a tus enemigos y dejan destrucción y llamas a su paso."
+  },
+  "TM_Firestorm": {
+    "label": "Tormenta de fuego",
+    "description": "Invoca toda la furia del fuego elemental en una tormenta de meteoros de muerte y destrucción."
+  },
+  "TM_Stoneskin": {
+    "label": "Piel de piedra",
+    "description": "Aplica piel de piedra al peón objetivo. Cada carga de piel de piedra absorbe un único ataque, independientemente de lo poderoso o débil que sea. La piel de piedra es una defensa intangible: las medidas defensivas que emplea no son físicas y no interfieren con la capacidad de combate del protegido.\n\nLa piel de piedra requiere una reserva constante de maná para mantenerse activa. Cada aplicación reduce en 15 el maná máximo del lanzador. El lanzador solo puede mantener un número limitado de instancias de piel de piedra, independientemente de cuánto maná tenga disponible.\n\nAplicar piel de piedra a un objetivo que ya tenga este efecto elimina todas sus cargas y disipa el hechizo, devolviendo las reservas de maná al lanzador."
+  },
+  "TM_DispelStoneskin": {
+    "label": "Disipar piel de piedra",
+    "description": "Disipa todas las instancias de piel de piedra mantenidas por este peón."
+  },
+  "TM_Encase": {
+    "label": "Encierro pétreo",
+    "description": "Encierra una zona objetivo en un anillo de piedra, eficaz para aislar partes del campo de batalla.\n\nRadio: 3\nAlcance: 50\nTiempo de lanzamiento: 1,5 s"
+  },
+  "TM_EarthSprites": {
+    "label": "Espíritus de tierra",
+    "description": "Invoca espíritus de tierra para transformar el terreno. Aparecen como pequeñas motas de luz que pueden pasar desapercibidas para quienes no prestan atención, pero son trabajadores diligentes, capaces de descomponer rocas y piedra en sus componentes básicos o de aumentar la riqueza y fertilidad del suelo.\n\nUna vez invocados, seguirán trabajando en el terreno, incluso desplazándose a zonas cercanas, hasta que el geomante los despida. Los espíritus de tierra solo entienden instrucciones básicas y se moverán aleatoriamente a nuevas zonas para continuar su trabajo. Si no hay ninguna zona cercana que necesite trabajo, la invocación terminará. Si se invocan en un área llamada «earth sprites», solo se desplazarán a celdas cercanas dentro de esa área.\n\nA cambio de sus esfuerzos, los espíritus de tierra necesitan un suministro constante y considerable de maná. Si el geomante no puede proporcionárselo, desaparecerán. Cada geomante solo puede solicitar la ayuda de un único espíritu de tierra, independientemente de cuánto maná tenga disponible."
+  },
+  "TM_DismissEarthSprites": {
+    "label": "Despedir espíritus de tierra",
+    "description": "Despide a un espíritu de tierra activo."
+  },
+  "TM_EarthernHammer": {
+    "label": "Martillo terrenal",
+    "description": "El geomante manipula las leyes de la gravedad para catapultar enormes piedras desde la tierra circundante. La cantidad de energía gravitacional que puede invertir es limitada: las piedras cercanas a la superficie requieren poca energía, mientras que las piedras subterráneas requieren considerablemente más.\n\nLa primera piedra y, posteriormente, una de cada tres procederán siempre del subsuelo. Si no hay suficiente energía gravitacional, el geomante intentará utilizar la energía restante para lanzar piedras cercanas. Este cambio extremo de la gravedad desorientará temporalmente al geomante."
+  },
+  "TM_Sentinel": {
+    "label": "Centinela",
+    "description": "Crea un centinela de piedra para defender una zona. Los centinelas permanecerán inactivos hasta que un enemigo entre en su alcance; entonces romperán su prisión de piedra para defender el terreno.\n\nUsar esta habilidad sobre un centinela inactivo lo despedirá. Cada centinela reduce en 20 el maná máximo.\n\nNota estética: los centinelas siempre estarán orientados en dirección opuesta al lanzador."
+  },
+  "TM_ShatterSentinel": {
+    "label": "Hacer añicos al centinela",
+    "description": "Todos los centinelas mantenidos por este peón se hacen añicos en una violenta explosión."
+  },
+  "TM_Meteor": {
+    "label": "Meteoro",
+    "description": "Reúne rocas, polvo y escombros de la atmósfera y el espacio para formar un meteorito. El geomante dirige su caída para sepultar una ubicación objetivo.\n\nEl núcleo del meteorito siempre está compuesto de material valioso.\n\nRadio: 2\nTiempo de lanzamiento: 5 s"
+  },
+  "TM_Sprint": {
+    "label": "Esprint",
+    "description": "Activa o desactiva la habilidad de combate sostenida Esprint, que aumenta enormemente la velocidad de movimiento, pero provoca agotamiento. Requiere 30 puntos de resistencia para mantenerse activa y reduce la regeneración de resistencia en un 20 %."
+  },
+  "TM_Fortitude": {
+    "label": "Fortaleza",
+    "description": "Reduce una cantidad fija del daño recibido con cada impacto.\n\nMitigación base: 5"
+  },
+  "TM_Grapple": {
+    "label": "Garfio",
+    "description": "Engancha por la fuerza a un oponente y lo arrastra hacia el gladiador, seguido de un violento barrido de piernas que derriba al adversario.\n\nTiempo de lanzamiento: 1 s\nAlcance: 15"
+  },
+  "TM_Cleave": {
+    "label": "Tajo",
+    "description": "Ejecuta un poderoso golpe en barrido capaz de alcanzar a varios enemigos adyacentes al objetivo. Mientras el gladiador tenga suficiente resistencia, esta habilidad se activa automáticamente cada vez que realiza un ataque cuerpo a cuerpo. La probabilidad de asestar un tajo depende de la masa del arma: cuanto más pesada sea, mayor será la probabilidad."
+  },
+  "TM_Whirlwind": {
+    "label": "Torbellino",
+    "description": "El gladiador inicia un ataque frenético y avanza danzando en un furioso torbellino de acero y muerte."
+  },
+  "TM_Golemancy": {
+    "label": "Golemancia",
+    "description": "La golemancia es el arte de infundir energía mágica en un objeto mediante runas o inscripciones que crean un vínculo con quien las lanza. Este vínculo energético se utiliza habitualmente para animar objetos, convertir energía o recopilar información.\n\nTanto el gólem como su golemante mejoran sus capacidades cuando trabajan juntos. Un gólem solo puede asignarse a un peón, pero un mismo peón puede tener asignados varios gólems. Los beneficios de la golemancia solo se aplican a los gólems asignados.\n\nLos gólems pueden fabricarse en sus respectivas estaciones de trabajo una vez completada la investigación correspondiente. Consulta la pestaña de investigación para ver cada tipo de gólem y su estación de trabajo asociada."
+  },
+  "TM_RuneCarving": {
+    "label": "Grabado de runas",
+    "description": "El grabado de runas es un arte mágico que permite imbuir permanentemente un objeto con poder mágico. Desde hace mucho tiempo, este proceso se utiliza para inscribir runas en equipos y armas con el fin de otorgarles propiedades mágicas. El golemante utiliza un proceso similar, aunque más delicado, para mejorar las capacidades de las partes del cuerpo mediante runas. Aunque solo pueden mejorarse determinadas partes, se puede mejorar cualquier variante de esas partes.\n\nEl grabado de runas requiere recursos adicionales en una zona de almacenamiento señalizada: 100 unidades de magicyte, 1 poción de maná y 1 medicamento. El éxito depende de la habilidad del golemante en artesanía, arte y el uso de habilidades. También debe tener habilitado el trabajo médico, ya que el grabado de runas es una operación médica. El procedimiento nunca tendrá éxito si se desactiva la habilidad de artesanía o la de arte.\n\nPara aplicar las runas, selecciona al peón que quieras inscribir y crea la operación de grabado de runas desde sus opciones de salud. Todos los componentes deben estar disponibles para que aparezca la opción de operación."
+  },
+  "TM_Branding": {
+    "label": "Marcas mágicas",
+    "description": "Las marcas mágicas permiten crear una marca temporal de origen mágico sobre un peón, estableciendo un vínculo entre quien la aplica y quien la recibe. Se pueden colocar varias marcas en un mismo peón, siempre que sean de tipos diferentes. El lanzador puede crear tantas marcas como desee, pero cada una reduce su regeneración de energía. Las marcas quedarán inactivas si el lanzador se queda sin maná. Las marcas constituyen un tipo especial de hechizo y cada una debe aprenderse por separado. La habilidad de marcar afecta a todos los tipos de marcas."
+  },
+  "TM_SiphonBrand": {
+    "label": "Marca: Drenaje",
+    "description": "La marca de drenaje puede aplicarse a otro mago para transferir periódicamente su maná al lanzador.\n\nLas marcas son una forma de magia semipermanente, normalmente creada mediante algún tipo de señal o grabado, como un tatuaje mágico, que establece un vínculo entre dos peones. Las marcas requieren un flujo constante de maná para mantenerse; sin embargo, quedarán inactivas si el lanzador no puede sostener el hechizo. La marca desaparece si el lanzador muere o decide disiparla."
+  },
+  "TM_FitnessBrand": {
+    "label": "Marca: Condición física",
+    "description": "La marca de condición física puede aplicarse a otro peón para mejorar su rendimiento físico.\n\nLas marcas son una forma de magia semipermanente, normalmente creada mediante algún tipo de señal o grabado, como un tatuaje mágico, que establece un vínculo entre dos peones. Las marcas requieren un flujo constante de maná para mantenerse; sin embargo, quedarán inactivas si el lanzador no puede sostener el hechizo. La marca desaparece si el lanzador muere o decide disiparla."
+  },
+  "TM_EmotionBrand": {
+    "label": "Marca: Emociones",
+    "description": "La marca de emociones puede aplicarse a otro peón para mejorar su estado de ánimo.\n\nLas marcas son una forma de magia semipermanente, normalmente creada mediante algún tipo de señal o grabado, como un tatuaje mágico, que establece un vínculo entre dos peones. Las marcas requieren un flujo constante de maná para mantenerse; sin embargo, quedarán inactivas si el lanzador no puede sostener el hechizo. La marca desaparece si el lanzador muere o decide disiparla."
+  },
+  "TM_VitalityBrand": {
+    "label": "Marca: Vitalidad",
+    "description": "La marca de vitalidad puede aplicarse a otro peón para mejorar su salud general, su capacidad de curación y su resistencia a las enfermedades.\n\nLas marcas son una forma de magia semipermanente, normalmente creada mediante algún tipo de señal o grabado, como un tatuaje mágico, que establece un vínculo entre dos peones. Las marcas requieren un flujo constante de maná para mantenerse; sin embargo, quedarán inactivas si el lanzador no puede sostener el hechizo. La marca desaparece si el lanzador muere o decide disiparla."
+  },
+  "TM_ProtectionBrand": {
+    "label": "Marca: Protección",
+    "description": "La marca de protección puede aplicarse a otro peón para absorber ataques. La runa de protección se recarga periódicamente.\n\nLas marcas son una forma de magia semipermanente, normalmente creada mediante algún tipo de señal o grabado, como un tatuaje mágico, que establece un vínculo entre dos peones. Las marcas requieren un flujo constante de maná para mantenerse; sin embargo, quedarán inactivas si el lanzador no puede sostener el hechizo. La marca desaparece si el lanzador muere o decide disiparla."
+  },
+  "TM_AwarenessBrand": {
+    "label": "Marca: Percepción",
+    "description": "La marca de percepción puede aplicarse a otro peón para mejorar su visión, audición, habla e intelecto.\n\nLas marcas son una forma de magia semipermanente, normalmente creada mediante algún tipo de señal o grabado, como un tatuaje mágico, que establece un vínculo entre dos peones. Las marcas requieren un flujo constante de maná para mantenerse; sin embargo, quedarán inactivas si el lanzador no puede sostener el hechizo. La marca desaparece si el lanzador muere o decide disiparla."
+  },
+  "TM_DispelBranding": {
+    "label": "Disipar marcas",
+    "description": "Disipa todas las marcas activas."
+  },
+  "TM_SigilSurge": {
+    "label": "Sobrecarga de sigilos",
+    "description": "Al activar esta habilidad, todas las marcas reciben una sobrecarga de energía. Esta habilidad provoca un dolor moderado al golemante y triplica el consumo de energía de cada marca. Vuelve a usarla para detener la sobrecarga."
+  },
+  "TM_SigilDrain": {
+    "label": "Drenaje de sigilos",
+    "description": "Al activar esta habilidad, todas las marcas invierten sus efectos y otorgan beneficios al lanzador en lugar de al peón marcado. Esta habilidad provoca un dolor moderado al peón marcado y concede beneficios al lanzador por cada marca que controle. Vuelve a usarla para detener el drenaje."
+  },
+  "TM_LivingWall": {
+    "label": "Muro viviente",
+    "description": "Encanta un muro para dotarlo de un propósito y permitirle desarrollar una inteligencia rudimentaria. El muro viviente atacará a los enemigos que estén a su alcance y se reparará cuando sufra daños. La criatura animada que habita en el muro puede desplazarse a cualquier segmento adyacente y considera toda sección conectada del muro como una extensión de sí misma. Intentará desplazarse hasta el segmento de muro más cercano al enemigo más próximo. No puede desplazarse entre segmentos desconectados y solo puede pasar a otro segmento adyacente en dirección cardinal. El lanzador solo puede mantener un único muro viviente, independientemente del tamaño del muro que ocupe. Varios muros vivientes pueden ocupar un mismo muro."
+  },
+  "TM_DispelLivingWall": {
+    "label": "Disipar muro viviente",
+    "description": "Disipa el muro viviente."
+  },
+  "TM_Soothe": {
+    "label": "Brisa calmante",
+    "description": "Crea un aura calmante alrededor del lanzador que potencia periódicamente a un aliado.\n\nBrisa calmante: aumento arcano que ayuda al trabajador, reduciendo el dolor y la fatiga y aumentando la concentración.\n\nFrecuencia de aplicación: 80-90 s\nDuración: 200-223 s\nConsciencia: +10 %\nAumento de ánimo: +2\nDescanso y dolor: -10 %\n\nRequiere 40 de maná para mantenerse y reduce la regeneración de maná un 30 %; vuelve a lanzarla para desactivarla. El lanzador gana experiencia cada vez que potencia a un aliado."
+  },
+  "TM_FrostRay": {
+    "label": "Rayo de escarcha",
+    "description": "Rayo de partículas sobreenfriadas que se extiende con rapidez, daña y congela a los objetivos.\n\nTiempo de recarga: 12 s\nAlcance: 28\nDisparos: 1"
+  },
+  "TM_Snowball": {
+    "label": "Bola de nieve",
+    "description": "Lanza una enorme bola de hielo y nieve que daña y congela una gran área al impactar."
+  },
+  "TM_Icebolt": {
+    "label": "Rayo de hielo",
+    "description": "Lanza un rayo de hielo creado especialmente para romperse en esquirlas similares al cristal al impactar, causando daño y hemorragias graves."
+  },
+  "TM_Rainmaker": {
+    "label": "Hacedor de lluvia",
+    "description": "Altera las condiciones de la atmósfera para que llueva. Si ya está lloviendo, esta habilidad detendrá la lluvia."
+  },
+  "TM_Blizzard": {
+    "label": "Ventisca",
+    "description": "Invoca una ventisca mortal para sepultar a tus enemigos bajo el hielo."
+  },
+  "TM_AMP": {
+    "label": "AMP",
+    "description": "Bendición: Aumentado por Poder Mágico, o «AMP» por sus siglas en inglés. Aumento a corto plazo que incrementa drásticamente la capacidad física a costa de un mayor estrés para el cuerpo.\n\nDuración: 30-40 s\nCapacidad física: ~+30 %\nDemanda física: +40 %\nDolor: -20 %"
+  },
+  "TM_LightningCloud": {
+    "label": "nube de rayos",
+    "description": "Crea una zona cargada de electricidad. Daña y aturde todo lo que se encuentre entre sus brumas."
+  },
+  "TM_LightningBolt": {
+    "label": "rayo",
+    "description": "Lanza un rayo que golpea a tu objetivo."
+  },
+  "TM_LightningStorm": {
+    "label": "tormenta eléctrica",
+    "description": "Crea una tormenta eléctrica feroz, aunque incontrolada, sobre la ubicación objetivo."
+  },
+  "TM_EyeOfTheStorm": {
+    "label": "ojo de la tormenta",
+    "description": "Libera una bola de energía eléctrica pura que aniquila todo a su paso."
+  },
+  "TM_Chi": {
+    "label": "chi",
+    "description": "El chi, o espíritu, es la fuerza vital que reside en todos los seres vivos. Los monjes cultivan y canalizan esta fuerza para practicar su arte. Equilibrar el ritmo y el flujo del chi lleva tiempo y suele lograrse mediante una meditación constante."
+  },
+  "TM_ChiBurst": {
+    "label": "explosión de chi",
+    "description": "Proyecta una enorme cantidad de chi sobre una zona objetivo, sobrecargando y alterando la energía de todos los peones dentro del área de efecto.\n\nLa explosión de chi interrumpirá las habilidades de luchadores y magos y causará daño en función de la cantidad de energía alterada. Afecta al chi, el maná, la magia de sangre, la resistencia, el odio y la energía psiónica.\n\nTiene una probabilidad baja de alterar el estado mental de cualquier peón. Se puede resistir."
+  },
+  "TM_MindOverBody": {
+    "label": "mente sobre cuerpo",
+    "description": "Acondicionamiento mental que mejora el control del monje sobre sus capacidades físicas y aumenta su resistencia al estrés físico y mental. La mitigación de daño se reduce según el peso (en kg) de la armadura que lleve puesta.\n\nMente sobre cuerpo es una mejora pasiva que aumenta la consciencia, el movimiento, la manipulación, la probabilidad de acierto cuerpo a cuerpo, la probabilidad de esquivar, la penetración de armadura y los umbrales de crisis mental y de dolor."
+  },
+  "TM_Meditate": {
+    "label": "meditar",
+    "description": "La meditación restaura la fuerza vital del monje y es un componente esencial para mantener un nivel alto de chi.\n\nAntes de que la meditación pueda generar chi, hay que purgar cualquier dolencia física o mental. Si el monje sufre algún mal (heridas, enfermedades, mal estado de ánimo, adicciones a drogas), la meditación concentrará el chi para eliminarlo. Los males solo se pueden purgar en estado meditativo."
+  },
+  "TM_TigerStrike": {
+    "label": "golpe del tigre",
+    "description": "Un ataque cuerpo a cuerpo que asesta varios golpes rápidos contra un único oponente. Hay que estar al alcance del cuerpo a cuerpo y sin armas para realizarlo.\n\nHabilidad activa (12 de chi): asesta 4 ataques en rápida sucesión. El golpe del tigre se puede entrenar para añadir ataques adicionales que aturden, drenan energía o asestan un golpe de precisión que destruye órganos vitales.\n\nHabilidad pasiva (8 de resistencia): asesta varios golpes contra un oponente; los ataques pueden ser de cualquier tipo entrenado (físico, aturdimiento, drenaje, vital). El golpe del tigre tiene una probabilidad de activarse con cualquier ataque normal o con él mismo."
+  },
+  "TM_DragonStrike": {
+    "label": "golpe del dragón",
+    "description": "Un ataque de salto que permite al monje acortar distancias rápidamente con un oponente.\n\nHabilidad activa (8 de chi): salta por el aire y asesta una potente patada voladora contra un oponente lejano. Cuanto más cerca esté el oponente, más daño causa el golpe del dragón. Si el oponente está a 5 casillas o menos, el ataque también lo empuja hacia atrás.\n\nHabilidad pasiva (10 de resistencia): realiza una patada giratoria que golpea a varios oponentes. El golpe del dragón tiene una probabilidad de activarse con cualquier ataque normal cuando hay varios enemigos cerca del objetivo."
+  },
+  "TM_ThunderStrike": {
+    "label": "golpe del trueno",
+    "description": "Sobrecarga un ataque con el chi suficiente para generar rayos."
+  },
+  "TM_RaiseUndead": {
+    "label": "alzar no muertos",
+    "description": "Alza no muertos a partir de cadáveres. Solo funciona con criaturas biológicas que estuvieron vivas en el pasado.\n\nLos no muertos permanecerán bajo el control del nigromante indefinidamente. El nigromante pagará un coste de mantenimiento de maná del 30 % de la regeneración de maná base por cada no muerto de tipo humanoide. Los animales no muertos tienen un coste de mantenimiento del 15 % por cada 100 de poder de combate.\n\nNo hay límite al número de no muertos que puede controlar un nigromante; sin embargo, cuando el nigromante se queda sin maná para mantenerlos, estos serán consumidos automáticamente hasta que el número de no muertos activos se reduzca a una cantidad manejable."
+  },
+  "TM_DismissUndead": {
+    "label": "despedir no muerto",
+    "description": "Despide a un no muerto."
+  },
+  "TM_DeathMark": {
+    "label": "marca de la muerte",
+    "description": "Marca a una víctima con una maldición que hace que su vida pase ante sus ojos. Las víctimas malditas pierden la concentración y las ganas de luchar, lo que reduce su ritmo de ataque. Marcar objetivos para la muerte potencia la descarga mortal. No funciona con mecanoides.\n\nObjetivos máximos: 4\nTiempo de lanzamiento: 3 s\nEnfriamiento: 120 s\nAlcance: 34"
+  },
+  "TM_FogOfTorment": {
+    "label": "niebla de tormento",
+    "description": "Crea una niebla que causa dolor y sufrimiento a toda criatura viva que se encuentre en su interior. Los no muertos dentro de la niebla se curan lentamente y no sufren penalizaciones por ella."
+  },
+  "TM_ConsumeCorpse": {
+    "label": "consumir cadáver",
+    "description": "Consume un cadáver o un no muerto para reponer maná. La ropa, los objetos y el equipo se quedan, pero todo el material del cadáver se consume (carne/cuero).\n\nCoste de maná: 3\nAlcance: 50\nEnfriamiento: 20 s\nTiempo de lanzamiento: 2 s"
+  },
+  "TM_ConsumeCorpse_Mass": {
+    "label": "consumir cadáver: en masa",
+    "description": "Consume un grupo de cadáveres o no muertos para reponer maná. La ropa, los objetos y el equipo se quedan, pero todo el material del cadáver se consume (carne/cuero)."
+  },
+  "TM_CorpseExplosion": {
+    "label": "explosión de cadáver",
+    "description": "Mezcla energía arcana con los productos químicos del interior de un cadáver o no muerto para que el cuerpo explote tras un breve retardo. La explosión no consume el equipo automáticamente, pero puede destruirlo.\n\nCoste de maná: 20 %\nAlcance: 40\nEnfriamiento: 10 s\nTiempo de lanzamiento: 2 s"
+  },
+  "TM_LichForm": {
+    "label": "forma de liche",
+    "description": "Transforma al nigromante en un liche no muerto, otorgándole una existencia inmortal y poder arcano. Una vez usada, no hay vuelta atrás.\n\nVentajas:\nManá máximo: +50\nRegeneración de maná: +50 %\nAdquiere inmunidades antinaturales a las enfermedades, resistencia al daño y regeneración de salud, y se sustenta con maná (ya no necesita dormir ni comer)\nAdquiere la habilidad: Vuelo\nAdquiere la habilidad: Descarga mortal\n\nPenalizaciones:\nYa no puede realizar trabajos de cuidados, sociales, con animales, de extinción de incendios, artísticos ni pesados.\nPierde toda la pasión por el trabajo, salvo por el combate y la investigación.\nVelocidad de aprendizaje reducida un 40 % y velocidad de trabajo global reducida un 75 %\nVelocidad de movimiento: -2,0 c/s"
+  },
+  "TM_DeathBolt": {
+    "label": "descarga mortal",
+    "description": "Lanza descargas de poder que transportan la angustia de los muertos; causa un dolor intenso a cualquier criatura viva atrapada en la explosión.\n\nRadio de explosión: 1,6 m\nEnfriamiento: 15 s\nDescargas: 2\nAlcance: 40"
+  },
+  "TM_P_RayofHope": {
+    "label": "rayo de esperanza",
+    "description": "Crea un aura de esperanza alrededor del lanzador que potencia periódicamente a un aliado.\n\nRayo de esperanza: aumento arcano que asiste al trabajador y mejora sus capacidades físicas y su estado de ánimo.\n\nFrecuencia de aplicación: 80-90 s\nDuración: 200-223 s\nManipulación, movimiento: +15 %\nAumento de ánimo: +3\n\nRequiere 40 de maná para mantenerse y reduce la regeneración de maná un 30 %; vuelve a lanzarlo para desactivarlo. El lanzador gana experiencia cada vez que se potencia a un aliado."
+  },
+  "TM_Heal": {
+    "label": "curar",
+    "description": "Invoca poder sagrado para curar las heridas de un objetivo. La curación base restaura 8 de salud en hasta 3 heridas. No puede curar lesiones de partes del cuerpo ausentes."
+  },
+  "TM_Shield": {
+    "label": "escudo",
+    "description": "Protege al paladín del daño durante 50 s o hasta que el escudo se rompa.\nAbsorbe hasta 100 de daño."
+  },
+  "TM_ValiantCharge": {
+    "label": "carga valerosa",
+    "description": "El paladín vuela con alas de ángel hasta un lugar lejano y, al aterrizar, destroza el suelo con poder sagrado."
+  },
+  "TM_Overwhelm": {
+    "label": "abrumar",
+    "description": "El paladín libera poder sagrado que abruma los sentidos físicos y mentales de las criaturas cercanas."
+  },
+  "TM_HolyWrath": {
+    "label": "ira sagrada",
+    "description": "Invoca la ira sagrada sobre la tierra."
+  },
+  "TM_SpiritPossession": {
+    "label": "poseer",
+    "description": "Posee un cuerpo físico, ya esté muerto o vivo. Poseer un cuerpo reduce la rapidez con la que se pierde energía espiritual. Los cuerpos fallecidos o los animales pueden poseerse libremente, pero no generan energía espiritual por sí solos; únicamente otro cuerpo con un espíritu anfitrión existente la generará. Sin embargo, un cuerpo que ya está ocupado es más difícil de poseer y el espíritu poseedor puede tener que luchar contra el espíritu original del anfitrión. Si al espíritu aún le queda energía, se extraerá del cuerpo y volverá a ser un espíritu errante. Si la energía de un espíritu se agota por completo, dejará de existir. Cuando un espíritu abandona un cuerpo, este vuelve a su estado o a su dueño originales. La energía espiritual se puede obtener succionando energía mediante daño físico, usando Drenar espíritu o mediante la meditación. Matar a otro peón con Drenar espíritu absorbe una gran cantidad de espíritu. El cuerpo de un peón poseído no se recupera de forma natural y solo cura heridas y dolencias cuando obtiene energía espiritual."
+  },
+  "TM_SpiritDrain": {
+    "label": "drenar espíritu",
+    "description": "Tras completar el drenaje con éxito, restaura por completo la energía espiritual. Reduce el movimiento y la consciencia del objetivo un 30% durante un día. Otro drenaje antes de su recuperación sumirá al objetivo en coma durante 30 días."
+  },
+  "TM_DistortSpirit": {
+    "label": "distorsionar espíritu (I)",
+    "description": "Distorsiona el equilibrio entre espíritu y cuerpo de los peones vivos en una zona amplia. Los peones que sufren distorsión espiritual reciben un 20 % más de daño de todas las fuentes.\n\nAlcance: 35\nTiempo de lanzamiento: 3 s\nRecarga: 60 s"
+  },
+  "TM_SummonSpiritAnimalMass": {
+    "label": "animales espirituales",
+    "description": "Invoca un animal espiritual de cada tipo durante un breve periodo de tiempo."
+  },
+  "TM_SpiritRally": {
+    "label": "reunir espíritus (I)",
+    "description": "Recluta la ayuda de peones recientemente fallecidos para que habiten la forma de un lobo espiritual y asistan al lanzador durante un breve periodo de tiempo. Reunir espíritus solo es eficaz si se lanza cerca de cadáveres. Cada cadáver puede generar un espíritu.\n\nTiempo de lanzamiento: 2 s\nEnfriamiento: 45 s"
+  },
+  "TM_SpiritStorm": {
+    "label": "tormenta de espíritus",
+    "description": "Crea una baliza espiritual que atrae espíritus de pérdida, rencor y venganza. El enjambre de espíritus furiosos se convierte rápidamente en un vórtice que arranca de cuajo la realidad y la esperanza. Los espíritus malévolos de esta tormenta buscarán los espíritus de los seres vivos para infligirles su sufrimiento. La dirección de la tormenta de espíritus se puede controlar durante un breve periodo de tiempo después de crearla."
+  },
+  "TM_ControlSpiritStorm": {
+    "label": "controlar tormenta de espíritus",
+    "description": "Dirige la tormenta de espíritus hacia una ubicación designada."
+  },
+  "TM_AdvancedHeal": {
+    "label": "curación avanzada",
+    "description": "Invoca poder sagrado para curar en gran medida las heridas de un objetivo. La curación base restaura 14 de salud en hasta 3 heridas. Sella de inmediato la hemorragia de las heridas de partes del cuerpo ausentes."
+  },
+  "TM_Purify": {
+    "label": "purificar",
+    "description": "Invoca poder sagrado para purificar las cicatrices del cuerpo, la mente y el alma."
+  },
+  "TM_HealingCircle": {
+    "label": "círculo de curación",
+    "description": "Crea un campo de luz que cura a los peones aliados que se encuentren en su interior. La habilidad base cura 1 herida en 10 de salud por cada peón curado. No puede curar lesiones de partes del cuerpo ausentes.\n\nRadio del círculo: 3\nAlcance: 30"
+  },
+  "TM_BestowMight": {
+    "label": "otorgar poderío",
+    "description": "Bendice a un único objetivo con un gran aumento de poder físico.\n\nDuración: 30-40 s\nCapacidad física: +40 %\nDemanda física: +50 %\nDolor: -40 %"
+  },
+  "TM_Resurrection": {
+    "label": "resurrección",
+    "description": "La resurrección devuelve la vida a un peón fallecido recientemente. Esto supone una enorme exigencia para el sacerdote y para el peón resucitado, y ambos estarán débiles durante varios días mientras recuperan sus fuerzas. La resurrección tiene un precio: el peón resucitado perderá hasta un 35 % de sus habilidades y puede desarrollar problemas de salud perjudiciales."
+  },
+  "TM_PsionicAugmentation": {
+    "label": "aumento psiónico",
+    "description": "El poder psiónico es una manifestación física de la energía mental en forma de energía cinética o potencial. Un psiónico puede aprovechar este poder de la manera más eficiente dirigiéndolo por todo su cuerpo para reforzar la acción física.\n\nUn psiónico bien entrenado es capaz de lograr hazañas físicas increíbles combinando fuerza psiónica y fuerza física. El aumento psiónico se vuelve algo natural y se produce de forma espontánea tanto dentro como fuera del combate."
+  },
+  "TM_PsionicBarrier": {
+    "label": "barrera psiónica",
+    "description": "El psiónico forma una barrera psíquica que repele la energía cinética en una zona pequeña alrededor del usuario. Usar esta habilidad requiere una concentración constante para mantener la barrera, y el psiónico no podrá realizar ninguna otra acción mientras esté activa.\n\nEsta habilidad requiere 2 puntos para subir de nivel."
+  },
+  "TM_PsionicBarrier_Projected": {
+    "label": "barrera psiónica",
+    "description": "El psiónico forma una barrera psíquica que repele la energía cinética en una zona pequeña alrededor del usuario. Usar esta habilidad requiere una concentración constante para mantener la barrera, y el psiónico no podrá realizar ninguna otra acción mientras esté activa.\n\nEsta barrera se puede proyectar a una ubicación designada."
+  },
+  "TM_PsionicBlast": {
+    "label": "ráfaga psiónica",
+    "description": "Proyecta energía psiónica volátil que crea una pequeña detonación al chocar con un objeto físico. Se pueden proyectar hasta cinco estallidos, según la energía de la que disponga el psiónico.\n\nTiempo de lanzamiento: 2 s\nEnfriamiento: 12 s\nAlcance: 28"
+  },
+  "TM_PsionicDash": {
+    "label": "carrera psiónica",
+    "description": "El psiónico infunde a su cuerpo una enorme cantidad de energía y la utiliza para propulsarse en un movimiento rápido y explosivo. Cada paso emite ondas de choque de energía."
+  },
+  "TM_PsionicStorm": {
+    "label": "tormenta psiónica",
+    "description": "El psiónico baja todas sus barreras mentales y libera su poder psiónico sin restricciones. Por la naturaleza de este ataque, el psiónico gastará una enorme cantidad de energía y quedará vulnerable, incapaz de ejercer poder psiónico, durante un periodo posterior al ataque."
+  },
+  "TM_RangerTraining": {
+    "label": "entrenamiento de guardabosques",
+    "description": "Entrenamiento que desarrolla las habilidades profesionales del guardabosques. Cada nivel mejora el rasgo de guardabosques para reflejar su destreza.\n\nRangos:\nMontaraz: velocidad +0,15 c/s, retardo de apuntado -15 %, ganancia de inmunidad +20 %, temperatura de confort ±10 °C, sensibilidad a las toxinas -10 %\nDomar y entrenar animales +5 %, velocidad de despiece +5 %, velocidad de fundición y construcción -10 %\n\nCazador: velocidad +0,2 c/s, retardo de apuntado -20 %, ganancia de inmunidad +25 %, temperatura de confort ±15 °C, sensibilidad a las toxinas -15 %\nDomar y entrenar animales +8 %, velocidad de despiece +10 %, velocidad de fundición y construcción -15 %\n\nExplorador: velocidad +0,25 c/s, retardo de apuntado -30 %, ganancia de inmunidad +30 %, temperatura de confort ±18 °C, sensibilidad a las toxinas -20 %\nDomar y entrenar animales +10 %, velocidad de despiece +15 %, velocidad de fundición y construcción -18 %\n\nGuardabosques: velocidad +0,3 c/s, retardo de apuntado -40 %, ganancia de inmunidad +35 %, temperatura de confort ±25 °C, sensibilidad a las toxinas -25 %\nDomar y entrenar animales +12 %, velocidad de despiece +20 %, velocidad de fundición y construcción -20 %"
+  },
+  "TM_BowTraining": {
+    "label": "entrenamiento con arco",
+    "description": "Entrenamiento que aumenta el daño y la precisión al usar un arco.\n\nNivel 0: oído y vista +20 %, +20 % de daño con arco\nNivel 1: oído y vista +40 %, +40 % de daño con arco\nNivel 2: oído y vista +60 %, respiración +15 %, +60 % de daño con arco\nNivel 3: oído y vista +80 %, respiración +25 %, filtración de sangre +10 %, +80 % de daño con arco"
+  },
+  "TM_PoisonTrap": {
+    "label": "trampa de veneno",
+    "description": "El guardabosques usa una dosis de veneno druídico para armar una trampa de madera. Las trampas duran indefinidamente, pero un guardabosques solo puede desplegar un número limitado a la vez.\n\nLos enemigos atrapados en el veneno sufrirán de 1 a 8 de daño por veneno cada 0,66 segundos. El daño por veneno también aplica un efecto de ralentización. Los animales nunca activan las trampas."
+  },
+  "TM_AnimalFriend": {
+    "label": "vínculo animal",
+    "description": "En su elemento en la naturaleza, el guardabosques es capaz de forjar un vínculo con las criaturas salvajes.\n\nLos guardabosques solo pueden forjar un único vínculo, y mantenerlo reduce la resistencia máxima del guardabosques en 30; forjar un nuevo vínculo rompe el existente y hará que el animal con el vínculo roto se marche para siempre. Los intentos fallidos pueden hacer que el animal se vuelva un cazador de personas. Al usar vínculo animal sobre el animal vinculado, este podría permanecer en la colonia: la probabilidad de que se quede depende de lo salvaje que sea y del tiempo que estuvo vinculado con el guardabosques.\n\nEl aumento de capacidad física se aplica solo a los animales de su especie; a cambio, el animal vinculado asistirá al guardabosques en todo aquello de lo que sea capaz.\nSe puede eliminar un vínculo usando esta habilidad sobre una criatura vinculada."
+  },
+  "TM_ArrowStorm": {
+    "label": "tormenta de flechas",
+    "description": "Dispara una andanada de 5 flechas contra un objetivo.\nAlcance: 32"
+  },
+  "TM_ShadowWalk": {
+    "label": "Paso Sombrío",
+    "description": "Muévete sin ser visto para reaparecer instantáneamente en la sombra de otro peón."
+  },
+  "TM_ShadowStrike": {
+    "label": "Golpe Sombrío",
+    "description": "Te desplazas instantáneamente detrás del objetivo y ejecutas un ataque devastador contra un único objetivo. Obtienes celeridad durante 5 segundos. Después de ese tiempo, regresas al lugar desde el que iniciaste el ataque. Este ataque puede asestar golpes críticos que infligen 3 veces el daño normal. La probabilidad de golpe crítico disminuye cuanto más pesada sea el arma. Las armas a distancia nunca asestan golpes críticos."
+  },
+  "TM_Nightshade": {
+    "label": "Hierba Sombría",
+    "description": "Recubre tus armas o proyectiles con la toxina de la hierba sombría. Cada ataque aplica una parte de la toxina. Los ataques a distancia la aplican con un 40 % de la eficacia de los ataques cuerpo a cuerpo. Las víctimas afectadas sufren alucinaciones y dificultad para respirar. Si la toxicidad alcanza niveles graves, también sufrirán daños en los órganos.\n\nEsta habilidad requiere 30 puntos de resistencia para mantenerse activa y reduce la regeneración de resistencia en un 50 %."
+  },
+  "TM_VeilOfShadows": {
+    "label": "Velo de Sombras",
+    "description": "Lanza una mezcla que envuelve al lanzador y el área circundante en humo y sombras. El lanzador obtiene Manto de Sombras (invisibilidad). La nube de sombras impide que los sistemas de selección automática apunten a objetivos y reduce la precisión de los ataques a distancia en un 60 %."
+  },
+  "TM_Totems": {
+    "label": "tótems",
+    "description": "Los tótems son una forma de magia que ancla a un espíritu elemental al mundo físico, permitiéndole influir en los objetos cercanos al tótem. Esta habilidad aumenta el control sobre todos los tipos de tótems."
+  },
+  "TM_SummonTotemLightning": {
+    "label": "tótem: rayo",
+    "description": "Crea un tótem de rayos en la ubicación objetivo. Dura 1 hora de juego y descarga rayos eléctricos contra los enemigos situados a menos de 40 m cada 2-3 segundos."
+  },
+  "TM_SummonTotemEarth": {
+    "label": "tótem: tierra",
+    "description": "Crea un tótem de tierra en la ubicación objetivo. Dura 1 hora de juego y provoca temblores cada 3-4 segundos que hacen tambalearse a todos los peones en un radio de 5 casillas."
+  },
+  "TM_SummonTotemHealing": {
+    "label": "tótem: curación",
+    "description": "Crea un tótem de curación en la ubicación objetivo. Dura 1 hora de juego y cura periódicamente a los peones cercanos."
+  },
+  "TM_ChainLightning": {
+    "label": "rayo en cadena",
+    "description": "Un potente rayo que se bifurca tras golpear a su primer objetivo."
+  },
+  "TM_Enrage": {
+    "label": "enfurecer",
+    "description": "Coloca un maleficio sobre un objetivo que convierte sus emociones (estado de ánimo) en combustible para la furia de batalla. El maleficio se agota por sí solo cuando se han consumido todas las emociones. Los objetivos hostiles entrarán de inmediato en estado de frenesí si su mente es susceptible.\n\nUn peón enfurecido gana movimiento y manipulación, aumenta su resistencia al dolor, no puede ser desestabilizado y aumenta su daño cuerpo a cuerpo en un porcentaje igual a la gravedad de la furia (bonificación de daño del 20-50 %)."
+  },
+  "TM_Hex": {
+    "label": "maleficio",
+    "description": "Maleficio (I): coloca un maleficio sobre los peones; se pueden aplicar efectos adicionales a los objetivos maleficiados. Desaparece tras 6 horas de juego.\n\nObjetivos máximos: 4\nRadio: 3\nAlcance: 36\nTiempo de lanzamiento: 1 s"
+  },
+  "TM_Hex_Pain": {
+    "label": "dolor (maleficio)",
+    "description": "Todos los peones maleficiados sufren un dolor extremo."
+  },
+  "TM_Hex_CriticalFail": {
+    "label": "fallo crítico (maleficio)",
+    "description": "Coloca una maldición de corta duración sobre todos los objetivos maleficiados que les provoca una suerte pésima."
+  },
+  "TM_Hex_MentalAssault": {
+    "label": "asalto mental (maleficio)",
+    "description": "Hace que todos los objetivos maleficiados experimenten una oleada de emociones dramática y, posiblemente, abrumadora."
+  },
+  "TM_SpiritWolves": {
+    "label": "lobos espirituales",
+    "description": "Manifiesta una manada de lobos espirituales. Los lobos espirituales infligen daño espiritual, que ignora la armadura y aturde.\n\nAlcance: 50\nTiempo de lanzamiento: 3 s\nEnfriamiento: 120 s"
+  },
+  "TM_GuardianSpirit": {
+    "label": "espíritu guardián",
+    "description": "Invoca a un espíritu guardián. Los espíritus guardianes se manifiestan como animales poderosos con fortalezas y habilidades únicas.\n\nOso espiritual: representa la defensa y la entereza; lanzará un rugido desafiante contra cualquiera que piense en ignorar a esta peligrosa bestia.\n\nMangosta espiritual: representa la astucia y la agilidad; es capaz de deslizarse por el plano espiritual para asestar un ataque letal y oculto.\n\nCuervo espiritual: representa la magia y la perspicacia; colocará un maleficio sobre los enemigos y aumentará la sabiduría de su protegido.\n\nUna vez determinado, el tipo de espíritu guardián se mantiene, aunque se puede cambiar por la fuerza mediante un pergamino de vinculación espiritual."
+  },
+  "TM_DismissGuardianSpirit": {
+    "label": "despedir espíritu guardián",
+    "description": "Libera al espíritu guardián para que regrese al plano espiritual."
+  },
+  "TM_SniperFocus": {
+    "label": "entrenamiento de francotirador",
+    "description": "Entrenamiento que mejora la técnica y la categoría como francotirador. Cada nivel cambia el rasgo del francotirador para reflejar su nivel de habilidad.\n\nRangos:\nTirador certero: velocidad +0,1 c/s, retardo de apuntado -10 %, precisión de disparo +2 %, velocidad de investigación y trabajo -10 %, domar y entrenar animales -10 %\nFrancotirador: velocidad +0,15 c/s, retardo de apuntado -15 %, precisión de disparo +4 %, velocidad de investigación y trabajo -13 %, domar y entrenar animales -13 %\nFrancotirador maestro: velocidad +0,2 c/s, retardo de apuntado -22 %, precisión de disparo +6 %, velocidad de investigación y trabajo -15 %, domar y entrenar animales -15 %\nFrancotirador legendario: velocidad +0,25 c/s, retardo de apuntado -30 %, precisión de disparo +8 %, velocidad de investigación y trabajo -16 %, domar y entrenar animales -16 %"
+  },
+  "TM_Headshot": {
+    "label": "disparo a la cabeza",
+    "description": "Un disparo letal dirigido a una parte vital del cuerpo, como la cabeza o el corazón. Es eficaz tanto contra no humanoides como contra humanoides. La probabilidad de éxito del disparo a la cabeza se reduce contra objetivos con armadura gruesa que protege sus órganos vitales."
+  },
+  "TM_DisablingShot": {
+    "label": "disparo incapacitante",
+    "description": "Un disparo que busca incapacitar al oponente en lugar de matarlo. El francotirador dispara proyectiles no letales que liberan una descarga eléctrica y paralizan brevemente al objetivo durante varios segundos. Los objetivos con armadura no se ven afectados.\n\nAlcance: 20\nRetardo de disparo: 2,5 s\nRecarga: 45 s"
+  },
+  "TM_AntiArmor": {
+    "label": "antiarmadura",
+    "description": "El francotirador lleva munición antiarmadura para las ocasiones especiales. Cuando esta munición se rompe, libera nanitas que destrozan cualquier armadura con la que entran en contacto. Es relativamente ineficaz contra objetivos blandos, pero causa daño adicional a los objetivos con armadura, siempre que la resistencia al impacto active las nanitas. Los objetivos con armadura pueden ser cualquier mecanoide o un objetivo con una armadura contra daño cortante superior al 100 %."
+  },
+  "TM_ShadowSlayer": {
+    "label": "asesino de las sombras",
+    "description": "Un francotirador entrenado es un experto en sigilo y posicionamiento, y sabe cuál es el momento y el lugar adecuados para atacar.\n\nEl campo de camuflaje del asesino de las sombras es una forma de invisibilidad de larga duración. A diferencia de la tecnología de camuflaje normal, este campo de sigilo depende en gran medida de un camuflaje predictivo que se desvanece rápidamente cuando el usuario realiza acciones rápidas o violentas (como disparar un arma)."
+  },
+  "TM_Heater": {
+    "label": "Calentador mágico",
+    "description": "Crea una bolsa dimensional que se conecta con el Plano del Fuego y genera calor constante en un área reducida. El calentador debe ser mantenido por el mago: reduce el maná máximo en 25 mientras esté activo."
+  },
+  "TM_DismissHeater": {
+    "label": "Disipar calentador",
+    "description": "Disipa un calentador mágico."
+  },
+  "TM_Cooler": {
+    "label": "Enfriador mágico",
+    "description": "Crea una bolsa dimensional que se conecta con el Plano del Hielo y reduce el calor en un área reducida. El enfriador debe ser mantenido por el mago: reduce el maná máximo en 25 mientras esté activo."
+  },
+  "TM_DismissCooler": {
+    "label": "Disipar enfriador",
+    "description": "Disipa un enfriador mágico."
+  },
+  "TM_AetherBreeze": {
+    "label": "Brisa etérea",
+    "description": "Conjura un nodo rúnico en el suelo que impulsa continuamente corrientes de maná en la dirección elegida a lo largo de 6 celdas y estabiliza bolsas agotadas. Ideal para ventilar túneles subterráneos o mover Molinos de Éter sin electricidad. Reduce el maná máximo en 15 mientras se mantiene."
+  },
+  "TM_DismissAetherBreeze": {
+    "label": "Disipar Brisa Etérea",
+    "description": "Disipa un nodo sostenido de Brisa Etérea y libera su maná reservado."
+  },
+  "TM_PowerNode": {
+    "label": "Nodo de energía arcana",
+    "description": "Crea un nodo de energía que libera lentamente energía arcana en forma de electricidad. Puede usarse como fuente de energía. El nodo debe ser mantenido por el mago: reduce el maná máximo en 25 y la regeneración de maná en un 25 % mientras esté activo."
+  },
+  "TM_DismissPowerNode": {
+    "label": "Disipar nodo de energía",
+    "description": "Disipa un nodo de energía arcana."
+  },
+  "TM_Sunlight": {
+    "label": "Luz solar",
+    "description": "Crea un haz de luz solar lo bastante intenso para hacer crecer plantas. El haz debe ser mantenido por el mago: reduce el maná máximo en 40 y la regeneración de maná en un 40 % mientras esté activo."
+  },
+  "TM_DismissSunlight": {
+    "label": "Disipar luz solar",
+    "description": "Disipa una luz solar."
+  },
+  "TM_DryGround": {
+    "label": "Secar terreno",
+    "description": "Infunde calor en el suelo y evapora la mayor parte de la humedad de una porción de terreno. Solo funciona en terreno fangoso."
+  },
+  "TM_WetGround": {
+    "label": "Humedecer terreno",
+    "description": "Infunde agua en la arena y crea suelo cultivable."
+  },
+  "TM_ChargeBattery": {
+    "label": "Cargar batería",
+    "description": "Convierte poder mágico en bruto en energía eléctrica. Este hechizo solo puede usarse sobre baterías o golems. Genera 400 Wd."
+  },
+  "TM_SmokeCloud": {
+    "label": "Nube de humo",
+    "description": "Atrae e incendia partículas de agua y tierra del aire para crear una cortina de humo que oculta temporalmente la zona."
+  },
+  "TM_Extinguish": {
+    "label": "Extinguir",
+    "description": "Elimina el elemento fuego del lugar objetivo y apaga al instante los incendios no deseados."
+  },
+  "TM_EMP": {
+    "label": "PEM",
+    "description": "Genera una ráfaga de radiación electromagnética en el lugar objetivo que inutiliza a los mecanoides durante un breve periodo."
+  },
+  "TM_TransferMana": {
+    "label": "Transferir maná",
+    "description": "Transfiere energía mágica de un lanzador a otro. Los receptores que no sean usuarios de magia recibirán una potenciación física considerable, aunque aleatoria, durante un breve periodo. Puede ser dañino, incluso letal, en niveles extremos."
+  },
+  "TM_SiphonMana": {
+    "label": "Absorber maná",
+    "description": "Absorbe energía mágica de otro lanzador. Los objetivos que no sean usuarios de magia sufrirán en su lugar un drenaje de sus capacidades físicas. Puede ser letal si se drena demasiada fuerza vital."
+  },
+  "TM_ManaShield": {
+    "label": "Escudo de maná",
+    "description": "Invoca una barrera protectora que obtiene su poder del maná del lanzador. La tasa de absorción de daño es de 1 de daño por 1 de maná. La barrera se rompe cuando el lanzador no tiene maná suficiente para absorber un ataque.\n\nSi se lanza el hechizo mientras hay una barrera activa, esta se eliminará. Puede usarse junto con cinturones de escudo. No impide lanzar hechizos de ningún tipo."
+  },
+  "TM_ArcaneBarrier": {
+    "label": "Barrera arcana",
+    "description": "Crea una barrera arcana en el lugar objetivo, en horizontal respecto al lanzador. La barrera dura 60 segundos."
+  },
+  "TM_Flight": {
+    "label": "Vuelo",
+    "description": "Vuela rápidamente hasta un lugar objetivo."
+  },
+  "TM_FertileLands": {
+    "label": "Tierras fértiles",
+    "description": "Infunde un área de terreno con el poder del druida y aumenta su fertilidad. Esta habilidad debe mantenerse y reduce la regeneración de maná en un 40 %. El druida está limitado a una sola área."
+  },
+  "TM_DismissFertileLands": {
+    "label": "Terminar tierras fértiles",
+    "description": "Libera el poder del druida que infunde fertilidad a la tierra."
+  },
+  "TM_SpellMending": {
+    "label": "Reparación mágica",
+    "description": "Lanza un encantamiento sobre una persona que reconstruye lentamente su equipo a nivel molecular. La reparación mágica requiere que el equipo esté puesto para extraer «recuerdos» de quien lo lleva y realizar la reconstrucción. Esto supone un esfuerzo físico para el personaje afectado y ralentiza sus actividades físicas. El efecto se disipa tras varias horas."
+  },
+  "TM_CauterizeWound": {
+    "label": "Cauterizar heridas",
+    "description": "El mago de fuego invoca fuego elemental para cauterizar al instante las heridas de un paciente. Sin embargo, este proceso probablemente deje cicatrices de quemadura."
+  },
+  "TM_TeachMagic": {
+    "label": "Instruir en magia",
+    "description": "Instruye a un mago de menor nivel para aumentar su habilidad mágica.\n\nLos magos instruidos ganarán experiencia de clase. La cantidad de experiencia depende del estatus social y de la diferencia de niveles entre ambos magos."
+  },
+  "TM_TeachMight": {
+    "label": "Entrenamiento de combate",
+    "description": "Entrena a un luchador de menor nivel para aumentar su habilidad de combate.\n\nLos luchadores entrenados ganarán experiencia de clase. La cantidad de experiencia depende del estatus social y de la diferencia de niveles entre ambos luchadores."
+  },
+  "TM_Blur": {
+    "label": "Difuminar",
+    "description": "Otorga un 20 % adicional de probabilidad de evitar todos los ataques al distorsionar la luz alrededor del lanzador. Requiere 20 de maná para mantenerse y reduce la regeneración de maná en un 10 %. Vuelve a usar la habilidad para desactivar el difuminado."
+  },
+  "TM_BlankMind": {
+    "label": "Mente en blanco",
+    "description": "Borra los recuerdos de un personaje y lo saca de cualquier estado mental, pero le provoca un breve periodo de confusión mientras recupera la compostura. Si se usa contra enemigos, aplica una parálisis mental que los aturde durante un breve periodo.\n\nLos efectos de área solo se aplican cuando el objetivo principal no es un personaje aliado. Los personajes aliados perderán tanto los recuerdos buenos como los malos."
+  },
+  "TM_DirtDevil": {
+    "label": "Torbellino de polvo",
+    "description": "Crea un pequeño vacío de aire elemental que busca y vaporiza la suciedad y los escombros."
+  },
+  "TM_MechaniteReprogramming": {
+    "label": "Reprogramar mecanitas",
+    "description": "Reprograma las mecanitas fibrosas o sensoriales para que armonicen con los sistemas biológicos del huésped. Como resultado, se reduce de forma significativa la tensión sobre el huésped mientras las mecanitas están activas."
+  },
+  "TM_ArcaneBolt": {
+    "label": "Proyectil arcano",
+    "description": "Lanza un proyectil de energía arcana en bruto. Esta habilidad aumentará lentamente su poder según el nivel mágico del lanzador.\n\nEl proyectil arcano es ineficiente por la naturaleza poco refinada del hechizo, pero puede aprenderlo y lanzarlo cualquier mago capaz de violencia."
+  },
+  "TM_ThrowingKnife": {
+    "label": "Cuchillo arrojadizo",
+    "description": "Un ataque a distancia con un cuchillo arrojadizo oculto, diseñado para complementar cualquier sistema de armas equipado."
+  },
+  "TM_PommelStrike": {
+    "label": "Golpe de pomo",
+    "description": "Un ataque cuerpo a cuerpo que asesta un golpe no letal, inflige un daño menor y aturde al objetivo durante un breve periodo.\n\nEsta habilidad puede derribar al instante a un personaje objetivo: cuanto más dolor sufra, más probable es que el golpe lo derribe en lugar de aturdirlo.\n\nEl lanzamiento automático solo se activa cuando el objetivo tiene un 80 % o más de probabilidad de ser derribado por este ataque."
+  },
+  "TM_LightningTrap": {
+    "label": "Trampa de rayos",
+    "description": "Se carga un rayo elemental dentro de una cáscara arcana endurecida y se coloca como trampa. Se extienden hebras arcanas alrededor de la trampa que activan el hechizo al ser perturbadas por enemigos. Las trampas duran indefinidamente, pero un mago solo puede mantener una única trampa."
+  },
+  "TM_DismissLightningTrap": {
+    "label": "Disipar trampa de rayos",
+    "description": "Disipa una trampa de rayos."
+  },
+  "TM_Invisibility": {
+    "label": "Invisibilidad",
+    "description": "Te vuelves invisible durante 20 segundos. Cualquier interacción abierta romperá el hechizo al instante. Elimina al lanzador de todo objetivo hostil."
+  },
+  "TM_BriarPatch": {
+    "label": "Zarzal",
+    "description": "Crea un peligro formado por enredaderas espinosas. Cualquier movimiento sobre el área afectada se ralentizará, y las criaturas que atraviesen el zarzal pueden sufrir un daño menor."
+  },
+  "TM_MageLight": {
+    "label": "Luz mágica",
+    "description": "Crea un pequeño orbe de luz que ahuyenta la oscuridad. La luz mágica permanecerá cerca del mago que la lanzó. Este hechizo tiene un coste de mantenimiento de 10 de maná y un 5 % de regeneración de maná.\n\nLa luz mágica otorga un 20 % de bonificación de visión; solo se beneficia el lanzador.\n\nLa luz mágica puede disiparse usando esta habilidad sobre el lanzador."
+  },
+  "TM_Legion": {
+    "label": "Legión",
+    "description": "Copia una habilidad de otro luchador. Se aplican todas las bonificaciones y restricciones de la habilidad copiada. Solo se puede almacenar una habilidad a la vez."
+  },
+  "TM_TempestStrike": {
+    "label": "Golpe tempestuoso",
+    "description": "Lanza múltiples ataques en rápida sucesión. Cada ataque consume 20 de aguante. El golpe tempestuoso termina cuando el luchador no tiene aguante suficiente o tras 5 ataques.\n\nLas armas cuerpo a cuerpo generan hojas de energía.\n\nEste ataque solo funciona cuando el arma equipada no se consume normalmente tras su uso."
+  },
+  "TM_Ignite": {
+    "label": "Prender",
+    "description": "Concentra una enorme cantidad de calor en un punto focal y luego lo libera. El calor liberado puede prender fuego a las criaturas cercanas y siempre incendiará los cadáveres. También aumentará drásticamente la temperatura de cualquier área cerrada."
+  },
+  "TM_SnapFreeze": {
+    "label": "Congelación instantánea",
+    "description": "Elimina casi todo el calor en un punto focal y provoca la congelación instantánea de cualquier objeto vivo. Las criaturas pueden sufrir congelación y la mayoría de las plantas morirán. La eliminación del calor también reducirá drásticamente la temperatura de cualquier área cerrada."
+  },
+  "TM_Discord": {
+    "label": "Discordia",
+    "description": "Una habilidad canalizada que asalta continuamente los sentidos de la víctima con señales aleatorias y estridentes. Esta sobrecarga sensorial debilitará poco a poco la estabilidad mental y, finalmente, la armonía mental del objetivo colapsará por completo. Los resultados de esta habilidad varían, pero se intensifican con cada iteración.\n\nLos efectos incluyen mareos, náuseas, pérdida de visión y oído, vómitos, incapacidad para distinguir amigos de enemigos, ya no saber hacer mates, aversión hacia otros personajes, pérdida de la motricidad, pérdida de la razón, ganas de hablar de política, paroxismo, hemorragia cerebral y detonación craneal. Los resultados pueden variar al usarla sobre personajes aliados. Consulta con tu canal de terapia antes de usarla."
+  },
+  "TM_MagicWardrobe": {
+    "label": "Armario mágico",
+    "description": "Una habilidad sencilla que guarda toda la ropa equipada en una bolsa dimensional. Al usarla de nuevo, la ropa guardada se equipa y la que se llevaba puesta pasa a guardarse. Funciona con todas las prendas, pero no con armas ni objetos sostenidos. Útil para guardar equipo o para cambiar rápidamente entre conjuntos."
+  },
+  "TM_HeatShield": {
+    "label": "Escudo térmico",
+    "description": "Coloca una barrera térmica sobre los aliados que otorga un 75 % de protección adicional contra el daño por calor e impide prenderse fuego. Afecta a un máximo de 6 objetivos y dura unos 30 segundos."
+  },
+  "TM_AlterStorm": {
+    "label": "Alterar tormenta",
+    "description": "Altera el clima para crear nuevas condiciones. Las tormentas de lluvia se transformarán en lluvia curativa. La nieve se transformará en una granizada. La granizada puede controlarse parcialmente dirigiendo el granizo hacia los enemigos del mapa, pero una vez iniciado este evento climático debe seguir su curso y no puede ser influido por el hacedor de lluvia."
+  },
+  "TM_Explosion": {
+    "label": "¡Explosión!",
+    "description": "Oscuridad envuelta en luz, llama frenética vestida de noche; en nombre de los demonios carmesí, que se manifieste el colapso de tu origen. Invoca ante mí la raíz de tu poder, oculta en el reino florecido de la perdición. ¡Explosión!"
+  },
+  "TM_Taunt": {
+    "label": "Provocar",
+    "description": "Provoca a los objetivos cercanos para que ataquen a este personaje."
+  },
+  "TM_ShieldOther": {
+    "label": "Escudo para otros",
+    "description": "Protege al objetivo del daño durante 60 s o hasta que el escudo se rompa.\nAbsorbe hasta 80 de daño.\nEl escudo absorbe 0,5 de daño adicional por cada nivel del lanzador."
+  },
+  "TM_SummonMinion": {
+    "label": "Invocar esbirro",
+    "description": "Invoca esbirros que ayudan en las tareas diarias."
+  },
+  "TM_DismissMinion": {
+    "label": "Despedir esbirro",
+    "description": "Despide a un esbirro invocado."
+  },
+  "TM_SummonPylon": {
+    "label": "Invocar pilón de defensa",
+    "description": "Invoca y manifiesta energía mágica para formar una torreta de defensa automática anclada a un lugar físico. La torreta canaliza corriente arcana hacia un punto focal que emite ráfagas de energía en bruto. Cuando el anclaje que sujeta la torreta al mundo físico se disipa, la torreta se disuelve sin causar daño y vuelve a ser energía mágica. Si la torreta es destruida, este suceso puede ser más destructivo."
+  },
+  "TM_SummonExplosive": {
+    "label": "Invocar explosivo",
+    "description": "Crea una mina de maná en bruto comprimido y la ancla a un lugar físico. La mina se disolverá sin causar daño si el anclaje que la sujeta se queda sin energía."
+  },
+  "TM_SummonElemental": {
+    "label": "Invocar elemental",
+    "description": "Convoca desde un plano de poder a un elemental monstruoso que aplastará a tus enemigos. Estos seres defienden un lugar y atacan de inmediato a cualquier enemigo cercano. Sin embargo, si no hay enemigos, tienden a aburrirse muy pronto y se alejarán de la posición en la que fueron invocados. No realizarán tareas tan mundanas como «acarrear» o «limpiar», pues son trabajos de seres inferiores. Debido al poder de la invocación, el elemental solo puede existir en este plano durante un breve periodo. El tipo de elemental es aleatorio."
+  },
+  "TM_SummonPoppi": {
+    "label": "Invocar poppis",
+    "description": "Invoca una manada de poppis despiadados, llegados directamente de las puertas de la locura. Esta manada de poppis está rabiosa y se lanzará con ansia sobre las formaciones enemigas."
+  },
+  "TM_PistolSpec": {
+    "label": "Especialización en pistolas",
+    "description": "Especialización de arma: pistola\n\nEsta especialización mejora todos los aspectos de las pistolas: precisión, daño, retardo entre disparos, número de disparos, alcance y más.\nLas especializaciones de arma se aplican automáticamente cuando un supersoldado equipa un arma de su categoría de especialización. Las armas especializadas se identifican con un «++» tras el nombre del objeto.\n\nLos supersoldados con una pistola especializada equipada obtienen un talento único de «doble toque» que, de vez en cuando, ignora el tiempo de reutilización y comienza de inmediato otra ráfaga de disparos; este talento consume aguante cuando se produce."
+  },
+  "TM_PistolWhip": {
+    "label": "Golpe con pistola",
+    "description": "Un ataque repentino que usa la culata de la pistola como arma contundente; los ataques que impactan aturden al objetivo y lo dejan atontado durante un breve periodo, y además pueden desarmarlo."
+  },
+  "TM_RifleSpec": {
+    "label": "Especialización en rifles",
+    "description": "Especialización de arma: rifle\n\nEsta especialización mejora todos los aspectos de los rifles: precisión, daño, retardo entre disparos, número de disparos, alcance y más.\nLas especializaciones de arma se aplican automáticamente cuando un supersoldado equipa un arma de su categoría de especialización. Las armas especializadas se identifican con un «++» tras el nombre del objeto."
+  },
+  "TM_SuppressingFire": {
+    "label": "Fuego de supresión",
+    "description": "Suprime las posiciones enemigas con una tormenta de balas."
+  },
+  "TM_Mk203GL": {
+    "label": "Lanzagranadas Mk203",
+    "description": "Dispara una granada con el lanzagranadas subcañón Mk203."
+  },
+  "TM_ShotgunSpec": {
+    "label": "Especialización en escopetas",
+    "description": "Especialización de arma: escopeta\n\nEsta especialización mejora todos los aspectos de las escopetas: precisión, daño, retardo entre disparos, número de disparos, alcance y más.\nLas especializaciones de arma se aplican automáticamente cuando un supersoldado equipa un arma de su categoría de especialización. Las armas especializadas se identifican con un «++» tras el nombre del objeto."
+  },
+  "TM_Buckshot": {
+    "label": "Perdigonada",
+    "description": "Un cartucho de escopeta que dispara múltiples perdigones. El enorme volumen de proyectiles descargados puede ser devastador a corta distancia, pero se dispersa con rapidez."
+  },
+  "TM_BreachingCharge": {
+    "label": "Carga de brecha",
+    "description": "Lanza un explosivo especializado que destaca por destruir estructuras o detener a grupos de enemigos. Inflige x30 de daño a las estructuras."
+  },
+  "TM_CQC": {
+    "label": "CQC",
+    "description": "El combate cercano (CQC, por sus siglas en inglés) es un entrenamiento habitual de los soldados que les permite ejecutar con fluidez un brutal ataque combinado contra un enemigo al alcance del cuerpo a cuerpo."
+  },
+  "TM_FirstAid": {
+    "label": "Autoauxilio",
+    "description": "El autoauxilio es posible para los supersoldados gracias a las mejoras genéticas que adquieren con el suero. Esta habilidad les permite concentrar energía de forma consciente para atender rápidamente sus heridas. El autoauxilio no puede tratar heridas graves, como la pérdida de partes del cuerpo."
+  },
+  "TM_60mmMortar": {
+    "label": "Mortero de 60 mm",
+    "description": "Ablanda a los objetivos enemigos antes incluso de que empiece el combate con un sistema de mortero personal. Un supersoldado puede transportar con facilidad el mortero de 60 mm y desplegarlo rápidamente para lanzar 3 proyectiles de fuego indirecto."
+  },
+  "TM_GearRepair": {
+    "label": "Reparación de equipo",
+    "description": "Activa o desactiva la habilidad de combate sostenida Reparación de equipo: repara lentamente la ropa y las armas equipadas. Requiere 20 de aguante para mantenerse."
+  },
+  "TM_InnerHealing": {
+    "label": "Curación interior",
+    "description": "Activa o desactiva la habilidad de combate sostenida Curación interior: sacrifica energía física para aumentar la velocidad de curación y la inmunidad a enfermedades. Requiere 10 de aguante para mantenerse."
+  },
+  "TM_HeavyBlow": {
+    "label": "Golpe contundente",
+    "description": "Activa o desactiva la habilidad de combate sostenida Golpe contundente: aumenta el daño de todos los ataques en un 20 %. Requiere 30 de aguante para mantenerse."
+  },
+  "TM_StrongBack": {
+    "label": "Espalda fuerte",
+    "description": "Activa o desactiva la habilidad de combate sostenida Espalda fuerte: aumenta la capacidad de carga en 40 y la capacidad de inventario en un 50 %, pero provoca un aumento del 10 % en la velocidad de agotamiento. Requiere 20 de aguante para mantenerse."
+  },
+  "TM_ThickSkin": {
+    "label": "Piel gruesa",
+    "description": "Activa o desactiva la habilidad de combate sostenida Piel gruesa: aumenta todos los valores de armadura en un 10 % y mejora ligeramente los umbrales de temperatura. Requiere 30 de aguante para mantenerse y reduce la regeneración de aguante en un 15 %."
+  },
+  "TM_FightersFocus": {
+    "label": "Concentración del luchador",
+    "description": "Activa o desactiva la habilidad de combate sostenida Concentración del luchador: aumenta el umbral de crisis mental en un 5 % y el umbral de dolor en un 20 %. Requiere 15 de aguante para mantenerse."
+  },
+  "TM_BurningFury": {
+    "label": "Furia ardiente",
+    "description": "Activa o desactiva la habilidad de combate sostenida Furia ardiente.\n\nLa furia ardiente causa daño por quemadura periódico a los enemigos cercanos y también al lanzador. Además, cauteriza las heridas sangrantes y aplica una mejora de combate al lanzador.\n\nFuria ardiente:\nMovimiento +10 %\nRespiración +40 %\nBombeo de sangre +40 %\nUmbral de dolor +40 %\nArmadura (calor) +100 %\n\nMientras está activa, el lanzador no puede tambalearse y reduce en un 35 % todo el daño recibido.\n\nEsta habilidad consume aguante de forma continua y se cancelará automáticamente cuando el aguante del lanzador llegue a 0."
+  },
+  "TM_TechnoBit": {
+    "label": "Tecnobit",
+    "description": "El tecnobit es un pequeño orbe autónomo que asiste al tecnomante en muchas tareas y le proporciona capacidades de apoyo adicionales. La asistencia del tecnobit puede activarse y desactivarse, y no realizará ninguna tarea mientras esté desactivada.\n\nSin reclutar: el tecnobit ayuda en tareas de fabricación, minería y construcción. También reparará edificios, androides y mecanoides cercanos.\n\nReclutado: usa un LED de enfoque interno para disparar microláseres al objetivo del tecnomante. Realiza reparaciones aceleradas en personajes robóticos o edificios cercanos."
+  },
+  "TM_TechnoTurret": {
+    "label": "Torreta Mark-IV",
+    "description": "Despliega la torreta Mark-IV y establece un enlace neuronal con ella. El lanzador controla la Mark-IV a distancia. Los cohetes y los morteros consumen maná por disparo.\n\nLa Mark-IV se miniaturizará automáticamente cuando sufra daños críticos y puede causar una reacción neuronal inversa en el tecnomante que controla el sistema."
+  },
+  "TM_TechnoWeapon": {
+    "label": "Arma de ingeniero",
+    "description": "El tecnomante aplica sus conocimientos de ingeniería y magia para crear una versión modificada de un arma existente. Esta arma se moldea a partir de maná en bruto y queda anclada físicamente al tecnomante como una extensión de su cuerpo.\nPor ello, el arma se desintegrará si se separa del tecnomante. El tecnomante equipará esta arma automáticamente una vez creada.\n\nLos especialistas en armas también tienen acceso a munición modificada y nanoestimulantes para mejorar sus capacidades de combate.\n\nPara crear un arma tecno: selecciona como objetivo un arma en el suelo. El arma elegida debe ser a distancia, de nivel tecnológico industrial o superior, y usar la acción de disparo estándar."
+  },
+  "TM_NanoStimulant": {
+    "label": "Nanoestimulante",
+    "description": "Una inyección de nanitos que mejora temporalmente las capacidades de combate de quien la recibe. Este estimulante lo sintetiza el tecnomante específicamente para su propia constitución biológica y genética. No es adictivo químicamente, pero resulta dañino para cualquier otro personaje.\n\nLos nanitos se alimentan del maná y la energía del cuerpo y provocarán fatiga rápidamente.\n\nCuando los nanitos se agotan, forman plaquetas que cauterizan y detienen las hemorragias e incluso curan heridas pequeñas. El uso de nanoestimulantes acelerará cualquier enfermedad o infección activa."
+  },
+  "TM_TechnoShield": {
+    "label": "Escudo cinético",
+    "description": "Rodea al objetivo con un campo cinético que repele los proyectiles entrantes. El escudo cinético puede desviar proyectiles en función de su energía cinética: los proyectiles más pesados son más difíciles de desviar y atravesarán los escudos de baja potencia.\n\nLa cantidad de energía cinética implicada en una desviación se determina por el daño que causaría el proyectil."
+  },
+  "TM_Sabotage": {
+    "label": "Sabotaje",
+    "description": "El sabotaje anula los mecanismos de seguridad, las funciones lógicas y cualquier otro sistema explotable del objetivo dentro de un área pequeña. Sus efectos pueden ir desde un rendimiento mecánico reducido, un apagado temporal, la autodestrucción o un fallo catastrófico, hasta la pérdida de la capacidad de distinguir amigos de enemigos.\n\nSe puede aplicar a: baterías, generadores de energía, torretas, robots, androides y mecanoides."
+  },
+  "TM_Overdrive": {
+    "label": "Sobrecarga",
+    "description": "Sobrecarga el sistema mecánico, eléctrico o de IA objetivo con nanitos fabricados que lo llevan más allá de sus límites. La sobrecarga dañará el sistema periódicamente.\n\nSe puede aplicar a: generadores de energía, torretas, robots, androides y mecanoides."
+  },
+  "TM_OrbitalStrike": {
+    "label": "Ataque orbital",
+    "description": "Se infiltra en una red de satélites de bombardeo orbital e introduce una designación de objetivo. Al usar firmas arcanas aleatorias para enmascarar su actividad, los tecnomantes pueden manipular de forma continua sistemas avanzados sin ser identificados con certeza ni bloqueados.\n\nAlcance: 70\nPreparación: 3 s\nRadio: 2,5"
+  },
+  "TM_WandererCraft": {
+    "label": "El Vagabundo",
+    "description": "Aumenta los atributos mediante el trabajo duro y la creatividad. Consulta las habilidades para más detalles."
+  },
+  "TM_Cantrips": {
+    "label": "Trucos",
+    "description": "Los magos errantes no tienen habilidades específicas de clase; en cambio, destacan en los hechizos generales o trucos.\n\nLa mayoría de los magos desdeñan los trucos por considerarlos meras comodidades que no requieren entrenamiento adicional, pero el vagabundo adopta otro enfoque. Al invertir tiempo y esfuerzo en comprender los trucos, el vagabundo es capaz de mejorar casi todas las habilidades generales en utilidad, poder y eficiencia.\n\nConsulta las habilidades para más detalles."
+  },
+  "TM_WayfarerCraft": {
+    "label": "El Caminante",
+    "description": "Aumenta los atributos mediante el entrenamiento y el trabajo duro. Consulta las habilidades para más detalles."
+  },
+  "TM_FieldTraining": {
+    "label": "Entrenamiento de combate",
+    "description": "Los caminantes no tienen habilidades específicas de clase; en cambio, destacan en el combate general.\n\nLa mayoría de los luchadores desdeñan las técnicas de combate generales por considerarlas habilidades complementarias que no requieren entrenamiento adicional. El caminante adopta otro enfoque: al invertir tiempo y esfuerzo en comprender estas habilidades de combate, es capaz de mejorar casi todas las habilidades generales en utilidad, poder y eficiencia.\n\nConsulta las habilidades para más detalles."
+  },
+  "TM_SuperSoldierFieldDressing": {
+    "label": "vendaje de campaña",
+    "description": "Gasta una medicina del inventario personal para vendar una herida reciente propia. La calidad máxima es del 50%."
+  },
+  "TM_WeatherClearSkies": {
+    "label": "Cielos despejados",
+    "description": "Disipa la lluvia, la niebla, la nieve o las tormentas locales y pone fin a cualquier lluvia o frente mágico activo. Las mejoras otorgan un impulso de movimiento a favor del viento, disipan precipitaciones peligrosas como la lluvia tóxica, despejan gases cercanos y mantienen el buen tiempo durante más horas. El clima forzado externamente queda protegido."
+  },
+  "TM_WeatherFertileRain": {
+    "label": "Lluvia fértil",
+    "description": "Invoca ocho horas de lluvia mágica y aumenta un 20% el crecimiento de las plantas al descubierto (hasta un 50% con mejoras). Las mejoras prolongan la duración, aumentan el rendimiento de cosecha exterior y purgan la plaga de los cultivos y los incendios al aire libre. Requiere temperaturas exteriores adecuadas."
+  },
+  "TM_WeatherWarmFront": {
+    "label": "Frente cálido",
+    "description": "Eleva la temperatura exterior del mapa en 8 °C (hasta 20 °C con mejoras, más protección adicional durante una ola de frío) durante ocho horas. Sustituye a un frente frío activo; volver a lanzar un frente cálido activo o usar «Cancelar frente mágico» devuelve la temperatura a un estado neutral. Las mejoras prolongan su duración y aumentan la velocidad de trabajo y movimiento de los aliados al aire libre."
+  },
+  "TM_WeatherCoolFront": {
+    "label": "Frente frío",
+    "description": "Reduce la temperatura exterior del mapa en 8 °C (hasta 20 °C con mejoras, más protección adicional durante una ola de calor) durante ocho horas. Sustituye a un frente cálido activo; volver a lanzar un frente frío activo o usar «Cancelar frente mágico» devuelve la temperatura a un estado neutral. Las mejoras prolongan su duración y azotan a los enemigos al aire libre con un vendaval gélido que frena su movimiento y reduce su puntería."
+  },
+  "TM_WeatherDisperseFallout": {
+    "label": "Disipar lluvia tóxica",
+    "description": "Reduce a la mitad el tiempo restante de la lluvia tóxica local, dejando al menos seis horas en el nivel base. Las mejoras de Poder recortan hasta un 80% del tiempo restante y finalizan condiciones con 12 horas o menos; las de Versatilidad amplían la dispersión a olas de frío y calor locales, inviernos volcánicos, tormentas eléctricas y peligros atmosféricos naturales. Las condiciones globales, vinculadas a un causante o de misión quedan protegidas."
+  },
+  "TM_WeatherAurora": {
+    "label": "Aurora",
+    "description": "Invoca una aurora radiante sobre este mapa durante ocho horas, otorgando su bonificación de humor. Las mejoras de Poder infunden el cielo con fulgor arcano que acelera la regeneración de maná y la ganancia de experiencia de clase de los magos aliados; Versatilidad amplía la ventana de lanzamiento de la noche al crepúsculo o al día y deslumbra a los enemigos en el exterior."
+  },
+  "TM_WeatherSovereignSky": {
+    "label": "Cielo soberano",
+    "description": "Obra atmosférica ascendida: purga de inmediato una calamidad atmosférica local activa no vinculada a misiones ni a objetos causantes (incluidas lluvia tóxica natural permanente, invierno volcánico, ola de frío u ola de calor) y establece durante 16 horas un Cielo santuario que modera la temperatura exterior hacia 21 °C, acelera el crecimiento de los cultivos al aire libre, purga las plagas y fortalece a los magos aliados."
+  },
+  "TM_MeleeBrand": {
+    "label": "Marca: Cuerpo a cuerpo",
+    "description": "La marca cuerpo a cuerpo puede aplicarse a otro peón, incluidos gólems, para compartir la maestría cuerpo a cuerpo del golemante: las probabilidades de golpe y esquiva aumentan un 1% por nivel de Cuerpo a cuerpo del golemante, multiplicado de x2 a x5 por la intensidad de la Marca, hasta +70%.\n\nLas marcas son una forma semipermanente de magia que vincula a dos peones. Requieren un flujo constante de maná; la marca queda latente si el lanzador no puede sostenerla y se elimina si muere o la disipa."
+  },
+  "TM_ArcaneBrand": {
+    "label": "Marca: Arcana",
+    "description": "La marca arcana puede aplicarse a un mago o gólem lanzador para fortalecer su magia: el poder de hechizo (daño, curación, escudos e invocaciones) aumenta un 1% por nivel de Intelectual del golemante, multiplicado de x2 a x5 por la intensidad de la Marca, hasta +100%. No hace nada en peones sin magia.\n\nLas marcas son una forma semipermanente de magia que vincula a dos peones. Requieren un flujo constante de maná; la marca queda latente si el lanzador no puede sostenerla y se elimina si muere o la disipa."
+  }
+}

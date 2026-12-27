@@ -1,0 +1,330 @@
+{
+  "TM_Extinguish": {
+    "label": "Extinguish",
+    "description": "Removes the fire element from the target location, instantly extinguishing undesired fires."
+  },
+  "TM_EMP": {
+    "label": "EMP",
+    "description": "Generate a burst of electromagnetic radiation at a target site, disabling mechanoids for a short period."
+  },
+  "TM_TransferMana": {
+    "label": "Transfer Mana",
+    "description": "Transfers magical energy from one caster to another. Recipients that are not magic users will receive significant, if random, physical augmentation for a short period. Can be harmful, even lethal, at extreme levels."
+  },
+  "TM_SiphonMana": {
+    "label": "Siphon Mana",
+    "description": "Siphons magical energy from another caster. Recipients that are not magic users will have physical capacities drained instead. Can be lethal if too much life force is drained."
+  },
+  "TM_ManaShield": {
+    "label": "Mana Shield",
+    "description": "Summons a protective barrier that draws power from the caster's mana. Damage absorption rate is 1dmg to 1 mana. The barrier breaks when the caster has insufficient mana to absorb an attack. \n\nCasting the spell when a barrier is active will remove the barrier. Can be used in conjunction with shield belts. Does not impede spell casting of any type."
+  },
+  "TM_ArcaneBarrier": {
+    "label": "Arcane Barrier",
+    "description": "Creates an arcane barrier at the target location that is horizontal to the caster. The barrier lasts 60 seconds."
+  },
+  "TM_Flight": {
+    "label": "Flight",
+    "description": "Quickly fly to a target location."
+  },
+  "TM_FertileLands": {
+    "label": "Fertile Lands",
+    "description": "Infuses an area of land with power from the druid that increases its fertility. This ability must be maintained and reduces mana regeneration by 40%. The druid is limited to one area."
+  },
+  "TM_DismissFertileLands": {
+    "label": "End Fertile Lands",
+    "description": "Releases the druid's power infusing the land with fertility."
+  },
+  "TM_SpellMending": {
+    "label": "Spell Mending",
+    "description": "Cast an enchantment upon a person that slowly reconstructs their equipment at a molecular level. Spell mending requires a the equipment to be worn in order to extract 'memories' from the wearer to perform the reconstruction. This places a physical strain on the affected pawn and will slow their physical activities. Spell mending dissipates after several hours."
+  },
+  "TM_CauterizeWound": {
+    "label": "Cauterize Wounds",
+    "description": "The fire mage invokes elemental fire to instantly cauterize wounds on a patient. However, this process is likely to leave burn scars."
+  },
+  "TM_TeachMagic": {
+    "label": "Mentor Magic",
+    "description": "Mentor a mage of lesser level to increase their magic skill. \n \nMentored mages will gain class XP. The amount of XP gained depends on the social status and difference in levels between the two mages."
+  },
+  "TM_TeachMight": {
+    "label": "Combat Training",
+    "description": "Train a fighter of lesser level to increase their combat skill. \n \nTrained fighters will gain class XP. The amount of XP gained depends on the social status and difference in levels between the two fighters."
+  },
+  "TM_Blur": {
+    "label": "Blur",
+    "description": "Additional 20% chance to avoid all attacks by distorting light around the caster. Requires 20 mana to sustain and reduces mana regeneration by 10%. Re-use the ability to deactivate blur."
+  },
+  "TM_BlankMind": {
+    "label": "Blank Mind",
+    "description": "Wipes the memories of a pawn and breaks them out of any mental state but will induce a brief period of confusion as they gather their wits. When used on enemies, it will apply a mental freeze, stunning the enemy for a brief period.\n \nAoE effects are only applied when the primary target is not a friendly pawn. Friendly pawns will lose both good and bad memories."
+  },
+  "TM_DirtDevil": {
+    "label": "Dirt Devil",
+    "description": "Create a small vacuum of elemental air that seeks out and vaporizes dirt and debris."
+  },
+  "TM_MechaniteReprogramming": {
+    "label": "Reprogram Mechanites",
+    "description": "Reprograms fibrous or sensory mechanites to harmonize with a hosts biological systems. The result will significantly reduce the strain on the host while the mechanites are active."
+  },
+  "TM_ArcaneBolt": {
+    "label": "Arcane Bolt",
+    "description": "Launches a bolt of raw arcane energy. This ability will slowly grow in power based on the casters magic level.\n\nArcane Bolt is inefficient because of the unrefined nature of the spell, but it can be learned and cast by any mage capable of violence."
+  },
+  "TM_ThrowingKnife": {
+    "label": "Throwing Knife",
+    "description": "A ranged attack using a concealed throwing knife, designed to complement any equipped weapon system."
+  },
+  "TM_PommelStrike": {
+    "label": "Pommel Strike",
+    "description": "A melee attack that delivers a non-lethal blow dealing minor damage and stunning the target for a short period. \n \nThis ability can instantly down a target pawn; the more pain the target is in, the more likely the blow will knock down the target instead of stun.\n\nAutocast only triggers when the target has 80% or greater chance of being downed from this attack."
+  },
+  "TM_LightningTrap": {
+    "label": "Lightning Trap",
+    "description": "Elemental lightning is charged inside a hardened arcane shell and placed as a trap. Arcane strands that activate the spell are extended around the trap and trigger when disturbed by enemies. Traps last indefinitely, but a mage is only able to sustain a single trap."
+  },
+  "TM_DismissLightningTrap": {
+    "label": "Dismiss Lightning Trap",
+    "description": "Dismisses a lightning trap"
+  },
+  "TM_Invisibility": {
+    "label": "Invisibility",
+    "description": "Become invisible for 20 seconds. Any overt interaction will immediately break the spell. Clears caster from all hostile targeting."
+  },
+  "TM_BriarPatch": {
+    "label": "Briar Patch",
+    "description": "Creates a hazard made of thorny vines. Any movement over the affected area will be slowed, and creatures moving through the briar patch may take minor damage."
+  },
+  "TM_MageLight": {
+    "label": "Magelight",
+    "description": "Creates a small orb of light that banishes the darkness. Magelight will remain in the proximity of the casting mage. This spell has an upkeep cost of 10 mana and 5% mana regen.\n\nMagelight grants a 20% vision bonus; only the caster benefits from this bonus.\n\nMagelight can be dispelled by using this ability on the caster."
+  },
+  "TM_Legion": {
+    "label": "Legion",
+    "description": "Copy an ability from another fighter. All bonuses and restrictions of the copied ability apply. Only one ability may be stored at a time."
+  },
+  "TM_TempestStrike": {
+    "label": "Tempest Strike",
+    "description": "Launch multiple attacks in rapid succession. Each attack consumes 20 stamina. Tempest Strike will end when the fighter has insufficient stamina or after 5 attacks.\n \nMelee weapons generate blades of energy.\n \nThis attack only works when the weapon equipped is not normally consumed after use."
+  },
+  "TM_Ignite": {
+    "label": "Ignite",
+    "description": "Concentrates and enormous amount of heat at a focus point and then releases it. The released heat can ignite nearby creatures and will always set fire to corpses. The released heat will also dramatically increase the room temperature for any enclosed area."
+  },
+  "TM_SnapFreeze": {
+    "label": "Snap Freeze",
+    "description": "Removes almost all heat at a focus point causing a snap freeze of any living object. Creatures may suffer from frostbite and most plant life will die. The removal of heat will also dramatically decrease the room temperature for any enclosed area."
+  },
+  "TM_Discord": {
+    "label": "Discord",
+    "description": "A channeled ability that continually assaults the senses of the victim with random and jarring signals. This sensory overload will gradually weaken mental stability and eventually the mental harmony of the target will collapse altogether. The results of this ability vary, but will grow stronger with each iteration. \n \nEffects include dizziness, nausea, vision and hearing loss, vomiting, inability to determine friend from foe, can no longer maths, dislike of other pawns, loss of motor skills, loss of reason, urge to discuss politics, paroxysm, brain hemorrhaging and cranial detonation. Results may vary when targeting friendly pawns. Consult your therapist channel before using."
+  },
+  "TM_MagicWardrobe": {
+    "label": "Magic Wardrobe",
+    "description": "A simple ability that stores all equipped clothing in a dimensional pocket. When used again, the stored clothing becomes equipped and any current equipment becomes stored. Works for all apparel, but not weapons or held items. Useful for storing gear or for quickly swapping between equipment sets."
+  },
+  "TM_HeatShield": {
+    "label": "Heat Shield",
+    "description": "Place a heat barrier on allies that provides 75% bonus protection against heat damage and prevents catching on fire. Effects up to 6 targets and lasts about 30 seconds."
+  },
+  "TM_AlterStorm": {
+    "label": "Alter Storm",
+    "description": "Alters the weather to create new conditions. Rainy storms will be changed to healing rain. Snow will be changed to a hailstorm. The hailstorm can be partially controlled by directing the hail towards enemies on the map, but once this weather even is started it must run its course and cannot be influenced by rainmaker."
+  },
+  "TM_Explosion": {
+    "label": "Explosion!",
+    "description": "Blackness shrouded in light, frenzied blaze clad in night, in the name of the crimson demons, let the collapse of thine origin manifest. Summon before me the root of thy power, hidden within the blossoming kingdom of demise. Explosion!"
+  },
+  "TM_Taunt": {
+    "label": "Taunt",
+    "description": "Taunts nearby targets to attack this pawn."
+  },
+  "TM_ShieldOther": {
+    "label": "Shield Other",
+    "description": "Protects the target from damage for 60s or until the shield is broken.\nAbsorbs up to 80 damage.\nThe shield absorbs an additional .5 damage for each level of the caster."
+  },
+  "TM_SummonMinion": {
+    "label": "Summon Minion",
+    "description": "Summons minions to assist in daily tasks."
+  },
+  "TM_DismissMinion": {
+    "label": "Dismiss Minion",
+    "description": "Dismisses a summoned minion."
+  },
+  "TM_SummonPylon": {
+    "label": "Summon defense pylon",
+    "description": "Summons and manifests magical energy to form an automated defense turret that is tethered to a physical location. The turret channels arcane current into a focal point that emits bursts of raw energy. When the tether holding the turret to the physical world dissipates, the turret will harmlessly dissolve back into magical energy. If the turret is destroyed, this event can be more destructive."
+  },
+  "TM_SummonExplosive": {
+    "label": "Summon explosive",
+    "description": "Creates a mine out of compressed, raw mana and tethers it to a physical location. The mine will harmlessly dissolve if the tether runs out of energy that is holding the mine."
+  },
+  "TM_SummonElemental": {
+    "label": "Summon Elemental",
+    "description": "Calls forth a monstrous elemental from a plane of power to crush your foes. These beings will defend a location and immediately engage an enemy if one is nearby. However, if there are no enemies, they tend to get bored rather quickly and will wander from their summoned position. They will not do such menial tasks as \"hauling\" or \"cleaning,\" as these are the jobs of lesser beings. Due to the power of the summoning, the elemental can only exist in this realm for a short time. The type of elemental is random."
+  },
+  "TM_SummonPoppi": {
+    "label": "Summon Poppi",
+    "description": "Summon a pack of vicious poppi straight from the gates of insanity. This pack of poppi are rabid and will eagerly tear into enemy formations."
+  },
+  "TM_PistolSpec": {
+    "label": "Pistol Specialization",
+    "description": "Weapon Specialization: Pistol\n\nThis specialization improves all aspects of pistols: accuracy, damage, shot delay, shot count, range, and more.\nWeapon specializations apply automatically when a Super Soldier equips a weapon in their specialization category. Specialized weapons are denoted by a \"++\" after the item name.\n\nSuper Soldiers with a specialized pistol equipped gain a unique \"double tap\" talent which will occasionally ignore cooldown and immediately begin another shot burst; this talent consumes stamina when it occurs."
+  },
+  "TM_PistolWhip": {
+    "label": "Pistol Whip",
+    "description": "A sudden attack using the pistol stock as a blunt weapon; successful attacks will stun a target, leaving them dazed for a short period, and may also disarm them."
+  },
+  "TM_RifleSpec": {
+    "label": "Rifle Specialization",
+    "description": "Weapon Specialization: Rifle \n\nThis specialization improves all aspects of rifles: accuracy, damage, shot delay, shot count, range, and more.\nWeapon specializations apply automatically when a Super Soldier equips a weapon in their specialization category. Specialized weapons are denoted by a \"++\" after the item name."
+  },
+  "TM_SuppressingFire": {
+    "label": "Suppressing Fire",
+    "description": "Suppress enemy positions with a storm of bullets."
+  },
+  "TM_Mk203GL": {
+    "label": "Mk203_GL",
+    "description": "Fires a grenade using the Mk203 under-barrel grenade launcher."
+  },
+  "TM_ShotgunSpec": {
+    "label": "Shotgun Specialization",
+    "description": "Weapon Specialization: Shotgun \n\nThis specialization improves all aspects of shotguns: accuracy, damage, shot delay, shot count, range, and more.\nWeapon specializations apply automatically when a Super Soldier equips a weapon in their specialization category. Specialized weapons are denoted by a \"++\" after the item name."
+  },
+  "TM_Buckshot": {
+    "label": "Buckshot",
+    "description": "A shotgun shell that fires multiple pellets. The sheer volume of rounds discharged can be devastating at short range, but disperses rapidly."
+  },
+  "TM_BreachingCharge": {
+    "label": "Breaching charge",
+    "description": "Throws a specialized explosive that excels at destroying structures or stopping enemy clusters. Deals 30x damage to structures."
+  },
+  "TM_CQC": {
+    "label": "CQC",
+    "description": "Close Quarters Combat (CQC) is common training for Soldiers that allows them to smoothly execute a vicious combo attack against an enemy in melee range."
+  },
+  "TM_FirstAid": {
+    "label": "Self Aid",
+    "description": "Self Aid is possible for Super Soldiers as a result of the genetic enhancements they acquire from the serum. This ability allows them to consciously focus energy to rapid tend wounds. Self Aid is unable to tend grievous wounds, such as missing body parts."
+  },
+  "TM_60mmMortar": {
+    "label": "60mm Mortar",
+    "description": "Soften up enemy targets before a fight even begins with a personal mortar system. The 60mm Mortar can easily be transported by a Super Soldier and quickly deployed to launch 3-rounds of indirect fire."
+  },
+  "TM_GearRepair": {
+    "label": "Gear Repair",
+    "description": "Activates or deactivates the sustained combat skill Gear Repair - slowly repairs equipped apparel and weapons. Requires 20 Stamina to sustain."
+  },
+  "TM_InnerHealing": {
+    "label": "Inner Healing",
+    "description": "Activates or deactivates the sustained combat skill Inner Healing - sacrifices physical energy to increase healing rate and disease immunity. Requires 10 Stamina to sustain."
+  },
+  "TM_HeavyBlow": {
+    "label": "Heavy Blow",
+    "description": "Activates or deactivates the sustained combat skill Heavy Blow - increases damage of all attacks by 20%. Requires 30 Stamina to sustain."
+  },
+  "TM_StrongBack": {
+    "label": "Strong Back",
+    "description": "Activates or deactivates the sustained combat skill Strong Back - increases carry capacity by 40 and inventory capacity by 50% but causes a 10% increase in exhaustion rate. Requires 20 Stamina to sustain."
+  },
+  "TM_ThickSkin": {
+    "label": "Thick Skin",
+    "description": "Activates or deactivates the sustained combat skill Thick Skin - increases all armor values by 10% and improves temperature thresholds slightly. Requires 30 Stamina to sustain and reduces stamina regeneration by 15%."
+  },
+  "TM_FightersFocus": {
+    "label": "Fighters Focus",
+    "description": "Activates or deactivates the sustained combat skill Fighters Focus - increases mental break threshold by 5% and pain threshold by 20%. Requires 15 Stamina to sustain."
+  },
+  "TM_BurningFury": {
+    "label": "Burning Fury",
+    "description": "Activates or deactivates the sustained combat skill Burning Fury.\n \nBurning Fury causes periodic burning damage to nearby enemies as well as the caster. It also cauterizes bleeding wounds and applies a combat enhancement on the caster.\n\nBurning Fury:\nMovement +10%\nBreathing +40%\nBlood pumping +40%\nPain threshold +40%\nArmor (Heat) +100%\n\nWhile active, the caster cannot be staggered and will reduce all incoming damage by 35%.\n\nThis ability actively consumes stamina, and will automatically cancel once the caster's stamina reaches 0."
+  },
+  "TM_TechnoBit": {
+    "label": "Techno-Bit",
+    "description": "The techno-bit is a small, autonomous orb that assists the technomancer in many tasks and provides the technomancer with additional support capabilities. The techno-bit assist can be toggled and will not perform any task while disabled.\n \nUndrafted: the techno-bit assists in crafting, mining and construction tasks. It will also repair nearby buildings, androids, and mechanoids.\n\nDrafted: uses an internal focus-LED to fire micro lasers at the technomancers target. Performs accelerated repairs to nearby robotic pawns or buildings."
+  },
+  "TM_TechnoTurret": {
+    "label": "Mark-IV Turret",
+    "description": "Deploys and establishes a neural link to the Mark-IV turret. The Mark-IV is remotely controlled by the caster. Rockets and mortars consume mana per shot.\n\nThe Mark-IV will automatically miniaturize itself when it takes critical damage and can cause neural feedback to the technomancer controlling the system."
+  },
+  "TM_TechnoWeapon": {
+    "label": "Engineer Weapon",
+    "description": "The technomancer applies their knowledge of engineering and magic to create a modified version of an existing weapon. This weapon is molded out of raw mana and physically anchored to the technomancer as an extension of their body.\nBecause of this, the weapon will disintegrate if separated from the technomancer. This weapon will be automatically equipped by the technomancer once created.\n\nWeapon specialists also have access to modified ammunition and nano stimulants for improved combat capabilities.\n\nTo create a techno weapon: target a weapon on the ground. Targeted weapon must be ranged, with an industrial or higher tech level, and use standard firing action."
+  },
+  "TM_NanoStimulant": {
+    "label": "Nano Stimulant",
+    "description": "An injection of nanites that temporarily enhances the combat capabilities of the user. This stimulant is specially synthesized by the technomancer for their own unique biological and genetic makeup. It isn't chemically addictive, but is harmful for any other pawn. \n\nThe nanites are fueled by mana and energy within the body and will rapidly cause fatigue. \n\nWhen the nanites burn out, they will form platelets to cauterize and stop bleeding and even heal small wounds. Use of nano stimulants will accelerate any active disease or infection."
+  },
+  "TM_TechnoShield": {
+    "label": "Kinetic Shield",
+    "description": "Surrounds the target in a kinetic field that repels inbound projectiles. The kinetic shield is able to deflect projectiles depending on their kinetic energy, heavier projectiles are more difficult to deflect and will penetrate low powered shields. \n \nThe amount of kinetic energy involved in a deflection is determined by the amount of damage that would be caused by the projectile."
+  },
+  "TM_Sabotage": {
+    "label": "Sabotage",
+    "description": "Sabotage overrides the targets mechanical failsafes, logic functions, and any other exploitable system within a small area. The effects of sabotage can range from reduced mechanical performance, temporary shutdown, self destruction, catastrophic failure and even loss of ability to determine friend from foe.\n\nCan be applied to: batteries, power generators, turrets, robots, androids, and mechanoids."
+  },
+  "TM_Overdrive": {
+    "label": "Overdrive",
+    "description": "Overdrive the targeted mechanical, electrical, or AI system with fabricated nanites that pushes the system beyond its limits. Overdrive will cause damage to the system periodically.\n\nCan be applied to: power generators, turrets, robots, androids, and mechanoids."
+  },
+  "TM_OrbitalStrike": {
+    "label": "Orbital Strike",
+    "description": "Hack into a network of orbital bombardment satellites and enter a target designation. By using random, arcane signatures to mask their activity, technomancers can continually manipulate advanced systems without being positively identified and locked out.\n \nRange: 70\nWarmup: 3s\nRadius: 2.5"
+  },
+  "TM_WandererCraft": {
+    "label": "The Wanderer",
+    "description": "Increase attributes through hard work and creativity. See skills for more details."
+  },
+  "TM_Cantrips": {
+    "label": "Cantrips",
+    "description": "Wandering mages do not have class specific abilities, instead, they excel at general spells or cantrips. \n \nCantrips are discarded by most mages as mere conveniences which require no additional skill training, but the wanderer takes another approach. By investing time and effort into understanding cantrips, the wanderer is able to improve almost all general abilities in utility, power, and efficiency. \n\nSee skills for more details."
+  },
+  "TM_WayfarerCraft": {
+    "label": "The Wayfarer",
+    "description": "Increase attributes through training and hard work. See skills for more details."
+  },
+  "TM_FieldTraining": {
+    "label": "Combat Training",
+    "description": "Wayfarers do not have class specific abilities, instead, they excel at general combat. \n\nGeneral combat techniques are discarded by most fighters as supplementary skills which require no additional skill training. The wayfarer takes another approach; by investing time and effort into understanding these combat skills, the wayfarer is able to improve almost all general abilities in utility, power, and efficiency. \n\nSee skills for more details."
+  },
+  "TM_SuperSoldierFieldDressing": {
+    "label": "field dressing",
+    "description": "Spend one medicine from personal inventory to dress one of your own fresh wounds. Quality is capped at 50%."
+  },
+  "TM_WeatherClearSkies": {
+    "label": "Clear skies",
+    "description": "Dispels local rain, fog, snow, or thunderstorms, and ends active magical rain or fronts. Upgrades grant a tailwind movement boost, disperse hazardous precipitation such as toxic rain, clear nearby gas, and hold clear weather longer. External forced weather is protected."
+  },
+  "TM_WeatherFertileRain": {
+    "label": "Fertile rain",
+    "description": "Calls eight hours of magical rain and boosts exposed plant growth by 20% (up to 50% with upgrades). Upgrades extend duration, improve outdoor harvest yield, and purge crop blight and outdoor fires. Requires suitable outdoor temperatures."
+  },
+  "TM_WeatherWarmFront": {
+    "label": "Warm front",
+    "description": "Raises outdoor map temperature by 8 °C (up to 20 °C with upgrades, plus extra shielding during a cold snap) for eight hours. Replaces an active cool front; recasting an active warm front or using Dismiss Front returns temperature to neutral. Upgrades extend duration and boost allied outdoor work and movement speed."
+  },
+  "TM_WeatherCoolFront": {
+    "label": "Cool front",
+    "description": "Lowers outdoor map temperature by 8 °C (up to 20 °C with upgrades, plus extra shielding during a heat wave) for eight hours. Replaces an active warm front; recasting an active cool front or using Dismiss Front returns temperature to neutral. Upgrades extend duration and buffet outdoor enemies with a chilling headwind that slows movement and degrades ranged accuracy."
+  },
+  "TM_WeatherDisperseFallout": {
+    "label": "Disperse fallout",
+    "description": "Halves the time remaining on local toxic fallout, leaving at least six hours at base level. Power upgrades cut up to 80% of remaining time and finish off conditions with 12 hours or less left; Versatility upgrades expand dispersal to local cold snaps, heat waves, volcanic winters, flashstorms, and natural atmospheric hazards. World-wide, causer-bound, and quest conditions remain protected."
+  },
+  "TM_WeatherAurora": {
+    "label": "Aurora",
+    "description": "Summons a radiant aurora over this map for eight hours, granting the aurora mood bonus. Power upgrades infuse the sky with arcane brilliance that accelerates allied mage mana regeneration and class XP gain; Versatility widens the casting window from night into twilight or daytime and dazzles outdoor enemies."
+  },
+  "TM_WeatherSovereignSky": {
+    "label": "Sovereign sky",
+    "description": "Ascended atmospheric working: immediately purges an active non-quest, non-causer local atmospheric calamity (including permanent natural fallout, volcanic winter, cold snap, or heat wave) and establishes a 16-hour Sanctuary Sky that moderates outdoor temperatures toward 21 °C, accelerates exposed crop growth, purges blight, and empowers allied mages."
+  },
+  "TM_MeleeBrand": {
+    "label": "Brand: Melee",
+    "description": "The melee brand may be placed on another pawn, golems included, to share the golemancer's own melee mastery: melee hit and dodge chances rise by 1% per Melee level of the golemancer, multiplied by x2 to x5 with Branding intensity, up to +70%.\n\nBrands are a semi-permanent form of magic that link two pawns. They need a constant flow of mana; the brand becomes dormant if the caster cannot sustain it and is removed if the caster dies or dispels it."
+  },
+  "TM_ArcaneBrand": {
+    "label": "Brand: Arcane",
+    "description": "The arcane brand may be placed on a mage or a spell-casting golem to strengthen its magic: spell power (damage, healing, shields and summons) rises by 1% per Intellectual level of the golemancer, multiplied by x2 to x5 with Branding intensity, up to +100%. It does nothing for pawns without magic.\n\nBrands are a semi-permanent form of magic that link two pawns. They need a constant flow of mana; the brand becomes dormant if the caster cannot sustain it and is removed if the caster dies or dispels it."
+  }
+}

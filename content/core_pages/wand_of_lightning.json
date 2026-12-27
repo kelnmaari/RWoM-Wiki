@@ -1,0 +1,58 @@
+{
+  "id": "RWoM/Equipment_and_Items/Notable_Items/Wand_of_Lightning",
+  "section": "RWoM Core",
+  "sidebarOrder": 23,
+  "sources": [
+    {
+      "label": "RWoM/v1.7/Defs/ThingDefs/MageWeapons.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/ThingDefs/MageWeapons.xml"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Wand of Lightning",
+      "snippet": "Wand of Lightning (TM_LightningWand): range 32, warm-up 2.8 s, cooldown 1.6 s, value 480; +5 Energy, +5% Regen, +15% Damage.",
+      "body": "## Overview\n\nA wand able to slowly convert nearby arcane energy into elemental lightning. Wands are used as focusing tools to harness innate power more than as a weapon itself.\n\n## Base Stats\n\n| Stat | Value |\n| --- | --- |\n| **DefName** | `TM_LightningWand` |\n| **Category** | Arcane Wand |\n| **Market Value** | `480` |\n| **Mass** | `1.0` |\n| **Warm-up** | `2.8 s` |\n| **Cooldown** | `1.6 s` |\n| **Range** | `32` |\n| **Burst Count** | `1` |\n\n## Enchantment Bonuses\n\nProvides the following bonuses to trained mages and fighters:\n\n| Stat | Value |\n| --- | --- |\n| **Max Energy** | `+5` |\n| **Energy Regen** | `+5%` |\n| **Damage Boost** | `+15%` |\n\n## Crafting\n\n- **Recipe:** `TM_LightningWand`\n- **Ingredients:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Work to Make:** `10000`\n\n## See Also\n\nCrafting and Production (`RWoM/Systems/Crafting_and_Production`) · Equipment & Items\n"
+    },
+    "ru": {
+      "title": "Жезл молний",
+      "snippet": "Жезл молний (TM_LightningWand): дальность 32, подготовка 2.8 с, перезарядка 1.6 с, цена 480; +5 энергии, +5% реген., +15% урон.",
+      "body": "## Описание\n\nЖезл, способный постепенно преобразовывать окружающую магическую энергию в силу молнии. Жезлы служат прежде всего фокусирующими инструментами, помогающими направить врождённую силу владельца, а не обычным оружием.\n\n## Базовые характеристики\n\n| Параметр | Значение |\n| --- | --- |\n| **DefName** | `TM_LightningWand` |\n| **Категория** | Магический жезл |\n| **Рыночная стоимость** | `480` |\n| **Масса** | `1.0` |\n| **Подготовка** | `2.8 s` |\n| **Перезарядка** | `1.6 s` |\n| **Дальность** | `32` |\n| **Выстрелов в очереди** | `1` |\n\n## Бонусы зачарования\n\nДаёт следующие бонусы обученным магам и воинам:\n\n| Параметр | Значение |\n| --- | --- |\n| **Макс. энергия** | `+5` |\n| **Реген. энергии** | `+5%` |\n| **Бонус урона** | `+15%` |\n\n## Изготовление\n\n- **Рецепт:** `TM_LightningWand`\n- **Ингредиенты:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Трудозатраты:** `10000`\n\n## См. также\n\nПроизводство и крафт (`RWoM/Systems/Crafting_and_Production`) · Снаряжение и предметы\n"
+    },
+    "zh": {
+      "title": "雷霆法杖",
+      "snippet": "雷霆法杖（TM_LightningWand）：射程 32，预热 2.8 s，冷却 1.6 s，价值 480；能量+5，恢复+5%，伤害+15%。",
+      "body": "## 概述\n\n一柄会缓慢地将奥术能量转化为雷元素之力的法杖. 法杖作为一种集中精神的工具使法师可以更好的发挥他们的先天力量.\n\n## 基础属性\n\n| 属性 | 数值 |\n| --- | --- |\n| **DefName** | `TM_LightningWand` |\n| **类别** | 奥术魔杖 |\n| **市场价值** | `480` |\n| **质量** | `1.0` |\n| **预热时间** | `2.8 s` |\n| **冷却时间** | `1.6 s` |\n| **射程** | `32` |\n| **连发数** | `1` |\n\n## 附魔加成\n\n为受训法师与战士提供以下加成：\n\n| 属性 | 数值 |\n| --- | --- |\n| **最大能量** | `+5` |\n| **能量恢复** | `+5%` |\n| **伤害加成** | `+15%` |\n\n## 制作配方\n\n- **配方:** `TM_LightningWand`\n- **材料:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **工作量:** `10000`\n\n## 另见\n\n制作与生产（`RWoM/Systems/Crafting_and_Production`）· 装备与物品\n"
+    },
+    "ja": {
+      "title": "雷のワンド",
+      "snippet": "雷のワンド（TM_LightningWand）：射程32、準備2.8s、CD1.6s、価値480。エネルギー+5、回復+5%、ダメージ+15%。",
+      "body": "## 概要\n\n周囲の秘術エネルギーを徐々に雷の元素へと変換できるワンド。ワンドはそれ自体を武器として振るうよりも、生来の魔力を引き出す集束具として用いられる。\n\n## 基本性能\n\n| 項目 | 値 |\n| --- | --- |\n| **DefName** | `TM_LightningWand` |\n| **種別** | 魔導ワンド |\n| **市場価値** | `480` |\n| **質量** | `1.0` |\n| **ウォームアップ** | `2.8 s` |\n| **クールダウン** | `1.6 s` |\n| **射程** | `32` |\n| **バースト数** | `1` |\n\n## エンチャント効果\n\n訓練された魔術師・戦士に以下のボーナスを付与：\n\n| 項目 | 値 |\n| --- | --- |\n| **最大エネルギー** | `+5` |\n| **エネルギー回復** | `+5%` |\n| **ダメージ増加** | `+15%` |\n\n## クラフト\n\n- **レシピ:** `TM_LightningWand`\n- **素材:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **作業量:** `10000`\n\n## 関連項目\n\nクラフトと生産（`RWoM/Systems/Crafting_and_Production`）・装備とアイテム\n"
+    },
+    "pt": {
+      "title": "Vara relâmpago",
+      "snippet": "Vara relâmpago (TM_LightningWand): alcance 32, preparação 2.8 s, recarga 1.6 s, valor 480; +5 Energia, +5% Regen, +15% Dano.",
+      "body": "## Visão Geral\n\nUma varinha capaz de converter lentamente a energia mágica nas proximidades em uma força relâmpago. As varinhas são usadas como ferramentas de foco para usar a força congênita mais do que a arma em si.\n\n## Atributos Base\n\n| Atributo | Valor |\n| --- | --- |\n| **DefName** | `TM_LightningWand` |\n| **Categoria** | Varinha arcana |\n| **Valor de mercado** | `480` |\n| **Massa** | `1.0` |\n| **Preparação** | `2.8 s` |\n| **Recarga** | `1.6 s` |\n| **Alcance** | `32` |\n| **Rajada** | `1` |\n\n## Bónus de Encantamento\n\nConcede os seguintes bónus a magos e guerreiros treinados:\n\n| Atributo | Valor |\n| --- | --- |\n| **Energia máx.** | `+5` |\n| **Regen. de energia** | `+5%` |\n| **Bónus de dano** | `+15%` |\n\n## Fabrico\n\n- **Receita:** `TM_LightningWand`\n- **Ingredientes:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Trabalho:** `10000`\n\n## Ver também\n\nFabrico e Produção (`RWoM/Systems/Crafting_and_Production`) · Equipamento e Itens\n"
+    },
+    "pt-BR": {
+      "title": "Vara relâmpago",
+      "snippet": "Vara relâmpago (TM_LightningWand): alcance 32, preparação 2.8 s, recarga 1.6 s, valor 480; +5 Energia, +5% Regen, +15% Dano.",
+      "body": "## Visão Geral\n\nUma varinha capaz de converter lentamente a energia mágica nas proximidades em uma força relâmpago. As varinhas são usadas como ferramentas de foco para usar a força congênita mais do que a arma em si.\n\n## Atributos Base\n\n| Atributo | Valor |\n| --- | --- |\n| **DefName** | `TM_LightningWand` |\n| **Categoria** | Varinha arcana |\n| **Valor de mercado** | `480` |\n| **Massa** | `1.0` |\n| **Preparação** | `2.8 s` |\n| **Recarga** | `1.6 s` |\n| **Alcance** | `32` |\n| **Rajada** | `1` |\n\n## Bônus de Encantamento\n\nConcede os seguintes bônus a magos e guerreiros treinados:\n\n| Atributo | Valor |\n| --- | --- |\n| **Energia máx.** | `+5` |\n| **Regen. de energia** | `+5%` |\n| **Bônus de dano** | `+15%` |\n\n## Fabricação\n\n- **Receita:** `TM_LightningWand`\n- **Ingredientes:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Trabalho:** `10000`\n\n## Veja também\n\nFabricação e Produção (`RWoM/Systems/Crafting_and_Production`) · Equipamentos e Itens\n"
+    },
+    "es": {
+      "title": "Varita de rayo",
+      "snippet": "Varita de rayo (TM_LightningWand): alcance 32, preparación 2.8 s, enfriamiento 1.6 s, valor 480; +5 Energía, +5% Regen, +15% Daño.",
+      "body": "## Resumen\n\nUna varita capaz de convertir lentamente la energía arcana cercana en rayo elemental. Las varitas se usan como herramientas de enfoque para canalizar el poder innato más que como arma en sí.\n\n## Estadísticas base\n\n| Estadística | Valor |\n| --- | --- |\n| **DefName** | `TM_LightningWand` |\n| **Categoría** | Varita arcana |\n| **Valor de mercado** | `480` |\n| **Masa** | `1.0` |\n| **Preparación** | `2.8 s` |\n| **Enfriamiento** | `1.6 s` |\n| **Alcance** | `32` |\n| **Ráfaga** | `1` |\n\n## Bonificaciones de encantamiento\n\nOtorga las siguientes bonificaciones a magos y guerreros entrenados:\n\n| Estadística | Valor |\n| --- | --- |\n| **Energía máx.** | `+5` |\n| **Regen. de energía** | `+5%` |\n| **Bonificación de daño** | `+15%` |\n\n## Fabricación\n\n- **Receta:** `TM_LightningWand`\n- **Ingredientes:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Trabajo:** `10000`\n\n## Ver también\n\nFabricación y producción (`RWoM/Systems/Crafting_and_Production`) · Equipo y objetos\n"
+    },
+    "tr": {
+      "title": "Yıldırım değneği",
+      "snippet": "Yıldırım değneği (TM_LightningWand): menzil 32, hazırlık 2.8 s, bekleme 1.6 s, değer 480; +5 Enerji, +%5 Yenileme, +%15 Hasar.",
+      "body": "## Genel Bakış\n\nÇevredeki büyülü enerjiyi kademeli olarak yıldırım gücüne dönüştürebilen bir değnek. Değnekler öncelikle sıradan bir silahtan ziyade sahibinin doğuştan gelen gücünü yönlendirmeye yardımcı olan odaklanma araçları olarak hizmet eder.\n\n## Temel İstatistikler\n\n| Özellik | Değer |\n| --- | --- |\n| **DefName** | `TM_LightningWand` |\n| **Kategori** | Büyü değneği |\n| **Piyasa değeri** | `480` |\n| **Kütle** | `1.0` |\n| **Hazırlık** | `2.8 s` |\n| **Bekleme süresi** | `1.6 s` |\n| **Menzil** | `32` |\n| **Seri atış** | `1` |\n\n## Büyü Bonusları\n\nEğitimli büyücülere ve savaşçılara şu bonusları sağlar:\n\n| Özellik | Değer |\n| --- | --- |\n| **Maks. enerji** | `+5` |\n| **Enerji yenileme** | `+5%` |\n| **Hasar artışı** | `+15%` |\n\n## Üretim\n\n- **Tarif:** `TM_LightningWand`\n- **Malzemeler:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **İş miktarı:** `10000`\n\n## Ayrıca bakınız\n\nÜretim ve Zanaat (`RWoM/Systems/Crafting_and_Production`) · Ekipman ve Eşyalar\n"
+    },
+    "uk": {
+      "title": "Жезл блискавок",
+      "snippet": "Жезл блискавок (TM_LightningWand): дальність 32, підготовка 2.8 с, перезарядка 1.6 с, ціна 480; +5 енергії, +5% реген., +15% шкода.",
+      "body": "## Огляд\n\nПаличка, здатна повільно перетворювати магічну енергію, що знаходиться поблизу, в силу блискавки. Палички використовуються в якості фокусуючих інструментів для використання вродженої сили більше, ніж сама зброя.\n\n## Базові характеристики\n\n| Параметр | Значення |\n| --- | --- |\n| **DefName** | `TM_LightningWand` |\n| **Категорія** | Магічний жезл |\n| **Ринкова вартість** | `480` |\n| **Маса** | `1.0` |\n| **Підготовка** | `2.8 s` |\n| **Перезарядка** | `1.6 s` |\n| **Дальність** | `32` |\n| **Черга** | `1` |\n\n## Бонуси зачарування\n\nНадає такі бонуси навченим магам і воїнам:\n\n| Параметр | Значення |\n| --- | --- |\n| **Макс. енергія** | `+5` |\n| **Реген. енергії** | `+5%` |\n| **Бонус шкоди** | `+15%` |\n\n## Виготовлення\n\n- **Рецепт:** `TM_LightningWand`\n- **Інгредієнти:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Трудовитрати:** `10000`\n\n## Див. також\n\nВиробництво і крафт (`RWoM/Systems/Crafting_and_Production`) · Спорядження та предмети\n"
+    }
+  }
+}

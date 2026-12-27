@@ -1,0 +1,70 @@
+{
+  "id": "Addons/RWOM-Race-Support/Supported_Races_and_Presets",
+  "section": "Addons",
+  "sidebarOrder": 50,
+  "sources": [
+    {
+      "label": "RWOM-Race-Support/About/About.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Race-Support/blob/main/About/About.xml"
+    },
+    {
+      "label": "RWOM-Race-Support/Source/TorannMagic.RaceSupport/RaceSupportEngine.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Race-Support/blob/main/Source/TorannMagic.RaceSupport/RaceSupportEngine.cs"
+    },
+    {
+      "label": "RWOM-Race-Support/Source/TorannMagic.RaceSupport/ArchetypePresets.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Race-Support/blob/main/Source/TorannMagic.RaceSupport/ArchetypePresets.cs"
+    },
+    {
+      "label": "RWOM-Race-Support/Source/TorannMagic.RaceSupport/CustomPresetShare.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Race-Support/blob/main/Source/TorannMagic.RaceSupport/CustomPresetShare.cs"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Supported Races, Presets & Compatibility",
+      "snippet": "Zero-dependency runtime scanner for Biotech xenotypes and HAR races, 11 archetype presets, spawn weights (0.0×–5.0×), and RWOM-RS1 sharing.",
+      "body": "Zero-dependency runtime scanner that discovers **every** loaded Biotech `XenotypeDef` and humanlike HAR/custom `ThingDef` race at startup.\n\n## 11 Built-in Archetype Presets\n\n- `ArcaneElfFey` · `SturdyDwarfGolem` · `BrutalOrcWarrior` · `DarkVampireUndead`\n- `DraconicReptilian` · `NimbleBeastkin` · `SyntheticConstruct` · `ExoticBioInsectSlime`\n- `CelestialAngelic` · `InfernalDemonic` · `BalancedNomad`\n\n## Key Systems\n\n- **Class Spawn Weights & Bans:** Scale Mage, Might, and Support spawn rates (`0.0×–5.0×`) per race/xenotype.\n- **Visible Affinity Hediff (`TM_RS_RacialBonus`):** Color-coded stat bonuses/penalties, colony World Seed, favored/banned classes, and active FantasyCE notice.\n- **Point-Buy New-Game Randomizer:** Powered by `WorldComponent_RaceSupport`; rolls strictly on New Game (never rerolls on Save/Load).\n- **Sharing & Export:** Share compact `RWOM-RS1:` preset strings or XML files under `Config/RWoM_RaceSupport_Presets/`.\n- **Compatibility Modes:** Fantasy CE (`SmartRespect / FullDeferClassRolls / IgnoreFantasyCe`) and RWoM faction presets (`MultiplyRespectBans / DeferCustomizedClasses / RaceSupportOverridesFaction`).\n"
+    },
+    "ru": {
+      "title": "Поддерживаемые расы, пресеты и совместимость",
+      "snippet": "Сканер ксенотипов Biotech и рас HAR без зависимостей, 11 встроенных архетипов, веса классов (0.0×–5.0×) и обмен строками RWOM-RS1.",
+      "body": "Сканер времени выполнения без внешних зависимостей, автоматически обнаруживающий **каждый** загруженный ксенотип Biotech `XenotypeDef` и человекоподобную расу HAR/модов `ThingDef` при запуске.\n\n## 11 встроенных пресетов архетипов\n\n- `ArcaneElfFey` · `SturdyDwarfGolem` · `BrutalOrcWarrior` · `DarkVampireUndead`\n- `DraconicReptilian` · `NimbleBeastkin` · `SyntheticConstruct` · `ExoticBioInsectSlime`\n- `CelestialAngelic` · `InfernalDemonic` · `BalancedNomad`\n\n## Ключевые системы\n\n- **Веса появления классов и запреты:** масштабируйте частоту появления классов Магии, Силы и Поддержки (`0.0×–5.0×`) для каждой расы/ксенотипа.\n- **Видимое состояние сродства (`TM_RS_RacialBonus`):** цветные бонусы и штрафы характеристик, сид мира колонии, предпочитаемые/запрещённые классы и уведомление об активном FantasyCE.\n- **Рандомайзер новой игры с бюджетом очков:** работает через `WorldComponent_RaceSupport`; броски происходят строго при старте новой игры (никогда не перебрасываются при сохранении/загрузке).\n- **Экспорт и обмен:** делитесь компактными строками пресетов `RWOM-RS1:` или XML-файлами в `Config/RWoM_RaceSupport_Presets/`.\n- **Режимы совместимости:** Fantasy CE (`SmartRespect / FullDeferClassRolls / IgnoreFantasyCe`) и пресеты фракций RWoM (`MultiplyRespectBans / DeferCustomizedClasses / RaceSupportOverridesFaction`).\n"
+    },
+    "zh": {
+      "title": "支持种族、预设与兼容性",
+      "snippet": "零依赖运行时扫描器，支持全部 Biotech 异种人与 HAR 种族、11 种原型预设、职业权重（0.0×–5.0×）及 RWOM-RS1 分享。",
+      "body": "零依赖运行时扫描器，在启动时自动发现**每一个**已加载的 Biotech `XenotypeDef` 以及类人 HAR/自定义 `ThingDef` 种族。\n\n## 11 种内置原型预设\n\n- `ArcaneElfFey` · `SturdyDwarfGolem` · `BrutalOrcWarrior` · `DarkVampireUndead`\n- `DraconicReptilian` · `NimbleBeastkin` · `SyntheticConstruct` · `ExoticBioInsectSlime`\n- `CelestialAngelic` · `InfernalDemonic` · `BalancedNomad`\n\n## 核心系统\n\n- **职业生成权重与禁用：** 按种族/异种人缩放法师、战技与辅助职业生成率（`0.0×–5.0×`）。\n- **可见亲和状态（`TM_RS_RacialBonus`）：** 以颜色区分的属性增益/减益、殖民地世界种子、偏好/禁用职业以及 FantasyCE 启用提示。\n- **购点式新游戏随机器：** 由 `WorldComponent_RaceSupport` 驱动；仅在开新档时掷骰（存档/读档永不重掷）。\n- **分享与导出：** 支持分享紧凑的 `RWOM-RS1:` 预设字符串或 `Config/RWoM_RaceSupport_Presets/` 下的 XML 文件。\n- **兼容模式：** Fantasy CE（`SmartRespect / FullDeferClassRolls / IgnoreFantasyCe`）与 RWoM 派系预设（`MultiplyRespectBans / DeferCustomizedClasses / RaceSupportOverridesFaction`）。\n"
+    },
+    "ja": {
+      "title": "対応種族・プリセット・互換性",
+      "snippet": "依存ゼロのランタイムスキャナ、11種の内蔵アーキタイプ、クラス出現重み（0.0×〜5.0×）、RWOM-RS1 共有。",
+      "body": "起動時に読み込み済みの**すべて**の Biotech `XenotypeDef` および人型 HAR/カスタム `ThingDef` 種族を検出する、依存ゼロのランタイムスキャナです。\n\n## 11種の内蔵アーキタイププリセット\n\n- `ArcaneElfFey` · `SturdyDwarfGolem` · `BrutalOrcWarrior` · `DarkVampireUndead`\n- `DraconicReptilian` · `NimbleBeastkin` · `SyntheticConstruct` · `ExoticBioInsectSlime`\n- `CelestialAngelic` · `InfernalDemonic` · `BalancedNomad`\n\n## 主要システム\n\n- **クラス出現重みと禁止設定：** 種族／ゼノタイプごとに魔法・武技・支援クラスの出現率（`0.0×–5.0×`）を調整できます。\n- **可視化された親和状態（`TM_RS_RacialBonus`）：** 色分けされた能力ボーナス／ペナルティ、コロニーのワールドシード、得意／禁止クラス、有効な FantasyCE 通知を表示します。\n- **ポイントバイ式ニューゲーム・ランダマイザー：** `WorldComponent_RaceSupport` で動作し、新規ゲーム開始時のみ抽選されます（セーブ／ロードで再抽選されません）。\n- **共有とエクスポート：** コンパクトな `RWOM-RS1:` プリセット文字列や `Config/RWoM_RaceSupport_Presets/` の XML ファイルを共有できます。\n- **互換モード：** Fantasy CE（`SmartRespect / FullDeferClassRolls / IgnoreFantasyCe`）および RWoM 派閥プリセット（`MultiplyRespectBans / DeferCustomizedClasses / RaceSupportOverridesFaction`）。\n"
+    },
+    "pt": {
+      "title": "Raças Suportadas, Predefinições e Compatibilidade",
+      "snippet": "Digitalizador em tempo de execução sem dependências, 11 arquétipos integrados, pesos de classe (0.0×–5.0×) e partilha RWOM-RS1.",
+      "body": "Digitalizador em tempo de execução sem dependências que descobre **todas** as `XenotypeDef` do Biotech e raças humanoides HAR/`ThingDef` personalizadas carregadas no arranque.\n\n## 11 Predefinições de Arquétipo Integradas\n\n- `ArcaneElfFey` · `SturdyDwarfGolem` · `BrutalOrcWarrior` · `DarkVampireUndead`\n- `DraconicReptilian` · `NimbleBeastkin` · `SyntheticConstruct` · `ExoticBioInsectSlime`\n- `CelestialAngelic` · `InfernalDemonic` · `BalancedNomad`\n\n## Sistemas Principais\n\n- **Pesos de Geração e Proibições de Classes:** ajuste as taxas de geração de Magia, Força e Suporte (`0.0×–5.0×`) por raça/xenótipo.\n- **Hediff de Afinidade Visível (`TM_RS_RacialBonus`):** bónus/penalidades codificados por cor, semente do mundo da colónia, classes favorecidas/proibidas e aviso de FantasyCE ativo.\n- **Aleatorizador de Novo Jogo por Pontos:** alimentado por `WorldComponent_RaceSupport`; sorteia estritamente num Novo Jogo (nunca repete ao guardar/carregar).\n- **Partilha e Exportação:** partilhe cadeias compactas `RWOM-RS1:` ou ficheiros XML em `Config/RWoM_RaceSupport_Presets/`.\n- **Modos de Compatibilidade:** Fantasy CE (`SmartRespect / FullDeferClassRolls / IgnoreFantasyCe`) e predefinições de facção do RWoM (`MultiplyRespectBans / DeferCustomizedClasses / RaceSupportOverridesFaction`).\n"
+    },
+    "pt-BR": {
+      "title": "Raças Suportadas, Predefinições e Compatibilidade",
+      "snippet": "Scanner em tempo de execução sem dependências, 11 arquétipos integrados, pesos de classe (0.0×–5.0×) e compartilhamento RWOM-RS1.",
+      "body": "Scanner em tempo de execução sem dependências que descobre **todos** os `XenotypeDef` do Biotech e raças humanoides HAR/`ThingDef` personalizadas carregadas na inicialização.\n\n## 11 Predefinições de Arquétipo Integradas\n\n- `ArcaneElfFey` · `SturdyDwarfGolem` · `BrutalOrcWarrior` · `DarkVampireUndead`\n- `DraconicReptilian` · `NimbleBeastkin` · `SyntheticConstruct` · `ExoticBioInsectSlime`\n- `CelestialAngelic` · `InfernalDemonic` · `BalancedNomad`\n\n## Sistemas Principais\n\n- **Pesos de Geração e Banimentos de Classe:** ajuste as taxas de geração de Magia, Poder e Suporte (`0.0×–5.0×`) por raça/xenótipo.\n- **Hediff de Afinidade Visível (`TM_RS_RacialBonus`):** bônus/penalidades codificados por cor, semente do mundo da colônia, classes favorecidas/banidas e aviso de FantasyCE ativo.\n- **Randomizador de Novo Jogo por Pontos:** gerenciado por `WorldComponent_RaceSupport`; sorteia apenas em Novo Jogo (nunca sorteia novamente ao salvar/carregar).\n- **Compartilhamento e Exportação:** compartilhe strings compactas `RWOM-RS1:` ou arquivos XML em `Config/RWoM_RaceSupport_Presets/`.\n- **Modos de Compatibilidade:** Fantasy CE (`SmartRespect / FullDeferClassRolls / IgnoreFantasyCe`) e predefinições de facção do RWoM (`MultiplyRespectBans / DeferCustomizedClasses / RaceSupportOverridesFaction`).\n"
+    },
+    "es": {
+      "title": "Razas compatibles, preajustes y compatibilidad",
+      "snippet": "Escáner sin dependencias en tiempo de ejecución, 11 arquetipos integrados, pesos de clase (0.0×–5.0×) y exportación RWOM-RS1.",
+      "body": "Escáner en tiempo de ejecución sin dependencias que descubre **cada** `XenotypeDef` de Biotech y cada raza humanoide HAR/personalizada `ThingDef` al iniciar.\n\n## 11 preajustes de arquetipo integrados\n\n- `ArcaneElfFey` · `SturdyDwarfGolem` · `BrutalOrcWarrior` · `DarkVampireUndead`\n- `DraconicReptilian` · `NimbleBeastkin` · `SyntheticConstruct` · `ExoticBioInsectSlime`\n- `CelestialAngelic` · `InfernalDemonic` · `BalancedNomad`\n\n## Sistemas principales\n\n- **Pesos de aparición y prohibiciones de clase:** escala las probabilidades de Mago, Poder y Apoyo (`0.0×–5.0×`) por raza o xenotipo.\n- **Hediff de afinidad visible (`TM_RS_RacialBonus`):** bonificaciones y penalizaciones codificadas por color, semilla mundial de la colonia, clases favorecidas/prohibidas y aviso de FantasyCE activo.\n- **Aleatorizador de nueva partida por puntos:** impulsado por `WorldComponent_RaceSupport`; solo sortea al crear una nueva partida (nunca al guardar/cargar).\n- **Compartir y exportar:** comparte cadenas compactas `RWOM-RS1:` o archivos XML en `Config/RWoM_RaceSupport_Presets/`.\n- **Modos de compatibilidad:** Fantasy CE (`SmartRespect / FullDeferClassRolls / IgnoreFantasyCe`) y preajustes de facción de RWoM (`MultiplyRespectBans / DeferCustomizedClasses / RaceSupportOverridesFaction`).\n"
+    },
+    "tr": {
+      "title": "Desteklenen Irklar, Ön Ayarlar ve Uyumluluk",
+      "snippet": "Bağımlılıksız çalışma zamanı tarayıcısı, 11 yerleşik arketip ön ayarı, sınıf ağırlıkları (0.0×–5.0×) ve RWOM-RS1 paylaşımı.",
+      "body": "Başlangıçta yüklenen **her** Biotech `XenotypeDef` ve insansı HAR/özel `ThingDef` ırkını otomatik olarak keşfeden bağımlılıksız çalışma zamanı tarayıcısı.\n\n## 11 Yerleşik Arketip Ön Ayarı\n\n- `ArcaneElfFey` · `SturdyDwarfGolem` · `BrutalOrcWarrior` · `DarkVampireUndead`\n- `DraconicReptilian` · `NimbleBeastkin` · `SyntheticConstruct` · `ExoticBioInsectSlime`\n- `CelestialAngelic` · `InfernalDemonic` · `BalancedNomad`\n\n## Temel Sistemler\n\n- **Sınıf Çıkma Ağırlıkları ve Yasaklar:** Irk/ksenotip başına Büyücü, Kudret ve Destek çıkma oranlarını (`0.0×–5.0×`) ölçeklendirin.\n- **Görünür Uyum Hediff'i (`TM_RS_RacialBonus`):** Renk kodlu nitelik bonusları/cezaları, koloni Dünya Tohumu, tercih edilen/yasaklı sınıflar ve etkin FantasyCE bildirimi.\n- **Puan Alımlı Yeni Oyun Rastgeleleştiricisi:** `WorldComponent_RaceSupport` tarafından desteklenir; yalnızca Yeni Oyunda zar atar (Kaydet/Yükle sırasında asla yeniden atmaz).\n- **Paylaşım ve Dışa Aktarma:** Kompakt `RWOM-RS1:` ön ayar dizelerini veya `Config/RWoM_RaceSupport_Presets/` altındaki XML dosyalarını paylaşın.\n- **Uyumluluk Modları:** Fantasy CE (`SmartRespect / FullDeferClassRolls / IgnoreFantasyCe`) ve RWoM fraksiyon ön ayarları (`MultiplyRespectBans / DeferCustomizedClasses / RaceSupportOverridesFaction`).\n"
+    },
+    "uk": {
+      "title": "Підтримувані раси, пресети та сумісність",
+      "snippet": "Сканер ксенотипів Biotech і рас HAR без залежностей, 11 вбудованих архетипів, ваги класів (0.0×–5.0×) та обмін рядками RWOM-RS1.",
+      "body": "Сканер часу виконання без зовнішніх залежностей, який автоматично знаходить **кожен** завантажений ксенотип Biotech `XenotypeDef` і людиноподібну расу HAR/модів `ThingDef` під час запуску.\n\n## 11 вбудованих пресетів архетипів\n\n- `ArcaneElfFey` · `SturdyDwarfGolem` · `BrutalOrcWarrior` · `DarkVampireUndead`\n- `DraconicReptilian` · `NimbleBeastkin` · `SyntheticConstruct` · `ExoticBioInsectSlime`\n- `CelestialAngelic` · `InfernalDemonic` · `BalancedNomad`\n\n## Ключові системи\n\n- **Ваги появи класів і заборони:** масштабуйте частоту появи класів Магії, Сили та Підтримки (`0.0×–5.0×`) для кожної раси/ксенотипу.\n- **Видимий стан спорідненості (`TM_RS_RacialBonus`):** кольорові бонуси та штрафи характеристик, сід світу колонії, улюблені/заборонені класи та повідомлення про активний FantasyCE.\n- **Рандомізатор нової гри з бюджетом очок:** працює через `WorldComponent_RaceSupport`; кидки відбуваються строго під час старту нової гри (ніколи не перекидаються під час збереження/завантаження).\n- **Експорт та обмін:** діліться компактними рядками пресетів `RWOM-RS1:` або XML-файлами в `Config/RWoM_RaceSupport_Presets/`.\n- **Режими сумісності:** Fantasy CE (`SmartRespect / FullDeferClassRolls / IgnoreFantasyCe`) та пресети фракцій RWoM (`MultiplyRespectBans / DeferCustomizedClasses / RaceSupportOverridesFaction`).\n"
+    }
+  }
+}

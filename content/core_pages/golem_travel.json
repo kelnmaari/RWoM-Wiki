@@ -1,0 +1,66 @@
+{
+  "id": "RWoM/Golems/Golem_Travel",
+  "section": "RWoM Core",
+  "sidebarOrder": 31,
+  "sources": [
+    {
+      "label": "RWoM/v1.7/Defs/GolemsExtended/TM_CrabHauler.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/GolemsExtended/TM_CrabHauler.xml"
+    },
+    {
+      "label": "RWoM/v1.7/Defs/GolemsExtended/TM_GolemEnergyCore.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/GolemsExtended/TM_GolemEnergyCore.xml"
+    },
+    {
+      "label": "RWoM/RimWorldOfMagic/Golems/CompGolem.cs",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/RimWorldOfMagic/RimWorldOfMagic/Golems/CompGolem.cs"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Golems in Caravans and Portals",
+      "snippet": "How sleeping golems wake for caravan and portal menus, what prevents waking, and away-from-home rest rules.",
+      "body": "## Caravans\n\nOnly an **awake golem** can travel. When you open the caravan window, sleeping golems on the map wake up so that you can pick them. Those you do not take go back to sleep. You can turn this off in the mod settings.\n\nA golem **stays asleep** if:\n- its energy is below **10%**, or\n- its workstation is switched off, or\n- an upgrade or repair bill is waiting.\n\nIf a golem you picked falls asleep while the caravan is forming, the game warns you that the caravan is waiting for it. Wake it or remove it from the list.\n\n## Portals\n\nThe same behavior applies when you open the window to enter a portal: sleeping golems wake so you can choose them, and the rest go back to sleep.\n\n## Away From Home\n\nAway from its workstation, a golem that rests **falls asleep on the spot**. A sleeping golem is left behind when the caravan leaves. Before reforming the caravan, wake it — or draft its golemancer if it uses **Rest when idle** with **Follow master** and **Drafted only**.\n\n> [!TIP] Bring golems with full energy. A **crab hauler** (`TM_CrabHaulerGolem`) greatly raises caravan carry capacity, unless it wears the **pylon carapace**.\n\n## Key DefNames\n\n- `TM_CrabHaulerGolem` — Crab hauler\n- `TM_GolemEnergyCore` — Golem energy core\n"
+    },
+    "ru": {
+      "title": "Големы в караванах и порталах",
+      "snippet": "Пробуждение спящих големов при сборе каравана и входе в портал, правила отдыха вдали от базы.",
+      "body": "## Караваны\n\nПутешествовать может только **активный голем**. При открытии окна каравана спящие големы просыпаются, чтобы их можно было выбрать; невыбранные снова засыпают (отключается в настройках мода).\n\nГолем **останется спящим**, если:\n- его энергия ниже **10%**,\n- его рабочая станция выключена,\n- ожидает задание на улучшение или ремонт.\n\nЕсли выбранный голем уснёт во время формирования каравана, игра предупредит об ожидании — разбудите его или уберите из списка.\n\n## Порталы\n\nТо же самое происходит при открытии окна входа в портал: спящие големы просыпаются для выбора, остальные возвращаются в сон.\n\n## Вдали от базы\n\nВдали от своей станции голем засыпает **прямо на месте** и **остаётся позади**, если караван уйдёт. Перед переформированием каравана разбудите его (или призовите хозяина, если включены **Rest when idle**, **Follow master** и **Drafted only**).\n\n> [!TIP] Берите големов с полным зарядом. **Краб-носильщик** (`TM_CrabHaulerGolem`) сильно увеличивает грузоподъёмность каравана, если на нём не надет панцирь пилона (pylon carapace).\n"
+    },
+    "zh": {
+      "title": "商队与传送门中的魔偶",
+      "snippet": "打开商队与传送门窗口时魔偶的自动唤醒规则，以及离家休眠注意事项。",
+      "body": "## 商队\n\n只有**唤醒的魔偶**可以出发。打开商队界面时，地图上休眠的魔偶会自动醒来供你选择，未被选中的随后继续休眠（可在模组设置中关闭）。\n\n以下情况魔偶会**保持休眠**：能量低于 **10%**、工作站被关闭、或有待处理的升级/维修账单。\n\n## 传送门\n\n打开进入传送门窗口时遵循相同规则。\n\n## 离家行动\n\n远离工作站时，休息的魔偶会**原地睡着**，商队离开时会被**遗留**。重组商队前务必唤醒它（或征召其魔偶师）。**搬运蟹魔偶**（`TM_CrabHaulerGolem`）可大幅提升商队负重（除非装备了塔壳 pylon carapace）。\n"
+    },
+    "ja": {
+      "title": "キャラバンとポータルでのゴーレム",
+      "snippet": "キャラバン・ポータル画面での自動起床、起きない条件、外出時の休眠ルール。",
+      "body": "## キャラバンとポータル\n\n移動できるのは**起動中のゴーレム**のみです。キャラバンやポータルの画面を開くと、選択できるよう休眠中のゴーレムが起床し、選ばなかったものは再び眠ります（MOD設定で無効化可）。\n\n**起きない条件：** エネルギー **10%未満**、作業台オフ、強化・修理ビル待ち。\n\n## 拠点外\n\n作業台から離れていると**その場で眠り**、そのままではキャラバンに置いていかれます。再編成前に起こしてください。**運び蟹ゴーレム**（`TM_CrabHaulerGolem`）はパイロン甲殻未装備時に積載量を大きく引き上げます。\n"
+    },
+    "pt": {
+      "title": "Golens em Caravanas e Portais",
+      "snippet": "Como os golens adormecidos despertam para caravanas e portais e as regras fora da base.",
+      "body": "Apenas um **golem desperto** pode viajar. Ao abrir a janela de caravana ou portal, os golens adormecidos acordam para seleção e os restantes voltam a dormir (configurável no mod). Permanecem adormecidos se energia **< 10%**, bancada desligada ou houver tarefa de melhoria/reparação pendente.\n\nLonge da base, um golem que descansa adormece no local e é deixado para trás se a caravana partir. O **caranguejo carregador** (`TM_CrabHaulerGolem`) aumenta muito a carga da caravana (exceto com carapaça de pilão).\n"
+    },
+    "pt-BR": {
+      "title": "Golens em Caravanas e Portais",
+      "snippet": "Como os golens adormecidos despertam para caravanas e portais e as regras fora da base.",
+      "body": "Apenas um **golem acordado** pode viajar. Ao abrir a janela de caravana ou portal, os golens adormecidos acordam para seleção e os demais voltam a dormir (configurável no mod). Permanecem dormindo se energia **< 10%**, bancada desligada ou houver tarefa de melhoria/reparo pendente.\n\nLonge da base, um golem que descansa adormece no local e é deixado para trás se a caravana partir. O **caranguejo carregador** (`TM_CrabHaulerGolem`) aumenta muito a carga da caravana (exceto com carapaça de pilão).\n"
+    },
+    "es": {
+      "title": "Gólems en caravanas y portales",
+      "snippet": "Cómo despiertan los gólems dormidos en caravanas y portales y reglas fuera de la base.",
+      "body": "Solo un **gólem despierto** puede viajar. Al abrir la ventana de caravana o portal, los gólems dormidos se despiertan para elegirlos y los demás vuelven a dormir (desactivable en ajustes). Permanecen dormidos si tienen **< 10%** de energía, la estación apagada o una tarea de mejora/reparación pendiente.\n\nLejos de su estación, el gólem se duerme en el sitio y queda atrás si la caravana parte. El **cangrejo carguero** (`TM_CrabHaulerGolem`) aumenta mucho la capacidad de carga (salvo con caparazón de pilón).\n"
+    },
+    "tr": {
+      "title": "Kervanlarda ve Portallarda Golemler",
+      "snippet": "Kervan ve portal ekranlarında uyuyan golemlerin uyanışı ve üs dışı dinlenme kuralları.",
+      "body": "Yalnızca **uyanık golemler** seyahat edebilir. Kervan veya portal penceresi açıldığında uyuyan golemler seçim için uyanır, seçilmeyenler geri uyur (ayarlardan kapatılabilir). Enerji **%10** altındaysa, istasyon kapalıysa veya yükseltme/onarım emri bekliyorsa uyanmazlar.\n\nÜs dışında dinlenen golem olduğu yerde uyur ve kervan ayrılırsa geride kalır. **Taşıyıcı yengeç golem** (`TM_CrabHaulerGolem`), pilon kabuğu takılı değilse kervan kapasitesini büyük ölçüde artırır.\n"
+    },
+    "uk": {
+      "title": "Големи в караванах і порталах",
+      "snippet": "Пробудження сплячих големів для караванів і порталів, правила відпочинку поза базою.",
+      "body": "Подорожувати може лише **активний голем**. Під час відкриття вікна каравану або порталу сплячі големи прокидаються для вибору, а невибрані знову засинають (можна вимкнути в налаштуваннях). Голем не прокинеться, якщо енергія **< 10%**, станція вимкнена або очікує покращення/ремонт.\n\nДалеко від станції голем засинає **на місці** й залишається позаду, якщо караван вирушить. **Краб-носій** (`TM_CrabHaulerGolem`) суттєво підвищує вантажопідйомність каравану, якщо не має панцира пілона.\n"
+    }
+  }
+}

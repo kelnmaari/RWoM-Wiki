@@ -1,0 +1,1297 @@
+{
+  "RWoM/Classes/Magic_Classes/Arcanist": {
+    "name": {
+      "en": "Arcanist",
+      "ru": "Арканист",
+      "zh": "奥术法师",
+      "ja": "アルカニスト",
+      "pt": "Mágico misterioso",
+      "pt-BR": "Mágico misterioso",
+      "es": "Mago arcano",
+      "tr": "Arkanist",
+      "uk": "Таємничий маг"
+    },
+    "description": {
+      "en": "the pawn is attuned with arcane forces, interacting directly with raw arcane power to move matter and energy at will.",
+      "ru": "Пешка настроена на арканные силы и напрямую взаимодействует с сырой арканной энергией, перемещая материю и энергию по своей воле.",
+      "zh": "该殖民者与奥术力量产生共鸣，能直接操控原始奥术能量，随心所欲地移动物质与能量。",
+      "ja": "このポーンはアルケインの力と調和しており、生の魔力を直接操って物質やエネルギーを自在に動かします。",
+      "pt": "O peão está sintonizado com as forças arcanas, interagindo diretamente com poder arcano bruto para mover matéria e energia à vontade.",
+      "pt-BR": "O peão está sintonizado com as forças arcanas, interagindo diretamente com poder arcano bruto para mover matéria e energia à vontade.",
+      "es": "El peón está sintonizado con las fuerzas arcanas e interactúa directamente con el poder arcano puro para mover materia y energía a voluntad.",
+      "tr": "Bu piyon arkan güçlerle uyumludur; maddeyi ve enerjiyi iradesiyle hareket ettirmek için ham arkan gücüyle doğrudan etkileşime girer.",
+      "uk": "Пішак налаштований на арканні сили та безпосередньо взаємодіє з сирою арканною енергією, переміщуючи матерію й енергію за своєю волею."
+    },
+    "progressionNote": {
+      "en": "Part of the RWoM: Aetheric class progression lineup with Arcanist Trials and enhanced Arcane Missile / Blink / Shadow / Summon scaling.",
+      "ru": "Входит в линейку прогрессии классов RWoM: Aetheric с Испытаниями Арканиста и усиленным масштабированием Арканной ракеты / Скачка / Тени / Призыва.",
+      "zh": "属于 RWoM: Aetheric 职业进阶阵容，包含奥术法师试炼以及强化的奥术飞弹 / 闪现 / 暗影 / 召唤成长。",
+      "ja": "アルカニストの試練や、マジックミサイル / ブリンク / シャドウ / サモンの強化スケーリングを備えた RWoM: Aetheric クラス進行ラインに含まれます。",
+      "pt": "Faz parte da linha de progressão de classes RWoM: Aetheric com Provações do Arcanista e escalonamento melhorado de Míssil Arcano / Piscar / Sombra / Invocar.",
+      "pt-BR": "Faz parte da linha de progressão de classes RWoM: Aetheric, com Provações do Arcanista e escalonamento aprimorado de Míssil Arcano / Piscar / Sombra / Invocar.",
+      "es": "Forma parte de la línea de progresión de clases RWoM: Aetheric con Pruebas del Arcanista y escalado mejorado de Misil arcano / Parpadeo / Sombra / Invocar.",
+      "tr": "Arkanist Sınavları ve geliştirilmiş Arkan Füzesi / Sıçrama / Gölge / Çağırma ölçeklendirmesiyle RWoM: Aetheric sınıf ilerleme serisinin bir parçasıdır.",
+      "uk": "Входить до лінійки прогресії класів RWoM: Aetheric із Випробуваннями Арканіста та посиленим масштабуванням Арканної ракети / Стрибка / Тіні / Прикликання."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Bard": {
+    "name": {
+      "en": "Bard",
+      "ru": "Бард",
+      "zh": "吟游诗人",
+      "ja": "バード",
+      "pt": "Bardo",
+      "pt-BR": "Bardo",
+      "es": "Bardo",
+      "tr": "Ozan",
+      "uk": "Бард"
+    },
+    "description": {
+      "en": "the pawn is a natural entertainer, able to lighten the mood and lift the spirits of everyone around them.",
+      "ru": "Пешка — прирождённый артист, способный поднять настроение и вдохновить всех вокруг.",
+      "zh": "该殖民者是天生的表演者，能够缓和气氛、振奋周围所有人的精神。",
+      "ja": "このポーンは生まれながらのエンターテイナーで、周囲の皆の気分を明るくし、士気を高めることができます。",
+      "pt": "O peão é um artista nato, capaz de animar o ambiente e elevar o espírito de todos à sua volta.",
+      "pt-BR": "O peão é um artista nato, capaz de alegrar o clima e elevar o ânimo de todos ao seu redor.",
+      "es": "El peón es un animador nato, capaz de alegrar el ambiente y levantar el ánimo de todos a su alrededor.",
+      "tr": "Bu piyon doğuştan bir eğlendiricidir; etrafındaki herkesin ruh halini iyileştirip moralini yükseltebilir.",
+      "uk": "Пішак — природжений артист, здатний покращити настрій і підняти дух усіх навколо."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Blood_Mage": {
+    "name": {
+      "en": "Blood Mage",
+      "ru": "Маг крови",
+      "zh": "血法师",
+      "ja": "ブラッドメイジ",
+      "pt": "Mago do sangue",
+      "pt-BR": "Mago do sangue",
+      "es": "Mago de Sangre",
+      "tr": "Kan Büyücüsü",
+      "uk": "Маг крові"
+    },
+    "description": {
+      "en": "the pawn is a blood mage and has consigned to the dark art of manipulating the life blood of living things as a means of increasing their power.\n\nAs a blood mage, the pawn has learned to control the life force within and command it to their will. their connection to life makes it easier to associate with other living things, but doesn't appreciate effort without immediate results.",
+      "ru": "Пешка — маг крови, посвятивший себя тёмному искусству управления жизненной кровью живых существ ради приумножения своей силы.\n\nКак маг крови, пешка научилась контролировать внутреннюю жизненную силу и подчинять её своей воле. Связь с жизнью упрощает общение с другими живыми существами, однако он не ценит усилия, не приносящие немедленных результатов.",
+      "zh": "该殖民者是一名血法师，投身于操控活物生命之血以增强自身力量的黑暗技艺。\n\n作为血法师，该殖民者学会了掌控体内生命力并使其服从意志。与生命的联系使其更容易与其他生物相处，但不太看重没有立竿见影效果的努力。",
+      "ja": "このポーンはブラッドメイジであり、自らの力を高めるため生き物の命の血を操る闇の技に身を捧げています。\n\nブラッドメイジとして、このポーンは内なる生命力を制御し意志のままに従わせる術を学びました。生命との繋がりにより他の生き物と打ち解けやすい反面、即座に結果が出ない努力を好みません。",
+      "pt": "O peão é um mago de sangue e entregou-se à arte sombria de manipular o sangue vital dos seres vivos para aumentar o seu poder.\n\nComo mago de sangue, aprendeu a controlar a força vital interior e a submetê-la à sua vontade. A sua ligação à vida facilita a relação com outros seres vivos, mas não valoriza esforços sem resultados imediatos.",
+      "pt-BR": "O peão é um mago de sangue e se entregou à arte sombria de manipular o sangue vital dos seres vivos para aumentar seu poder.\n\nComo mago de sangue, aprendeu a controlar a força vital interior e submetê-la à sua vontade. Sua ligação com a vida facilita o convívio com outros seres vivos, mas ele não valoriza esforços sem resultados imediatos.",
+      "es": "El peón es un mago de sangre y se ha entregado al oscuro arte de manipular la sangre vital de los seres vivos para aumentar su poder.\n\nComo mago de sangre, ha aprendido a controlar la fuerza vital interior y someterla a su voluntad. Su conexión con la vida facilita relacionarse con otros seres vivos, pero no valora el esfuerzo sin resultados inmediatos.",
+      "tr": "Bu piyon bir kan büyücüsüdür ve gücünü artırmak için canlıların yaşam kanını yönlendirme karanlık sanatına kendini adamıştır.\n\nBir kan büyücüsü olarak içindeki yaşam gücünü kontrol etmeyi ve onu iradesine boyun eğdirmeyi öğrenmiştir. Yaşamla olan bağı diğer canlılarla anlaşmasını kolaylaştırır, ancak anında sonuç vermeyen çabalara pek değer vermez.",
+      "uk": "Пішак — маг крові, який присвятив себе темному мистецтву керування життєвою кров'ю живих істот задля примноження своєї сили.\n\nЯк маг крові, пішак навчився контролювати внутрішню життєву силу та підкоряти її своїй волі. Зв'язок із життям полегшує спілкування з іншими живими істотами, але він не цінує зусиль без негайних результатів."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Brightmage": {
+    "name": {
+      "en": "Brightmage",
+      "ru": "Маг света",
+      "zh": "光辉法师",
+      "ja": "ブライトメイジ",
+      "pt": "Mago da Luz",
+      "pt-BR": "Mago da Luz",
+      "es": "Mago luminoso",
+      "tr": "Işık Büyücüsü",
+      "uk": "Маг світла"
+    },
+    "description": {
+      "en": "the pawn is a brightmage, able to harness the powers of light to purge evil. they approaches any task with an unrivaled fervor that usually places them at the forefront. Being a Brightmage introduces a dependency on the sun and light, because of this, the pawn has developed an intense hatred for shadowy and dark caricatures.",
+      "ru": "Пешка — маг света, способный обуздать силу света для искоренения зла. К любой задаче он подходит с непревзойдённым рвением, которое обычно ставит его в первый ряд. Путь мага света порождает зависимость от солнца и света, из-за чего у пешки развилась лютая ненависть ко всему теневому и тёмному.",
+      "zh": "该殖民者是一名光辉法师，能驾驭光之力量以净化邪恶。他以无可匹敌的热忱对待任何任务，往往冲在最前线。成为光辉法师使他依赖阳光与光明，也因此对一切阴暗邪祟产生了强烈憎恨。",
+      "ja": "このポーンはブライトメイジであり、悪を払うために光の力を操ることができます。あらゆる任務に比類なき熱意で取り組み、常に最前線に立ちます。ブライトメイジは太陽と光への依存を伴うため、このポーンは影や闇にまつわるものに対して激しい憎悪を抱くようになりました。",
+      "pt": "O peão é um mago da luz, capaz de canalizar os poderes da luz para purgar o mal. Aborda qualquer tarefa com um fervor incomparável que normalmente o coloca na linha da frente. Ser um mago da luz cria uma dependência do sol e da luz, pelo que desenvolveu um ódio intenso a tudo o que é sombrio e obscuro.",
+      "pt-BR": "O peão é um mago da luz, capaz de canalizar os poderes da luz para purgar o mal. Ele encara qualquer tarefa com um fervor inigualável que costuma colocá-lo na linha de frente. Ser um mago da luz cria dependência do sol e da luz, fazendo com que desenvolva um ódio intenso por figuras sombrias e obscuras.",
+      "es": "El peón es un mago luminoso, capaz de canalizar el poder de la luz para purgar el mal. Afronta cualquier tarea con un fervor inigualable que suele situarlo en primera línea. Ser mago luminoso crea una dependencia del sol y la luz, por lo que ha desarrollado un odio intenso hacia todo lo sombrío y oscuro.",
+      "tr": "Bu piyon kötülüğü arındırmak için ışığın güçlerini kullanabilen bir ışık büyücüsüdür. Her göreve eşsiz bir şevkle yaklaşır ve bu genellikle onu ön saflara taşır. Işık Büyücüsü olmak güneşe ve ışığa bağımlılık yaratır; bu nedenle piyon gölgeli ve karanlık varlıklara karşı yoğun bir nefret geliştirmiştir.",
+      "uk": "Пішак — маг світла, здатний приборкати силу світла для викорінення зла. До будь-якого завдання він підходить із неперевершеним завзяттям, яке зазвичай ставить його в перший ряд. Шлях мага світла породжує залежність від сонця і світла, через що в пішака розвинулася люта ненависть до всього тіньового й темного."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Chaos_Mage": {
+    "name": {
+      "en": "Chaos Mage",
+      "ru": "Маг хаоса",
+      "zh": "混沌法师",
+      "ja": "カオスメイジ",
+      "pt": "Mago do Caos",
+      "pt-BR": "Mago do Caos",
+      "es": "Mago del Caos",
+      "tr": "Kaos Büyücüsü",
+      "uk": "Маг Хаоса"
+    },
+    "description": {
+      "en": "the pawn has rejected all predefined magic paths and refuses to attribute objective reality in their search for power; there are no truths, all magic is permitted. This tradition has enabled the pawn to learn any type of magic, although they will never master any.",
+      "ru": "Пешка отвергла все заранее определённые пути магии и отказывается признавать объективную реальность в поисках силы: нет никаких истин, дозволена любая магия. Эта традиция позволила пешке изучать магию любого вида, хотя ни в одной из них она никогда не достигнет полного мастерства.",
+      "zh": "该殖民者摒弃了一切既定的魔法道路，在追寻力量的过程中拒绝承认客观现实——没有真理，一切魔法皆被允许。这一传统使其能够学习任何类型的魔法，但也永远无法精通其中任何一种。",
+      "ja": "このポーンは既存のあらゆる魔法の道を拒絶し、力を求めるあまり客観的現実を認めようとしません。真実はなく、あらゆる魔法が許されるのです。この伝統によりどんな種類の魔法も習得できますが、どの分野も極めることは決してありません。",
+      "pt": "O peão rejeitou todos os caminhos mágicos predefinidos e recusa-se a atribuir realidade objetiva na sua busca por poder; não há verdades, toda a magia é permitida. Esta tradição permitiu-lhe aprender qualquer tipo de magia, embora nunca domine nenhuma.",
+      "pt-BR": "O peão rejeitou todos os caminhos mágicos predefinidos e se recusa a reconhecer a realidade objetiva em sua busca por poder; não há verdades, toda magia é permitida. Essa tradição lhe permitiu aprender qualquer tipo de magia, embora nunca domine nenhuma.",
+      "es": "El peón ha rechazado todos los caminos mágicos predefinidos y se niega a aceptar una realidad objetiva en su búsqueda de poder; no hay verdades, toda magia está permitida. Esta tradición le ha permitido aprender cualquier tipo de magia, aunque nunca llegará a dominar ninguna.",
+      "tr": "Bu piyon önceden tanımlanmış tüm büyü yollarını reddetmiş ve güç arayışında nesnel gerçekliği kabul etmemiştir; hiçbir gerçek yoktur, her büyü serbesttir. Bu gelenek ona her tür büyüyü öğrenme imkânı sağlamış olsa da hiçbirinde tam olarak ustalaşamayacaktır.",
+      "uk": "Пішак відкинув усі заздалегідь визначені шляхи магії та відмовляється визнавати об'єктивну реальність у пошуках сили: немає жодних істин, дозволена будь-яка магія. Ця традиція дала змогу пішаку вивчати магію будь-якого виду, хоча в жодній з них він ніколи не досягне повної майстерності."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Chronomancer": {
+    "name": {
+      "en": "Chronomancer",
+      "ru": "Хрономант",
+      "zh": "时间法师",
+      "ja": "クロノマンサー",
+      "pt": "Cronomante",
+      "pt-BR": "Cronomante",
+      "es": "Cronomante",
+      "tr": "Kronomant",
+      "uk": "Хрономант"
+    },
+    "description": {
+      "en": "the pawn is a chronomancer. Through arcane sight, they are able to view reality as it once was and as it could be, and can manipulate objects between those realities.",
+      "ru": "Пешка — хрономант. С помощью арканного зрения она способна видеть реальность такой, какой она была и какой могла бы быть, и перемещать объекты между этими реальностями.",
+      "zh": "该殖民者是一名时间法师。借助奥术视觉，他能够窥见现实的过去与可能发生的未来，并在这些现实之间操控物体。",
+      "ja": "このポーンはクロノマンサーです。アルケインの視覚を通じて、かつてあった現実とあり得た現実を見通し、それらの現実間で物体を操ることができます。",
+      "pt": "O peão é um cronomante. Através da visão arcana, consegue ver a realidade tal como foi e como poderia ser, e manipular objetos entre essas realidades.",
+      "pt-BR": "O peão é um cronomante. Por meio da visão arcana, ele consegue ver a realidade como já foi e como poderia ser, manipulando objetos entre essas realidades.",
+      "es": "El peón es un cronomante. Mediante la vista arcana, puede contemplar la realidad tal como fue y como podría ser, y manipular objetos entre esas realidades.",
+      "tr": "Bu piyon bir kronomanttır. Arkan görüşü sayesinde gerçekliği bir zamanlar olduğu gibi ve olabileceği gibi görebilir ve bu gerçeklikler arasında nesneleri yönlendirebilir.",
+      "uk": "Пішак — хрономант. За допомогою арканного зору він здатний бачити реальність такою, якою вона була і якою могла б бути, та переміщувати об'єкти між цими реальностями."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Demon_Kin": {
+    "name": {
+      "en": "Demon Kin",
+      "ru": "Суккуб",
+      "zh": "魅魔",
+      "ja": "サキュバス",
+      "pt": "Súcubo",
+      "pt-BR": "Súcubo",
+      "es": "Súcubo",
+      "tr": "Sukkubus",
+      "uk": "Суккуб"
+    },
+    "description": {
+      "en": "the pawn has a strange genetic strain that grants her enhanced physical attributes. She is also extremely attractive with an exotic facial structure that captures the eye. A succubus is more likely to exploit her physical advantages and have others do her work for her. their succubus charm has its disadvantages and can cause some to become jealous and even despise them.",
+      "ru": "Пешка обладает странной генетической линией, наделяющей её улучшенными физическими качествами. Она также чрезвычайно привлекательна и обладает экзотическими чертами лица, притягивающими взгляд. Суккуб скорее воспользуется своими физическими преимуществами, чтобы другие делали работу за неё. Однако чары суккуба имеют и обратную сторону: они способны вызывать зависть и даже презрение у окружающих.",
+      "zh": "该殖民者拥有奇异的基因血统，赋予了她强化的身体素质。她还极为迷人，有着引人注目的异域面容。魅魔更倾向于利用自身的外貌优势让他人代为劳作，但她的魅惑也有弊端，可能会引发他人的嫉妒甚至厌恶。",
+      "ja": "このポーンは奇妙な遺伝的系統を持ち、強化された身体能力を備えています。また、目を引く異国風の顔立ちをした極めて魅力的な容姿の持ち主です。サキュバスは身体的な利点を利用して他人に仕事を任せがちですが、その魅了は周囲の嫉妬や軽蔑を招くこともあります。",
+      "pt": "A peoa possui uma linhagem genética estranha que lhe concede atributos físicos aprimorados. É também extremamente atraente, com uma estrutura facial exótica que capta olhares. Uma súcubo tende a explorar as suas vantagens físicas para que outros façam o trabalho por ela. Contudo, o seu encanto tem desvantagens e pode levar alguns a sentir inveja e até desprezo.",
+      "pt-BR": "A peoa possui uma linhagem genética estranha que lhe concede atributos físicos aprimorados. Ela também é extremamente atraente, com traços faciais exóticos que chamam a atenção. Uma súcubo tende a explorar suas vantagens físicas para que os outros façam o trabalho por ela. No entanto, seu charme tem desvantagens e pode causar inveja e até desprezo em alguns.",
+      "es": "La peón posee una extraña estirpe genética que le otorga atributos físicos mejorados. También es sumamente atractiva, con rasgos faciales exóticos que captan las miradas. Una súcubo tiende a aprovechar sus ventajas físicas para que otros hagan el trabajo por ella. Sin embargo, su encanto tiene desventajas y puede provocar envidia e incluso desprecio en algunos.",
+      "tr": "Bu piyon, kendisine gelişmiş fiziksel özellikler kazandıran tuhaf bir genetik soya sahiptir. Ayrıca dikkatleri üzerine çeken egzotik yüz hatlarıyla son derece çekicidir. Bir sükubus fiziksel avantajlarını kullanıp işlerini başkalarına yaptırmaya daha yatkındır. Ancak bu çekiciliğin dezavantajları da vardır; bazı kişilerde kıskançlığa, hatta nefrete yol açabilir.",
+      "uk": "Пішак має дивну генетичну лінію, яка наділяє її покращеними фізичними якостями. Вона також надзвичайно приваблива й має екзотичні риси обличчя, що притягують погляд. Сукуб радше скористається своїми фізичними перевагами, аби інші виконували роботу за неї. Однак чари сукуба мають і зворотний бік: вони можуть викликати заздрість і навіть презирство в інших."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Druid": {
+    "name": {
+      "en": "Druid",
+      "ru": "Друид",
+      "zh": "德鲁伊",
+      "ja": "ドルイド",
+      "pt": "Druida",
+      "pt-BR": "Druida",
+      "es": "Druida",
+      "tr": "Druid",
+      "uk": "Друїд"
+    },
+    "description": {
+      "en": "the pawn is attuned with the forces of nature.",
+      "ru": "Пешка настроена на силы природы.",
+      "zh": "该殖民者与自然力量产生共鸣。",
+      "ja": "このポーンは自然の力と調和しています。",
+      "pt": "O peão está sintonizado com as forças da natureza.",
+      "pt-BR": "O peão está sintonizado com as forças da natureza.",
+      "es": "El peón está sintonizado con las fuerzas de la naturaleza.",
+      "tr": "Bu piyon doğanın güçleriyle uyumludur.",
+      "uk": "Пішак налаштований на сили природи."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Empath": {
+    "name": {
+      "en": "Empath",
+      "ru": "Эмпат",
+      "zh": "共情者",
+      "ja": "エンパス",
+      "pt": "Empata",
+      "pt-BR": "Empata",
+      "es": "Empata",
+      "tr": "Empat",
+      "uk": "Емпат"
+    },
+    "description": {
+      "en": "the pawn is an empath, able to feel and manipulate the emotions of those around them. their's abilities are tied to magic, but have affected them on a more innate level. However, with training, the pawn can still become an adept magic user. For better or worse, empath's have a very strong presence and can easily read the presence of others; the effectiveness of their abilities are closely tied to their aptitude for overcoming another's defenses.",
+      "ru": "Пешка — эмпат, способный чувствовать эмоции окружающих и управлять ими. Его способности связаны с магией, но действуют на более врождённом уровне. Впрочем, при должном обучении пешка всё равно может стать умелым заклинателем. Хорошо это или плохо, эмпаты обладают очень сильным присутствием и легко считывают настрой других; эффективность их способностей тесно зависит от умения преодолевать чужую защиту.",
+      "zh": "该殖民者是一名共情者，能感知并操控周围人的情绪。其能力虽与魔法相连，但在更为本能的层面上影响着自身。不过通过训练，该殖民者依然可以成为熟练的施法者。无论好坏，共情者都拥有极强的存在感，能轻易洞察他人的状态；其能力效果与突破他人防御的本领息息相关。",
+      "ja": "このポーンはエンパスであり、周囲の人々の感情を感じ取り操ることができます。その能力は魔法に結びついていますが、より生得的なレベルで作用しています。とはいえ訓練次第では熟練の術師になることもできます。良くも悪くもエンパスは非常に強い存在感を持ち、他者の気配を容易に読み取ります。能力の効果は相手の守りを突破する適性に大きく依存します。",
+      "pt": "O peão é um empata, capaz de sentir e manipular as emoções de quem o rodeia. As suas capacidades estão ligadas à magia, mas afetam-no a um nível mais inato. Ainda assim, com treino, pode tornar-se um utilizador de magia hábil. Para o bem ou para o mal, os empatas têm uma presença muito forte e leem facilmente a presença dos outros; a eficácia das suas habilidades está intimamente ligada à aptidão para ultrapassar as defesas alheias.",
+      "pt-BR": "O peão é um empata, capaz de sentir e manipular as emoções ao seu redor. Suas habilidades são ligadas à magia, mas agem em um nível mais inato. Ainda assim, com treinamento, ele pode se tornar um mago habilidoso. Para o bem ou para o mal, empatas têm uma presença muito forte e leem facilmente o estado dos outros; a eficácia de suas habilidades depende diretamente de sua aptidão para superar as defesas alheias.",
+      "es": "El peón es un empata, capaz de sentir y manipular las emociones de quienes lo rodean. Sus habilidades están ligadas a la magia, pero actúan en un nivel más innato. Aun así, con entrenamiento puede convertirse en un hábil lanzador de conjuros. Para bien o para mal, los empatas tienen una presencia muy fuerte y perciben fácilmente el estado de los demás; la eficacia de sus capacidades depende estrechamente de su aptitud para superar las defensas ajenas.",
+      "tr": "Bu piyon, çevresindekilerin duygularını hissedip yönlendirebilen bir empattır. Yetenekleri büyüye bağlıdır ancak daha doğuştan gelen bir düzeyde etki gösterir. Yine de eğitimle usta bir büyücü olabilir. İyi ya da kötü, empatlar çok güçlü bir varlığa sahiptir ve başkalarının niyetini kolayca okuyabilir; yeteneklerinin etkinliği karşısındakinin savunmasını aşma becerisine yakından bağlıdır.",
+      "uk": "Пішак — емпат, здатний відчувати емоції навколишніх і керувати ними. Його здібності пов'язані з магією, але діють на більш природженому рівні. Втім, за належного навчання пішак усе одно може стати вправним заклиначем. На добре чи на зле, емпати мають дуже сильну присутність і легко зчитують настрій інших; ефективність їхніх здібностей тісно залежить від уміння долати чужий захист."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Enchanter": {
+    "name": {
+      "en": "Enchanter",
+      "ru": "Чародей",
+      "zh": "附魔师",
+      "ja": "エンチャンター",
+      "pt": "Feiticeiro",
+      "pt-BR": "Feiticeiro",
+      "es": "Encantador",
+      "tr": "Büyüleyici",
+      "uk": "Чаклун"
+    },
+    "description": {
+      "en": "the pawn is an enchanter, attuned to the composition of matter and materials. they can manipulate matter to their will, frequently in unnatural ways, and their powers of transmutation can be permanent when sufficient effort is applied.",
+      "ru": "Пешка — чародей, настроенный на состав материи и материалов. Он может изменять материю по своей воле — зачастую неестественным образом, — а при достаточных усилиях его трансмутации становятся постоянными.",
+      "zh": "该殖民者是一名附魔师，能感应物质与材料的构成。他可以随心所欲地操控物质——往往以非自然的方式——并在投入足够精力时实现永久性的转化。",
+      "ja": "このポーンはエンチャンターであり、物質や素材の構成に調和しています。意志のままに物質を操り（しばしば不自然な方法で）、十分な労力を注げばその変化を恒久的なものにできます。",
+      "pt": "O peão é um feiticeiro, sintonizado com a composição da matéria e dos materiais. Pode manipular a matéria à sua vontade, frequentemente de formas antinaturais, e os seus poderes de transmutação podem ser permanentes quando aplicado esforço suficiente.",
+      "pt-BR": "O peão é um feiticeiro, sintonizado com a composição da matéria e dos materiais. Ele pode manipular a matéria à sua vontade, muitas vezes de formas não naturais, e seus poderes de transmutação se tornam permanentes com esforço suficiente.",
+      "es": "El peón es un encantador, sintonizado con la composición de la materia y los materiales. Puede manipular la materia a voluntad, a menudo de formas antinaturales, y sus poderes de transmutación pueden ser permanentes si se aplica suficiente esfuerzo.",
+      "tr": "Bu piyon, madde ve malzemelerin bileşimine uyum sağlamış bir büyüleyicidir. Maddeyi iradesiyle, çoğu zaman doğal olmayan biçimlerde yönlendirebilir ve yeterli çaba gösterdiğinde dönüşüm güçleri kalıcı olabilir.",
+      "uk": "Пішак — чаклун, налаштований на склад матерії та матеріалів. Він може змінювати матерію за своєю волею — часто неприродним чином, — а за достатніх зусиль його трансмутації стають постійними."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Fire_Mage": {
+    "name": {
+      "en": "Fire Mage",
+      "ru": "Маг огня",
+      "zh": "火系魔法师",
+      "ja": "ファイアメイジ",
+      "pt": "Mago do Fogo",
+      "pt-BR": "Mago do Fogo",
+      "es": "Mago de fuego",
+      "tr": "Ateş büyücüsü",
+      "uk": "Маг вогню"
+    },
+    "description": {
+      "en": "the pawn is attuned with the elements of fire.",
+      "ru": "Пешка настроена на стихию огня.",
+      "zh": "该殖民者与火焰元素产生共鸣。",
+      "ja": "このポーンは炎の元素と調和しています。",
+      "pt": "O peão está sintonizado com os elementos do fogo.",
+      "pt-BR": "O peão está sintonizado com os elementos do fogo.",
+      "es": "El peón está sintonizado con los elementos del fuego.",
+      "tr": "Bu piyon ateş elementleriyle uyumludur.",
+      "uk": "Пішак налаштований на стихію вогню."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Geomancer": {
+    "name": {
+      "en": "Geomancer",
+      "ru": "Геомант",
+      "zh": "大地法师",
+      "ja": "ジオマンサー",
+      "pt": "Geomante",
+      "pt-BR": "Geomante",
+      "es": "Geomante",
+      "tr": "Jeomant",
+      "uk": "Геомант"
+    },
+    "description": {
+      "en": "the pawn is attuned with the earth and natural order, drawing power from the physical realm and intertwining it with arcane energy. they are capable of reinforcing physical elements, and bending them, as they needs.",
+      "ru": "Пешка настроена на землю и естественный порядок, черпая силу из физического мира и переплетая её с арканной энергией. Она способна укреплять материальные элементы и изгибать их по мере необходимости.",
+      "zh": "该殖民者与大地和自然秩序产生共鸣，从物质世界汲取力量并与奥术能量交织融合，能够强化物理元素并随需塑形。",
+      "ja": "このポーンは大地と自然の秩序に調和しており、物理界から力を引き出してアルケインエネルギーと織り合わせます。物質的な要素を強化し、必要に応じて自在に曲げることもできます。",
+      "pt": "O peão está sintonizado com a terra e a ordem natural, extraindo poder do plano físico e entrelaçando-o com energia arcana. É capaz de reforçar elementos físicos e moldá-los conforme precisa.",
+      "pt-BR": "O peão está sintonizado com a terra e a ordem natural, extraindo poder do plano físico e entrelaçando-o com energia arcana. Ele é capaz de reforçar elementos físicos e dobrá-los conforme a necessidade.",
+      "es": "El peón está sintonizado con la tierra y el orden natural; extrae poder del plano físico y lo entrelaza con energía arcana. Es capaz de reforzar elementos físicos y moldearlos según necesite.",
+      "tr": "Bu piyon toprak ve doğal düzenle uyumludur; fiziksel dünyadan güç çeker ve bunu arkan enerjisiyle harmanlar. Fiziksel unsurları güçlendirebilir ve ihtiyaca göre bükebilir.",
+      "uk": "Пішак налаштований на землю та природний порядок, черпаючи силу з фізичного світу й переплітаючи її з арканною енергією. Він здатний зміцнювати матеріальні елементи та згинати їх за потреби."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Golemancer": {
+    "name": {
+      "en": "Golemancer",
+      "ru": "Големант",
+      "zh": "魔像师",
+      "ja": "ゴーレマンサー",
+      "pt": "Golemant",
+      "pt-BR": "Golemant",
+      "es": "Golemante",
+      "tr": "Golemant",
+      "uk": "Големант"
+    },
+    "description": {
+      "en": "Golemancers prefer to weave their magic through powerful runes and sigils that are able to transfer purpose into an object. the pawn is no exception; they can create runes that enhance basic mechanics, alter chemicals in biological matter, and animate mundane material into life-like, monstrous creatures. Golemancers are most effective when channeling their magic through symbols and find it more difficult to convert mana to energy directly but are also have higher arcane resistances. Most golemancers tend to find rocks more interesting than people and have little concern for cleanliness.",
+      "ru": "Големанты предпочитают вплетать свою магию в могущественные руны и печати, способные наделять предметы предназначением. Эта пешка не исключение: она умеет создавать руны, усиливающие базовую механику, изменяющие химию живой материи и оживляющие обычные материалы в подобие чудовищных существ. Големанты наиболее эффективны, когда направляют магию через символы; им сложнее напрямую преобразовывать ману в энергию, зато они обладают повышенным сопротивлением к арканной магии. Большинство големантов считают камни интереснее людей и мало заботятся о чистоте.",
+      "zh": "魔像师更倾向于将魔法编织进强大的符文与印记中，赋予物体以意志与用途。该殖民者也不例外：他能制造强化基础机械、改变生物化学物质以及将凡俗材料活化为形似怪物的造物的符文。魔像师通过符号引导魔法时最为高效，虽然难以直接将魔力转化为能量，但也拥有更高的奥术抗性。大多数魔像师觉得石头比人更有趣，也不太在意整洁。",
+      "ja": "ゴーレマンサーは強力なルーンや印章に魔法を織り込み、物体に目的を宿らせることを好みます。このポーンも例外ではなく、基礎的な機構を強化し、生体の化学物質を変化させ、ありふれた素材を怪物じみた生き物として動かすルーンを作成できます。象徴を介して魔力を導く際に最も力を発揮し、マナを直接エネルギーへ変換するのは不得意ですが、より高いアルケイン耐性を備えています。ほとんどのゴーレマンサーは人間より石の方が面白いと感じ、清潔さには無頓着です。",
+      "pt": "Os golemants preferem tecer a sua magia através de runas e sigilos poderosos capazes de transferir propósito a um objeto. Este peão não é exceção: cria runas que aprimoram mecânicas básicas, alteram substâncias químicas em matéria biológica e animam materiais comuns em criaturas monstruosas. Os golemants são mais eficazes ao canalizar magia por símbolos, têm mais dificuldade em converter mana diretamente em energia, mas possuem maior resistência arcana. A maioria acha pedras mais interessantes do que pessoas e pouco se preocupa com a limpeza.",
+      "pt-BR": "Os golemants preferem tecer sua magia por meio de runas e sigilos poderosos capazes de dar propósito a um objeto. Este peão não é exceção: ele cria runas que aprimoram mecânicas básicas, alteram substâncias químicas em matéria biológica e animam materiais comuns em criaturas monstruosas. Golemants são mais eficazes canalizando magia por símbolos e têm mais dificuldade em converter mana diretamente em energia, mas possuem maior resistência arcana. A maioria acha pedras mais interessantes que pessoas e pouco se importa com limpeza.",
+      "es": "Los golemantes prefieren tejer su magia mediante poderosas runas y sigilos capaces de otorgar un propósito a un objeto. Este peón no es la excepción: crea runas que mejoran mecánicas básicas, alteran compuestos químicos en materia biológica y animan materiales comunes hasta convertirlos en criaturas monstruosas. Son más eficaces canalizando la magia a través de símbolos; les cuesta más convertir maná directamente en energía, pero tienen mayor resistencia arcana. La mayoría encuentra las piedras más interesantes que las personas y apenas se preocupa por la limpieza.",
+      "tr": "Golemantlar büyülerini nesnelere amaç aktarabilen güçlü rünler ve mühürler aracılığıyla örmeyi tercih eder. Bu piyon da bir istisna değildir; temel mekaniği geliştiren, biyolojik maddedeki kimyasalları değiştiren ve sıradan malzemeleri canlı gibi görünen canavarımsı yaratıklara dönüştüren rünler oluşturabilir. Golemantlar büyülerini sembollerle yönlendirdiklerinde en etkilidir; manayı doğrudan enerjiye dönüştürmekte zorlansalar da daha yüksek arkan direncine sahiptirler. Çoğu golemant taşları insanlardan daha ilginç bulur ve temizliği pek umursamaz.",
+      "uk": "Големанти воліють вплітати свою магію в могутні руни та печатки, здатні наділяти предмети призначенням. Цей пішак не виняток: він уміє створювати руни, що підсилюють базову механіку, змінюють хімію живої матерії та оживляють звичайні матеріали у подобу жахливих істот. Големанти найефективніші, коли спрямовують магію крізь символи; їм складніше напряму перетворювати ману на енергію, зате вони мають вищий опір арканній магії. Більшість големантів вважають каміння цікавішим за людей і мало переймаються чистотою."
+    },
+    "progressionNote": {
+      "en": "Pairs with the full Golem system (dormant workstations, Golem Grimoire, tool upgrades, combat parry, CE integration, and caravan/portal waking).",
+      "ru": "Работает в связке с полной системой големов (спящие верстаки, Гримуар големов, улучшения инструментов, боевое парирование, интеграция с CE и пробуждение в караванах/порталах).",
+      "zh": "与完整的魔像系统配套（休眠工作台、魔像魔导书、工具升级、战斗招架、CE 集成以及商队/传送门唤醒）。",
+      "ja": "完全なゴーレムシステム（休眠中の作業台、ゴーレム魔導書、道具アップグレード、戦闘パリィ、CE連携、キャラバン/ポータルでの起動）と連携します。",
+      "pt": "Combina com o sistema completo de Golens (bancadas adormecidas, Grimório de Golens, melhorias de ferramentas, aparo em combate, integração CE e despertar em caravanas/portais).",
+      "pt-BR": "Combina com o sistema completo de Golens (bancadas adormecidas, Grimório de Golens, melhorias de ferramentas, aparo em combate, integração CE e despertar em caravanas/portais).",
+      "es": "Se combina con el sistema completo de Gólems (mesas latentes, Grimorio de gólems, mejoras de herramientas, parada en combate, integración CE y despertar en caravanas/portales).",
+      "tr": "Eksiksiz Golem sistemiyle eşleşir (uykudaki çalışma tezgâhları, Golem Grimoire'ı, alet geliştirmeleri, dövüş savuşturması, CE entegrasyonu ve kervan/portal uyandırması).",
+      "uk": "Працює у зв'язці з повною системою големів (сплячі верстати, Гримуар големів, покращення інструментів, бойове парирування, інтеграція з CE та пробудження в караванах/порталах)."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Ice_Mage": {
+    "name": {
+      "en": "Ice Mage",
+      "ru": "Маг льда",
+      "zh": "冰系魔法师",
+      "ja": "アイスメイジ",
+      "pt": "Mago do gelo",
+      "pt-BR": "Mago do gelo",
+      "es": "Mago de hielo",
+      "tr": "Buz büyücüsü",
+      "uk": "Маг льоду"
+    },
+    "description": {
+      "en": "the pawn is attuned with the elements of water.",
+      "ru": "Пешка настроена на стихию воды.",
+      "zh": "该殖民者与水元素产生共鸣。",
+      "ja": "このポーンは水の元素と調和しています。",
+      "pt": "O peão está sintonizado com os elementos da água.",
+      "pt-BR": "O peão está sintonizado com os elementos da água.",
+      "es": "El peón está sintonizado con los elementos del agua.",
+      "tr": "Bu piyon su elementleriyle uyumludur.",
+      "uk": "Пішак налаштований на стихію води."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Lightning_Mage": {
+    "name": {
+      "en": "Lightning Mage",
+      "ru": "Маг молний",
+      "zh": "雷系魔法师",
+      "ja": "ライトニングメイジ",
+      "pt": "Mago relâmpago",
+      "pt-BR": "Mago relâmpago",
+      "es": "Mago del rayo",
+      "tr": "Yıldırım büyücüsü",
+      "uk": "Маг блискавок"
+    },
+    "description": {
+      "en": "the pawn is attuned with the elements of lightning.",
+      "ru": "Пешка настроена на стихию молнии.",
+      "zh": "该殖民者与雷电元素产生共鸣。",
+      "ja": "このポーンは雷の元素と調和しています。",
+      "pt": "O peão está sintonizado com os elementos do raio.",
+      "pt-BR": "O peão está sintonizado com os elementos do raio.",
+      "es": "El peón está sintonizado con los elementos del rayo.",
+      "tr": "Bu piyon yıldırım elementleriyle uyumludur.",
+      "uk": "Пішак налаштований на стихію блискавки."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Necromancer": {
+    "name": {
+      "en": "Necromancer",
+      "ru": "Некромант",
+      "zh": "死灵法师",
+      "ja": "ネクロマンサー",
+      "pt": "Necromante",
+      "pt-BR": "Necromante",
+      "es": "Nigromante",
+      "tr": "Ölü Diriltici",
+      "uk": "Некромант"
+    },
+    "description": {
+      "en": "the pawn is attuned with the forces of death.",
+      "ru": "Пешка настроена на силы смерти.",
+      "zh": "该殖民者与死亡力量产生共鸣。",
+      "ja": "このポーンは死の力と調和しています。",
+      "pt": "O peão está sintonizado com as forças da morte.",
+      "pt-BR": "O peão está sintonizado com as forças da morte.",
+      "es": "El peón está sintonizado con las fuerzas de la muerte.",
+      "tr": "Bu piyon ölüm güçleriyle uyumludur.",
+      "uk": "Пішак налаштований на сили смерті."
+    },
+    "progressionNote": {
+      "en": "Full ambient Aether undead upkeep (50%/100% buffer hysteresis), 5 base safe slots, progressive upkeep tax, and Necromantic Control Obelisks (+5 slots each, max 4 obelisks / 25 safe slots).",
+      "ru": "Полноценное содержание нежити за счёт фонового Эфира (гистерезис буфера 50%/100%), 5 базовых безопасных слотов, прогрессивный налог на содержание и Некромантические обелиски контроля (+5 слотов каждый, макс. 4 обелиска / 25 безопасных слотов).",
+      "zh": "完整的环境以太亡灵维持系统（50%/100% 缓冲滞后）、5 个基础安全槽位、递进维持税，以及死灵控制方尖碑（每座 +5 槽位，最多 4 座 / 25 个安全槽位）。",
+      "ja": "周囲のエーテルによるアンデッド維持システム（50%/100%のバッファヒステリシス）、基本安全枠5、累進維持税、およびネクロマンシー制御オベリスク（各+5枠、最大4基/安全枠25）に対応しています。",
+      "pt": "Manutenção completa de mortos-vivos por Éter ambiente (histerese de reserva 50%/100%), 5 espaços seguros base, taxa progressiva de manutenção e Obeliscos de Controlo Necromântico (+5 espaços cada, máx. 4 obeliscos / 25 espaços seguros).",
+      "pt-BR": "Manutenção completa de mortos-vivos por Éter ambiente (histerese de reserva 50%/100%), 5 espaços seguros base, taxa progressiva de manutenção e Obeliscos de Controle Necromântico (+5 espaços cada, máx. 4 obeliscos / 25 espaços seguros).",
+      "es": "Mantenimiento completo de no muertos mediante Éter ambiental (histéresis de reserva 50%/100%), 5 huecos seguros base, impuesto progresivo de mantenimiento y Obeliscos de control nigromántico (+5 huecos cada uno, máx. 4 obeliscos / 25 huecos seguros).",
+      "tr": "Ortam Eteri ile tam ölümsüz bakım sistemi (%50/%100 tampon histerezisi), 5 temel güvenli yuva, artan bakım vergisi ve Nekromantik Kontrol Dikilitaşları (her biri +5 yuva, maks. 4 dikilitaş / 25 güvenli yuva).",
+      "uk": "Повноцінне утримання нежиті за рахунок фонового Ефіру (гістерезис буфера 50%/100%), 5 базових безпечних слотів, прогресивний податок на утримання та Некромантичні обеліски контролю (+5 слотів кожен, макс. 4 обеліски / 25 безпечних слотів)."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Paladin": {
+    "name": {
+      "en": "Paladin",
+      "ru": "Паладин",
+      "zh": "圣骑士",
+      "ja": "パラディン",
+      "pt": "Paladino",
+      "pt-BR": "Paladino",
+      "es": "Paladín",
+      "tr": "Paladin",
+      "uk": "Паладін"
+    },
+    "description": {
+      "en": "the pawn has been bestowed with divine might and has sworn to uphold justice wherever they stands.",
+      "ru": "Пешка наделена божественным могуществом и поклялась отстаивать справедливость, где бы ни находилась.",
+      "zh": "该殖民者被赋予了神圣之力，并发誓无论身在何处都将捍卫正义。",
+      "ja": "このポーンは神聖なる力を授かり、いかなる場所でも正義を貫くことを誓っています。",
+      "pt": "O peão foi agraciado com poder divino e jurou defender a justiça onde quer que esteja.",
+      "pt-BR": "O peão foi agraciado com poder divino e jurou defender a justiça onde quer que esteja.",
+      "es": "El peón ha recibido poder divino y ha jurado defender la justicia allá donde se encuentre.",
+      "tr": "Bu piyona ilahi kudret bahşedilmiştir ve nerede olursa olsun adaleti korumaya yemin etmiştir.",
+      "uk": "Пішак наділений божественною могутністю і поклявся відстоювати справедливість, хоч би де перебував."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Possessed": {
+    "name": {
+      "en": "Possessed",
+      "ru": "Одержимый",
+      "zh": "被附身",
+      "ja": "憑依されし者",
+      "pt": "Possuído",
+      "pt-BR": "Possuído",
+      "es": "Poseído",
+      "tr": "Ele geçirilmiş",
+      "uk": "Одержимий"
+    },
+    "description": {
+      "en": "The body of the pawn is inhabited by the spirit of another pawn. Possession in a living pawn creates an internal conflict as the functions of the body are shared between two souls. This conflict can be reduced if personalities align, but will become further aggravated if they contrast. Possession of a deceased pawn will not experience mental conflicts, but will slowly deplete the energy of the possessing spirit. Spirit can be recharged through meditation or absorption.",
+      "ru": "В теле этой пешки обитает дух другой пешки. Одержимость живого тела порождает внутренний конфликт, поскольку две души делят его функции. Если характеры совпадают, конфликт ослабевает, но при их различии только усиливается. Одержимость мёртвым телом не вызывает душевных противоречий, но постепенно истощает энергию вселившегося духа. Духовную энергию можно восполнить медитацией или поглощением.",
+      "zh": "该殖民者的躯体被另一名殖民者的灵魂所占据。附身于活体时会引发内在冲突，因为两个灵魂共同支配这具身体。性格相近可减轻冲突，反之则会加剧。附身于亡者躯体不会产生精神冲突，但会缓慢消耗寄宿灵魂的能量。灵力可通过冥想或吸收来恢复。",
+      "ja": "このポーンの肉体には別のポーンの霊が宿っています。生者への憑依は2つの魂が身体機能を共有するため内面的葛藤を生みます。性格が一致していれば葛藤は和らぎますが、対照的だとさらに悪化します。死者への憑依は精神的葛藤を生じさせませんが、憑依した霊のエネルギーを徐々に消耗させます。霊力は瞑想や吸収で回復できます。",
+      "pt": "O corpo deste peão é habitado pelo espírito de outro peão. A possessão num peão vivo cria um conflito interno, pois as funções do corpo são partilhadas entre duas almas. Este conflito diminui se as personalidades coincidirem, mas agrava-se se forem opostas. A possessão de um peão morto não gera conflito mental, mas esgota lentamente a energia do espírito possuidor. O espírito pode ser recarregado através de meditação ou absorção.",
+      "pt-BR": "O corpo deste peão é habitado pelo espírito de outro peão. A possessão em um peão vivo cria um conflito interno, pois as funções do corpo são compartilhadas entre duas almas. Esse conflito diminui se as personalidades combinarem, mas se agrava caso contrastem. A possessão de um peão morto não causa conflito mental, mas esgota lentamente a energia do espírito possuidor. O espírito pode ser recarregado por meditação ou absorção.",
+      "es": "El cuerpo de este peón está habitado por el espíritu de otro peón. La posesión de un peón vivo genera un conflicto interno al compartir dos almas las funciones del cuerpo. Dicho conflicto se reduce si las personalidades coinciden, pero se agrava si contrastan. La posesión de un peón fallecido no causa conflictos mentales, pero agota lentamente la energía del espíritu que lo habita. El espíritu puede recargarse mediante meditación o absorción.",
+      "tr": "Bu piyonun bedeni başka bir piyonun ruhu tarafından ele geçirilmiştir. Yaşayan bir piyona musallat olmak, bedenin işlevleri iki ruh arasında paylaşıldığı için içsel bir çatışma yaratır. Kişilikler uyuşursa bu çatışma azalır, ancak zıt düşerse daha da şiddetlenir. Ölü bir piyonun bedenine girmek zihinsel çatışma yaratmaz ama bedeni kullanan ruhun enerjisini yavaşça tüketir. Ruh enerjisi meditasyon veya emilim yoluyla yenilenebilir.",
+      "uk": "У тілі цього пішака мешкає дух іншого пішака. Одержимість живого тіла породжує внутрішній конфлікт, оскільки дві душі ділять його функції. Якщо характери збігаються, конфлікт слабшає, а якщо різняться — загострюється. Одержимість мертвим тілом не викликає душевних суперечностей, але поступово виснажує енергію духа, що вселився. Духовну енергію можна відновити медитацією або поглинанням."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Priest": {
+    "name": {
+      "en": "Priest",
+      "ru": "Священник",
+      "zh": "牧师",
+      "ja": "プリースト",
+      "pt": "Padre",
+      "pt-BR": "Padre",
+      "es": "Sacerdote",
+      "tr": "Rahip",
+      "uk": "Священик"
+    },
+    "description": {
+      "en": "the pawn is attuned with the forces of life and healing and has taken a vow against harming others.",
+      "ru": "Пешка настроена на силы жизни и исцеления и дала обет не причинять вреда другим.",
+      "zh": "该殖民者与生命及治愈力量产生共鸣，并发誓绝不伤害他人。",
+      "ja": "このポーンは生命と癒やしの力と調和しており、他者を傷つけない誓いを立てています。",
+      "pt": "O peão está sintonizado com as forças da vida e da cura e fez voto de não magoar os outros.",
+      "pt-BR": "O peão está sintonizado com as forças da vida e da cura e fez voto de não ferir os outros.",
+      "es": "El peón está sintonizado con las fuerzas de la vida y la curación y ha hecho voto de no dañar a los demás.",
+      "tr": "Bu piyon yaşam ve şifa güçleriyle uyumludur ve başkalarına zarar vermemeye yemin etmiştir.",
+      "uk": "Пішак налаштований на сили життя та зцілення і дав обітницю не завдавати шкоди іншим."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Shaman": {
+    "name": {
+      "en": "Shaman",
+      "ru": "Шаман",
+      "zh": "萨满",
+      "ja": "シャーマン",
+      "pt": "Xamã",
+      "pt-BR": "Xamã",
+      "es": "Chamán",
+      "tr": "Şaman",
+      "uk": "Шаман"
+    },
+    "description": {
+      "en": "Shamans take a more harmonious approach to arcane powers than most mages, choosing to pursue a path that works with the ebb and flow of magic to offset or enhance the natural order. the pawn is kin to the spirit realm and more attuned to nature and its elements.",
+      "ru": "Шаманы подходят к арканным силам более гармонично, чем большинство магов, следуя пути, который работает с приливами и отливами магии для уравновешивания или усиления естественного порядка. Эта пешка близка к миру духов и глубже настроена на природу и её стихии.",
+      "zh": "与大多数法师相比，萨满对奥术力量采取更加和谐的态度，顺应魔力的潮汐涨落来平衡或强化自然秩序。该殖民者亲近灵界，更能与自然及其元素契合。",
+      "ja": "シャーマンは大半のメイジよりも調和的な姿勢でアルケインの力に向き合い、魔力の満ち引きに合わせて自然の秩序を補ったり高めたりする道を選びます。このポーンは精霊界に親しく、自然とその元素により深く調和しています。",
+      "pt": "Os xamãs adotam uma abordagem mais harmoniosa às forças arcanas do que a maioria dos magos, seguindo um caminho que acompanha o fluxo e refluxo da magia para equilibrar ou reforçar a ordem natural. O peão é próximo do mundo espiritual e mais sintonizado com a natureza e os seus elementos.",
+      "pt-BR": "Os xamãs adotam uma abordagem mais harmoniosa às forças arcanas do que a maioria dos magos, seguindo um caminho que trabalha com o fluxo e refluxo da magia para equilibrar ou fortalecer a ordem natural. O peão é próximo do mundo espiritual e mais sintonizado com a natureza e seus elementos.",
+      "es": "Los chamanes abordan las fuerzas arcanas de forma más armoniosa que la mayoría de los magos, siguiendo un camino que trabaja con el vaivén de la magia para compensar o reforzar el orden natural. Este peón está unido al mundo espiritual y más sintonizado con la naturaleza y sus elementos.",
+      "tr": "Şamanlar arkan güçlere çoğu büyücüden daha uyumlu bir yaklaşım sergiler; doğal düzeni dengelemek veya güçlendirmek için büyünün gelgitleriyle birlikte çalışan bir yolu seçerler. Bu piyon ruhlar âlemine yakındır ve doğa ile elementlerine daha derin bir uyum içindedir.",
+      "uk": "Шамани підходять до арканних сил більш гармонійно, ніж більшість магів, обираючи шлях, що працює з припливами й відпливами магії для врівноваження або посилення природного порядку. Цей пішак близький до світу духів і глибше налаштований на природу та її стихії."
+    },
+    "progressionNote": {
+      "en": "Chain Lightning cooldown was tuned to 30s in the 1.7.2.120 balance pass.",
+      "ru": "Перезарядка Цепной молнии была настроена на 30 с в балансной правке 1.7.2.120.",
+      "zh": "在 1.7.2.120 平衡性调整中，闪电链的冷却时间已调整为 30 秒。",
+      "ja": "1.7.2.120のバランス調整で、チェインライトニングのクールダウンが30秒に調整されました。",
+      "pt": "O tempo de recarga do Relâmpago em Cadeia foi ajustado para 30s na atualização de equilíbrio 1.7.2.120.",
+      "pt-BR": "O tempo de recarga do Raio em Cadeia foi ajustado para 30s na atualização de balanceamento 1.7.2.120.",
+      "es": "El tiempo de reutilización de Relámpago en cadena se ajustó a 30 s en el pase de equilibrio 1.7.2.120.",
+      "tr": "1.7.2.120 dengeleme güncellemesinde Zincirleme Yıldırım bekleme süresi 30 sn olarak ayarlandı.",
+      "uk": "Перезаряджання Ланцюгової блискавки було налаштовано на 30 с у балансному оновленні 1.7.2.120."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Summoner": {
+    "name": {
+      "en": "Summoner",
+      "ru": "Призыватель",
+      "zh": "召唤师",
+      "ja": "サマナー",
+      "pt": "Recrutador",
+      "pt-BR": "Recrutador",
+      "es": "Invocador",
+      "tr": "Çağırıcı",
+      "uk": "Призовник"
+    },
+    "description": {
+      "en": "the pawn is able to summon beings and materialize objects from other planes of existence.",
+      "ru": "Пешка способна призывать существ и материализовать предметы из других планов бытия.",
+      "zh": "该殖民者能够从其他位面召唤生物并具现物品。",
+      "ja": "このポーンは他の次元界から存在を召喚し、物体を物質化することができます。",
+      "pt": "O peão é capaz de invocar seres e materializar objetos de outros planos de existência.",
+      "pt-BR": "O peão é capaz de invocar seres e materializar objetos de outros planos de existência.",
+      "es": "El peón es capaz de invocar seres y materializar objetos de otros planos de existencia.",
+      "tr": "Bu piyon diğer varoluş düzlemlerinden varlıklar çağırabilir ve nesneler maddeleştirebilir.",
+      "uk": "Пішак здатний прикликати істот і матеріалізувати предмети з інших планів буття."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Technomancer": {
+    "name": {
+      "en": "Technomancer",
+      "ru": "Техномант",
+      "zh": "科技法师",
+      "ja": "テクノマンサー",
+      "pt": "Tecnomante",
+      "pt-BR": "Tecnomante",
+      "es": "Tecnomante",
+      "tr": "Teknomant",
+      "uk": "Техномант"
+    },
+    "description": {
+      "en": "the pawn has learned to see magic and science as two parts of the same force and is able to use arcane power to interface directly with components of technology. they are capable of manipulating objects with advanced mechanics, electronics, or computing it to achieve their goals, but has difficulty interacting with biological systems.",
+      "ru": "Пешка научилась видеть в магии и науке две грани одной силы и способна использовать арканную энергию для прямого взаимодействия с технологическими компонентами. Она умеет управлять объектами со сложной механикой, электроникой или вычислениями для достижения своих целей, но испытывает трудности при взаимодействии с биологическими системами.",
+      "zh": "该殖民者学会了将魔法与科学视为同一力量的两面，能够用奥术能量直接与科技组件交互。他擅长操控拥有先进机械、电子或计算系统的设备来达成目标，但在处理生物系统时颇为吃力。",
+      "ja": "このポーンは魔法と科学を同じ力の二つの側面と捉えることを学び、アルケインエネルギーを使って技術部品と直接やり取りできます。高度な機構・電子機器・演算装置を持つ物体を操って目的を達成できる反面、生体システムとの相互作用は苦手です。",
+      "pt": "O peão aprendeu a ver a magia e a ciência como duas partes da mesma força e usa poder arcano para interagir diretamente com componentes tecnológicos. Consegue manipular objetos com mecânica, eletrónica ou computação avançadas para atingir os seus objetivos, mas tem dificuldade em interagir com sistemas biológicos.",
+      "pt-BR": "O peão aprendeu a ver a magia e a ciência como duas partes da mesma força e usa poder arcano para interagir diretamente com componentes tecnológicos. Ele consegue manipular objetos com mecânica, eletrônica ou computação avançadas para alcançar seus objetivos, mas tem dificuldade em interagir com sistemas biológicos.",
+      "es": "El peón ha aprendido a ver la magia y la ciencia como dos partes de una misma fuerza y puede usar el poder arcano para interactuar directamente con componentes tecnológicos. Es capaz de manipular objetos con mecánica, electrónica o computación avanzadas para lograr sus fines, pero tiene dificultades para interactuar con sistemas biológicos.",
+      "tr": "Bu piyon büyüyü ve bilimi aynı gücün iki parçası olarak görmeyi öğrenmiştir ve teknoloji bileşenleriyle doğrudan etkileşime girmek için arkan gücünü kullanabilir. Hedeflerine ulaşmak için gelişmiş mekanik, elektronik veya bilgisayar sistemlerine sahip nesneleri yönetebilir, ancak biyolojik sistemlerle etkileşimde zorlanır.",
+      "uk": "Пішак навчився бачити в магії та науці дві грані однієї сили й здатен використовувати арканну енергію для прямої взаємодії з технологічними компонентами. Він уміє керувати об'єктами зі складною механікою, електронікою чи обчисленнями для досягнення своїх цілей, але зазнає труднощів у взаємодії з біологічними системами."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Apothecary": {
+    "name": {
+      "en": "Apothecary",
+      "ru": "Аптекарь",
+      "zh": "药剂师",
+      "ja": "薬師",
+      "pt": "Boticário",
+      "pt-BR": "Boticário",
+      "es": "Boticario",
+      "tr": "Eczacı",
+      "uk": "Аптекар"
+    },
+    "description": {
+      "en": "the pawn is an apothecary, trained in the preparation of medicines, balms, tinctures and drugs. their profession exhibits strict discipline and dedication, and they have learned to apply their discipline to more generic, physical skills. With training, they can become capable in many combat techniques to augment their skill in herbs.",
+      "ru": "Пешка — аптекарь, обученный приготовлению лекарств, бальзамов, настоек и снадобий. Эта профессия требует строгой дисциплины и преданности делу, и он научился применять ту же дисциплину к более общим физическим навыкам. С тренировкой он может овладеть многими боевыми приёмами в дополнение к мастерству в траволечении.",
+      "zh": "该殖民者是一名药剂师，受过配制药物、药膏、酊剂和药剂的训练。这一职业要求严格的自律与专注，他已学会将这份自律延伸到更通用的体能技巧上。经过训练，他还能掌握多种战斗技法以辅佐自己的草药技艺。",
+      "ja": "このポーンは薬師であり、薬、軟膏、チンキ、調合薬の製造を学んでいます。この職業には厳格な規律と献身が求められ、その規律をより一般的な身体能力にも応用しています。訓練を積めば、薬草の技を補うさまざまな戦闘技術も身につけられます。",
+      "pt": "O peão é um boticário, treinado na preparação de medicamentos, bálsamos, tinturas e drogas. A sua profissão exige disciplina rigorosa e dedicação, e aprendeu a aplicar essa disciplina a capacidades físicas mais gerais. Com treino, pode dominar várias técnicas de combate para complementar o seu conhecimento de ervas.",
+      "pt-BR": "O peão é um boticário, treinado na preparação de medicamentos, bálsamos, tinturas e drogas. Sua profissão exige disciplina rigorosa e dedicação, e ele aprendeu a aplicar essa disciplina a habilidades físicas mais gerais. Com treinamento, pode dominar diversas técnicas de combate para complementar seu talento com ervas.",
+      "es": "El peón es un boticario, formado en la preparación de medicinas, bálsamos, tinturas y drogas. Su profesión exige una estricta disciplina y dedicación, y ha aprendido a aplicarlas a habilidades físicas más generales. Con entrenamiento, puede dominar diversas técnicas de combate para complementar su destreza con las hierbas.",
+      "tr": "Bu piyon ilaç, merhem, tentür ve uyuşturucu hazırlama konusunda eğitimli bir eczacıdır. Mesleği sıkı bir disiplin ve özveri gerektirir ve bu disiplini daha genel fiziksel becerilere uygulamayı öğrenmiştir. Eğitimle birlikte bitkilerdeki ustalığını destekleyecek pek çok dövüş tekniğinde yetkinleşebilir.",
+      "uk": "Пішак — аптекар, навчений приготуванню ліків, бальзамів, настоянок і снадобів. Ця професія вимагає суворої дисципліни й відданості, і він навчився застосовувати цю дисципліну до загальніших фізичних навичок. Із тренуванням він здатен опанувати багато бойових прийомів на додаток до майстерності у траволікуванні."
+    },
+    "progressionNote": {
+      "en": "Includes dedicated Apothecary career progression abilities and herbal tonic synergies.",
+      "ru": "Включает выделенные способности карьерной прогрессии аптекаря и синергии с травяными тониками.",
+      "zh": "包含专属的药剂师职业进阶能力与草药补剂协同效果。",
+      "ja": "専用の薬師キャリア進行アビリティと薬草トニックのシナジーが含まれます。",
+      "pt": "Inclui habilidades dedicadas de progressão de carreira de Boticário e sinergias com tónicos de ervas.",
+      "pt-BR": "Inclui habilidades dedicadas de progressão de carreira de Boticário e sinergias com tônicos de ervas.",
+      "es": "Incluye habilidades dedicadas de progresión profesional de Boticario y sinergias con tónicos herbales.",
+      "tr": "Özel Eczacı kariyer ilerleme yetenekleri ve bitkisel tonik sinerjileri içerir.",
+      "uk": "Містить окремі здібності кар'єрної прогресії аптекаря та синергії з трав'яними тоніками."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Bladedancer": {
+    "name": {
+      "en": "Bladedancer",
+      "ru": "Танцор клинка",
+      "zh": "剑舞者",
+      "ja": "ブレードダンサー",
+      "pt": "Dançarino da lâmina",
+      "pt-BR": "Dançarino da lâmina",
+      "es": "Danzante de la espada",
+      "tr": "Kılıç Dansçısı",
+      "uk": "Танцівник клинка"
+    },
+    "description": {
+      "en": "the pawn is training to become a master of the blade and excels at fighting in melee combat.",
+      "ru": "Пешка обучается искусству владения клинком и превосходно проявляет себя в ближнем бою.",
+      "zh": "该殖民者正在修习成为剑术大师，擅长近身搏杀。",
+      "ja": "このポーンは刃の達人となるべく鍛錬を積んでおり、近接戦闘に優れています。",
+      "pt": "O peão está a treinar para se tornar mestre da lâmina e destaca-se no combate corpo a corpo.",
+      "pt-BR": "O peão está treinando para se tornar um mestre da lâmina e se destaca no combate corpo a corpo.",
+      "es": "El peón se entrena para convertirse en un maestro de la hoja y sobresale en el combate cuerpo a cuerpo.",
+      "tr": "Bu piyon kılıç ustası olmak için eğitim almaktadır ve yakın dövüşte üstünlük sağlar.",
+      "uk": "Пішак навчається мистецтва володіння клинком і чудово проявляє себе у ближньому бою."
+    },
+    "progressionNote": {
+      "en": "Includes Blade Foundation, Blade Passage, and Seven Steps career ability chains.",
+      "ru": "Включает карьерные цепочки способностей «Основы клинка», «Проход клинка» и «Семь шагов».",
+      "zh": "包含剑基、剑渡与七步职业能力链。",
+      "ja": "「剣の基礎」「剣の通り道」「七歩」のキャリアアビリティ連鎖が含まれます。",
+      "pt": "Inclui as cadeias de habilidades de carreira Fundação da Lâmina, Passagem da Lâmina e Sete Passos.",
+      "pt-BR": "Inclui as cadeias de habilidades de carreira Fundação da Lâmina, Passagem da Lâmina e Sete Passos.",
+      "es": "Incluye las cadenas de habilidades profesionales Fundamento de la Hoja, Paso de la Hoja y Siete Pasos.",
+      "tr": "Kılıç Temeli, Kılıç Geçişi ve Yedi Adım kariyer yetenek zincirlerini içerir.",
+      "uk": "Містить кар'єрні ланцюжки здібностей «Основи клинка», «Прохід клинка» та «Сім кроків»."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Commander": {
+    "name": {
+      "en": "Commander",
+      "ru": "Командир",
+      "zh": "指挥官",
+      "ja": "コマンダー",
+      "pt": "Comandante",
+      "pt-BR": "Comandante",
+      "es": "Comandante",
+      "tr": "Komutan",
+      "uk": "Командир"
+    },
+    "description": {
+      "en": "As a Commander, the pawn exhibits a charismatic personality and stalwart presence that makes other pawns want to follow their lead. Commander's utilize the weight of their presence to inspire nearby pawns, and when that's not enough, they can issue orders that drive their followers to victory. Because the pawn is used to everyone doing their bidding, they considers menial tasks beneath their status, and is generally a lackluster worker.",
+      "ru": "Будучи командиром, пешка обладает харизматичным характером и непоколебимым присутствием, заставляющим остальных следовать за ней. Командиры используют вес своего авторитета, чтобы воодушевлять ближайших соратников, а когда этого недостаточно — отдают приказы, ведущие подчинённых к победе. Привыкнув к тому, что все выполняют её распоряжения, пешка считает чёрную работу ниже своего достоинства и обычно трудится неохотно.",
+      "zh": "作为指挥官，该殖民者拥有富有魅力的性格和坚定的气场，让人心甘情愿追随左右。指挥官借由自身威望激励附近的同伴，并在必要时下达命令引领追随者走向胜利。由于习惯了众人听令行事，该殖民者认为琐碎杂务有失身份，平时干活往往敷衍了事。",
+      "ja": "コマンダーであるこのポーンはカリスマ的な人柄と揺るぎない存在感を備え、他のポーンを自然と従わせます。その威厳で周囲の味方を鼓舞し、それだけでは足りないときは命令を下して勝利へ導きます。他人に仕事を任せることに慣れているため雑用を格下と見なし、概して働き手としては物足りません。",
+      "pt": "Como Comandante, o peão exibe uma personalidade carismática e uma presença firme que leva outros peões a querer segui-lo. Os comandantes usam o peso da sua presença para inspirar aliados próximos e, quando isso não basta, dão ordens que levam os seus seguidores à vitória. Habituado a que todos cumpram a sua vontade, considera as tarefas menores abaixo do seu estatuto e é, em geral, um trabalhador medíocre.",
+      "pt-BR": "Como Comandante, o peão demonstra uma personalidade carismática e uma presença firme que faz outros peões quererem segui-lo. Comandantes usam o peso de sua presença para inspirar aliados próximos e, quando isso não basta, dão ordens que levam seus seguidores à vitória. Por estar acostumado a mandar nos outros, ele considera tarefas braçais abaixo de seu nível e costuma ser um trabalhador relapso.",
+      "es": "Como Comandante, el peón muestra una personalidad carismática y una presencia firme que hace que otros peones quieran seguirlo. Los comandantes usan el peso de su presencia para inspirar a sus aliados cercanos y, cuando no basta, emiten órdenes que guían a sus seguidores a la victoria. Acostumbrado a que todos cumplan sus órdenes, considera las tareas menores indignas de su rango y suele ser un trabajador mediocre.",
+      "tr": "Bir Komutan olarak bu piyon, diğer piyonların kendisini takip etmek istemesini sağlayan karizmatik bir kişiliğe ve sarsılmaz bir duruşa sahiptir. Komutanlar yakındaki piyonlara ilham vermek için ağırlıklarını koyar; bu yetmediğinde ise takipçilerini zafere götüren emirler verir. Herkesin kendi istediğini yapmasına alışık olduğundan sıradan işleri seviyesinin altında görür ve genellikle isteksiz bir işçidir.",
+      "uk": "Будучи командиром, пішак має харизматичний характер і непохитну присутність, що змушує інших слідувати за ним. Командири використовують вагу свого авторитету, щоб надихати найближчих соратників, а коли цього замало — віддають накази, що ведуть підлеглих до перемоги. Звикнувши, що всі виконують його розпорядження, пішак вважає дрібну роботу нижчою за свій статус і зазвичай працює абияк."
+    },
+    "progressionNote": {
+      "en": "Includes dedicated Commander career abilities for squad leadership and tactical orders.",
+      "ru": "Включает выделенные карьерные способности командира для управления отрядом и тактических приказов.",
+      "zh": "包含用于小队领导与战术命令的专属指挥官职业能力。",
+      "ja": "分隊の指揮と戦術命令のための専用コマンダーキャリアアビリティが含まれます。",
+      "pt": "Inclui habilidades dedicadas de carreira de Comandante para liderança de esquadrão e ordens táticas.",
+      "pt-BR": "Inclui habilidades dedicadas de carreira de Comandante para liderança de esquadrão e ordens táticas.",
+      "es": "Incluye habilidades dedicadas de carrera de Comandante para el liderazgo de escuadrones y órdenes tácticas.",
+      "tr": "Manga liderliği ve taktik emirler için özel Komutan kariyer yetenekleri içerir.",
+      "uk": "Містить окремі кар'єрні здібності командира для керування загоном і тактичних наказів."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Death_Knight": {
+    "name": {
+      "en": "Death Knight",
+      "ru": "Рыцарь смерти",
+      "zh": "死亡骑士",
+      "ja": "デスナイト",
+      "pt": "Cavaleiro da morte",
+      "pt-BR": "Cavaleiro da morte",
+      "es": "Caballero de la muerte",
+      "tr": "Ölüm şövalyesi",
+      "uk": "Лицар смерті"
+    },
+    "description": {
+      "en": "the pawn is a Death Knight - harbinger of doom and a representative of the ever approaching inevitability of death and decay. their solemn attitude makes most pawns uneasy and even fewer approve of their methods.",
+      "ru": "Пешка — рыцарь смерти, предвестник гибели и воплощение неизбежно приближающихся смерти и распада. Его мрачный нрав вызывает беспокойство у большинства пешек, а его методы одобряют ещё меньше.",
+      "zh": "该殖民者是一名死亡骑士——厄运的先驱，以及永恒逼近的死亡与腐朽的化身。其阴沉严肃的态度令大多数殖民者感到不安，而赞同其手段的人更是寥寥无几。",
+      "ja": "このポーンはデスナイト――破滅の使者であり、絶えず迫り来る死と腐敗の体現者です。その厳粛な態度はほとんどのポーンを不安にさせ、その手法を認める者はさらに少数です。",
+      "pt": "O peão é um cavaleiro da morte — arauto da desgraça e representante da inevitabilidade sempre próxima da morte e da decadência. A sua atitude solene deixa a maioria dos peões desconfortável e ainda menos aprovam os seus métodos.",
+      "pt-BR": "O peão é um cavaleiro da morte — arauto da ruína e representante da inevitabilidade sempre próxima da morte e da decadência. Sua atitude solene deixa a maioria dos peões desconfortável e ainda menos aprovam seus métodos.",
+      "es": "El peón es un caballero de la muerte: heraldo de la perdición y representante de la inevitable cercanía de la muerte y la decadencia. Su actitud solemne inquieta a la mayoría de los peones y aún menos aprueban sus métodos.",
+      "tr": "Bu piyon bir ölüm şövalyesidir; felaketin habercisi ve daima yaklaşan ölüm ile çürümenin kaçınılmaz temsilcisidir. Ağırbaşlı ve karanlık tavrı çoğu piyonu huzursuz eder, yöntemlerini onaylayanların sayısı ise daha da azdır.",
+      "uk": "Пішак — лицар смерті, передвісник загибелі та втілення неминучого наближення смерті й розпаду. Його похмура вдача непокоїть більшість пішаків, а його методи схвалюють ще менше."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Faceless": {
+    "name": {
+      "en": "Faceless",
+      "ru": "Безликий",
+      "zh": "无面者",
+      "ja": "フェイスレス",
+      "pt": "Sem rosto",
+      "pt-BR": "Sem rosto",
+      "es": "Sin rostro",
+      "tr": "Yüzsüz",
+      "uk": "Безликий"
+    },
+    "description": {
+      "en": "the pawn is a master of disguise and imitation; able to manipulate and capture the muscle and mental actions of another and release it as their own.",
+      "ru": "Пешка — мастер маскировки и подражания, способный улавливать и запоминать мышечные и ментальные действия другого существа и воспроизводить их как свои собственные.",
+      "zh": "该殖民者是伪装与模仿大师，能够捕捉并记忆他人的肌肉与精神动作，再将其作为自身能力释放出来。",
+      "ja": "このポーンは変装と模倣の達人であり、他者の肉体的・精神的な動きを捉えて取り込み、自身のものとして再現することができます。",
+      "pt": "O peão é um mestre do disfarce e da imitação, capaz de captar e reproduzir as ações musculares e mentais de outro como se fossem suas.",
+      "pt-BR": "O peão é um mestre do disfarce e da imitação, capaz de capturar e reproduzir as ações musculares e mentais de outra pessoa como se fossem suas.",
+      "es": "El peón es un maestro del disfraz y la imitación, capaz de captar y reproducir las acciones musculares y mentales de otro como si fueran propias.",
+      "tr": "Bu piyon kılık değiştirme ve taklit ustasıdır; bir başkasının kas ve zihin hareketlerini yakalayıp kendi hareketleri gibi sergileyebilir.",
+      "uk": "Пішак — майстер маскування та наслідування, здатний захоплювати й запам'ятовувати м'язові та ментальні дії іншої істоти й відтворювати їх як власні."
+    },
+    "progressionNote": {
+      "en": "Includes dedicated Faceless career abilities. Note: Faceless pawns cannot use the Arcane Forge (`MagicManipulation` returns 0).",
+      "ru": "Включает выделенные карьерные способности Безликого. Примечание: пешки-Безликие не могут пользоваться Арканной кузницей (`MagicManipulation` возвращает 0).",
+      "zh": "包含专属的无面者职业能力。注意：无面者殖民者无法使用奥术熔炉（`MagicManipulation` 返回 0）。",
+      "ja": "専用のフェイスレスキャリアアビリティが含まれます。注：フェイスレスのポーンはアルケインの鍛冶場は使用できません（`MagicManipulation` は0を返します）。",
+      "pt": "Inclui habilidades dedicadas de carreira de Sem rosto. Nota: os peões Sem rosto não podem usar a Forja Arcana (`MagicManipulation` devolve 0).",
+      "pt-BR": "Inclui habilidades dedicadas de carreira de Sem rosto. Nota: peões Sem rosto não podem usar a Forja Arcana (`MagicManipulation` retorna 0).",
+      "es": "Incluye habilidades dedicadas de carrera de Sin rostro. Nota: los peones Sin rostro no pueden usar la Forja Arcana (`MagicManipulation` devuelve 0).",
+      "tr": "Özel Yüzsüz kariyer yetenekleri içerir. Not: Yüzsüz piyonlar Arkan Ocağı'nı kullanamaz (`MagicManipulation` 0 döndürür).",
+      "uk": "Містить окремі кар'єрні здібності Безликого. Примітка: пішаки-Безликі не можуть користуватися Арканною кузнею (`MagicManipulation` повертає 0)."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Field_Medic": {
+    "name": {
+      "en": "Field Medic",
+      "ru": "Полевой медик",
+      "zh": "战地医疗兵",
+      "ja": "衛生兵",
+      "pt": "Médico de campo",
+      "pt-BR": "Médico de campo",
+      "es": "Médico de campo",
+      "tr": "Saha Sıhhiyecisi",
+      "uk": "Польовий медик"
+    },
+    "description": {
+      "en": "the pawn is physically adept and has potential to learn special combat forms.",
+      "ru": "Пешка физически одарена и имеет потенциал к изучению особых боевых форм.",
+      "zh": "该殖民者体能出众，拥有学习特殊战斗形态的潜力。",
+      "ja": "このポーンは身体能力に優れており、特殊な戦闘型を習得する素質があります。",
+      "pt": "O peão é fisicamente ágil e tem potencial para aprender formas de combate especiais.",
+      "pt-BR": "O peão é fisicamente ágil e tem potencial para aprender formas de combate especiais.",
+      "es": "El peón es físicamente hábil y tiene potencial para aprender formas de combate especiales.",
+      "tr": "Bu piyon fiziksel olarak çeviktir ve özel dövüş biçimlerini öğrenme potansiyeline sahiptir.",
+      "uk": "Пішак фізично вправний і має потенціал до вивчення особливих бойових форм."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Gladiator": {
+    "name": {
+      "en": "Gladiator",
+      "ru": "Гладиатор",
+      "zh": "角斗士",
+      "ja": "グラディエーター",
+      "pt": "Gladiador",
+      "pt-BR": "Gladiador",
+      "es": "Gladiador",
+      "tr": "Gladyatör",
+      "uk": "Гладіатор"
+    },
+    "description": {
+      "en": "the pawn has learned how to train the Gladiator combat style.",
+      "ru": "Пешка освоила основы боевого стиля гладиатора.",
+      "zh": "该殖民者已经掌握了角斗士战斗流派的训练方法。",
+      "ja": "このポーンはグラディエーター戦闘術の鍛錬方法を習得しています。",
+      "pt": "O peão aprendeu a treinar o estilo de combate de gladiador.",
+      "pt-BR": "O peão aprendeu a treinar o estilo de combate de gladiador.",
+      "es": "El peón ha aprendido a entrenar el estilo de combate de gladiador.",
+      "tr": "Bu piyon gladyatör dövüş stilinde nasıl eğitim alacağını öğrenmiştir.",
+      "uk": "Пішак навчився тренувати бойовий стиль гладіатора."
+    },
+    "progressionNote": {
+      "en": "Includes Gladiator progression abilities and melee combat synergies.",
+      "ru": "Включает способности прогрессии гладиатора и синергии ближнего боя.",
+      "zh": "包含角斗士进阶能力与近战协同效果。",
+      "ja": "グラディエーター進行アビリティと近接戦闘シナジーが含まれます。",
+      "pt": "Inclui habilidades de progressão de Gladiador e sinergias de combate corpo a corpo.",
+      "pt-BR": "Inclui habilidades de progressão de Gladiador e sinergias de combate corpo a corpo.",
+      "es": "Incluye habilidades de progresión de Gladiador y sinergias de combate cuerpo a corpo.",
+      "tr": "Gladyatör ilerleme yetenekleri ve yakın dövüş sinerjileri içerir.",
+      "uk": "Містить здібності прогресії гладіатора та синергії ближнього бою."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Monk": {
+    "name": {
+      "en": "Monk",
+      "ru": "Монах",
+      "zh": "武僧",
+      "ja": "モンク",
+      "pt": "Monge",
+      "pt-BR": "Monge",
+      "es": "Monje",
+      "tr": "Keşiş",
+      "uk": "Монах"
+    },
+    "description": {
+      "en": "the pawn is a Monk, dedicated to mastering Chi - the energy that connects all life in the universe. they harnesses Chi to create magical effects and exceed their physical capabilities. the pawn is also able to disrupt the Chi in others, affecting their command over spells and abilities.",
+      "ru": "Пешка — монах, посвятивший себя освоению ци — энергии, связывающей всё живое во вселенной. Он направляет ци для создания магических эффектов и выхода за пределы своих физических возможностей. Пешка также способна нарушать ци в других, ослабляя их контроль над заклинаниями и способностями.",
+      "zh": "该殖民者是一名武僧，致力于掌控连接宇宙万物的能量——气。他运用气来施展超凡效果并突破身体极限，也能扰乱他人的气，影响其对法术与能力的掌控。",
+      "ja": "このポーンはモンクであり、宇宙のあらゆる生命を繋ぐエネルギー「気」の修得に身を捧げています。気を操って魔法のような効果を生み出し、肉体の限界を超えることができます。また他者の気を乱し、呪文や能力の制御を妨げることもできます。",
+      "pt": "O peão é um monge, dedicado a dominar o Chi — a energia que liga toda a vida no universo. Canaliza o Chi para criar efeitos mágicos e superar as suas capacidades físicas. Também consegue perturbar o Chi nos outros, afetando o seu domínio sobre feitiços e habilidades.",
+      "pt-BR": "O peão é um monge, dedicado a dominar o Chi — a energia que conecta toda a vida no universo. Ele canaliza o Chi para criar efeitos mágicos e ultrapassar seus limites físicos. Também é capaz de perturbar o Chi dos outros, prejudicando seu controle sobre feitiços e habilidades.",
+      "es": "El peón es un monje, dedicado a dominar el Chi, la energía que conecta toda la vida en el universo. Canaliza el Chi para crear efectos mágicos y superar sus capacidades físicas. También puede perturbar el Chi de los demás, afectando su control sobre conjuros y habilidades.",
+      "tr": "Bu piyon, evrendeki tüm yaşamı birbirine bağlayan enerji olan Chi'de ustalaşmaya kendini adamış bir keşiştir. Büyülü etkiler yaratmak ve fiziksel kapasitesini aşmak için Chi'yi kullanır. Ayrıca başkalarının Chi'sini bozarak büyüler ve yetenekler üzerindeki hâkimiyetlerini etkileyebilir.",
+      "uk": "Пішак — монах, який присвятив себе опануванню ці — енергії, що пов'язує все живе у всесвіті. Він спрямовує ці для створення магічних ефектів і виходу за межі своїх фізичних можливостей. Пішак також здатен порушувати ці в інших, послаблюючи їхній контроль над заклинаннями та здібностями."
+    },
+    "progressionNote": {
+      "en": "Includes Monk career progression abilities built around Chi energy.",
+      "ru": "Включает способности карьерной прогрессии монаха, построенные вокруг энергии ци.",
+      "zh": "包含围绕“气”能量打造的武僧职业进阶能力。",
+      "ja": "「気」のエネルギーを中心に構築されたモンクのキャリア進行アビリティが含まれます。",
+      "pt": "Inclui habilidades de progressão de carreira de Monge centradas na energia Chi.",
+      "pt-BR": "Inclui habilidades de progressão de carreira de Monge baseadas na energia Chi.",
+      "es": "Incluye habilidades de progresión de carrera de Monje centradas en la energía Chi.",
+      "tr": "Chi enerjisi etrafında şekillenen Keşiş kariyer ilerleme yetenekleri içerir.",
+      "uk": "Містить здібності кар'єрної прогресії монаха, побудовані навколо енергії ці."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Psionic": {
+    "name": {
+      "en": "Psionic",
+      "ru": "Псионик",
+      "zh": "灵能武者",
+      "ja": "サイオニック",
+      "pt": "Psiónico",
+      "pt-BR": "Psiônico",
+      "es": "Psiónico",
+      "tr": "Psiyonik",
+      "uk": "Псіонік"
+    },
+    "description": {
+      "en": "the pawn is a Psionic - able to manifest mental willpower into raw energy without the use of a psychic amplifier. they are able to project psionic energy but finds it easier and more efficient to apply it as an extension of their body. For this reason, they prefers to be free of encumbering weapons when manifesting psionic energy.\n\nthe pawn has become less social since developing psionic powers, preferring to be unhindered by other pawns.\n\n*The regeneration rate of psionic energy is based on psychic sensitivity - reducing sensitivity to 0 will prevent psionic energy from regenerating.",
+      "ru": "Пешка — псионик, способный воплощать силу воли в чистую энергию без использования пси-усилителя. Он может проецировать псионическую энергию вовне, но находит более простым и эффективным применять её как продолжение собственного тела. По этой причине он предпочитает обходиться без обременяющего оружия при проявлении псионической энергии.\n\nС развитием псионических способностей пешка стала менее общительной, предпочитая, чтобы другие ей не мешали.\n\n*Скорость восстановления псионической энергии зависит от пси-чувствительности — снижение чувствительности до 0 остановит восстановление псионической энергии.",
+      "zh": "该殖民者是一名灵能武者，无需灵能增幅器就能将精神意志具现为纯粹能量。虽然能够外放灵能，但作为身体的延伸来运用会更为轻松高效，因此他在施展灵能时倾向于不携带沉重武器。\n\n自觉醒灵能以来，该殖民者变得不那么合群，更希望不被他人打扰。\n\n*灵能恢复速度取决于心灵敏感度——敏感度降至 0 将停止灵能恢复。",
+      "ja": "このポーンはサイオニックであり、サイキック増幅器を使わずに精神の意志力を生のエネルギーとして顕現できます。サイオニックエネルギーを外部へ投射することもできますが、肉体の延長として使う方が容易かつ効率的なため、エネルギーを発現させる際は邪魔になる武器を持たないことを好みます。\n\nサイオニック能力に目覚めてから社交性が低下し、他者に煩わされないことを好むようになりました。\n\n※サイオニックエネルギーの回復速度はサイキック感応力に基づきます。感応力が0になるとエネルギーは回復しなくなります。",
+      "pt": "O peão é um psiónico, capaz de manifestar força de vontade mental em energia bruta sem recurso a um amplificador psíquico. Pode projetar energia psiónica, mas considera mais fácil e eficaz aplicá-la como extensão do seu corpo. Por isso, prefere estar livre de armas pesadas ao manifestar energia psiónica.\n\nDesde que desenvolveu poderes psiónicos, tornou-se menos sociável, preferindo não ser incomodado por outros peões.\n\n*A taxa de regeneração de energia psiónica baseia-se na sensibilidade psíquica — reduzi-la para 0 impedirá a regeneração.",
+      "pt-BR": "O peão é um psiônico, capaz de manifestar força de vontade mental em energia bruta sem usar um amplificador psíquico. Ele pode projetar energia psiônica, mas acha mais fácil e eficiente aplicá-la como uma extensão do próprio corpo. Por isso, prefere ficar livre de armas pesadas ao manifestar energia psiônica.\n\nDesde que desenvolveu poderes psiônicos, tornou-se menos sociável, preferindo não ser atrapalhado por outros peões.\n\n*A taxa de regeneração de energia psiônica depende da sensibilidade psíquica — reduzi-la a 0 impedirá a regeneração.",
+      "es": "El peón es un psiónico, capaz de manifestar su fuerza de voluntad mental en energía pura sin necesidad de un amplificador psíquico. Puede proyectar energía psiónica, pero le resulta más fácil y eficaz aplicarla como una extensión de su cuerpo. Por ello, prefiere prescindir de armas incómodas al manifestar energía psiónica.\n\nDesde que desarrolló poderes psiónicos se ha vuelto menos sociable, prefiriendo que otros peones no le estorben.\n\n*La regeneración de energía psiónica depende de la sensibilidad psíquica; reducirla a 0 impedirá que se regenere.",
+      "tr": "Bu piyon, bir psişik güçlendirici kullanmadan zihinsel iradesini ham enerjiye dönüştürebilen bir psiyoniktir. Psiyonik enerjiyi dışarı yansıtabilir ancak onu bedeninin bir uzantısı olarak kullanmayı daha kolay ve verimli bulur. Bu nedenle psiyonik enerji ortaya çıkarırken ağır ve engelleyici silahlardan uzak durmayı tercih eder.\n\nPsiyonik güçlerini geliştirdiğinden beri daha az sosyal hale gelmiş, diğer piyonlar tarafından rahatsız edilmemeyi tercih etmektedir.\n\n*Psiyonik enerji yenilenme hızı psişik duyarlılığa bağlıdır; duyarlılığı 0'a düşürmek psiyonik enerji yenilenmesini durdurur.",
+      "uk": "Пішак — псіонік, здатний втілювати силу волі в чисту енергію без використання псі-підсилювача. Він може проєктувати псіонічну енергію назовні, але вважає простішим та ефективнішим застосовувати її як продовження власного тіла. З цієї причини він воліє не обтяжувати себе зброєю під час прояву псіонічної енергії.\n\nІз розвитком псіонічних здібностей пішак став менш товариським, воліючи, щоб інші йому не заважали.\n\n*Швидкість відновлення псіонічної енергії залежить від псі-чутливості — зниження чутливості до 0 зупинить її відновлення."
+    },
+    "progressionNote": {
+      "en": "Includes Psionic career progression abilities; synergizes with Royalty Psyfocus and Psi Draught.",
+      "ru": "Включает способности карьерной прогрессии псионика; сочетается с пси-концентрацией из Royalty и пси-снадобьем.",
+      "zh": "包含灵能武者职业进阶能力；与皇权 DLC 的精神聚焦（Psyfocus）和灵能药剂（Psi Draught）有协同效果。",
+      "ja": "サイオニックのキャリア進行アビリティが含まれ、Royaltyのサイフォーカスおよびサイ・ドラフトと相乗効果があります。",
+      "pt": "Inclui habilidades de progressão de carreira de Psiónico; cria sinergia com Psifoco de Royalty e Poção Psi.",
+      "pt-BR": "Inclui habilidades de progressão de carreira de Psiônico; cria sinergia com Psifoco de Royalty e Poção Psi.",
+      "es": "Incluye habilidades de progresión de carrera de Psiónico; tiene sinergia con el psifoco de Royalty y la pócima psi.",
+      "tr": "Psiyonik kariyer ilerleme yetenekleri içerir; Royalty Psyfocus ve Psi İksiri ile sinerji oluşturur.",
+      "uk": "Містить здібності кар'єрної прогресії псіоніка; поєднується з псі-концентрацією з Royalty та псі-зіллям."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Ranger": {
+    "name": {
+      "en": "Ranger",
+      "ru": "Следопыт",
+      "zh": "游侠",
+      "ja": "レンジャー",
+      "pt": "Patrulheiro",
+      "pt-BR": "Patrulheiro",
+      "es": "Guardabosques",
+      "tr": "Korucu",
+      "uk": "Слідопит"
+    },
+    "description": {
+      "en": "the pawn is a trained woodsman; preferring the silence and lethality of a bow and armed with field-craft and cunning, they are prepared to defend their land from invaders.",
+      "ru": "Пешка — опытный лесной житель; предпочитая бесшумную и смертоносную силу лука, вооружившись знанием дикой природы и смекалкой, он готов защищать свою землю от захватчиков.",
+      "zh": "该殖民者是一名训练有素的丛林猎手；偏爱弓箭的寂静与致命，凭着野外生存技艺与机敏头脑，随时准备保卫家园抵御入侵者。",
+      "ja": "このポーンは熟練した森の民です。弓の静けさと殺傷力を好み、野外技術と狡知を武器に、侵略者から己の地を守る備えができています。",
+      "pt": "O peão é um mateiro treinado; preferindo o silêncio e a letalidade de um arco e armado com astúcia e conhecimento do campo, está preparado para defender a sua terra dos invasores.",
+      "pt-BR": "O peão é um mateiro treinado; preferindo o silêncio e a letalidade do arco e armado com astúcia e conhecimento de campo, está preparado para defender sua terra contra invasores.",
+      "es": "El peón es un explorador entrenado; prefiere el silencio y la letalidad del arco y, armado con astucia y pericia en el campo, está preparado para defender su tierra de los invasores.",
+      "tr": "Bu piyon eğitimli bir ormancıdır; yayın sessizliğini ve ölümcüllüğünü tercih eder, saha bilgisi ve kurnazlığıyla topraklarını istilacılara karşı savunmaya hazırdır.",
+      "uk": "Пішак — навчений лісовик; віддаючи перевагу тиші та смертоносності лука й озброївшись знанням дикої природи та кмітливістю, він готовий боронити свою землю від загарбників."
+    },
+    "progressionNote": {
+      "en": "Includes Ranger Safe Trail and Breakthrough progression abilities.",
+      "ru": "Включает способности прогрессии следопыта «Безопасная тропа» и «Прорыв».",
+      "zh": "包含游侠的“安全小径”与“突破”进阶能力。",
+      "ja": "レンジャーの進行アビリティ「安全な道」と「突破」が含まれます。",
+      "pt": "Inclui as habilidades de progressão de Patrulheiro Trilha Segura e Ruptura.",
+      "pt-BR": "Inclui as habilidades de progressão de Patrulheiro Trilha Segura e Rompimento.",
+      "es": "Incluye las habilidades de progresión de Guardabosques Sendero seguro y Ruptura.",
+      "tr": "Korucu Güvenli Patika ve Yarma ilerleme yeteneklerini içerir.",
+      "uk": "Містить здібності прогресії слідопита «Безпечна стежка» та «Прорив»."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Shadow": {
+    "name": {
+      "en": "Shadow",
+      "ru": "Тень",
+      "zh": "暗影",
+      "ja": "シャドウ",
+      "pt": "Sombra",
+      "pt-BR": "Sombra",
+      "es": "Sombra",
+      "tr": "Gölge",
+      "uk": "Тінь"
+    },
+    "description": {
+      "en": "the pawn is a half-breed demon with an affinity for shadow magic. they have developed their unique talents through combat training and physical conditioning making them the perfect assassin.",
+      "ru": "Пешка — полукровка-демон со склонностью к магии теней. Он развил свои уникальные таланты благодаря боевым тренировкам и физической закалке, став идеальным убийцей.",
+      "zh": "该殖民者是亲和暗影魔法的半魔混血。他通过战斗训练与体能磨砺发掘出独特天赋，成为了完美的刺客。",
+      "ja": "このポーンは影の魔法に適性を持つ半魔の混血です。戦闘訓練と肉体の鍛錬によってその稀有な才能を磨き上げ、完璧な暗殺者となりました。",
+      "pt": "O peão é um meio-demónio com afinidade para a magia das sombras. Desenvolveu os seus talentos únicos através de treino de combate e condicionamento físico, tornando-se o assassino perfeito.",
+      "pt-BR": "O peão é um meio-demônio com afinidade pela magia das sombras. Ele desenvolveu seus talentos únicos por meio de treinamento de combate e condicionamento físico, tornando-se o assassino perfeito.",
+      "es": "El peón es un semidemonio con afinidad por la magia de las sombras. Ha desarrollado sus talentos únicos mediante entrenamiento de combate y acondicionamiento físico, convirtiéndose en el asesino perfecto.",
+      "tr": "Bu piyon, gölge büyüsüne yatkınlığı olan yarı iblistir. Eşsiz yeteneklerini dövüş eğitimi ve fiziksel kondisyonla geliştirerek kusursuz bir suikastçıya dönüşmüştür.",
+      "uk": "Пішак — напівкровка-демон зі схильністю до магії тіней. Він розвинув свої унікальні таланти завдяки бойовим тренуванням і фізичному гартуванню, ставши ідеальним убивцею."
+    },
+    "progressionNote": {
+      "en": "Supports standard RWoM leveling, Grimoire upgrades, and autocast toggles.",
+      "ru": "Поддерживает стандартную прокачку RWoM, улучшения через гримуар и переключатели автоприменения.",
+      "zh": "支持标准 RWoM 升级、魔导书强化和自动施法开关。",
+      "ja": "標準のRWoMレベルアップ、魔導書の強化、自動発動の切り替えに対応しています。",
+      "pt": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "pt-BR": "Suporta a progressão padrão do RWoM, melhorias de Grimório e alternâncias de conjuração automática.",
+      "es": "Admite la progresión estándar de RWoM, mejoras del grimorio y opciones de lanzamiento automático.",
+      "tr": "Standart RWoM seviye atlama, Grimoire geliştirmeleri ve otomatik kullanım geçişlerini destekler.",
+      "uk": "Підтримує стандартне прокачування RWoM, покращення через гримуар і перемикачі автозастосування."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Sniper": {
+    "name": {
+      "en": "Sniper",
+      "ru": "Снайпер",
+      "zh": "狙击手",
+      "ja": "スナイパー",
+      "pt": "Atirador de precisão",
+      "pt-BR": "Atirador de elite",
+      "es": "Francotirador",
+      "tr": "Keskin Nişancı",
+      "uk": "Снайпер"
+    },
+    "description": {
+      "en": "the pawn has trained to become a sniper, skilled in the economy and accuracy of long range, small arms combat. Training to become a sniper has caused some colonists to be uncomfortable around them, not that they cares.",
+      "ru": "Пешка обучилась искусству снайпера, освоив экономию боеприпасов и точность стрельбы на дальние дистанции. Снайперская подготовка заставляет некоторых поселенцев чувствовать себя рядом с ней неуютно — впрочем, ей всё равно.",
+      "zh": "该殖民者接受过狙击手训练，精通远程轻武器战斗中的节约与精准。这份训练让部分殖民者在她身边感到不太自在，不过她毫不在意。",
+      "ja": "このポーンはスナイパーとしての訓練を積み、長距離小火器戦における効率と精密さを極めています。その佇まいは一部の入植者に居心地の悪さを感じさせますが、本人は気にも留めていません。",
+      "pt": "O peão treinou para se tornar atirador de precisão, perito na economia e exatidão do combate com armas ligeiras a longa distância. Este treino deixa alguns colonos desconfortáveis à sua volta, mas não é que se importe.",
+      "pt-BR": "O peão treinou para se tornar atirador de elite, habilidoso na economia e precisão de combates com armas leves a longa distância. O treinamento deixa alguns colonos desconfortáveis perto dele, mas ele não se importa.",
+      "es": "El peón se ha entrenado para ser francotirador, experto en la economía y precisión del combate con armas ligeras a larga distancia. Su preparación incomoda a algunos colonos, aunque a él no le importa.",
+      "tr": "Bu piyon uzun menzilli hafif silah çatışmalarında tasarruf ve isabet konusunda uzmanlaşmış bir keskin nişancı olarak eğitilmiştir. Bu eğitim bazı kolonistleri onun yanında rahatsız hissettirir ama bu onun umurunda değildir.",
+      "uk": "Пішак навчився мистецтву снайпера, опанувавши економію набоїв і влучність стрільби на великі дистанції. Снайперська підготовка змушує деяких колоністів почуватися поруч із ним ніяково — втім, йому байдуже."
+    },
+    "progressionNote": {
+      "en": "Includes Sniper progression, Armor Fracture, and Single Opening ability chains.",
+      "ru": "Включает прогрессию снайпера, а также цепочки способностей «Раскол брони» и «Единственное окно».",
+      "zh": "包含狙击手进阶以及“破甲”与“一瞬破绽”能力链。",
+      "ja": "スナイパー進行と、「装甲破砕」および「唯一の隙」のアビリティ連鎖が含まれます。",
+      "pt": "Inclui a progressão de Atirador de precisão e as cadeias de habilidades Fratura de Armadura e Abertura Única.",
+      "pt-BR": "Inclui a progressão de Atirador de elite e as cadeias de habilidades Fratura de Armadura e Abertura Única.",
+      "es": "Incluye la progresión de Francotirador y las cadenas de habilidades Fractura de armadura y Apertura única.",
+      "tr": "Keskin Nişancı ilerlemesi ile Zırh Çatlatma ve Tek Açıklık yetenek zincirlerini içerir.",
+      "uk": "Містить прогресію снайпера, а також ланцюжки здібностей «Розкол броні» та «Єдине вікно»."
+    }
+  },
+  "RWoM/Classes/Might_Classes/Super_Soldier": {
+    "name": {
+      "en": "Super Soldier",
+      "ru": "Суперсолдат",
+      "zh": "超级士兵",
+      "ja": "スーパーソルジャー",
+      "pt": "Supersoldado",
+      "pt-BR": "Supersoldado",
+      "es": "Supersoldado",
+      "tr": "Süper Asker",
+      "uk": "Суперсолдат"
+    },
+    "description": {
+      "en": "the pawn is a highly trained Soldier, specializing in pistol, shotgun, or rifle weapons. their weapon specialization is augmented by a standard set of combat training. Super Soldiers are trained to be aggressive and consider violence the natural solution to any argument.",
+      "ru": "Пешка — высокообученный солдат, специализирующийся на пистолетах, дробовиках или винтовках. Его оружейную специализацию дополняет стандартный курс боевой подготовки. Суперсолдаты воспитаны агрессивными и считают насилие естественным решением любого спора.",
+      "zh": "该殖民者是一名训练有素的士兵，专精手枪、霰弹枪或步枪。其武器专精还辅以一套标准战斗训练。超级士兵被训练得极具攻击性，认为暴力是解决任何争端的自然方式。",
+      "ja": "このポーンはピストル、ショットガン、またはライフルに特化した高度訓練済みの兵士です。武器の専門技術は標準的な戦闘訓練によって強化されています。スーパーソルジャーは攻撃的になるよう鍛えられており、あらゆる争いにおいて暴力を自然な解決策と見なします。",
+      "pt": "O peão é um soldado altamente treinado, especializado em pistolas, caçadeiras ou espingardas. A sua especialização em armas é reforçada por um conjunto padrão de treino de combate. Os supersoldados são treinados para ser agressivos e consideram a violência a solução natural para qualquer discussão.",
+      "pt-BR": "O peão é um soldado altamente treinado, especializado em pistolas, escopetas ou rifles. Sua especialização em armas é reforçada por um conjunto padrão de treinamento de combate. Supersoldados são treinados para serem agressivos e consideram a violência a solução natural para qualquer discussão.",
+      "es": "El peón es un soldado altamente entrenado, especializado en pistolas, escopetas o rifles. Su especialización se refuerza con un conjunto estándar de entrenamiento de combate. Los supersoldados son adiestrados para ser agresivos y consideran la violencia la solución natural a cualquier disputa.",
+      "tr": "Bu piyon tabanca, pompalı tüfek veya tüfeklerde uzmanlaşmış yüksek eğitimli bir askerdir. Silah uzmanlığı standart bir dövüş eğitimiyle desteklenmiştir. Süper Askerler saldırgan olacak şekilde eğitilir ve şiddeti her türlü tartışmanın doğal çözümü olarak görür.",
+      "uk": "Пішак — високопідготовлений солдат, що спеціалізується на пістолетах, дробовиках або гвинтівках. Його збройову спеціалізацію доповнює стандартний курс бойової підготовки. Суперсолдати виховані агресивними та вважають насильство природним вирішенням будь-якої суперечки."
+    },
+    "progressionNote": {
+      "en": "Includes Super Soldier field dressing, weapon specialization, and optional Combat Extended ranged weapon compatibility via RWoM Integrations.",
+      "ru": "Включает полевую перевязку суперсолдата, оружейную специализацию и опциональную совместимость дальнобойного оружия с Combat Extended через RWoM Integrations.",
+      "zh": "包含超级士兵战地包扎、武器专精，以及通过 RWoM Integrations 提供的可选 Combat Extended 远程武器兼容。",
+      "ja": "スーパーソルジャーの応急処置、武器専門化、およびRWoM Integrationsを通じた任意のCombat Extended遠距離武器互換に対応しています。",
+      "pt": "Inclui curativo de campo de Supersoldado, especialização em armas e compatibilidade opcional de armas de longo alcance com Combat Extended via RWoM Integrations.",
+      "pt-BR": "Inclui curativo de campo de Supersoldado, especialização em armas e compatibilidade opcional de armas de longo alcance com Combat Extended via RWoM Integrations.",
+      "es": "Incluye vendaje de campo de Supersoldado, especialización en armas y compatibilidad opcional de armas a distancia con Combat Extended mediante RWoM Integrations.",
+      "tr": "Süper Asker saha pansumanı, silah uzmanlığı ve RWoM Integrations üzerinden isteğe bağlı Combat Extended menzilli silah uyumluluğu içerir.",
+      "uk": "Містить польову перев'язку суперсолдата, збройову спеціалізацію та опціональну сумісність далекобійної зброї з Combat Extended через RWoM Integrations."
+    }
+  },
+  "RWoM/Classes/Shared_and_Utility/Wanderer": {
+    "name": {
+      "en": "Wanderer",
+      "ru": "Странник",
+      "zh": "流浪法师",
+      "ja": "ワンダラー",
+      "pt": "Errante",
+      "pt-BR": "Andarilho",
+      "es": "Errante",
+      "tr": "Göçebe",
+      "uk": "Мандрівник"
+    },
+    "description": {
+      "en": "the pawn is a wanderer; an outcast, half-breed mage class frequently dubbed a hedge-mage. their carefree personality has kept their from developing class abilities. Instead, they have learned to improve on a vast number of utility abilities that allow them to adapt to any situation.\n \nWanderers prefer the open road and gain a mood boost for being in a caravan. Caravans with a wanderer will ignore the movement penalties of any world tile. However, their wanderlust will cause them to suffer a mood penalty for remaining at a colony for too long.",
+      "ru": "Пешка — странник, изгой и полукровка-маг, которого нередко называют диким магом. Беззаботный характер помешал ему развить классовые способности. Вместо этого он научился совершенствовать множество вспомогательных умений, позволяющих приспособиться к любой ситуации.\n\nСтранники предпочитают открытую дорогу и получают бонус к настроению в караване. Караваны со странником игнорируют штрафы к скорости передвижения на любой клетке карты мира. Однако жажда странствий вызывает штраф к настроению, если он слишком долго остаётся в колонии.",
+      "zh": "该殖民者是一名流浪法师——常被称为“野路子法师”的放逐半魔混血施法者。自由散漫的性格使其未能发展出专属职业能力，取而代之的是精进了大量通用辅助技能，以适应任何处境。\n\n流浪法师偏爱广袤旅途，身处商队时会获得心情加成。有流浪法师同行的商队会无视任何世界地格的移动惩罚。然而，对流浪的渴望也会使其因在殖民地停留过久而承受心情惩罚。",
+      "ja": "このポーンはワンダラー――「へっぽこ魔導師」などと呼ばれることもあるはみ出し者の混血魔導師です。気ままな性格のせいで固有のクラス能力を伸ばせずにいますが、その代わりにどんな状況にも対応できる多数の汎用能力を磨いてきました。\n\nワンダラーは開けた旅路を好み、キャラバン参加中は心情にボーナスを得ます。ワンダラーが同行するキャラバンはあらゆるワールドタイルの移動ペナルティを無視します。しかし放浪癖のため、コロニーに長く留まりすぎると心情ペナルティを受けます。",
+      "pt": "O peão é um errante; um pária, meio-mago frequentemente apelidado de mago de sebe. A sua personalidade despreocupada impediu-o de desenvolver habilidades de classe. Em vez disso, aprendeu a aperfeiçoar um vasto número de habilidades utilitárias que lhe permitem adaptar-se a qualquer situação.\n\nOs errantes preferem a estrada aberta e ganham um bónus de humor por estarem numa caravana. Caravanas com um errante ignoram as penalidades de movimento de qualquer ladrilho do mundo. Contudo, a sua sede de aventura causa uma penalidade de humor se permanecerem demasiado tempo numa colónia.",
+      "pt-BR": "O peão é um andarilho; um pária, meio-mago frequentemente chamado de mago de estrada. Sua personalidade despreocupada o impediu de desenvolver habilidades de classe. Em vez disso, aprendeu a aprimorar uma grande variedade de habilidades utilitárias que permitem se adaptar a qualquer situação.\n\nAndarilhos preferem a estrada aberta e ganham bônus de humor quando estão em uma caravana. Caravanas com um andarilho ignoram penalidades de movimento em qualquer célula do mundo. Porém, sua sede de viajar causa penalidade de humor se ficarem tempo demais em uma colônia.",
+      "es": "El peón es un errante; un marginado y mago mestizo a menudo llamado mago rural. Su personalidad despreocupada le ha impedido desarrollar habilidades de clase. En su lugar, ha aprendido a mejorar una gran variedad de habilidades utilitarias que le permiten adaptarse a cualquier situación.\n\nLos errantes prefieren el camino abierto y obtienen una bonificación de humor al ir en una caravana. Las caravanas con un errante ignoran las penalizaciones de movimiento de cualquier casilla del mundo. Sin embargo, su ansia de viajar les provoca una penalización de humor si permanecen demasiado tiempo en una colonia.",
+      "tr": "Bu piyon bir göçebedir; sıkça kırsal büyücü diye anılan dışlanmış, melez bir büyücü sınıfıdır. Umursamaz kişiliği sınıf yetenekleri geliştirmesini engellemiş, bunun yerine her duruma uyum sağlamasını sağlayan çok sayıda yardımcı yeteneği geliştirmeyi öğrenmiştir.\n\nGöçebeler açık yolları tercih eder ve bir kervandayken ruh hali artışı kazanır. Göçebe içeren kervanlar herhangi bir dünya karesinin hareket cezalarını yok sayar. Ancak gezme arzusu nedeniyle bir kolonide fazla uzun süre kalırlarsa ruh hali cezası alırlar.",
+      "uk": "Пішак — мандрівник, вигнанець і напівкровка-маг, якого нерідко називають диким магом. Безтурботний характер завадив йому розвинути класові здібності. Натомість він навчився вдосконалювати безліч допоміжних умінь, що дають змогу пристосуватися до будь-якої ситуації.\n\nМандрівники віддають перевагу відкритій дорозі та отримують бонус до настрою в каравані. Каравани з мандрівником ігнорують штрафи до швидкості руху на будь-якій клітинці карти світу. Проте жага мандрів спричиняє штраф до настрою, якщо він надто довго залишається в колонії."
+    },
+    "progressionNote": {
+      "en": "Flexible martial-hybrid starting class; supports Versatility/Power and Survival/Lethality progression paths.",
+      "ru": "Гибкий стартовый класс воинского гибрида; поддерживает пути прогрессии «Универсальность/Сила» и «Выживание/Смертоносность».",
+      "zh": "灵活的武技混合起始职业；支持“多才/力量”与“生存/致命”进阶路线。",
+      "ja": "柔軟な武術ハイブリッドの初期クラスです。「汎用性/威力」および「生存/致死性」の進行ルートに対応しています。",
+      "pt": "Classe inicial híbrida marcial flexível; suporta os caminhos de progressão Versatilidade/Poder e Sobrevivência/Letalidade.",
+      "pt-BR": "Classe inicial híbrida marcial flexível; suporta os caminhos de progressão Versatilidade/Poder e Sobrevivência/Letalidade.",
+      "es": "Clase inicial híbrida marcial flexible; admite las rutas de progresión Versatilidad/Poder y Supervivencia/Letalidad.",
+      "tr": "Esnek bir dövüş melezi başlangıç sınıfıdır; Çok Yönlülük/Güç ve Hayatta Kalma/Ölümcüllük ilerleme yollarını destekler.",
+      "uk": "Гнучкий стартовий клас воїнського гібрида; підтримує шляхи прогресії «Універсальність/Сила» та «Виживання/Смертоносність»."
+    }
+  },
+  "RWoM/Classes/Shared_and_Utility/Wayfarer": {
+    "name": {
+      "en": "Wayfarer",
+      "ru": "Путник",
+      "zh": "浪人",
+      "ja": "ウェイファーラー",
+      "pt": "Viajante",
+      "pt-BR": "Viajante",
+      "es": "Caminante",
+      "tr": "Gezgin",
+      "uk": "Подорожній"
+    },
+    "description": {
+      "en": "the pawn is a wayfarer; an self-disciplined fighter that excels at tricks and dirty fighting. their carefree personality has kept them from developing class abilities. Instead, they have learned to improve a vast number of utility abilities that allow them to adapt to any situation.\n\nWayfarers prefer the open road and will gain a mood boost for being in a caravan, and any caravan with a wayfarer will travel 25% faster. However, wayfarers will suffer a mood penalty if they remain at colony for too long.",
+      "ru": "Пешка — путник, самодисциплинированный боец, мастер уловок и грязного боя. Беззаботный характер помешал ему развить классовые способности. Вместо этого он научился совершенствовать множество вспомогательных умений, позволяющих приспособиться к любой ситуации.\n\nПутники предпочитают открытую дорогу и получают бонус к настроению в караване, а любой караван с путником движется на 25% быстрее. Однако путники страдают от штрафа к настроению, если слишком долго остаются в колонии.",
+      "zh": "该殖民者是一名浪人——自律的斗士，擅长伎俩与阴招。自由散漫的性格使其未能发展出专属职业能力，取而代之的是精进了大量通用辅助技能，以适应任何处境。\n\n浪人偏爱广袤旅途，身处商队时会获得心情加成，且有浪人同行的商队移动速度提高 25%。然而，如果浪人在殖民地停留过久，将会承受心情惩罚。",
+      "ja": "このポーンはウェイファーラー――小細工や卑怯な戦い方を得意とする自己規律の強い戦士です。気ままな性格のせいで固有のクラス能力を伸ばせずにいますが、その代わりにどんな状況にも対応できる多数の汎用能力を磨いてきました。\n\nウェイファーラーは開けた旅路を好み、キャラバン参加中は心情ボーナスを得ます。また、ウェイファーラーがいるキャラバンは移動速度が25%上昇します。ただし、コロニーに長く留まりすぎると心情ペナルティを受けます。",
+      "pt": "O peão é um caminhante; um lutador autodisciplinado que se destaca em truques e luta suja. A sua personalidade despreocupada impediu-o de desenvolver habilidades de classe. Em vez disso, aprendeu a melhorar uma vasta gama de habilidades utilitárias que lhe permitem adaptar-se a qualquer situação.\n\nOs caminhantes preferem a estrada aberta e ganham um bónus de humor por estarem numa caravana, e qualquer caravana com um caminhante viaja 25% mais depressa. Contudo, sofrem uma penalidade de humor se permanecerem demasiado tempo numa colónia.",
+      "pt-BR": "O peão é um viajante; um lutador autodisciplinado que se destaca em truques e luta suja. Sua personalidade despreocupada o impediu de desenvolver habilidades de classe. Em vez disso, aprendeu a melhorar uma vasta gama de habilidades utilitárias que permitem se adaptar a qualquer situação.\n\nViajantes preferem a estrada aberta e ganham bônus de humor por estarem em uma caravana, e qualquer caravana com um viajante se move 25% mais rápido. No entanto, sofrem penalidade de humor se ficarem tempo demais em uma colônia.",
+      "es": "El peón es un caminante; un luchador autodisciplinado que sobresale en trucos y pelea sucia. Su personalidad despreocupada le ha impedido desarrollar habilidades de clase. En su lugar, ha aprendido a mejorar una amplia variedad de habilidades utilitarias que le permiten adaptarse a cualquier situación.\n\nLos caminantes prefieren el camino abierto y obtienen una bonificación de humor al viajar en caravana; además, cualquier caravana con un caminante avanza un 25% más rápido. Sin embargo, sufren una penalización de humor si permanecen demasiado tiempo en una colonia.",
+      "tr": "Bu piyon bir gezgindir; hilelerde ve kirli dövüşte ustalaşmış, öz disiplinli bir savaşçıdır. Umursamaz kişiliği sınıf yetenekleri geliştirmesini engellemiş, bunun yerine her duruma uyum sağlamasını sağlayan çok sayıda yardımcı yeteneği geliştirmeyi öğrenmiştir.\n\nGezginler açık yolları tercih eder ve bir kervandayken ruh hali artışı kazanır; ayrıca içinde bir gezgin bulunan kervan %25 daha hızlı ilerler. Ancak kolonide fazla uzun süre kalırlarsa ruh hali cezası alırlar.",
+      "uk": "Пішак — подорожній, самодисциплінований боєць, майстер хитрощів і брудного бою. Безтурботний характер завадив йому розвинути класові здібності. Натомість він навчився вдосконалювати безліч допоміжних умінь, що дають змогу пристосуватися до будь-якої ситуації.\n\nПодорожні віддають перевагу відкритій дорозі та отримують бонус до настрою в каравані, а будь-який караван із подорожнім рухається на 25% швидше. Проте подорожні страждають від штрафу до настрою, якщо надто довго залишаються в колонії."
+    },
+    "progressionNote": {
+      "en": "Flexible arcane-hybrid starting class; supports Versatility/Power and Survival/Lethality progression paths.",
+      "ru": "Гибкий стартовый класс арканного гибрида; поддерживает пути прогрессии «Универсальность/Сила» и «Выживание/Смертоносность».",
+      "zh": "灵活的奥术混合起始职业；支持“多才/力量”与“生存/致命”进阶路线。",
+      "ja": "柔軟なアルケインハイブリッドの初期クラスです。「汎用性/威力」および「生存/致死性」の進行ルートに対応しています。",
+      "pt": "Classe inicial híbrida arcana flexível; suporta os caminhos de progressão Versatilidade/Poder e Sobrevivência/Letalidade.",
+      "pt-BR": "Classe inicial híbrida arcana flexível; suporta os caminhos de progressão Versatilidade/Poder e Sobrevivência/Letalidade.",
+      "es": "Clase inicial híbrida arcana flexible; admite las rutas de progresión Versatilidad/Poder y Supervivencia/Letalidad.",
+      "tr": "Esnek bir arkan melezi başlangıç sınıfıdır; Çok Yönlülük/Güç ve Hayatta Kalma/Ölümcüllük ilerleme yollarını destekler.",
+      "uk": "Гнучкий стартовий клас арканного гібрида; підтримує шляхи прогресії «Універсальність/Сила» та «Виживання/Смертоносність»."
+    }
+  }
+}

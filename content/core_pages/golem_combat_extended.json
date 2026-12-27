@@ -1,0 +1,66 @@
+{
+  "id": "RWoM/Golems/Golem_Combat_Extended",
+  "section": "RWoM Core",
+  "sidebarOrder": 32,
+  "sources": [
+    {
+      "label": "RWoM/v1.7/Defs/GolemDefs/Golem_Race_Base.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/GolemDefs/Golem_Race_Base.xml"
+    },
+    {
+      "label": "RWoM/v1.7/Defs/GolemsExtended/TM_WardManaSpheres.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/GolemsExtended/TM_WardManaSpheres.xml"
+    },
+    {
+      "label": "RWoM/v1.7/Defs/GolemsExtended/TM_CrabHauler.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/GolemsExtended/TM_CrabHauler.xml"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Golems with Combat Extended",
+      "snippet": "CE armor, parry/riposte, stone golem smash, ward sphere interception, crab hauler carry weight, and Brand: Melee.",
+      "body": "> [!NOTE] This page applies **only** when playing with **Combat Extended** and the separate **RWoM Integrations** mod. Without Integrations, golems have no Combat Extended support.\n\n## Combat Extended Interactions\n\n- **Armor and attacks:** every golem gets Combat Extended armor, melee penetration where it has melee attacks, and a body shape for hit detection.\n- **Golem parry:** every golem with melee attacks uses Combat Extended's own parry and riposte. **Stone golems** (`TM_StoneGolem`) of every kind parry most often; **flesh, straw, silk, and bone golems** least. The parry sliders in the RWoM settings do nothing here.\n- **Stone golem smash:** the blow follows Combat Extended's melee rules, so it can be dodged or parried. If it lands, it also hurts hostile pawns and buildings around the target.\n- **Ward sphere (`TM_WardSphereGolem`):** also stops Combat Extended's bullets and shells, using the same rules as normal projectiles.\n- **Crab hauler (`TM_CrabHaulerGolem`):** caravan capacity from the RWoM settings becomes its Combat Extended carry weight. With the **pylon carapace** it carries nothing.\n- **Brand: Melee:** raises Combat Extended's parry and critical hit chances.\n"
+    },
+    "ru": {
+      "title": "Големы с Combat Extended",
+      "snippet": "Броня CE, парирование/рипост, удар каменного голема, перехват защитной сферой, вес краба-носильщика и Brand: Melee.",
+      "body": "> [!NOTE] Эта страница действует **только** при игре с **Combat Extended** и отдельным модом **RWoM Integrations**. Без Integrations поддержки CE у големов нет.\n\n## Взаимодействие с Combat Extended\n\n- **Броня и атаки:** каждый голем получает броню CE, пробитие в ближнем бою (если есть атаки) и форму тела для расчёта попаданий.\n- **Парирование:** используется встроенное парирование и рипост CE. Чаще всех парируют **каменные големы** (`TM_StoneGolem`), реже всех — мясные, соломенные, шёлковые и костяные. Ползунки парирования в настройках RWoM здесь не действуют.\n- **Удар каменного голема (Smash):** подчиняется правилам ближнего боя CE (можно уклониться или парировать). При попадании дополнительно ранит врагов и постройки вокруг цели.\n- **Защитная сфера (`TM_WardSphereGolem`):** перехватывает пули и снаряды CE по тем же правилам, что и обычные снаряды.\n- **Краб-носильщик (`TM_CrabHaulerGolem`):** настройка вместимости каравана становится его переносимым весом в CE. С панцирем пилона (pylon carapace) ничего не переносит.\n- **Brand: Melee:** повышает шансы парирования и критического удара CE.\n"
+    },
+    "zh": {
+      "title": "魔偶与 Combat Extended 兼容",
+      "snippet": "CE 护甲、招架反击、石魔偶重击、结界魔球拦截、搬运蟹负重与近战印记。",
+      "body": "> [!NOTE] 本页**仅**在使用 **Combat Extended** 与独立的 **RWoM Integrations** 模组时生效。\n\n- **护甲与攻击：** 所有魔偶获得 CE 护甲、近战穿透及受击体型判定。\n- **招架：** 使用 CE 自带的招架与反击；**石魔偶**（`TM_StoneGolem`）招架最高，血肉/稻草/丝绸/骨骸最低。RWoM 招架滑块在此无效。\n- **石魔偶重击：** 遵循 CE 近战规则，命中时溅射伤害周围敌对单位与建筑。\n- **结界魔球（`TM_WardSphereGolem`）：** 同样可拦截 CE 子弹与炮弹。\n- **搬运蟹（`TM_CrabHaulerGolem`）：** 设置中的商队容量转为 CE 携带重量；装备塔壳时不携带物品。\n- **Brand: Melee：** 提升 CE 招架与暴击几率。\n"
+    },
+    "ja": {
+      "title": "Combat Extended 対応ゴーレム",
+      "snippet": "CE装甲、パリィ/リポスト、ストーンゴーレム強打、ウォードスフィア迎撃、運び蟹積載量。",
+      "body": "> [!NOTE] このページは **Combat Extended** と別MOD **RWoM Integrations** を併用する場合のみ適用されます。\n\n- **装甲・攻撃：** CE 装甲、近接貫通力、被弾用ボディ形状を付与。\n- **パリィ：** CE 標準のパリィ/リポストを使用。**ストーンゴーレム**（`TM_StoneGolem`）が最も高く、フレッシュ・ストロー・シルク・ボーンは低め。\n- **強打：** CE の近接ルールに従い、命中時は周囲の敵と建物にもダメージ。\n- **ウォードスフィア（`TM_WardSphereGolem`）：** CE の弾丸・砲弾も迎撃可能。\n- **運び蟹（`TM_CrabHaulerGolem`）：** 設定値が CE 積載重量へ変換（パイロン甲殻時は 0）。\n- **Brand: Melee：** CE のパリィ・クリティカル率を上昇。\n"
+    },
+    "pt": {
+      "title": "Golens com Combat Extended",
+      "snippet": "Armadura CE, parry/riposta, esmagar do golem de pedra, esfera protetora e caranguejo carregador.",
+      "body": "> [!NOTE] Aplica-se **apenas** com **Combat Extended** e o mod **RWoM Integrations**.\n\n- **Armadura e ataques:** armadura CE, penetração corpo a corpo e formato corporal.\n- **Parry:** usa o parry/riposta nativo do CE (**golem de pedra** `TM_StoneGolem` com maior chance; os sliders de parry do RWoM não atuam).\n- **Esmagar:** segue regras CE e atinge inimigos e estruturas ao redor.\n- **Esfera protetora (`TM_WardSphereGolem`):** bloqueia balas e projéteis CE.\n- **Caranguejo carregador (`TM_CrabHaulerGolem`):** capacidade convertida em peso CE (0 com carapaça de pilão).\n- **Brand: Melee:** aumenta parry e crítico CE.\n"
+    },
+    "pt-BR": {
+      "title": "Golens com Combat Extended",
+      "snippet": "Armadura CE, parry/riposta, esmagar do golem de pedra, esfera protetora e caranguejo carregador.",
+      "body": "> [!NOTE] Aplica-se **apenas** com **Combat Extended** e o mod **RWoM Integrations**.\n\n- **Armadura e ataques:** armadura CE, penetração corpo a corpo e formato corporal.\n- **Parry:** usa o parry/riposta nativo do CE (**golem de pedra** `TM_StoneGolem` com maior chance; os sliders de parry do RWoM não atuam).\n- **Esmagar:** segue regras CE e atinge inimigos e estruturas ao redor.\n- **Esfera protetora (`TM_WardSphereGolem`):** bloqueia balas e projéteis CE.\n- **Caranguejo carregador (`TM_CrabHaulerGolem`):** capacidade convertida em peso CE (0 com carapaça de pilão).\n- **Brand: Melee:** aumenta parry e crítico CE.\n"
+    },
+    "es": {
+      "title": "Gólems con Combat Extended",
+      "snippet": "Armadura CE, parada/riposta, golpe del gólem de piedra, esfera protectora y cangrejo carguero.",
+      "body": "> [!NOTE] Aplica **solo** con **Combat Extended** y el mod **RWoM Integrations**.\n\n- **Armadura y ataques:** armadura CE, penetración cuerpo a cuerpo y forma corporal.\n- **Parada:** usa la parada y riposta de CE (**gólem de piedra** `TM_StoneGolem` la más alta; los controles de RWoM no aplican).\n- **Aplastamiento:** sigue reglas de CE y daña enemigos y edificios cercanos.\n- **Esfera protectora (`TM_WardSphereGolem`):** intercepta balas y proyectiles CE.\n- **Cangrejo carguero (`TM_CrabHaulerGolem`):** capacidad convertida en peso CE (0 con caparazón de pilón).\n- **Brand: Melee:** aumenta parada y crítico CE.\n"
+    },
+    "tr": {
+      "title": "Combat Extended ile Golemler",
+      "snippet": "CE zırhı, savuşturma/karşı saldırı, taş golem ezme, koruma küresi ve taşıyıcı yengeç.",
+      "body": "> [!NOTE] Yalnızca **Combat Extended** ve ayrı **RWoM Integrations** moduyla geçerlidir.\n\n- **Zırh ve saldırılar:** CE zırhı, yakın dövüş delişi ve vücut şekli.\n- **Savuşturma:** CE'nin kendi parry/riposte sistemi kullanılır (**taş golem** `TM_StoneGolem` en yüksek; RWoM kaydırıcıları etkisizdir).\n- **Taş golem darbesi:** CE kurallarına uyar, çevredeki düşmanlara ve yapılara da vurur.\n- **Koruma küresi (`TM_WardSphereGolem`):** CE mermi ve top mermilerini de durdurur.\n- **Taşıyıcı yengeç (`TM_CrabHaulerGolem`):** kervan kapasitesi CE taşıma ağırlığına dönüşür (pilon kabuğunda 0).\n- **Brand: Melee:** CE savuşturma ve kritik şansını artırır.\n"
+    },
+    "uk": {
+      "title": "Големи з Combat Extended",
+      "snippet": "Броня CE, парирування/рипост, удар кам’яного голема, перехоплення захисною сферою, вага краба-носія.",
+      "body": "> [!NOTE] Сторінка діє **лише** з **Combat Extended** та окремим модом **RWoM Integrations**.\n\n- **Броня й атаки:** броня CE, пробиття ближнього бою та форма тіла.\n- **Парирування:** використовується власне parry/riposte CE (**кам’яний голем** `TM_StoneGolem` найчастіше; повзунки RWoM не діють).\n- **Удар кам’яного голема:** підпорядковується правилам CE й зачіпає ворогів і будівлі поруч.\n- **Захисна сфера (`TM_WardSphereGolem`):** зупиняє кулі й снаряди CE.\n- **Краб-носій (`TM_CrabHaulerGolem`):** місткість каравану стає переносною вагою CE (0 з панциром пілона).\n- **Brand: Melee:** підвищує шанси парирування й криту CE.\n"
+    }
+  }
+}

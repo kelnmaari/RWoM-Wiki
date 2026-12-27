@@ -1,0 +1,58 @@
+{
+  "id": "RWoM/Equipment_and_Items/Notable_Items/Wand_of_Fire",
+  "section": "RWoM Core",
+  "sidebarOrder": 21,
+  "sources": [
+    {
+      "label": "RWoM/v1.7/Defs/ThingDefs/MageWeapons.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/ThingDefs/MageWeapons.xml"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Wand of Fire",
+      "snippet": "Wand of Fire (TM_FireWand): range 32, burst 3, value 480, mass 1.0; +5 Energy, +5% Regen, +15% Damage.",
+      "body": "## Overview\n\nA wand able to slowly convert nearby arcane energy into elemental fire. Wands are used as focusing tools to harness innate power more than as a weapon itself.\n\n## Base Stats\n\n| Stat | Value |\n| --- | --- |\n| **DefName** | `TM_FireWand` |\n| **Category** | Arcane Wand |\n| **Market Value** | `480` |\n| **Mass** | `1.0` |\n| **Warm-up** | `1.5 s` |\n| **Cooldown** | `1.9 s` |\n| **Range** | `32` |\n| **Burst Count** | `3` |\n\n## Enchantment Bonuses\n\nProvides the following bonuses to trained mages and fighters:\n\n| Stat | Value |\n| --- | --- |\n| **Max Energy** | `+5` |\n| **Energy Regen** | `+5%` |\n| **Damage Boost** | `+15%` |\n\n## Crafting\n\n- **Recipe:** `TM_FireWand`\n- **Ingredients:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Work to Make:** `10000`\n\n## See Also\n\nCrafting and Production (`RWoM/Systems/Crafting_and_Production`) · Equipment & Items\n"
+    },
+    "ru": {
+      "title": "Жезл огня",
+      "snippet": "Жезл огня (TM_FireWand): дальность 32, очередь 3, цена 480, масса 1.0; +5 энергии, +5% реген., +15% урон.",
+      "body": "## Описание\n\nЖезл, способный постепенно преобразовывать окружающую магическую энергию в силу огня. Жезлы служат прежде всего фокусирующими инструментами, помогающими направить врождённую силу владельца, а не обычным оружием.\n\n## Базовые характеристики\n\n| Параметр | Значение |\n| --- | --- |\n| **DefName** | `TM_FireWand` |\n| **Категория** | Магический жезл |\n| **Рыночная стоимость** | `480` |\n| **Масса** | `1.0` |\n| **Подготовка** | `1.5 s` |\n| **Перезарядка** | `1.9 s` |\n| **Дальность** | `32` |\n| **Выстрелов в очереди** | `3` |\n\n## Бонусы зачарования\n\nДаёт следующие бонусы обученным магам и воинам:\n\n| Параметр | Значение |\n| --- | --- |\n| **Макс. энергия** | `+5` |\n| **Реген. энергии** | `+5%` |\n| **Бонус урона** | `+15%` |\n\n## Изготовление\n\n- **Рецепт:** `TM_FireWand`\n- **Ингредиенты:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Трудозатраты:** `10000`\n\n## См. также\n\nПроизводство и крафт (`RWoM/Systems/Crafting_and_Production`) · Снаряжение и предметы\n"
+    },
+    "zh": {
+      "title": "火焰法杖",
+      "snippet": "火焰法杖（TM_FireWand）：射程 32，3 连发，价值 480，质量 1.0；能量+5，恢复+5%，伤害+15%。",
+      "body": "## 概述\n\n一柄会缓慢地将奥术能量转化为火元素之力的法杖. 法杖作为一种集中精神的工具使法师可以更好的发挥他们的先天力量.\n\n## 基础属性\n\n| 属性 | 数值 |\n| --- | --- |\n| **DefName** | `TM_FireWand` |\n| **类别** | 奥术魔杖 |\n| **市场价值** | `480` |\n| **质量** | `1.0` |\n| **预热时间** | `1.5 s` |\n| **冷却时间** | `1.9 s` |\n| **射程** | `32` |\n| **连发数** | `3` |\n\n## 附魔加成\n\n为受训法师与战士提供以下加成：\n\n| 属性 | 数值 |\n| --- | --- |\n| **最大能量** | `+5` |\n| **能量恢复** | `+5%` |\n| **伤害加成** | `+15%` |\n\n## 制作配方\n\n- **配方:** `TM_FireWand`\n- **材料:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **工作量:** `10000`\n\n## 另见\n\n制作与生产（`RWoM/Systems/Crafting_and_Production`）· 装备与物品\n"
+    },
+    "ja": {
+      "title": "炎のワンド",
+      "snippet": "炎のワンド（TM_FireWand）：射程32、3連射、価値480、質量1.0。エネルギー+5、回復+5%、ダメージ+15%。",
+      "body": "## 概要\n\n周囲の秘術エネルギーを徐々に炎の元素へと変換できるワンド。ワンドはそれ自体を武器として振るうよりも、生来の魔力を引き出す集束具として用いられる。\n\n## 基本性能\n\n| 項目 | 値 |\n| --- | --- |\n| **DefName** | `TM_FireWand` |\n| **種別** | 魔導ワンド |\n| **市場価値** | `480` |\n| **質量** | `1.0` |\n| **ウォームアップ** | `1.5 s` |\n| **クールダウン** | `1.9 s` |\n| **射程** | `32` |\n| **バースト数** | `3` |\n\n## エンチャント効果\n\n訓練された魔術師・戦士に以下のボーナスを付与：\n\n| 項目 | 値 |\n| --- | --- |\n| **最大エネルギー** | `+5` |\n| **エネルギー回復** | `+5%` |\n| **ダメージ増加** | `+15%` |\n\n## クラフト\n\n- **レシピ:** `TM_FireWand`\n- **素材:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **作業量:** `10000`\n\n## 関連項目\n\nクラフトと生産（`RWoM/Systems/Crafting_and_Production`）・装備とアイテム\n"
+    },
+    "pt": {
+      "title": "Vara de fogo",
+      "snippet": "Vara de fogo (TM_FireWand): alcance 32, rajada 3, valor 480, massa 1.0; +5 Energia, +5% Regen, +15% Dano.",
+      "body": "## Visão Geral\n\nUma varinha capaz de converter lentamente a energia mágica nas proximidades em fogo. As varinhas são usadas como ferramentas de foco para usar a força congênita mais do que a arma em si.\n\n## Atributos Base\n\n| Atributo | Valor |\n| --- | --- |\n| **DefName** | `TM_FireWand` |\n| **Categoria** | Varinha arcana |\n| **Valor de mercado** | `480` |\n| **Massa** | `1.0` |\n| **Preparação** | `1.5 s` |\n| **Recarga** | `1.9 s` |\n| **Alcance** | `32` |\n| **Rajada** | `3` |\n\n## Bónus de Encantamento\n\nConcede os seguintes bónus a magos e guerreiros treinados:\n\n| Atributo | Valor |\n| --- | --- |\n| **Energia máx.** | `+5` |\n| **Regen. de energia** | `+5%` |\n| **Bónus de dano** | `+15%` |\n\n## Fabrico\n\n- **Receita:** `TM_FireWand`\n- **Ingredientes:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Trabalho:** `10000`\n\n## Ver também\n\nFabrico e Produção (`RWoM/Systems/Crafting_and_Production`) · Equipamento e Itens\n"
+    },
+    "pt-BR": {
+      "title": "Vara de fogo",
+      "snippet": "Vara de fogo (TM_FireWand): alcance 32, rajada 3, valor 480, massa 1.0; +5 Energia, +5% Regen, +15% Dano.",
+      "body": "## Visão Geral\n\nUma varinha capaz de converter lentamente a energia mágica nas proximidades em fogo. As varinhas são usadas como ferramentas de foco para usar a força congênita mais do que a arma em si.\n\n## Atributos Base\n\n| Atributo | Valor |\n| --- | --- |\n| **DefName** | `TM_FireWand` |\n| **Categoria** | Varinha arcana |\n| **Valor de mercado** | `480` |\n| **Massa** | `1.0` |\n| **Preparação** | `1.5 s` |\n| **Recarga** | `1.9 s` |\n| **Alcance** | `32` |\n| **Rajada** | `3` |\n\n## Bônus de Encantamento\n\nConcede os seguintes bônus a magos e guerreiros treinados:\n\n| Atributo | Valor |\n| --- | --- |\n| **Energia máx.** | `+5` |\n| **Regen. de energia** | `+5%` |\n| **Bônus de dano** | `+15%` |\n\n## Fabricação\n\n- **Receita:** `TM_FireWand`\n- **Ingredientes:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Trabalho:** `10000`\n\n## Veja também\n\nFabricação e Produção (`RWoM/Systems/Crafting_and_Production`) · Equipamentos e Itens\n"
+    },
+    "es": {
+      "title": "Varita de fuego",
+      "snippet": "Varita de fuego (TM_FireWand): alcance 32, ráfaga 3, valor 480, masa 1.0; +5 Energía, +5% Regen, +15% Daño.",
+      "body": "## Resumen\n\nUna varita capaz de convertir lentamente la energía arcana cercana en fuego elemental. Las varitas se usan como herramientas de enfoque para canalizar el poder innato más que como arma en sí.\n\n## Estadísticas base\n\n| Estadística | Valor |\n| --- | --- |\n| **DefName** | `TM_FireWand` |\n| **Categoría** | Varita arcana |\n| **Valor de mercado** | `480` |\n| **Masa** | `1.0` |\n| **Preparación** | `1.5 s` |\n| **Enfriamiento** | `1.9 s` |\n| **Alcance** | `32` |\n| **Ráfaga** | `3` |\n\n## Bonificaciones de encantamiento\n\nOtorga las siguientes bonificaciones a magos y guerreros entrenados:\n\n| Estadística | Valor |\n| --- | --- |\n| **Energía máx.** | `+5` |\n| **Regen. de energía** | `+5%` |\n| **Bonificación de daño** | `+15%` |\n\n## Fabricación\n\n- **Receta:** `TM_FireWand`\n- **Ingredientes:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Trabajo:** `10000`\n\n## Ver también\n\nFabricación y producción (`RWoM/Systems/Crafting_and_Production`) · Equipo y objetos\n"
+    },
+    "tr": {
+      "title": "Ateş değneği",
+      "snippet": "Ateş değneği (TM_FireWand): menzil 32, seri 3, değer 480, kütle 1.0; +5 Enerji, +%5 Yenileme, +%15 Hasar.",
+      "body": "## Genel Bakış\n\nÇevredeki büyülü enerjiyi kademeli olarak ateş gücüne dönüştürebilen bir değnek. Değnekler öncelikle sıradan bir silahtan ziyade sahibinin doğuştan gelen gücünü yönlendirmeye yardımcı olan odaklanma araçları olarak hizmet eder.\n\n## Temel İstatistikler\n\n| Özellik | Değer |\n| --- | --- |\n| **DefName** | `TM_FireWand` |\n| **Kategori** | Büyü değneği |\n| **Piyasa değeri** | `480` |\n| **Kütle** | `1.0` |\n| **Hazırlık** | `1.5 s` |\n| **Bekleme süresi** | `1.9 s` |\n| **Menzil** | `32` |\n| **Seri atış** | `3` |\n\n## Büyü Bonusları\n\nEğitimli büyücülere ve savaşçılara şu bonusları sağlar:\n\n| Özellik | Değer |\n| --- | --- |\n| **Maks. enerji** | `+5` |\n| **Enerji yenileme** | `+5%` |\n| **Hasar artışı** | `+15%` |\n\n## Üretim\n\n- **Tarif:** `TM_FireWand`\n- **Malzemeler:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **İş miktarı:** `10000`\n\n## Ayrıca bakınız\n\nÜretim ve Zanaat (`RWoM/Systems/Crafting_and_Production`) · Ekipman ve Eşyalar\n"
+    },
+    "uk": {
+      "title": "Жезл вогню",
+      "snippet": "Жезл вогню (TM_FireWand): дальність 32, черга 3, ціна 480, маса 1.0; +5 енергії, +5% реген., +15% шкода.",
+      "body": "## Огляд\n\nПаличка, здатна повільно перетворювати магічну енергію, що знаходиться поблизу, в силу вогонь. Палички використовуються в якості фокусуючих інструментів для використання вродженої сили більше, ніж сама зброя.\n\n## Базові характеристики\n\n| Параметр | Значення |\n| --- | --- |\n| **DefName** | `TM_FireWand` |\n| **Категорія** | Магічний жезл |\n| **Ринкова вартість** | `480` |\n| **Маса** | `1.0` |\n| **Підготовка** | `1.5 s` |\n| **Перезарядка** | `1.9 s` |\n| **Дальність** | `32` |\n| **Черга** | `3` |\n\n## Бонуси зачарування\n\nНадає такі бонуси навченим магам і воїнам:\n\n| Параметр | Значення |\n| --- | --- |\n| **Макс. енергія** | `+5` |\n| **Реген. енергії** | `+5%` |\n| **Бонус шкоди** | `+15%` |\n\n## Виготовлення\n\n- **Рецепт:** `TM_FireWand`\n- **Інгредієнти:** 20× `Steel`, 50× `WoodLog`, 30× `RawMagicyte`, 10× `Jade`\n- **Трудовитрати:** `10000`\n\n## Див. також\n\nВиробництво і крафт (`RWoM/Systems/Crafting_and_Production`) · Спорядження та предмети\n"
+    }
+  }
+}

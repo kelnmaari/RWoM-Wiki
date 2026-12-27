@@ -512,7 +512,7 @@
         { label: `wiki/${pid}.md`, url: `https://github.com/kelnmaari/RWoM-Wiki/blob/main/wiki/${pid}.md` },
         ...(p.sources || [])
       ];
-      const heading = p.localized && !/^\s*<h1[\s>]/i.test(p.html) ? `<h1>${esc(p.title)}</h1>` : "";
+      const heading = p.localized && !/^\s*(?:<h1[\s>]|<div class="infobox-card")/i.test(p.html) ? `<h1>${esc(p.title)}</h1>` : "";
       content.innerHTML = `<article class="article">${fallback}${heading}${p.html}${renderSourcesFooter(srcLinks)}</article>`;
       // Rewrite wikilinks inside page to preserve active language
       content.querySelectorAll("a.wikilink").forEach((a) => {

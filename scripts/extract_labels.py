@@ -80,16 +80,23 @@ def collect_mod_labels(mod_dir: Path, labels: dict[str, dict[str, str]], descs: 
                         descs.setdefault(dn, {})["en"] = dsc
 
     # 2. Scan Languages/<Lang>/DefInjected/**/*.xml across all 9 languages
+    # (RWoM/Languages is legacy base; v1.7/Languages overrides it where both exist)
+    is_lang_root = mod_dir.name == "Languages"
     for xml_path in sorted(mod_dir.rglob("*.xml")):
         if should_skip(xml_path, mod_dir):
             continue
         parts = xml_path.relative_to(mod_dir).parts
-        if "Languages" not in parts or "DefInjected" not in parts:
-            continue
-        lang_idx = parts.index("Languages")
-        if lang_idx + 1 >= len(parts):
-            continue
-        folder = parts[lang_idx + 1]
+        if is_lang_root:
+            if "DefInjected" not in parts or len(parts) < 2:
+                continue
+            folder = parts[0]
+        else:
+            if "Languages" not in parts or "DefInjected" not in parts:
+                continue
+            lang_idx = parts.index("Languages")
+            if lang_idx + 1 >= len(parts):
+                continue
+            folder = parts[lang_idx + 1]
         code = LANG_MAP.get(folder)
         if not code:
             continue
@@ -121,12 +128,12 @@ def main():
     labels: dict[str, dict[str, str]] = {}
     descs: dict[str, dict[str, str]] = {}
 
-    # Main mod (skip nested addon/core/integrations folders when scanning main directly)
+    # Main mod: scan root Languages/ FIRST, then v1.7/ so v1.7 overrides legacy base
     main_sub_dirs = [
-        RWOM_ROOT / "v1.7",
-        RWOM_ROOT / "Common",
-        RWOM_ROOT / "Defs",
         RWOM_ROOT / "Languages",
+        RWOM_ROOT / "Defs",
+        RWOM_ROOT / "Common",
+        RWOM_ROOT / "v1.7",
     ]
     for sd in main_sub_dirs:
         if sd.exists():

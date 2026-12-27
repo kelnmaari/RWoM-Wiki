@@ -1,0 +1,142 @@
+{
+  "TM_AetherEngineering": {
+    "label": "aether engineering",
+    "description": "Combines electrical power with arcane mana storage to build Selective Aether Pumps, Pump Conduits and Outlets, the 72-hour Aether Astrolabe scanner, the cryogenic Aether Crystallizer, the Mana Crucible workshop accelerator, crystal-charged mortar shells, non-lethal Necrotic and Void Aether Silence Grenades, the Non-Mage Modular Aether Belt, the Field Aether Suppressor, and the piped Aether Arc Turret."
+  },
+  "TM_TreeOfKnowledge": {
+    "label": "tree of knowledge",
+    "description": "Learn to cultivate the ancient Tree of Knowledge and bind its resonant timber with magicyte ink at a Scribing Table to produce Notes of Development for the Colony Atlas."
+  },
+  "TM_ColonyHeartResearch": {
+    "label": "heart of the colony",
+    "description": "Architect the monumental Heart of the Colony and its surrounding Atlas Sub-Cores, and inscribe Aether Codices at a Scribing Table to awaken and expand the Colony Atlas."
+  },
+  "TM_HeartStabilization_I": {
+    "label": "heart stabilization I",
+    "description": "Harmonize the primary ley-lattices inside the Heart of the Colony, permanently reducing its passive mana consumption by 20%."
+  },
+  "TM_HeartStabilization_II": {
+    "label": "heart stabilization II",
+    "description": "Refine dual-phase aether containment rings within the Heart of the Colony, permanently reducing its passive mana consumption by 40%."
+  },
+  "TM_HeartStabilization_III": {
+    "label": "heart stabilization III",
+    "description": "Achieve near-lossless superconducting resonance in the Heart of the Colony, permanently reducing its passive mana consumption by 60%."
+  },
+  "TM_BoneGolemRD": {
+    "label": "bone golem",
+    "description": "Golem theory applied to the dead: a magicyte core is set inside an existing carcass and the bones are bound to move. The result is a slow, dull servant for simple chores. Enables the bone golem at the art bench."
+  },
+  "TM_PlantCultivation": {
+    "label": "cultivation",
+    "description": "Invest research into botany to gain an understanding of how to cultivate plants with properties relevant to magic and use their resources to supplement or fuel the arcane arts."
+  },
+  "TM_ArcaneConstruction": {
+    "label": "arcane facilities",
+    "description": "Opens research into various facilities and workbenches that enabled the creation of unique magical items and effects."
+  },
+  "TM_ArcaneFundamentals": {
+    "label": "arcane fundamentals",
+    "description": "Basic research on how arcane power is linked to the physical realm and to other mages."
+  },
+  "TM_MagicCircle": {
+    "label": "Magic Circle",
+    "description": "Advanced research on the geometry and symmetry of ley lines that enables magic users to combine their energy to create incredible effects."
+  },
+  "TM_Portals": {
+    "label": "portals",
+    "description": "Allows the construction of a portal - a powerful artifact that enables instant travel between colonies.\n\nRequires an Arcane Mage trained in Gateways to activate."
+  },
+  "TM_ManaStorage": {
+    "label": "mana storage",
+    "description": "Develops ways to store mana."
+  },
+  "TM_ArcaneForging": {
+    "label": "Arcane Forge",
+    "description": "Develop the means of using arcane power to craft various items and equipment. Completion of this research will also reveal how to make Manaweave, a unique material that enhances arcane power."
+  },
+  "TM_ForgeReplication": {
+    "label": "Forge Replication",
+    "description": "Enhances the Arcane Forge with a technique that allows it to extract the design from any craftable item and duplicate it at the forge."
+  },
+  "TM_ArcaneCrafting": {
+    "label": "arcane crafting",
+    "description": "The first step in understanding the link between the arcane and physical. Enables construction of powerful gems of insight and magical equipment."
+  },
+  "TM_ArcaneApparel": {
+    "label": "magical equipment",
+    "description": "Applies knowledge of arcane crafting and enchantments to learn how to recreate equipment with more powerful magical properties."
+  },
+  "TM_ArcaneArtifacts": {
+    "label": "arcane artifacts",
+    "description": "Enables the recreation of arcane artifacts through extensive research combining knowledge of enchantments, ancient designs, runes, and rumors."
+  },
+  "TM_MagicyteRefining": {
+    "label": "magicyte refining",
+    "description": "Experimental research that identifies ways to use magicyte to create magical items. Develops recipes to create mana potions at the stove or gemcrafting table."
+  },
+  "TM_MagicScribing": {
+    "label": "scribing",
+    "description": "Develop the knowledge to mix ink with powdered magicyte and apply it through specially design press capable of reproducing scrolls and books that can contain the power of magic comprehension."
+  },
+  "TM_AdvancedScribing": {
+    "label": "advanced scribing",
+    "description": "Allows the use of higher quality material to develop more powerful books and scrolls."
+  },
+  "TM_MasterScribing": {
+    "label": "master scribing",
+    "description": "Allows the scribing of master spells."
+  },
+  "TM_Enchanting": {
+    "label": "enchanting",
+    "description": "Enables construction of the gemcutting bench and the crafting of tier I enchanting gems."
+  },
+  "TM_AdvancedEnchanting": {
+    "label": "advanced enchanting",
+    "description": "Enables crafting to tier II enchanting gems."
+  },
+  "TM_ExpertEnchanting": {
+    "label": "expert enchanting",
+    "description": "Enables crafting of tier III enchanting gems."
+  },
+  "TM_GolemCraftRD": {
+    "label": "golem theory",
+    "description": "Golem crafting is a brand of enchanting that diverges from passive enhancements and researches theories of manipulating magical enchantments for active purposes. This research will develop concepts of how to apply active enhancements to create magical creatures. Basic straw, wood, and silk golems require no research and can be crafted at a crafting spot, tailoring bench, smithy, or arcane forge. This research enables construction of the stone and maharal golems at the stonecutter's table (or crafting spot for maharal), and unlocks additional upgrades for straw, wood, and silk golems."
+  },
+  "TM_HollowGolemRD": {
+    "label": "hollow golem",
+    "description": "A magical approach to golem crafting which researches how to animate raw energy. Crafting this type of golem will require an arcane forge."
+  },
+  "TM_HollowGolemEquipmentRD": {
+    "label": "hollow equipment",
+    "description": "Researches weapons and armor that may be attached to a hollow golem for further enhancement or capabilities."
+  },
+  "TM_HollowGolemArtifactsRD": {
+    "label": "hollow artifacts",
+    "description": "Research into the union of arcane artifacts with golem behavior allow the hollow golem to fuel artifacts with its own magical energy."
+  },
+  "TM_MechaGolemRD": {
+    "label": "mecha golem",
+    "description": "Combines electrical and mechanical engineering with golem craft to create a robotic golem. A machine table is expected to be required to craft the components of the mecha golem."
+  },
+  "TM_MechaGolemEquipmentRD": {
+    "label": "mecha attachments",
+    "description": "Researches methods of crafting attachments and armor to further enhance the mecha golem."
+  },
+  "TM_FleshGolemRD": {
+    "label": "flesh golem",
+    "description": "A biological approach to golems which researches how to mold the flesh and bones of dead organisms into a bipedal, animated construct. A simple butchers table should suffice for the crafting of a flesh golem."
+  },
+  "TM_FleshGolemEquipmentRD": {
+    "label": "flesh attachments",
+    "description": "Researches weapons and armor that may be attached to a flesh golem for further enhancement or capabilities."
+  },
+  "TM_ArcaneProstheticsRD": {
+    "label": "arcane prosthetics",
+    "description": "Applies runic inscription, magicyte circuitry, and manaweave ligatures to craft magical prosthetics, arcane surrogate organs, and the single-use Lesser Arcane Implanter capable of bonding prosthetics without surgical trauma or anesthetic coma."
+  },
+  "TM_SovereignImplantsRD": {
+    "label": "sovereign arcana-bionics",
+    "description": "Masterwork arcalleum and astral core engineering that unlocks Tier III Sovereign Mage-Arms, Aether Strider Legs, Sovereign Oculi, Leyline Mana-Hearts, and the Greater Arcane Implanter capable of instantly bonding any bionic or archotech implant."
+  }
+}

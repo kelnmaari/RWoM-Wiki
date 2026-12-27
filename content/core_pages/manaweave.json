@@ -1,0 +1,62 @@
+{
+  "id": "RWoM/Equipment_and_Items/Notable_Items/Manaweave",
+  "section": "RWoM Core",
+  "sidebarOrder": 14,
+  "sources": [
+    {
+      "label": "RWoM/v1.7/Defs/ThingDefs/Item_Resources.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/ThingDefs/Item_Resources.xml"
+    },
+    {
+      "label": "RWoM/v1.7/Defs/RecipeDefs/Recipes_Material.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/RecipeDefs/Recipes_Material.xml"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Manaweave",
+      "snippet": "Manaweave (TM_Manaweave): arcane-infused cloth material. Market value 9, mass 0.07, max HP 150. 25× from 25 RawMagicyte + 25 Cloth.",
+      "body": "## Overview\n\nManaweave is cloth that has been fused with magicyte and meticulously imbued with arcane symbols. Manaweave inherits many of the physical properties of cloth, but acquires an additional reactive response to physical force. What makes the fabric unique is its ability to act as a conductor of mana that enhances the effects of enchantments and naturally grants protection against light and dark magic. \n\nExtremely difficult and taxing to create, only a talented and knowledgeable mage can make this material.\n\n## Base Stats\n\n| Stat | Value |\n| --- | --- |\n| **DefName** | `TM_Manaweave` |\n| **Category** | Resource / Material |\n| **Market Value** | `9` |\n| **Mass** | `0.07` |\n| **Max Hit Points** | `150` |\n\n## Crafting\n\n- **Recipe:** `TM_MakeManaweave`\n- **Ingredients:** 25× `RawMagicyte`, 25× `Cloth`\n- **Output:** 25× `TM_Manaweave`\n- **Work to Make:** `6000`\n- **Skill:** `Intellectual 4`\n- Work speed uses `WorkSpeedGlobal`. Also obtainable through trading or quests.\n\n## See Also\n\nCrafting and Production (`RWoM/Systems/Crafting_and_Production`) · Equipment & Items\n"
+    },
+    "ru": {
+      "title": "Манаткань",
+      "snippet": "Манаткань (TM_Manaweave): ткань, пропитанная магицитом. Цена 9, масса 0.07, прочность 150. 25× из 25 RawMagicyte + 25 Cloth.",
+      "body": "## Описание\n\nМанаткань — ткань, сплавленная с магицитом и пропитанная тайными символами. Она сохраняет многие свойства обычной ткани, но при этом лучше откликается на физическое воздействие и отлично проводит ману. Благодаря этому манаткань усиливает чары и даёт защиту как от светлой, так и от тёмной магии.\n\nСоздать такой материал чрезвычайно трудно: на это способен только по-настоящему искусный и опытный маг.\n\n## Базовые характеристики\n\n| Параметр | Значение |\n| --- | --- |\n| **DefName** | `TM_Manaweave` |\n| **Категория** | Ресурс / Материал |\n| **Рыночная стоимость** | `9` |\n| **Масса** | `0.07` |\n| **Макс. прочность** | `150` |\n\n## Изготовление\n\n- **Рецепт:** `TM_MakeManaweave`\n- **Ингредиенты:** 25× `RawMagicyte`, 25× `Cloth`\n- **Выход:** 25× `TM_Manaweave`\n- **Трудозатраты:** `6000`\n- **Навык:** `Intellectual 4`\n- Скорость работы зависит от `WorkSpeedGlobal`. Также добывается торговлей и в заданиях.\n\n## См. также\n\nПроизводство и крафт (`RWoM/Systems/Crafting_and_Production`) · Снаряжение и предметы\n"
+    },
+    "zh": {
+      "title": "魔纹布",
+      "snippet": "魔纹布（TM_Manaweave）：注入魔晶的奥术布料。价值 9，质量 0.07，耐久 150。",
+      "body": "## 概述\n\n魔纹布是一种融合了魔法原石并精心织入奥术符文的布料。魔纹布继承了普通布料的诸多物理特性，同时对物理冲击具备额外的反应缓冲能力。这种织物最独特之处在于它能作为法力导体，增强附魔效果，并天然提供对光明与黑暗魔法的防护。\n\n制作这种材料极其困难且耗费心力，唯有天资卓越且学识渊博的魔法师才能织造。\n\n## 基础属性\n\n| 属性 | 数值 |\n| --- | --- |\n| **DefName** | `TM_Manaweave` |\n| **类别** | 资源 / 材料 |\n| **市场价值** | `9` |\n| **质量** | `0.07` |\n| **最大耐久** | `150` |\n\n## 制作配方\n\n- **配方:** `TM_MakeManaweave`\n- **材料:** 25× `RawMagicyte`, 25× `Cloth`\n- **产出:** 25× `TM_Manaweave`\n- **工作量:** `6000`\n- **技能要求:** `Intellectual 4`\n- 工作速度受 `WorkSpeedGlobal` 影响。也可通过交易或任务获取。\n\n## 另见\n\n制作与生产（`RWoM/Systems/Crafting_and_Production`）· 装备与物品\n"
+    },
+    "ja": {
+      "title": "マナウィーブ",
+      "snippet": "マナウィーブ（TM_Manaweave）：マジサイトを織り込んだ布。価値9、質量0.07、耐久150。",
+      "body": "## 概要\n\nマジサイトを融合させ、緻密に秘術の紋様を織り込んだ魔導布。布本来の柔軟な物性を引き継ぎつつ、物理的な衝撃に対して反発する特性を獲得している。最大の特徴はマナの良導体として機能する点にあり、エンチャントの効果を増幅するとともに光・闇双方の魔法に対する自然な防護をもたらす。\n\n製造は極めて難しく消耗も激しいため、才覚と知識を兼ね備えた熟練のメイジにしか生み出せない。\n\n## 基本性能\n\n| 項目 | 値 |\n| --- | --- |\n| **DefName** | `TM_Manaweave` |\n| **種別** | 資源 / 素材 |\n| **市場価値** | `9` |\n| **質量** | `0.07` |\n| **最大耐久力** | `150` |\n\n## クラフト\n\n- **レシピ:** `TM_MakeManaweave`\n- **素材:** 25× `RawMagicyte`, 25× `Cloth`\n- **生産数:** 25× `TM_Manaweave`\n- **作業量:** `6000`\n- **必要スキル:** `Intellectual 4`\n- 作業速度は `WorkSpeedGlobal` に依存します。交易やクエストでも入手可能です。\n\n## 関連項目\n\nクラフトと生産（`RWoM/Systems/Crafting_and_Production`）・装備とアイテム\n"
+    },
+    "pt": {
+      "title": "Manatkan",
+      "snippet": "Manatkan (TM_Manaweave): tecido fundido com magicita. Valor 9, massa 0.07, HP máx. 150.",
+      "body": "## Visão Geral\n\nManatkan é um tecido que foi alinhado ao magicismo e cuidadosamente impregnado de símbolos secretos. Manatkan herda muitas propriedades físicas do tecido, mas ganha uma reação extra à força física. O que torna o tecido único é a sua capacidade de agir como um condutor de maná, que aumenta a ação do encantamento e naturalmente oferece proteção contra a magia clara e escura.\n\nÉ extremamente difícil criar, só um mago talentoso e conhecedor pode fazer este material.\n\n## Atributos Base\n\n| Atributo | Valor |\n| --- | --- |\n| **DefName** | `TM_Manaweave` |\n| **Categoria** | Recurso / Material |\n| **Valor de mercado** | `9` |\n| **Massa** | `0.07` |\n| **Pontos de vida máx.** | `150` |\n\n## Fabrico\n\n- **Receita:** `TM_MakeManaweave`\n- **Ingredientes:** 25× `RawMagicyte`, 25× `Cloth`\n- **Rendimento:** 25× `TM_Manaweave`\n- **Trabalho:** `6000`\n- **Perícia:** `Intellectual 4`\n- A velocidade depende de `WorkSpeedGlobal`. Também obtível por comércio ou missões.\n\n## Ver também\n\nFabrico e Produção (`RWoM/Systems/Crafting_and_Production`) · Equipamento e Itens\n"
+    },
+    "pt-BR": {
+      "title": "Manatkan",
+      "snippet": "Manatkan (TM_Manaweave): tecido fundido com magicita. Valor 9, massa 0.07, HP máx. 150.",
+      "body": "## Visão Geral\n\nManatkan é um tecido que foi alinhado ao magicismo e cuidadosamente impregnado de símbolos secretos. Manatkan herda muitas propriedades físicas do tecido, mas ganha uma reação extra à força física. O que torna o tecido único é a sua capacidade de agir como um condutor de maná, que aumenta a ação do encantamento e naturalmente oferece proteção contra a magia clara e escura.\n\nÉ extremamente difícil criar, só um mago talentoso e conhecedor pode fazer este material.\n\n## Atributos Base\n\n| Atributo | Valor |\n| --- | --- |\n| **DefName** | `TM_Manaweave` |\n| **Categoria** | Recurso / Material |\n| **Valor de mercado** | `9` |\n| **Massa** | `0.07` |\n| **Pontos de vida máx.** | `150` |\n\n## Fabricação\n\n- **Receita:** `TM_MakeManaweave`\n- **Ingredientes:** 25× `RawMagicyte`, 25× `Cloth`\n- **Rendimento:** 25× `TM_Manaweave`\n- **Trabalho:** `6000`\n- **Habilidade:** `Intellectual 4`\n- A velocidade depende de `WorkSpeedGlobal`. Também obtido por comércio ou missões.\n\n## Veja também\n\nFabricação e Produção (`RWoM/Systems/Crafting_and_Production`) · Equipamentos e Itens\n"
+    },
+    "es": {
+      "title": "tejido de maná",
+      "snippet": "Tejido de maná (TM_Manaweave): tela fusionada con magicita. Valor 9, masa 0.07, PV máx. 150.",
+      "body": "## Resumen\n\nEl tejido de maná es tela fusionada con magicita e imbuida meticulosamente con símbolos arcanos. Hereda muchas de las propiedades físicas de la tela, pero adquiere además una respuesta reactiva a la fuerza física. Lo que hace única a esta tela es su capacidad de actuar como conductor de maná que potencia los efectos de los encantamientos y concede de forma natural protección contra la magia de luz y oscuridad.\n\nExtremadamente difícil y agotador de crear, solo un mago con talento y conocimientos puede fabricar este material.\n\n## Estadísticas base\n\n| Estadística | Valor |\n| --- | --- |\n| **DefName** | `TM_Manaweave` |\n| **Categoría** | Recurso / Material |\n| **Valor de mercado** | `9` |\n| **Masa** | `0.07` |\n| **Puntos de golpe máx.** | `150` |\n\n## Fabricación\n\n- **Receta:** `TM_MakeManaweave`\n- **Ingredientes:** 25× `RawMagicyte`, 25× `Cloth`\n- **Resultado:** 25× `TM_Manaweave`\n- **Trabajo:** `6000`\n- **Habilidad:** `Intellectual 4`\n- La velocidad depende de `WorkSpeedGlobal`. También se obtiene mediante comercio o misiones.\n\n## Ver también\n\nFabricación y producción (`RWoM/Systems/Crafting_and_Production`) · Equipo y objetos\n"
+    },
+    "tr": {
+      "title": "Manadokuma",
+      "snippet": "Manadokuma (TM_Manaweave): majisit işlenmiş kumaş. Değer 9, kütle 0.07, maks. dayanıklılık 150.",
+      "body": "## Genel Bakış\n\nManadokuma, majisitle kaynaştırılmış ve arkana sembolleriyle işlenmiş bir kumaştır. Sıradan kumaşın birçok özelliğini korur ancak fiziksel etkiye daha iyi tepki verir ve manayı mükemmel iletir. Bu sayede manadokuma büyüleri güçlendirir ve hem aydınlık hem de karanlık büyüye karşı koruma sağlar.\n\nBöyle bir malzemeyi üretmek son derece zordur: bunu yalnızca gerçekten yetenekli ve deneyimli bir büyücü başarabilir.\n\n## Temel İstatistikler\n\n| Özellik | Değer |\n| --- | --- |\n| **DefName** | `TM_Manaweave` |\n| **Kategori** | Kaynak / Malzeme |\n| **Piyasa değeri** | `9` |\n| **Kütle** | `0.07` |\n| **Maks. dayanıklılık** | `150` |\n\n## Üretim\n\n- **Tarif:** `TM_MakeManaweave`\n- **Malzemeler:** 25× `RawMagicyte`, 25× `Cloth`\n- **Çıktı:** 25× `TM_Manaweave`\n- **İş miktarı:** `6000`\n- **Yetenek:** `Intellectual 4`\n- İş hızı `WorkSpeedGlobal` değerine bağlıdır. Ticaret ve görevlerden de edinilebilir.\n\n## Ayrıca bakınız\n\nÜretim ve Zanaat (`RWoM/Systems/Crafting_and_Production`) · Ekipman ve Eşyalar\n"
+    },
+    "uk": {
+      "title": "Манаткань",
+      "snippet": "Манаткань (TM_Manaweave): тканина, просочена магіцитом. Ціна 9, маса 0.07, міцність 150.",
+      "body": "## Огляд\n\nМанаткань - це тканина, яка була сплавлена з магіцитом і ретельно просочена таємними символами. Манаткань успадковує багато фізичних властивостей тканини, але набуває додаткової реактивної реакції на фізичну силу. Що робить тканину унікальною, так це її здатність діяти як провідник мани, який посилює дію чар і, природно, дає захист від світлої і темної магії.\n\nНадзвичайно важко створювати, тільки талановитий і знаючий маг може зробити цей матеріал.\n\n## Базові характеристики\n\n| Параметр | Значення |\n| --- | --- |\n| **DefName** | `TM_Manaweave` |\n| **Категорія** | Ресурс / Матеріал |\n| **Ринкова вартість** | `9` |\n| **Маса** | `0.07` |\n| **Макс. міцність** | `150` |\n\n## Виготовлення\n\n- **Рецепт:** `TM_MakeManaweave`\n- **Інгредієнти:** 25× `RawMagicyte`, 25× `Cloth`\n- **Вихід:** 25× `TM_Manaweave`\n- **Трудовитрати:** `6000`\n- **Навичка:** `Intellectual 4`\n- Швидкість залежить від `WorkSpeedGlobal`. Також можна отримати через торгівлю чи завдання.\n\n## Див. також\n\nВиробництво і крафт (`RWoM/Systems/Crafting_and_Production`) · Спорядження та предмети\n"
+    }
+  }
+}

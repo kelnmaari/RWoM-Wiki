@@ -1,0 +1,66 @@
+{
+  "id": "Addons/RWOM-Aether-Voyages/RWoM_Aether_Voyages_Content",
+  "section": "Addons",
+  "sidebarOrder": 50,
+  "sources": [
+    {
+      "label": "RWOM-Aether-Voyages/About/About.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Voyages/blob/main/About/About.xml"
+    },
+    {
+      "label": "RWOM-Aether-Voyages/v1.7/Defs/AetherVoyages_Defs.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Voyages/blob/main/v1.7/Defs/AetherVoyages_Defs.xml"
+    },
+    {
+      "label": "RWOM-Aether-Voyages/Source/TorannMagic.AetherVoyages/AetherVoyages.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Voyages/blob/main/Source/TorannMagic.AetherVoyages/AetherVoyages.cs"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "RWoM: Aether Voyages Content",
+      "snippet": "Complete catalog of the 2 Aether Voyages buildings: Astral Direction Finder and Field Mana Beacon.",
+      "body": "## Buildings (2)\n\n{| class=\"wikitable sortable\"\n! Icon !! Name !! DefName !! Size !! Cost !! Power !! Research !! Description\n|-\n| [[File:AV_Bld_TM_AV_AstralDirectionFinder.png|40px|center]] || **Astral Direction Finder** || `TM_AV_AstralDirectionFinder` || (2,2) || 50 BlocksMarble, 50 Steel, 2 TM_ManaCrystal_Pure || — || — || A stone-and-brass circular armillary compass tracking active planetary Aether fronts. Run a daily leyline survey to recover condensed mana crystals and occasionally discover Unknown Aspects (Metamagic) or Sealed Relics (Aether Relics).\n|-\n| [[File:AV_Bld_TM_AV_FieldManaBeacon.png|40px|center]] || **Field Mana Beacon** || `TM_AV_FieldManaBeacon` || (1,1) || 25 Steel, 20 RawMagicyte || — || — || A portable brass-and-crystal caravan lantern that gently stabilizes local Aether density and suppresses Wild Surge turbulence within 6.5 tiles.\n|}\n"
+    },
+    "ru": {
+      "title": "RWoM: Эфирные странствия — контент",
+      "snippet": "Полный каталог 2 построек дополнения Aether Voyages: Астральный пеленгатор и Полевой маяк маны.",
+      "body": "## Постройки (2)\n\n{| class=\"wikitable sortable\"\n! Иконка !! Название !! DefName !! Размер !! Стоимость !! Питание !! Исследование !! Описание\n|-\n| [[File:AV_Bld_TM_AV_AstralDirectionFinder.png|40px|center]] || **Астральный пеленгатор** || `TM_AV_AstralDirectionFinder` || (2,2) || 50 BlocksMarble, 50 Steel, 2 TM_ManaCrystal_Pure || — || — || Круглый армиллярный компас из камня и латуни, отслеживающий активные планетарные фронты эфира. Ежедневное обследование силовых линий приносит конденсированные кристаллы маны и иногда открывает Неизвестные аспекты (Metamagic) или Запечатанные реликвии (Aether Relics).\n|-\n| [[File:AV_Bld_TM_AV_FieldManaBeacon.png|40px|center]] || **Полевой маяк маны** || `TM_AV_FieldManaBeacon` || (1,1) || 25 Steel, 20 RawMagicyte || — || — || Переносной караванный фонарь из латуни и кристалла, мягко стабилизирующий плотность эфира и подавляющий турбулентность Дикого выброса в радиусе 6.5 клеток.\n|}\n"
+    },
+    "zh": {
+      "title": "RWoM：以太远航 — 内容",
+      "snippet": "Aether Voyages 的 2 种建筑目录：星界定向仪与野外魔力信标。",
+      "body": "## 建筑 (2)\n\n{| class=\"wikitable sortable\"\n! 图标 !! 名称 !! DefName !! 尺寸 !! 造价 !! 电力 !! 研究 !! 描述\n|-\n| [[File:AV_Bld_TM_AV_AstralDirectionFinder.png|40px|center]] || **星界定向仪** || `TM_AV_AstralDirectionFinder` || (2,2) || 50 BlocksMarble, 50 Steel, 2 TM_ManaCrystal_Pure || — || — || 追踪活跃行星以太锋面的石制黄铜浑天仪罗盘。执行每日灵脉勘测可回收凝缩魔力水晶，并偶尔发现未知位面（Metamagic）或封印遗物（Aether Relics）。\n|-\n| [[File:AV_Bld_TM_AV_FieldManaBeacon.png|40px|center]] || **野外魔力信标** || `TM_AV_FieldManaBeacon` || (1,1) || 25 Steel, 20 RawMagicyte || — || — || 便携式黄铜水晶商队提灯，可在 6.5 格半径内温和稳定局部以太密度并抑制狂涌乱流。\n|}\n"
+    },
+    "ja": {
+      "title": "RWoM：エーテル航海 — コンテンツ",
+      "snippet": "Aether Voyages の2つの建築物：星界方位盤と携帯マナビーコン。",
+      "body": "## 建築物 (2)\n\n{| class=\"wikitable sortable\"\n! アイコン !! 名称 !! DefName !! サイズ !! コスト !! 電力 !! 研究 !! 説明\n|-\n| [[File:AV_Bld_TM_AV_AstralDirectionFinder.png|40px|center]] || **星界方位盤** || `TM_AV_AstralDirectionFinder` || (2,2) || 50 BlocksMarble, 50 Steel, 2 TM_ManaCrystal_Pure || — || — || 惑星のエーテル前線を追跡する石と真鍮の環状渾天儀コンパス。毎日のレイライン調査で凝縮マナ結晶を回収し、時折「未知のアスペクト」（Metamagic）や「封印された遺物」（Aether Relics）を発見します。\n|-\n| [[File:AV_Bld_TM_AV_FieldManaBeacon.png|40px|center]] || **携帯マナビーコン** || `TM_AV_FieldManaBeacon` || (1,1) || 25 Steel, 20 RawMagicyte || — || — || 6.5マス以内の局所エーテル密度を穏やかに安定させ、暴走サージの乱流を抑える携帯用の真鍮・結晶ランタン。\n|}\n"
+    },
+    "pt": {
+      "title": "RWoM: Viagens Etéreas — Conteúdo",
+      "snippet": "Catálogo dos 2 edifícios de Aether Voyages: Localizador Astral e Farol de Mana de Campo.",
+      "body": "## Edifícios (2)\n\n{| class=\"wikitable sortable\"\n! Ícone !! Nome !! DefName !! Tamanho !! Custo !! Energia !! Pesquisa !! Descrição\n|-\n| [[File:AV_Bld_TM_AV_AstralDirectionFinder.png|40px|center]] || **Localizador Astral** || `TM_AV_AstralDirectionFinder` || (2,2) || 50 BlocksMarble, 50 Steel, 2 TM_ManaCrystal_Pure || — || — || Uma bússola armilar circular de pedra e latão que acompanha frentes planetárias ativas de Éter. Efetua uma sondagem diária de linhas ley para recuperar cristais de mana condensados e ocasionalmente descobrir Aspetos Desconhecidos (Metamagic) ou Relíquias Seladas (Aether Relics).\n|-\n| [[File:AV_Bld_TM_AV_FieldManaBeacon.png|40px|center]] || **Farol de Mana de Campo** || `TM_AV_FieldManaBeacon` || (1,1) || 25 Steel, 20 RawMagicyte || — || — || Uma lanterna portátil de caravana em latão e cristal que estabiliza suavemente a densidade local de Éter e suprime a turbulência de Surto Selvagem num raio de 6.5 células.\n|}\n"
+    },
+    "pt-BR": {
+      "title": "RWoM: Viagens Etéreas — Conteúdo",
+      "snippet": "Catálogo das 2 construções de Aether Voyages: Localizador Astral e Farol de Mana de Campo.",
+      "body": "## Construções (2)\n\n{| class=\"wikitable sortable\"\n! Ícone !! Nome !! DefName !! Tamanho !! Custo !! Energia !! Pesquisa !! Descrição\n|-\n| [[File:AV_Bld_TM_AV_AstralDirectionFinder.png|40px|center]] || **Localizador Astral** || `TM_AV_AstralDirectionFinder` || (2,2) || 50 BlocksMarble, 50 Steel, 2 TM_ManaCrystal_Pure || — || — || Uma bússola armilar circular de pedra e latão que rastreia frentes planetárias ativas de Éter. Faça uma sondagem diária de linhas ley para recuperar cristais de mana condensados e ocasionalmente descobrir Aspectos Desconhecidos (Metamagic) ou Relíquias Seladas (Aether Relics).\n|-\n| [[File:AV_Bld_TM_AV_FieldManaBeacon.png|40px|center]] || **Farol de Mana de Campo** || `TM_AV_FieldManaBeacon` || (1,1) || 25 Steel, 20 RawMagicyte || — || — || Uma lanterna portátil de caravana em latão e cristal que estabiliza suavemente a densidade local de Éter e suprime a turbulência de Surto Selvagem dentro de 6.5 células.\n|}\n"
+    },
+    "es": {
+      "title": "RWoM: Viajes Etéreos — Contenido",
+      "snippet": "Catálogo de los 2 edificios de Aether Voyages: Localizador Astral y Baliza de Maná de Campo.",
+      "body": "## Edificios (2)\n\n{| class=\"wikitable sortable\"\n! Icono !! Nombre !! DefName !! Tamaño !! Coste !! Energía !! Investigación !! Descripción\n|-\n| [[File:AV_Bld_TM_AV_AstralDirectionFinder.png|40px|center]] || **Localizador Astral** || `TM_AV_AstralDirectionFinder` || (2,2) || 50 BlocksMarble, 50 Steel, 2 TM_ManaCrystal_Pure || — || — || Una brújula armilar circular de piedra y latón que rastrea los frentes planetarios activos de Éter. Realiza un estudio diario de líneas ley para recuperar cristales de maná condensados y, ocasionalmente, descubrir Aspectos Desconocidos (Metamagic) o Reliquias Selladas (Aether Relics).\n|-\n| [[File:AV_Bld_TM_AV_FieldManaBeacon.png|40px|center]] || **Baliza de Maná de Campo** || `TM_AV_FieldManaBeacon` || (1,1) || 25 Steel, 20 RawMagicyte || — || — || Una linterna portátil de caravana de latón y cristal que estabiliza suavemente la densidad local de Éter y suprime la turbulencia de Oleada Salvaje en un radio de 6.5 casillas.\n|}\n"
+    },
+    "tr": {
+      "title": "RWoM: Eter Yolculukları — İçerik",
+      "snippet": "Aether Voyages'ın 2 yapısı: Astral Yön Bulucu ve Saha Mana Feneri.",
+      "body": "## Yapılar (2)\n\n{| class=\"wikitable sortable\"\n! Simge !! Ad !! DefName !! Boyut !! Maliyet !! Güç !! Araştırma !! Açıklama\n|-\n| [[File:AV_Bld_TM_AV_AstralDirectionFinder.png|40px|center]] || **Astral Yön Bulucu** || `TM_AV_AstralDirectionFinder` || (2,2) || 50 BlocksMarble, 50 Steel, 2 TM_ManaCrystal_Pure || — || — || Aktif gezegensel Eter cephelerini izleyen taş ve pirinçten dairesel bir halkalı pusula. Yoğunlaşmış mana kristalleri toplamak ve zaman zaman Bilinmeyen Veçheler (Metamagic) veya Mühürlü Emanetler (Aether Relics) keşfetmek için günlük ley hattı taraması yapın.\n|-\n| [[File:AV_Bld_TM_AV_FieldManaBeacon.png|40px|center]] || **Saha Mana Feneri** || `TM_AV_FieldManaBeacon` || (1,1) || 25 Steel, 20 RawMagicyte || — || — || 6.5 kare içinde yerel Eter yoğunluğunu nazikçe sabitleyen ve Vahşi Dalga türbülansını bastıran taşınabilir pirinç ve kristal kervan feneri.\n|}\n"
+    },
+    "uk": {
+      "title": "RWoM: Ефірні мандри — контент",
+      "snippet": "Повний каталог 2 споруд доповнення Aether Voyages: Астральний пеленгатор і Польовий маяк мани.",
+      "body": "## Споруди (2)\n\n{| class=\"wikitable sortable\"\n! Іконка !! Назва !! DefName !! Розмір !! Вартість !! Живлення !! Дослідження !! Опис\n|-\n| [[File:AV_Bld_TM_AV_AstralDirectionFinder.png|40px|center]] || **Астральний пеленгатор** || `TM_AV_AstralDirectionFinder` || (2,2) || 50 BlocksMarble, 50 Steel, 2 TM_ManaCrystal_Pure || — || — || Круглий армілярний компас із каменю та латуні, що відстежує активні планетарні фронти ефіру. Щоденне обстеження силових ліній приносить конденсовані кристали мани й іноді відкриває Невідомі аспекти (Metamagic) або Запечатані реліквії (Aether Relics).\n|-\n| [[File:AV_Bld_TM_AV_FieldManaBeacon.png|40px|center]] || **Польовий маяк мани** || `TM_AV_FieldManaBeacon` || (1,1) || 25 Steel, 20 RawMagicyte || — || — || Переносний караванний ліхтар із латуні та кристала, який м'яко стабілізує щільність ефіру та пригнічує турбулентність Дикого сплеску в радіусі 6.5 клітин.\n|}\n"
+    }
+  }
+}

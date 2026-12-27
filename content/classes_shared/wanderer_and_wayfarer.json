@@ -1,0 +1,70 @@
+{
+  "id": "RWoM/Classes/Shared_and_Utility/Wanderer_and_Wayfarer",
+  "section": "Classes",
+  "sidebarOrder": 14,
+  "sources": [
+    {
+      "label": "RWoM/v1.7/Defs/AbilityDefs/Abilities_TMagic_Wanderer.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/AbilityDefs/Abilities_TMagic_Wanderer.xml"
+    },
+    {
+      "label": "RWoM/v1.7/Defs/AbilityDefs/Abilities_TMagic_Wayfarer.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/AbilityDefs/Abilities_TMagic_Wayfarer.xml"
+    },
+    {
+      "label": "RWoM/RimWorldOfMagic/RimWorldOfMagic/ClassProgression/WandererLessons.cs",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/RimWorldOfMagic/RimWorldOfMagic/ClassProgression/WandererLessons.cs"
+    },
+    {
+      "label": "RWoM/RimWorldOfMagic/RimWorldOfMagic/ClassProgression/MulticlassSystem.cs",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/RimWorldOfMagic/RimWorldOfMagic/ClassProgression/MulticlassSystem.cs"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Wanderer & Wayfarer",
+      "snippet": "Flexible starting classes investing in universal progression branches and multiclassing.",
+      "body": "**Wanderer** (martial/stamina) and **Wayfarer** (arcane/mana) are flexible starting classes that invest in universal progression branches:\n* **Versatility & Power** (and **Survival & Lethality**) automatically strengthen affected spells/skills alongside direct spell rank upgrades (e.g., Teleport, Heal, Summon Minion).\n* Pure opposite-domain custom classes can also be paired under multiclass rules (introduced in `1.7.2.124`, e.g., ''Starseeker + Aspirant'').\n\nSee individual pages: [[Wanderer|Wanderer]] · [[Wayfarer|Wayfarer]] · [[Class Progression|Class Progression]]"
+    },
+    "ru": {
+      "title": "Странник и Путник",
+      "snippet": "Гибкие стартовые классы с универсальными ветками прогрессии и правилами мультикласса.",
+      "body": "**Странник (Wanderer)** (боевой/выносливость) и **Путник (Wayfarer)** (магический/мана) — гибкие стартовые классы, вкладывающие очки в универсальные ветки прогрессии:\n* **Универсальность и мощь** (и **Выживание и смертоносность**) автоматически усиливают затронутые заклинания и навыки наряду с прямым повышением рангов (например, Телепорт, Исцеление, Призыв миньона).\n* Чистые пользовательские классы из противоположных доменов также можно сочетать по правилам мультикласса (добавлено в `1.7.2.124`, например ''Starseeker + Aspirant'').\n\nСм. отдельные страницы: [[Wanderer|Странник]] · [[Wayfarer|Путник]] · [[Class Progression|Прогрессия классов]]"
+    },
+    "zh": {
+      "title": "流浪者与旅法师",
+      "snippet": "可投入通用进阶分支并支持多职业搭配的灵活起始职业。",
+      "body": "**流浪者（Wanderer）**（武技/耐力）和 **旅法师（Wayfarer）**（奥术/法力）是可投入通用进阶分支的灵活起始职业：\n* **多才多艺与力量**（以及 **生存与致命性**）会在直接提升法术等级的同时，自动强化受影响的法术与技能（如传送、治疗、召唤仆从）。\n* 来自相反领域的纯自定义职业也可按照多职业规则配对（`1.7.2.124` 引入，例如 ''Starseeker + Aspirant''）。\n\n参见单独页面：[[Wanderer|流浪者]] · [[Wayfarer|旅法师]] · [[Class Progression|职业进阶]]"
+    },
+    "ja": {
+      "title": "ワンダラーとウェイファーラー",
+      "snippet": "汎用進行ツリーとマルチクラスに対応する柔軟な初期クラス。",
+      "body": "**ワンダラー（Wanderer）**（武技／スタミナ）と **ウェイファーラー（Wayfarer）**（秘術／マナ）は、汎用進行ブランチへ投資できる柔軟な初期クラスです：\n* **汎用性と威力**（および **生存と致死性**）は、直接の呪文ランク強化（テレポート、ヒール、ミニオン召喚など）と並行して対象スキルを自動的に強化します。\n* 相反する領域の純カスタムクラス同士もマルチクラス規則で組み合わせ可能です（`1.7.2.124` 導入、例：''Starseeker + Aspirant''）。\n\n個別ページ：[[Wanderer|ワンダラー]] · [[Wayfarer|ウェイファーラー]] · [[Class Progression|クラス進行]]"
+    },
+    "pt": {
+      "title": "Andarilho e Viajante",
+      "snippet": "Classes iniciais flexíveis com ramos de progressão universais e multiclasse.",
+      "body": "**Andarilho (Wanderer)** (marcial/vigor) e **Viajante (Wayfarer)** (arcano/mana) são classes iniciais flexíveis que investem em ramos de progressão universais:\n* **Versatilidade e Poder** (e **Sobrevivência e Letalidade**) fortalecem automaticamente os feitiços e perícias afetados em conjunto com melhorias diretas de nível (p. ex., Teletransporte, Cura, Invocar Lacaio).\n* Classes personalizadas puras de domínios opostos também podem ser combinadas segundo as regras de multiclasse (introduzidas em `1.7.2.124`, p. ex., ''Starseeker + Aspirant'').\n\nVer páginas individuais: [[Wanderer|Andarilho]] · [[Wayfarer|Viajante]] · [[Class Progression|Progressão de Classe]]"
+    },
+    "pt-BR": {
+      "title": "Andarilho e Viajante",
+      "snippet": "Classes iniciais flexíveis com ramos de progressão universais e multiclasse.",
+      "body": "**Andarilho (Wanderer)** (marcial/vigor) e **Viajante (Wayfarer)** (arcano/mana) são classes iniciais flexíveis que investem em ramos de progressão universais:\n* **Versatilidade e Poder** (e **Sobrevivência e Letalidade**) fortalecem automaticamente os feitiços e perícias afetados junto com melhorias diretas de nível (por exemplo, Teletransporte, Cura, Invocar Lacaio).\n* Classes personalizadas puras de domínios opostos também podem ser combinadas pelas regras de multiclasse (introduzidas em `1.7.2.124`, por exemplo ''Starseeker + Aspirant'').\n\nVeja as páginas individuais: [[Wanderer|Andarilho]] · [[Wayfarer|Viajante]] · [[Class Progression|Progressão de Classe]]"
+    },
+    "es": {
+      "title": "Vagabundo y Caminante",
+      "snippet": "Clases iniciales flexibles con ramas de progresión universales y multiclase.",
+      "body": "**Vagabundo (Wanderer)** (marcial/aguante) y **Caminante (Wayfarer)** (arcano/maná) son clases iniciales flexibles que invierten en ramas de progresión universales:\n* **Versatilidad y Poder** (y **Supervivencia y Letalidad**) fortalecen automáticamente los conjuros y habilidades afectados junto con las mejoras directas de rango (p. ej., Teletransporte, Curación, Invocar Esbirro).\n* Las clases personalizadas puras de dominios opuestos también pueden emparejarse bajo las reglas de multiclase (introducidas en `1.7.2.124`, p. ej., ''Starseeker + Aspirant'').\n\nVer páginas individuales: [[Wanderer|Vagabundo]] · [[Wayfarer|Caminante]] · [[Class Progression|Progresión de Clase]]"
+    },
+    "tr": {
+      "title": "Gezgin ve Yolcu",
+      "snippet": "Evrensel ilerleme dallarına yatırım yapan ve çoklu sınıf destekleyen esnek başlangıç sınıfları.",
+      "body": "**Gezgin (Wanderer)** (dövüş/dayanıklılık) ve **Yolcu (Wayfarer)** (büyü/mana), evrensel ilerleme dallarına yatırım yapan esnek başlangıç sınıflarıdır:\n* **Çok Yönlülük ve Güç** (ve **Hayatta Kalma ve Ölümcüllük**), doğrudan büyü kademesi yükseltmelerinin (örn. Işınlanma, İyileştirme, Hizmetkâr Çağırma) yanı sıra etkilenen büyü ve yetenekleri otomatik olarak güçlendirir.\n* Karşıt alanlardaki saf özel sınıflar da çoklu sınıf kuralları kapsamında eşleştirilebilir (`1.7.2.124` ile eklendi, örn. ''Starseeker + Aspirant'').\n\nİlgili sayfalar: [[Wanderer|Gezgin]] · [[Wayfarer|Yolcu]] · [[Class Progression|Sınıf İlerlemesi]]"
+    },
+    "uk": {
+      "title": "Мандрівник і Подорожній",
+      "snippet": "Гнучкі стартові класи з універсальними гілками прогресії та правилами мультикласу.",
+      "body": "**Мандрівник (Wanderer)** (бойовий/витривалість) та **Подорожній (Wayfarer)** (магічний/мана) — гнучкі стартові класи, що вкладають очки в універсальні гілки прогресії:\n* **Універсальність і міць** (та **Виживання і смертоносність**) автоматично посилюють зачеплені закляття та навички поряд із прямим підвищенням рангів (наприклад, Телепорт, Зцілення, Виклик міньйона).\n* Чисті користувацькі класи з протилежних доменів також можна поєднувати за правилами мультикласу (додано в `1.7.2.124`, наприклад ''Starseeker + Aspirant'').\n\nДив. окремі сторінки: [[Wanderer|Мандрівник]] · [[Wayfarer|Подорожній]] · [[Class Progression|Прогресія класів]]"
+    }
+  }
+}

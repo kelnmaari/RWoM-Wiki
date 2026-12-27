@@ -1,0 +1,334 @@
+{
+  "TM_ShadowBolt": {
+    "label": "Shadow Bolt",
+    "description": "Launches a Shadow Bolt. Any creature caught in its path is touched by the shadow. Upon impact, Shadow energy is released in a violent wave of darkness.\n \nCast time: 2s\nCooldown : 20s\nRange: 40"
+  },
+  "TM_Dominate": {
+    "label": "Dominate",
+    "description": "Command the shadow to envelope your enemies in a living nightmare that will surround them in their greatest fears. Nearby enemies close enough to witness the fear in a dominated pawn may also succumb to fear and allow the shadow to dominate their own mind.\n \nWarlocks and Succubi dominate their foes in different ways. Warlocks will attempt to break the mind of their enemies, while a succubus will reduce the physical prowess of their victims."
+  },
+  "TM_Attraction": {
+    "label": "Attraction",
+    "description": "Creates a large shadow well that draws all nearby pawns into its center. Shadows will cling to any creature affected by Attraction, drastically reducing their movement speed for a short time.\n\nCast time: 3s\nRange: 40\nCooldown: 60"
+  },
+  "TM_Repulsion": {
+    "label": "Repulsion",
+    "description": "The Warlock generates a burst of energy at a target cell with enough force to launch nearby creatures away from the center.\n\nCast time: 1s\nRange: 40\nCooldown: 30s\nRadius: 5"
+  },
+  "TM_Scorn": {
+    "label": "Scorn",
+    "description": "The succubus uses her demonic powers to partially transform into a winged demon, launching herself towards a distant location to crush her foes in a torrent of dark fury.\n \nA succubus will retain her partial demon form for a short period after using this ability, granting her improved physical capacities and a damage shield."
+  },
+  "TM_PsychicShock": {
+    "label": "Psychic Shock",
+    "description": "The Warlock removes all mental barriers and projects a powerful wave of psychic energy. Any pawns caught in the wave will be bombarded by psychic power and will briefly be subjected to the will of the Warlock. \n \nThe Warlock who will use the minds of others to propagate the psychic wave. The Warlock will also attempt to destroy the mind of any enemy touched by psychic energy. Being subjected to this mental assault will disorient pawns for a short period and may even disorient the warlock if he is affected by reflected psychic energy. Psychic Shock receives a bonus based on the psychic sensitivity of the warlock and may fail to affect pawns with reduced psychic sensitivity."
+  },
+  "TM_SummonDemon": {
+    "label": "Summon Demon",
+    "description": "Manifest true demonic power through the manipulation of both physical and mental soul bonds. This dark power exacts a heavy toll and its use should only be considered under dire circumstances.\n \nThe summoning is initiated when a Succubus anchors the physical offering and is completed when a Warlock finalizes the terms of the demonic contract."
+  },
+  "TM_Poison": {
+    "label": "Poison",
+    "description": "Fast acting toxin that works its way into the targets bloodstream. The more a target moves, the more lethal the poison becomes. Poison is ineffective against mechanoids."
+  },
+  "TM_SootheAnimal": {
+    "label": "Beguile Animal",
+    "description": "Using mastery over nature, the druid can overwhelm the emotional state of animals. This ability is dual purposed - if the animal is in a calm state, it will incite the beast into a manhunter rage; if the animal is already enraged, it will pacify the beast. Will not work on animals that belong to a faction.\n \nRange: 65\nRecharge: 80s\nMax Targets: 4\nAoE Size: 7"
+  },
+  "TM_Regenerate": {
+    "label": "Regenerate",
+    "description": "Regeneration acts as a natural curative over time and will restore even grievous wounds with continued application. Base regeneration restores 4 health to 1 wound every 5 seconds. Only cures physical injuries and will not restore or heal destroyed body parts."
+  },
+  "TM_CureDisease": {
+    "label": "Cure Disease",
+    "description": "Potential to cure most diseases and infections."
+  },
+  "TM_RegrowLimb": {
+    "label": "Regrowth",
+    "description": "Creates the Seed of Life required to regrow body parts. Regrowth surgeries will only appear as an option when all components of regrowth are within resource zones: 1x Seed of Life , mana potions, and medicine, then select the body part to regrow in the patient's surgery tab. Ensure this druid (or another with this spell) performs the surgery and the druid has 90 mana or more at the time the surgery is performed."
+  },
+  "TM_CallAnimalsSkill": {
+    "label": "Call Animals",
+    "description": "Calls a small group of wild animals to the caster's location."
+  },
+  "TM_Elemental_Icebolt": {
+    "label": "elemental icebolt",
+    "description": "Bolt of ice specially created to shatter into glass like shards upon impact, causing severe bleeding and damage in a small area."
+  },
+  "TM_Elemental_Firebolt": {
+    "label": "Firebolt",
+    "description": "Bolt of magic fire. Sets fire to the target."
+  },
+  "TM_Empathy": {
+    "label": "Empathy",
+    "description": "An empath has the ability to experience the emotions of those around them reverberate their emotions to better understand the feelings of others, or to convey their own emotions. These innate abilities have been augmented by arcane power, magnifying the effects of empathy. Pawns in proximity to the empath will occasionally experience the faded emotions of the empath, both good and bad. The more good emotions an empath is feeling, the more likely nearby pawns will gain positive empathic feelings. Mastery of empathic abilities can make it an effective mood management tool, but an untrained and stressed out empath can cause despair to an entire colony."
+  },
+  "TM_MindKiller": {
+    "label": "Mind Killer",
+    "description": "Releases an empathic wail that floods all nearby pawns with emotions. Reactions can vary, but most living organisms have difficulty dealing with the overwhelming surge of emotions. Can cause hostile pawns to go berserk. The higher an affected pawns mood, the more emotional energy is released. When untrained, this skill may affect nearby allies."
+  },
+  "TM_SuppressiveAura": {
+    "label": "Suppressive Aura",
+    "description": "Creates an aura around the empath that suppresses the emotions of other pawns, allowing them to feel only what the empath wishes them to feel. With training, the empath can allow positive emotions and suppress negative emotions. Side effects of the aura may cause transference of the emotions of the empath. Emotionally suppressed pawns will not experience mental breaks."
+  },
+  "TM_HarvestPassion": {
+    "label": "Harvest Passion",
+    "description": "Attempts to steal a work passion from the target pawn. The caster must sacrifice an active inspiration to activate this ability. Once all joy is removed from the target pawn, the effect attempts to transfer a passion to the caster. The joy of the caster is also consumed each iteration. If a passion is not transferred to the caster before their joy is depleted, then the ability ends. Both the caster and target will suffer shocking trauma while the effect is active. The passion harvested is always random."
+  },
+  "TM_IncitePassion": {
+    "label": "Incite Passion",
+    "description": "Transfers a work passion from the caster to a target. This ability is always successful. This ability cannot be used by slaves. The transferred passion can be selected by right clicking on the ability icon. A random passion is transferred if no passion is specified."
+  },
+  "TM_Symbiosis": {
+    "label": "Symbiosis",
+    "description": "Entwines the fate of the empath with the target. The empath will enter into a mentally vacant state, unable to control their own body as they project their will to reinforce the will of a target pawn. The empath will still maintain any pre-existing effects or aura's. The target will receive emotional fortitude and mental strength in return. The symbiote may experience physical after-effects of injuries taken by their host. If the host dies while the empath is a symbiote, the empath will also die. The symbiosis will end when the empath's mood expires and can be manually ended if the host and symbiote are in close proximity."
+  },
+  "TM_FadeEmotions": {
+    "label": "Fade Emotion",
+    "description": "Reduces mood of the empath and the target to rid the target of negative memories. After the first memory, each additional negative memory will consume 30 mood from the target to be removed. The effect ends with the target has less than 30 mood or no remaining negative memories. The first memory always consumes 30 mood from the target. This ability has no affect on situational mood modifiers."
+  },
+  "TM_EnchantedBody": {
+    "label": "Enchanted Body",
+    "description": "Grows extra limbs to improve manipulation and increases fighting speed. This enchantment tends to make the enchanter look quite horrifying and can alarm other pawns. This spell is sustained and reduces max mp by 20 and mana regeneration by 30%.\n \nUsing this ability while the enchantment is active will dispel the enchantment. Only one enchantment type may be active at a given time.\n\n*All Enchanted Body skills apply to Enchanted Aura"
+  },
+  "TM_EnchantedAura": {
+    "label": "Enchanted Aura",
+    "description": "Radiates a charming aura that disarms social barriers and improves social interaction and opinions. This spell is sustained and reduces max mp by 20 and mana regeneration by 30%.\n \nUsing this ability while the enchantment is active will dispel the enchantment. Only one enchantment type may be active at a given time."
+  },
+  "TM_Transmutate": {
+    "label": "Transmutate",
+    "description": "Transmutates one material into another material of equal or greater value. The amount of new material created from the old material is based on the value of the old material; some material will be consumed in the conversion process.\n\nThis ability only works on raw resources (silver, steel, furs, cloth, etc) and bricks by default, but can be upgraded to transmutate other material.\n\nCheck skill descriptions for additional details."
+  },
+  "TM_EnchanterStone": {
+    "label": "Enchanter's Stone",
+    "description": "Creates an artifact out of raw material and imbues it with magical properties. An enchanter can have as many artifacts as they wish, but each artifact reduces max MP by 20.\n \nThe benefits of the artifact are granted to the pawn that has the item equipped. Artifacts have unique equipment slots.\n\nThis ability is used on raw resources such as stone chunks, steel, or silver - see skill descriptions for a full list of resources that can be used to create an enchanter's stone."
+  },
+  "TM_DismissEnchanterStones": {
+    "label": "Dismiss Enchanter Stone",
+    "description": "Destroys the oldest enchanter's stone"
+  },
+  "TM_EnchantWeapon": {
+    "label": "Enchant Weapon",
+    "description": "Enchant a melee weapon equipped by a target pawn. Enchanted weapons gain elemental properties. \n\nFire enchantment deals additional burn damage and may set the target on fire\nIce enchantment reduces the efficiency of the struck bodypart\nLightning enchantment may stun the enemy.\nDark enchantment may blind the enemy.\n \nEnchanted weapons require an allotment of mana equal to the casting cost to sustain. The number of weapon enchantments is limited only by the enchanter mana capacity.\n\nThe enchantment will only remain active as long as the pawn holds the enchanted weapon. If it is dropped or swapped for another weapon, the enchantment will disperse. Weapon enchantments only affect melee weapons."
+  },
+  "TM_DispelEnchantWeapon": {
+    "label": "Dispel Weapon Enchantment",
+    "description": "Removes all weapon enchantments maintained by this enchanter."
+  },
+  "TM_Polymorph": {
+    "label": "Polymorph",
+    "description": "Transforms pawns in the target area into random beasts. The polymorphed creature will still retain enough of its original self to recognize, and be enraged by, its predicament. Allies can be controlled (drafted), but may still exhibit 'animal' behavior without a specific task.\n \nAllies may be polymorphed, but most will be upset by the altercation. Enchanters cannot use this method to polymorph themselves.\n\nUse of polymorph on a creature already affected by polymorph will end the existing polymorph enchantment. The polymorph enchantment is also broken if the polymorph creature dies. If a polymorph dies, the enchanted pawn will return to normal, but if a polymorphed enemy dies, the enchantment becomes permanent.\n\nThe polymorph enchantment masks all wounds until the polymorph effect ends. All wounds acquired while polymorphed vanish when the enchantment ends. \n\nMax targets: 4\nRadius: 3\nRange: 36\nCast time: 3s"
+  },
+  "TM_Shapeshift": {
+    "label": "Shapeshift",
+    "description": "Shapeshift into a random creature. The enchanter will retain their sense of self and will retain control of their actions. Damage suffered while shape shifted vanishes when the polymorph enchantment ends. The enchantment will also end if the polymorph is killed, but the enchanter will remain unharmed.\n \nShapeshifting is not without minor side effects; shapeshifting into an animal will cause the enchanter to inherit instincts and behavior of the animal, if they haven't been given specific instructions, they will wander or do other random tasks an animal would normally do."
+  },
+  "TM_ShapeshiftDW": {
+    "label": "Shapeshift: Dire Wolf",
+    "description": "Shapeshift into a dire wolf. The enchanter will retain their sense of self and remain in control of most of their actions. Damage suffered while shape shifted vanishes when the polymorph enchantment ends. The enchantment will also end if the polymorph is killed, but the enchanter will remain unharmed.\n \nShapeshifting is not without minor side effects; shapeshifting into an animal will cause the enchanter to inherit instincts and behavior of the animal, if they haven't been given specific instructions, they will wander or do other random tasks an animal would normally do.\n \nDire wolves are unique animals with a special connection to magic. While in dire wolf form, enchanters can exert small quantities of magic to allow the dire wolf to briefly phase in and out of reality."
+  },
+  "TM_Disguise": {
+    "label": "Deception",
+    "description": "The faceless manipulates light and motion to make their form appear meaningless to any observer; on a subconscious level, any observer will cognitively dismiss the faceless as an unimportant, harmless object, essentially making the faceless invisible.\n \nDisguise will not fool any pawn that already sees the faceless as a threat."
+  },
+  "TM_Mimic": {
+    "label": "Mimic",
+    "description": "The faceless copies a random ability from a mage or fighter. Only one ability may be stored at a time. The ability is retained after use; reusing Mimic will replace the stored ability."
+  },
+  "TM_Reversal": {
+    "label": "Reversal",
+    "description": "Reverses the kinetic energy of all melee and projectile attacks for a brief period. The faceless will take no damage from these attacks. Direct application and explosive attacks cannot be reversed."
+  },
+  "TM_Transpose": {
+    "label": "Transpose",
+    "description": "Swap places with a target pawn. The faceless and the target will be disoriented following transposition. The faceless will gain reversal for a short period.\nCast time: .8s\nRange: 40\nCooldown: 15"
+  },
+  "TM_Possess": {
+    "label": "Possess",
+    "description": "Like a puppet master, the faceless applies of the mind and body to cause extreme self-doubt on a target pawn - allowing them to control their target through mental suggestion and coercion. \n \nNearby enemies are unlikely to immediately detect the possession unless they see suspicious activity. If detected, neutral and friendly factions will consider aggressive actions from a possessed pawn as an act of hostility.\n\nOnly creatures with a human-like mind capable of self-doubt can be possessed."
+  },
+  "TM_MedicalSupply": {
+    "label": "Resupply",
+    "description": "Resupply the Field Medic's medical supplies.\n\nThe Field Medic will use one item from target stockpile and convert it into personal medical supplies he can use to fuel his abilities.\n\nThe amount of supply gained is equal to 20 times the medical potency of the item squared:\nmedicine - 20 medical supplies\nherbal medicine - 4.9 medical supplies\nglitterworld medicine - 51.2 medical supplies\n\nThe Field Medic can train to convert his equipment back into common medicine"
+  },
+  "TM_Emergency": {
+    "label": "Emergency",
+    "description": "The Field Medic rushes to aid their patients.\n\nThe Field Medic gains increased base movement speed, tending speed and tending quality as well as reduced pain for a 30 seconds."
+  },
+  "TM_Medigel": {
+    "label": "Medigel",
+    "description": "Applies a healing gel to the wounds of a target that speeds recovery and fights infection. Wounds will be healed slowly over time. Medigel slightly reduces the pain of wounds."
+  },
+  "TM_CombatDrugs": {
+    "label": "Combat Drugs",
+    "description": "Gives combat drugs to an ally\n\nThe Field Medic throws a syringe of improvised combat drugs to an ally.\nThe effects are always positive but may vary."
+  },
+  "TM_RayofHope": {
+    "label": "Inner Fire",
+    "description": "Creates an aura of warmth around the caster that periodically reinforces the spirit of an ally.\n \nInner Fire: Arcane augmentation that kindles an inner fire, increasing a pawn's endurance and resistances.\n \nApplication Frequency: 80-90s \nDuration: 200-223s\nRest and hunger needs: -10%\nNatural healing: +20%\nMental break resistance: +3%\nCold resistance: +6c\n\nRequires 40 mana to maintain and reduces mana regeneration by 30%; cast again to deactivate. The caster gains xp each time an ally is buffed."
+  },
+  "TM_Firebolt": {
+    "label": "Firebolt",
+    "description": "Launches a bolt of super-heated magma that damages and can set fire to the target."
+  },
+  "TM_Fireball": {
+    "label": "Fireball",
+    "description": "Throws a massive, slow moving fireball. Wreaks havoc and creates a fiery explosion at the target area."
+  },
+  "TM_Fireclaw": {
+    "label": "Fireclaw",
+    "description": "Create streaming tendrils of fire that rake across your enemies, leaving destruction and fire in its wake."
+  },
+  "TM_Firestorm": {
+    "label": "Firestorm",
+    "description": "Calls forth the full fury of elemental fire in a meteor storm of death and destruction."
+  },
+  "TM_Stoneskin": {
+    "label": "Stoneskin",
+    "description": "Applies stoneskin to the target pawn. Each charge of stoneskin absorbs a single attack, regardless of how powerful, or weak, the attack is. Stoneskin is an unsubstantial defense, meaning the defensive measures it employs are not physical and will not interfere with the combat capabilities of its ward.\n \nStoneskin requires a constant reserve of mana to maintain, each application will reduce the casters maximum mana by 15. The caster can only maintain a limited number of stoneskin instances regardless of how much mana the caster has available.\n\nApplying stoneskin to a target that already has stoneskin will remove all charges of stoneskin on the target and dissipate the spell (returning mana reserves back to the caster)."
+  },
+  "TM_DispelStoneskin": {
+    "label": "Dispel Stoneskin",
+    "description": "Dispels all instances of stoneskin maintained by this pawn."
+  },
+  "TM_Encase": {
+    "label": "Encase",
+    "description": "Encloses a target area in a ring of stone, effective at isolating sections of the battlefield.\n\nRadius: 3\nRange: 50\nCast time: 1.5s"
+  },
+  "TM_EarthSprites": {
+    "label": "Earth Sprites",
+    "description": "Calls forth earth sprites to transform the terrain. Sprites appear as flecks of light and can easily be missed by the inattentive, but they are diligent workers capable of breaking rock or stone down into its base component or increase the richness and fertility of soil. \n \nOnce summoned, they will continue to work on the terrain, even moving to nearby area's, until dismissed by the geomancer. Earth sprites only understand basic instructions and will move randomly to a new area to continue their work; if no nearby area needs work, the summoning will end. If earth sprites are summoned into an area named \"earth sprites\" then they will only move to nearby cells within this area.\n\nIn exchange for their efforts, earth sprites expect a steady and substantial supply of mana. If the geomancer fails to meet this request, the earth sprites will fade away. Each geomancer can only request the help of a single earth sprite, regardless of how much mana they have."
+  },
+  "TM_DismissEarthSprites": {
+    "label": "Dismiss Earth Sprites",
+    "description": "Dismisses a active earth sprite."
+  },
+  "TM_EarthernHammer": {
+    "label": "Earthern Hammer",
+    "description": "The geomancer manipulates the laws of gravity to catapult massive stones from the surrounding earth. The amount of gravitational energy reversed is finite; nearby surface stones require minimal energy while subterranean stones require significantly more.\n \nThe first, and every third stone after, will always be subterranean unless there is insufficient gravitational energy in which case the geomancer will attempt to use the remaining energy throwing nearby stones. The extreme shift in gravity will temporarily disorient the geomancer."
+  },
+  "TM_Sentinel": {
+    "label": "Sentinel",
+    "description": "Creates a stone sentinel to defend an area. Sentinels will remain dormant until an enemy is within range, then they will break free of their stone prison to defend their terrain.\n \nUsing this ability on a dormant sentinel will dismiss the sentinel. Each sentinel reduces max MP by 20.\n\n*Aesthetic note: sentinels will always face away from the caster."
+  },
+  "TM_ShatterSentinel": {
+    "label": "Shatter Sentinel",
+    "description": "All sentinels maintained by this pawn are shattered in a violent eruption."
+  },
+  "TM_Meteor": {
+    "label": "Meteor",
+    "description": "Collects rock, dust, and debris from the atmosphere and space and forms it into a meteorite. The geomancer directs its descent to bury a target location.\n \nThe core of the meteorite is always composed of valuable material.\n\nRadius: 2\nCast time: 5s"
+  },
+  "TM_Sprint": {
+    "label": "Sprint",
+    "description": "Activates or deactivates the sustained combat skill Sprint - greatly increases movement speed but causes exhaustion. Requires 30 Stamina to sustain and reduces stamina regen by 20%."
+  },
+  "TM_Fortitude": {
+    "label": "Fortitude",
+    "description": "Mitigates a set amount of damage each hit.\nBase mitigation: 5"
+  },
+  "TM_Grapple": {
+    "label": "Grapple",
+    "description": "Forcefully hooks and yanks an opponent to the Gladiator, followed by a violent leg sweep, knocking the opponent down.\n \nCasting time: 1s\nRange: 15"
+  },
+  "TM_Cleave": {
+    "label": "Cleave",
+    "description": "Executes a powerful, sweeping blow that can strike multiple enemies adjacent to the target. As long as the gladiator has enough stamina, this ability works automatically whenever the gladiator performs a melee attack. Cleave chance is calculated from weapon mass - heavier weapons are more likely to cleave."
+  },
+  "TM_Whirlwind": {
+    "label": "Whirlwind",
+    "description": "The Gladiator launches into a frenzied attack, dancing forward in a furious whirlwind of steel and death."
+  },
+  "TM_Golemancy": {
+    "label": "Golemancy",
+    "description": "Golemancy is the art of infusing magical energy into an object through the use of runes or markings that create a link to the caster. This energy link is commonly used for to achieve the purpose of object animation, energy conversion, or information gathering.\n\nBoth the golem and golemancer gain a boost to their capabilities when paired. A golem may only be assigned to one pawn, but multiple golems may be assigned to a single pawn. Golemancy benefits only apply to an assigned golem.\n\nGolems may be crafted from their respective workbenches after the appropriate research is complete. Check the research tab for each golem type and their corresponding workbench."
+  },
+  "TM_RuneCarving": {
+    "label": "Rune Carving",
+    "description": "Rune carving is a magical art used to permanently instill magical power into an object. This process has long been performed to inscribe runes into equipment and weapons to bestow magical properties. The Golemancer uses a similar, but more delicate, process using runes to increase the efficacy of bodyparts. While only specific parts may be enhanced through rune carving, any variation of those parts can be enhanced. \n\nRune carving requires additional material resources in a marked stockpile: 100 magicyte, 1 mana potion, and 1 medicine. Successful rune carving is determined by the golemancer's skill in crafting, art, and ability skill. Medical work must also be enabled for the caster since rune carving is a form of a medical operation. Rune carving will never be successful if either crafting or artistic skill is disabled.\n\nTo apply runes, select the pawn you wish to inscribe and create the rune carving surgery under their health options. All components must be available before the surgery option will appear."
+  },
+  "TM_Branding": {
+    "label": "Branding",
+    "description": "Branding is used to create a temporary, magical mark on a pawn that creates a link between the caster and the branded. Multiple brands may be placed on a single pawn as long as each brand is a different type. A caster may create as many brands as they wish, but each brand subtracts from the energy regeneration of the caster. Brands will become dormant if the caster runs out of mana. Brands are a unique type of spell, and each brand must be learned separately. Skill in branding affects all types of brands."
+  },
+  "TM_SiphonBrand": {
+    "label": "Brand: Siphon",
+    "description": "The siphon brand may be placed on another mage to periodically transfer their mana to the caster.\n \nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand."
+  },
+  "TM_FitnessBrand": {
+    "label": "Brand: Fitness",
+    "description": "The fitness brand may be placed on another pawn to improve their physical performance.\n \nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand."
+  },
+  "TM_EmotionBrand": {
+    "label": "Brand: Emotion",
+    "description": "The emotion brand may be placed on another pawn to improve their mood.\n \nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand."
+  },
+  "TM_VitalityBrand": {
+    "label": "Brand: Vitality",
+    "description": "The vitality brand may be placed on another pawn to improve their overall health, healing, and disease resistance.\n \nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand."
+  },
+  "TM_ProtectionBrand": {
+    "label": "Brand: Protection",
+    "description": "The protection brand may be placed on another pawn to absorb attacks. The protection rune recharges periodically.\n \nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand."
+  },
+  "TM_AwarenessBrand": {
+    "label": "Brand: Awareness",
+    "description": "The awareness brand may be placed on another pawn to increase their vision, hearing, speaking, and intellect.\n \nBrands are a semi-permanent form of magic typically created using some form of marking or engraving, much like a magical tattoo, that creates a link between two pawns. Brands require a constant flow of mana to maintain, however, the brand becomes dormant if the caster is unable to sustain the spell. The brand is removed if the caster dies or chooses to dispel the brand."
+  },
+  "TM_DispelBranding": {
+    "label": "Dispel Brands",
+    "description": "Dispels all active brands."
+  },
+  "TM_SigilSurge": {
+    "label": "Sigil Surge",
+    "description": "Activating this ability causes all brands to become super-charged. This ability causes moderate pain to the Golemancer and triples the energy drain of each brand. Use the ability again to stop surging."
+  },
+  "TM_SigilDrain": {
+    "label": "Sigil Drain",
+    "description": "Activating this ability causes all brands to invert their effects, granting bonuses to the caster instead of the branded. This ability causes moderate pain to the branded and bonuses to the caster for each brand they control. Use this ability again to stop draining."
+  },
+  "TM_LivingWall": {
+    "label": "Living Wall",
+    "description": "Enchants a wall with purpose allowing it to become semi-intelligent. The living wall will strike out at enemies within reach and will repair itself when damaged. The animated creature within the wall may travel to any adjacent section of wall and treats an entire connected section of wall as an extension of itself. A living wall will attempt to move to the closest wall segment of the closest enemy. The living wall cannot move between disconnected wall segments and may only move to another segment that is cardinal adjacent. A caster can only maintain a single living wall, regardless of the size of the wall it occupies. Multiple living wall's may occupy a single wall."
+  },
+  "TM_DispelLivingWall": {
+    "label": "Dispel Living Wall",
+    "description": "Dispels the living wall."
+  },
+  "TM_Soothe": {
+    "label": "Soothing Breeze",
+    "description": "Creates a soothing aura around the caster that periodically buffs an ally.\n \nSoothing Breeze: Arcane augmentation that assists the worker, reducing pain and fatigue and increasing focus.\n \nApplication Frequency: 80-90s \nDuration: 200-223s\nConsciousness: +10%\nMood increase: +2\nRest and pain: -10%\n\nRequires 40 mana to maintain and reduces mana regeneration by 30%; cast again to deactivate. The caster gains xp each time an ally is buffed."
+  },
+  "TM_FrostRay": {
+    "label": "Frost Ray",
+    "description": "Rapidly extending ray of super cooled particles that damages and freezes targets.\n \nRecharge time: 12s\nRange: 28\nShots: 1"
+  },
+  "TM_Snowball": {
+    "label": "Snowball",
+    "description": "Launch a massive ball of ice and snow that damages and freezes a large area upon impact."
+  },
+  "TM_Icebolt": {
+    "label": "Icebolt",
+    "description": "Launches a bolt of ice specially created to shatter into glass-like shards upon impact, causing damage and severe bleeding."
+  },
+  "TM_Rainmaker": {
+    "label": "Rainmaker",
+    "description": "Alters the conditions in the atmosphere causing it to rain. If it's already raining, this ability will stop the rain."
+  },
+  "TM_Blizzard": {
+    "label": "Blizzard",
+    "description": "Calls forth a deadly blizzard to bury your enemies in ice."
+  },
+  "TM_AMP": {
+    "label": "AMP",
+    "description": "Blessing: Augmented by Magical Power - aka \"AMP.\" Short term augmentation that drastically increases physical capacity at the cost of increased stress on the body.\n\nDuration: 30-40s\nPhysical capacity: ~+30%\nPhysical demand: +40%\nPain: -20%"
+  },
+  "TM_LightningCloud": {
+    "label": "Lightning Cloud",
+    "description": "Creates an area charged with lightning. Damages and stuns anything in its mists."
+  },
+  "TM_LightningBolt": {
+    "label": "Lightning Bolt",
+    "description": "Launch a bolt of lightning to strike your target."
+  }
+}

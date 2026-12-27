@@ -1,0 +1,334 @@
+{
+  "TM_LightningStorm": {
+    "label": "Lightning Storm",
+    "description": "Create a fierce, but uncontrolled, lightning storm over the target location."
+  },
+  "TM_EyeOfTheStorm": {
+    "label": "Eye of the Storm",
+    "description": "Release a ball of pure electrical energy that annihilates everything it its path."
+  },
+  "TM_Chi": {
+    "label": "Ch'i",
+    "description": "Ch'i, or spirit, is the life force that resides in all living things. Monks cultivate and harness this force to perform their art. Balancing the rhythm and flow of Ch'i takes time and is generally gained through dedicated meditation."
+  },
+  "TM_ChiBurst": {
+    "label": "Ch'i Burst",
+    "description": "Projects an enormous amount of ch'i into a target area, overloading and disrupting the energy of all pawns within the area of effect.\n\nCh'i Burst will interrupt fighter and mage abilities and will cause harm based on the amount of energy disrupted. This affects chi, mana, blood magic, stamina, hate and psionic energy.\n\nHas a low chance to disrupt the mental state of any pawn. Can be resisted."
+  },
+  "TM_MindOverBody": {
+    "label": "Mind Over Body",
+    "description": "Mental conditioning that enhances the monk's control over their physical capabilities and improves resilience to both physical and mental stress. Damage mitigation is reduced by the weight (in kg) of armor worn.\n\nMind Over Body is a passive buff that improves consciousness, moving, manipulation, melee hit chance, dodge chance, armor penetration, mental break and pain thresholds."
+  },
+  "TM_Meditate": {
+    "label": "Meditate",
+    "description": "Meditation restores the life force of the monk and is a vital component of maintaining a strong level of Ch'i.\n \nAny physical or mental ailments must be purged before meditation can generate Ch'i. If the monk is afflicted (wounds, disease, poor mood, drug addictions), meditation will focus Ch'i in an effort to remove the affliction. Afflictions can only be purged while in a meditative state."
+  },
+  "TM_TigerStrike": {
+    "label": "Tiger Strike",
+    "description": "A melee attack that delivers multiple, rapid blows against a single opponent. Must be within melee range and unarmed to perform this attack.\n\nActivated ability (12 chi): delivers 4 attacks in rapid succession. Tiger Strike can be further trained to add additional attacks that can stun, drain energy, or deliver a precision strike that destroys vital organs.\n\nPassive ability (8 stamina): deliver multiple hits against an opponent; attacks may be any type (physical, stun, drain, vital) that is trained. Tiger Strike has a chance to trigger on any normal attack or itself."
+  },
+  "TM_DragonStrike": {
+    "label": "Dragon Strike",
+    "description": "A leap attack that allows the monk to rapidly close on an opponent. \n\nActivated ability (8 chi): leap through the air and deliver a powerful flying kick against an distant opponent. The closer an opponent is, the more damage Dragon Strike deals. If an opponent is within 5 cells, this attack will also knock the target back. \n\nPassive ability (10 stamina): performs a round-house kick that strikes multiple opponents. Dragon Strike has a chance to trigger on any normal attack when multiple enemies are near the target."
+  },
+  "TM_ThunderStrike": {
+    "label": "Thunder Strike",
+    "description": "Supercharges an attack with enough ch'i to generate lightning."
+  },
+  "TM_RaiseUndead": {
+    "label": "Raise Undead",
+    "description": "Raise undead from corpses. Only works on biological creatures that were once living. \n\nUndead will remain under the Necromancers control indefinitely. The necromancer will incur a mana upkeep cost of 30% of base mana regeneration for each undead, humanlike pawn. Undead animals incur an upkeep cost of 15% for every 100 combat power.\n\nThere is no limit to the number of undead a necromancer may control, however, when the necromancer no longer has mana to maintain undead, they will automatically be consumed until the number of active undead is reduced to a manageable amount."
+  },
+  "TM_DismissUndead": {
+    "label": "Dismiss Undead",
+    "description": "Dismisses an undead."
+  },
+  "TM_DeathMark": {
+    "label": "Death Mark",
+    "description": "Mark a victim with a curse that causes their life to flash before their eyes. Cursed victims will lose focus and the will to fight, reducing the attack rate. Marking targets for death empowers Death Bolt. Does not work on mechanoids.\n \nMax Targets: 4\nCast Time: 3s\nCooldown: 120s\nRange: 34"
+  },
+  "TM_FogOfTorment": {
+    "label": "Fog of Torment",
+    "description": "Creates a fog that causes pain and suffering to every living creature within. Undead within the fog are slowly healed and suffer no penalties from the fog."
+  },
+  "TM_ConsumeCorpse": {
+    "label": "Consume Corpse",
+    "description": "Consume a corpse or undead to replenish mana. Apparel, items, and equipment remain behind but all material belonging to the corpse is consumed (meat/leather)\n \nMana Cost: 3\nRange: 50\nCooldown: 20s\nCast Time: 2s"
+  },
+  "TM_ConsumeCorpse_Mass": {
+    "label": "Consume Corpse: Mass",
+    "description": "Consume a group of corpses or undead to replenish mana. Apparel, items, and equipment remain behind but all material belonging to the corpse is consumed (meat/leather)."
+  },
+  "TM_CorpseExplosion": {
+    "label": "Corpse Explosion",
+    "description": "Mixes arcane energy with chemicals inside a corpse or undead to cause the body to explode after a short delay. Equipment will not automatically be consumed by the explosion, but may be destroyed in the explosion.\n \nMana Cost: 20%\nRange: 40\nCooldown: 10s\nCast time: 2s"
+  },
+  "TM_LichForm": {
+    "label": "Lich Form",
+    "description": "Transforms the necromancer into an undead lich gaining an immortal existence and arcane power. Once used, there is no return.\n \nBenefits: \nMaximum Mana: +50\nMana Regeneration: +50%\nGains unnatural immunities to diseases, resistances to damage, health regeneration, and is sustained by mana (no longer required to sleep or eat)\nGains ability: Flight\nGains ability: Death Bolt\n\nPenalties:\nCan no longer perform work involving Caring, Social, Animals, Firefighting, Artistic, or Dumb Labor.\nLoses all passion for work except fighting and research.\nReduced learning speed by 40% and global work speed by 75%\nMovement speed: -2.0 c/s"
+  },
+  "TM_DeathBolt": {
+    "label": "Death Bolt",
+    "description": "Launches bolts of power carrying the anguish of the dead; causes intense pain to any living creatures caught in the blast.\n\nExplosion Radius: 1.6m\nCooldown: 15s\nBolts: 2\nRange: 40"
+  },
+  "TM_P_RayofHope": {
+    "label": "Ray of Hope",
+    "description": "Creates an aura of hope around the caster that periodically buffs an ally.\n \nRay of Hope: Arcane augmentation that assists the worker, improving their physical capacities and mood\n \nApplication Frequency: 80-90s \nDuration: 200-223s\nManipulation, Moving: +15%\nMood increase: +3\n\nRequires 40 mana to maintain and reduces mana regeneration by 30%; cast again to deactivate. The caster gains xp each time an ally is buffed."
+  },
+  "TM_Heal": {
+    "label": "Heal",
+    "description": "Invokes holy power to heal the wounds of a target. Base heal restores 8 health for up to 3 wounds. Cannot heal injuries of missing bodyparts."
+  },
+  "TM_Shield": {
+    "label": "Shield",
+    "description": "Protects the paladin from damage for 50s or until the shield is broken.\nAbsorbs up to 100 damage."
+  },
+  "TM_ValiantCharge": {
+    "label": "Valiant Charge",
+    "description": "The Paladin is flies with the wings of an angel to fly to a distant location, shattering the ground with holy power upon landing."
+  },
+  "TM_Overwhelm": {
+    "label": "Overwhelm",
+    "description": "Holy power is unleashed from the paladin, overwhelming the physical and mental senses of any nearby creatures."
+  },
+  "TM_HolyWrath": {
+    "label": "Holy Wrath",
+    "description": "Calls forth holy wrath upon the land."
+  },
+  "TM_SpiritPossession": {
+    "label": "Possess",
+    "description": "Possess a physical body, either dead or living. Possessing a body decreases how quickly spirit energy is lost. Deceased bodies or animals may be freely possessed, but do not generate spirit energy on their own, only another body with an existing spirit host will generate spirit energy. However, a body that is already occupied is more difficult to possess and the possessing spirit may struggle with the original spirit of the host. If the spirit still has energy, then it will extract from the body and become a wandering spirit once again. If a spirit's energy is completely drained, then it will cease to exist. When a spirit leaves a body, then the body will return to its original state or owner. Spirit Energy may be gained by siphoning energy through physical harm, using Spirit Drain, or through meditation. Killing another pawn with spirit drain absorbs a large amount of spirit. The body of a possessed pawn will not recover naturally, and only heals wounds and maladies when it gains spirit energy."
+  },
+  "TM_SpiritDrain": {
+    "label": "Spirit Drain",
+    "description": "Fully restores spirit energy after a successful channel. The target moves and thinks 30% less effectively for one day. Draining the target again before it recovers puts it in a coma for 30 days."
+  },
+  "TM_DistortSpirit": {
+    "label": "Distort Spirit (I)",
+    "description": "Distorts the balance between spirit and body of living pawns in a wide area. Pawns suffering from spirit distortion will take 20% more damage from all sources.\n \nRange: 35\nCast time: 3s\nRecharge: 60s"
+  },
+  "TM_SummonSpiritAnimalMass": {
+    "label": "Spirit Animals",
+    "description": "Summons 1 of each spirit animal for a short time."
+  },
+  "TM_SpiritRally": {
+    "label": "Spirit Rally (I)",
+    "description": "Enlists the aid of recently deceased pawns to inhabit the form of a spirit wolf and assist the caster for a short time. Spirit Rally is only effective when cast in the proximity of corpses. Each corpse may generate a spirit.\n\nCast time: 2s\nCooldown: 45s"
+  },
+  "TM_SpiritStorm": {
+    "label": "Spirit Storm",
+    "description": "Create a spirit beacon that attracts spirits of loss, spite, and vengeance. The swarm of angry spirits will quickly develop into a vortex that rips away reality and hope. The malevolent spirits within this storm will seek out the spirits of living beings to inflict their suffering. The direction of the spirit storm can be controlled for a short time after it is created."
+  },
+  "TM_ControlSpiritStorm": {
+    "label": "Control Spirit Storm",
+    "description": "Directs the spirit storm to a designated location."
+  },
+  "TM_AdvancedHeal": {
+    "label": "Advanced Heal",
+    "description": "Invokes holy power to greatly heal the wounds of a target. Base heal restores 14 health for up to 3 wounds. Will immediately seal the bleeding of wounds from missing bodyparts."
+  },
+  "TM_Purify": {
+    "label": "Purify",
+    "description": "Invokes holy power to purify scars on the body, mind, and soul."
+  },
+  "TM_HealingCircle": {
+    "label": "Healing Circle",
+    "description": "Creates a field of light that heals friendly pawns within. Base ability heals 1 wound by 10 health for each pawn healed. Cannot heal injuries of missing bodyparts.\n \nCircle radius: 3\nRange: 30"
+  },
+  "TM_BestowMight": {
+    "label": "Bestow Might",
+    "description": "Blesses a single target with greatly increased physical power. \n \nDuration: 30-40s\nPhysical capacity: +40%\nPhysical demand: +50%\nPain: -40%"
+  },
+  "TM_Resurrection": {
+    "label": "Resurrection",
+    "description": "Resurrection restores the life of a recently deceased pawn. This places an immense demand on the Priest and resurrected pawn and both will be weak for several days while their strength recovers. Resurrection comes at a price; the resurrected pawn will forfeit up to 35% of their skills and may develop detrimental health conditions."
+  },
+  "TM_PsionicAugmentation": {
+    "label": "Psionic Augmentation",
+    "description": "Psionic power is a physical manifestation of mental energy in the form of kinetic or potential energy. A Psionic is able to utilize this power most efficiently by directing it throughout their body to reinforce physical action.\n \nA well trained psionic is able to achieve incredible physical feats using a blend of psionic and physical strength. Psionic augmentation becomes second nature and occurs naturally both in and out of combat."
+  },
+  "TM_PsionicBarrier": {
+    "label": "Psionic Barrier",
+    "description": "The Psionic forms a psychic barrier that repels kinetic energy in a small area around the user. Using this ability requires constant concentration in order to maintain the barrier and the Psionic will be unable to perform any other action while this is active.\n\nThis ability requires 2 points to level."
+  },
+  "TM_PsionicBarrier_Projected": {
+    "label": "Psionic Barrier",
+    "description": "The Psionic forms a psychic barrier that repels kinetic energy in a small area around the user. Using this ability requires constant concentration in order to maintain the barrier and the Psionic will be unable to perform any other action while this is active.\n\nThis barrier can be projected to a designation location."
+  },
+  "TM_PsionicBlast": {
+    "label": "Psionic Blast",
+    "description": "Projects volatile psionic energy that creates a small detonation when it collides with a physical object. Up to five bursts may be projected, depending on how much energy is available to the psionic.\n \nCast time: 2s\nCooldown: 12s\nRange: 28"
+  },
+  "TM_PsionicDash": {
+    "label": "Psionic Dash",
+    "description": "The Psionic infuses their body with an overwhelming amount of energy and uses it to propel themselves in a rapid burst of movement. Each step emits shockwaves of energy."
+  },
+  "TM_PsionicStorm": {
+    "label": "Psionic Storm",
+    "description": "The Psionic lets down all mental barriers and unleashes their unrestrained psionic power. Due to the nature of this attack, the psionic will expend a tremendous amount of energy and will be left vulnerable, unable to exert psionic power, for a period following the attack."
+  },
+  "TM_RangerTraining": {
+    "label": "Ranger Training",
+    "description": "Training that the ranger's professional skills. Each level will increase the ranger trait to reflect the skill of the ranger.\n \nRanks:\nWoodsman: Speed +0.15c/s, Aiming Delay -15%, Immunity Gain +20%, Comf. Temperature +-10C., Toxic Sensitivity -10%\nTame and train animal +5%, butchering speed +5%, smelting and construction speed -10%\n\nHunter: Speed +0.2c/s, Aiming Delay -20%, Immunity Gain +25%, Comf. Temperature +-15C., Toxic Sensitivity -15%\nTame and train animal +8%, butchering speed +10%, smelting and construction speed -15%\n\nScout: Speed +0.25c/s, Aiming Delay -30%, Immunity Gain +30%, Comf. Temperature +-18C., Toxic Sensitivity -20%\nTame and train animal +10%, butchering speed +15%, smelting and construction speed -18%\n\nRanger: Speed +0.3c/s, Aiming Delay -40%, Immunity Gain +35%, Comf. Temperature +-25C., Toxic Sensitivity -25%\nTame and train animal +12%, butchering speed +20%, smelting and construction speed -20%"
+  },
+  "TM_BowTraining": {
+    "label": "Bow Training",
+    "description": "Training that increases damage and accuracy when using a bow.\n \nLevel 0: Hearing and Sight +20%, +20% bow damage\nLevel 1: Hearing and Sight +40%, +40% bow damage\nLevel 2: Hearing and Sight +60%, Breathing +15%, +60% bow damage\nLevel 3: Hearing and Sight +80%, Breathing +25%, Blood filtration +10%, +80% bow damage"
+  },
+  "TM_PoisonTrap": {
+    "label": "Poison Trap",
+    "description": "The ranger uses a dose of druidic poison to arm a wooden trap. Traps last indefinitely, but a ranger is only able to deploy a limited number at a time.\n\nEnemies caught in the poison will take 1-8 poison damage every 0.66 seconds. Poison damage also applies a slowing effect. Traps will never be triggered by animals."
+  },
+  "TM_AnimalFriend": {
+    "label": "Animal Bond",
+    "description": "At home in the wild, the ranger is able to form a bond with creatures of the wild. \n \nRangers are only able to form a single bond and maintaining the bond reduces the ranger's max stamina by 30; making a new bond breaks an existing bond and will cause the animal with a broken bond to leave forever. Failed attempts may cause the animal to turn manhunter. When using animal bond on the bonded animal may allow the animal to remain in the colony - the chance the animal remains is based on its wildness and how long it had a bond with the ranger.\n\nThe increase in physical capability applies to the animal kin only, in return, the bonded animal will assist the ranger in whatever capacity the animal is capable.\nA bond can be removed by using this ability on a bonded creature."
+  },
+  "TM_ArrowStorm": {
+    "label": "Arrow Storm",
+    "description": "Fire a volley of 5 arrows at a target.\nRange: 32"
+  },
+  "TM_ShadowWalk": {
+    "label": "Shadow Walk",
+    "description": "Move unseen to instantly reappear in the shadow of another pawn."
+  },
+  "TM_ShadowStrike": {
+    "label": "Shadow Strike",
+    "description": "Instantly moves the attacker behind the target and delivers a devastating, single target attack. The attacker gains 5s of haste. The attacker will return to the location they initiated the attack after 5 seconds. This attack may perform critical hits for 3x damage - chance decreases as the weapon gets heavier. Ranged weapons will never deliver critical hits."
+  },
+  "TM_Nightshade": {
+    "label": "Nightshade",
+    "description": "Coat your weapons or projectiles in nightshade toxin. Each attack will apply a portion of the nightshade toxin. Ranged attacks apply toxin 40% as efficiently as melee attacks. Affected victims suffer from hallucinations and shortness of breath and will take organ damage if toxicity levels become severe.\n \nThis ability requires 30 stamina to maintain and reduces stamina regeneration by 50%."
+  },
+  "TM_VeilOfShadows": {
+    "label": "Veil of Shadows",
+    "description": "Throw a concoction that cloaks the caster and surrounding area in smoke and shadows. Caster gains Cloak of Shadows (invisibility). The shadow cloud will prevent targeting from automated system and reduces the accuracy of ranged attacks by 60%."
+  },
+  "TM_Totems": {
+    "label": "Totems",
+    "description": "Totems are a form of magic that anchors an elemental spirit to the physical world allowing it to influence objects near the totem. This ability increases control over all types of totems."
+  },
+  "TM_SummonTotemLightning": {
+    "label": "Totem: Lightning",
+    "description": "Creates a lightning totem at the target location. Lasts 1 game hr and discharges electrical bolts at enemies within 40m every 2-3 seconds."
+  },
+  "TM_SummonTotemEarth": {
+    "label": "Totem: Earth",
+    "description": "Creates an earth totem at the target location. Lasts 1 game hour and causes tremors every 3-4 seconds that stagger all pawns within 5 cells."
+  },
+  "TM_SummonTotemHealing": {
+    "label": "Totem: Healing",
+    "description": "Creates a healing totem at the target location. Lasts 1 game hour and periodically heals nearby pawns."
+  },
+  "TM_ChainLightning": {
+    "label": "Chain Lightning",
+    "description": "A powerful bolt of lightning that forks after striking its first target."
+  },
+  "TM_Enrage": {
+    "label": "Enrage",
+    "description": "Places a hex on a target that causes their emotions (Mood) to become fuel for battle rage. The hex will burn itself out once all emotions have been consumed. Hostile targets will immediately become berserk if their mind is susceptible.\n\nAn enraged pawn gains increased movement and manipulation, increased pain resistance, cannot be staggered, and increases melee damage by the percent equal to the severity of enrage (20-50% damage bonus)."
+  },
+  "TM_Hex": {
+    "label": "Hex",
+    "description": "Hex (I) - places a hex on pawns, additional effects may be applied to hexed targets. Wears off after 6 game hours.\n\nMax targets: 4\nRadius: 3\nRange: 36\nCast time: 1s"
+  },
+  "TM_Hex_Pain": {
+    "label": "Pain (Hex)",
+    "description": "All hexed pawns suffer extreme pain."
+  },
+  "TM_Hex_CriticalFail": {
+    "label": "Critical Fail (Hex)",
+    "description": "Places a short lived curse on all hexed targets that causes extremely bad luck."
+  },
+  "TM_Hex_MentalAssault": {
+    "label": "Mental Assault (Hex)",
+    "description": "Causes all hexed targets to experience a dramatic and, potentially, overwhelming surge of emotions."
+  },
+  "TM_SpiritWolves": {
+    "label": "Spirit Wolves",
+    "description": "Manifests a pack of spirit wolves. Spirit wolves apply spirit damage which ignores armor and stuns.\n\nRange: 50\nCast time: 3s\nCooldown: 120s"
+  },
+  "TM_GuardianSpirit": {
+    "label": "Guardian Spirit",
+    "description": "Summons a guardian spirit. Guardian spirits manifest as powerful animals with unique strengths and abilities.\n\nSpirit Bear - represents defense and fortitude; will issue a challenging roar against any that think to ignore this dangerous beast\n\nSpirit Mongoose - represents cunning and agility; able to slip through the spirit realm to deliver a lethal, hidden attack\n\nSpirit Crow - represents magic and insight; will place a hex on enemies and enhances the wisdom of its ward\n \nOnce determined, a guardian spirit type remains the same, however, this can be forcibly changed using a scroll of spirit binding."
+  },
+  "TM_DismissGuardianSpirit": {
+    "label": "Dismiss Guardian Spirit",
+    "description": "Releases the guardian spirit to return to the spirit realm."
+  },
+  "TM_SniperFocus": {
+    "label": "Sniper Training",
+    "description": "Training that improves technique and status as sniper. Each level will change the trait of the sniper to reflect their skill level.\n \nRanks:\nSharpshooter: Speed +0.1c/s, Aiming Delay -10%, Shooting Acc. +2%, Research and work speed -10%, tame and train animal -10%\nSniper: Speed +0.15c/s, Aiming Delay -15%, Shooting Acc. +4%, Research and work speed -13%, tame and train animal -13%\nMaster Sniper: Speed +0.2c/s, Aiming Delay -22%, Shooting Acc. +6%, Research and work speed -15%, tame and train animal -15%\nLegendary Sniper: Speed +0.25c/s, Aiming Delay -30%, Shooting Acc. +8%, Research and work speed -16%, tame and train animal -16%"
+  },
+  "TM_Headshot": {
+    "label": "Headshot",
+    "description": "A lethal shot that targets a vital bodypart like the head or heart. Effective on non-humanoids and humanoids alike. Headshot success chance is reduced against targets with thick armor protecting their vital organs."
+  },
+  "TM_DisablingShot": {
+    "label": "Disabling Shot",
+    "description": "A shot that aims to disable the opponent rather than kill. The sniper fires non-lethal rounds that release a jolt of electricity, briefly paralyzing the target for several seconds. Armored targets are unaffected.\n \nRange: 20\nFiring Delay: 2.5s\nRecharge 45s"
+  },
+  "TM_AntiArmor": {
+    "label": "Anti-Armor",
+    "description": "The sniper carries anti armor rounds for those special occasions. When this ammunition shatters, it releases nanites that will shred any armor they make contact with. Relatively ineffective against soft targets but does extra damage to armored targets, as long as the resistance on impact activates the nanites. Armored targets may be any mechanoid or a target with a Sharp armor rating above 100%."
+  },
+  "TM_ShadowSlayer": {
+    "label": "Shadow Slayer",
+    "description": "A trained sniper is an expert at stealth and positioning, and knows the right time and place to strike. \n\nThe shadow slayer cloaking field is a long duration form of invisibility. Unlike normal cloaking technology, this stealth field relies heavily on a form of predictive cloaking that rapidly wears off when the user performs rapid or violent actions (such as firing a weapon)."
+  },
+  "TM_Heater": {
+    "label": "Magical heater",
+    "description": "Creates a dimensional pocket that taps into the Plane of Fire, generating constant heat in a confined area. The heater must be sustained by the mage - reduces max mana by 25 while active."
+  },
+  "TM_DismissHeater": {
+    "label": "Dismiss Heater",
+    "description": "Dismisses a magical heater"
+  },
+  "TM_Cooler": {
+    "label": "Magical cooler",
+    "description": "Creates a dimensional pocket that taps into the Plane of Ice, reducing heat in a confined area. The cooler must be sustained by the mage - reduces max mana by 25 while active."
+  },
+  "TM_DismissCooler": {
+    "label": "Dismiss Cooler",
+    "description": "Dismisses a magical cooler"
+  },
+  "TM_AetherBreeze": {
+    "label": "Aether breeze",
+    "description": "Conjures a rune-ringed Aether circulation node on the floor that continuously propels ambient mana currents in a chosen direction across 6 tiles and stabilizes depleted air pockets. Ideal for ventilating stagnant mountain tunnels or driving Aether Windmills without electricity. Reduces max mana by 15 while sustained."
+  },
+  "TM_DismissAetherBreeze": {
+    "label": "Dismiss Aether Breeze",
+    "description": "Dismisses a sustained Aether Breeze node and frees its reserved mana."
+  },
+  "TM_PowerNode": {
+    "label": "Arcane Power Node",
+    "description": "Creates an energy node that slowly releases arcane energy in the form of electricity. Can be used as a power source. The power node must be sustained by the mage - reduces max mana by 25 and mana regen by 25% while active."
+  },
+  "TM_DismissPowerNode": {
+    "label": "Dismiss Power Node",
+    "description": "Dismisses an arcane power node"
+  },
+  "TM_Sunlight": {
+    "label": "Sun Light",
+    "description": "Creates a beacon of sunlight strong enough to grow plants. The beacon must be sustained by the mage - reduces max mana by 40 and mana regeneration by 40% while active."
+  },
+  "TM_DismissSunlight": {
+    "label": "Dismiss Sun Light",
+    "description": "Dismisses a Sun Light"
+  },
+  "TM_DryGround": {
+    "label": "Dry Ground",
+    "description": "Infuses the ground with heat, evaporating most of the moisture from a patch of ground. Only works on muddy ground."
+  },
+  "TM_WetGround": {
+    "label": "Moisturize Ground",
+    "description": "Infuses sand with water, creating usable soil."
+  },
+  "TM_ChargeBattery": {
+    "label": "Charge Battery",
+    "description": "Converts raw magic power into electrical energy. This spell can only be used on batteries or golems. Generates 400Wd."
+  },
+  "TM_SmokeCloud": {
+    "label": "Smoke Cloud",
+    "description": "Draws in and ignites water and dirt particles in the air to create a smoke screen that temporarily conceals the area."
+  }
+}

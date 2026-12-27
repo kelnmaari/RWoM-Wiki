@@ -1,0 +1,842 @@
+{
+  "TM_AetherEngineering": {
+    "label": {
+      "en": "aether engineering",
+      "ru": "эфирная инженерия",
+      "zh": "以太电气工程",
+      "ja": "エーテル工学",
+      "pt": "engenharia etérea",
+      "pt-BR": "engenharia etérea",
+      "es": "ingeniería etérea",
+      "tr": "eter mühendisliği",
+      "uk": "ефірна інженерія"
+    },
+    "description": {
+      "en": "Combines electrical power with arcane mana storage to build Selective Aether Pumps, Pump Conduits and Outlets, the 72-hour Aether Astrolabe scanner, the cryogenic Aether Crystallizer, the Mana Crucible workshop accelerator, crystal-charged mortar shells, non-lethal Necrotic and Void Aether Silence Grenades, the Non-Mage Modular Aether Belt, the Field Aether Suppressor, and the piped Aether Arc Turret.",
+      "ru": "Объединяет электроэнергию с технологиями хранения маны для создания селективных эфирных насосов, трубопроводов и выходных каналов, 72-часовой эфирной астролябии, криогенного кристаллизатора эфира, мана-тигля, эфирных снарядов, нелетальных некро- и пустотных гранат немоты, поясного эфирного разрядника для не-магов, полевого подавителя эфира и эфирной лучевой турели.",
+      "zh": "将电力技术与奥术魔力储存相结合，解锁选向以太抽泵、以太泵管与排出口、72 小时以太星盘扫描仪、低温以太结晶器、工坊加速魔力坩埚、魔晶迫击炮弹、非致命死灵/虚空禁魔手雷、凡人专用模块化以太腰带、战地禁魔抑制塔与以太电弧炮塔。",
+      "ja": "電力技術とマナ貯蔵学を融合させ、選択式エーテルポンプ、ポンプ導管と排出口、72時間予測対応のエーテル天球儀、低温エーテル結晶化装置、マナ坩堝、魔晶迫撃砲弾、非殺傷の死霊・虚空沈黙手榴弾、非魔術師用モジュラー・エーテルベルト、野戦エーテル抑制塔、エーテルアークタレットを解禁します。",
+      "pt": "Combina a energia elétrica com o armazenamento de mana para construir bombas seletivas de éter, condutas e saídas, o astrolábio etéreo de 72 h, o cristalizador criogénico, o cadinho de mana, obuses de cristal, granadas não letais de silêncio etéreo, o cinto modular para não-magos, o supressor de campo e a torreta de arco etéreo.",
+      "pt-BR": "Combina a energia elétrica com o armazenamento de mana para construir bombas seletivas de éter, dutos e saídas, o astrolábio etéreo de 72 h, o cristalizador criogênico, o cadinho de mana, obuses de cristal, granadas não letais de silêncio etéreo, o cinto modular para não-magos, o supressor de campo e a torreta de arco etéreo.",
+      "es": "Combina la energía eléctrica con el almacenamiento de maná para construir bombas selectivas de éter, conductos y salidas, el astrolabio etéreo de 72 h, el cristalizador criogénico, el crisol de maná, obuses de cristal, granadas no letales de silencio etéreo, el cinturón modular para no-magos, el supresor de campo y la torreta de arco etéreo.",
+      "tr": "Seçici eter pompaları, boru hatları ve çıkış kanalları, 72 saatlik eter usturlabı, kriyojenik eter kristalleştiricisi, Mana Potası, eter mermileri, ölümcül olmayan nekro ve hiçlik suskunluk bombaları, büyücü olmayanlar için kemer eter deşarj cihazı, saha eter bastırıcısı ve eter ışın tareti üretmek için elektriği mana depolama teknolojileriyle birleştirir.",
+      "uk": "Поєднує електроенергію з технологіями зберігання мани для створення селективних ефірних насосів, трубопроводів і вихідних каналів, 72-годинної ефірної астролябії, кріогенного кристалізатора ефіру, мана-тигля, ефірних снарядів, нелетальних некро- й порожнинних гранат німоти, поясного ефірного модуля для не-магів, польового придушувача ефіру та ефірної променевої турелі."
+    }
+  },
+  "TM_TreeOfKnowledge": {
+    "label": {
+      "en": "tree of knowledge",
+      "ru": "дерево знаний",
+      "zh": "知识之树",
+      "ja": "知識の樹",
+      "pt": "árvore do conhecimento",
+      "pt-BR": "árvore do conhecimento",
+      "es": "árbol del conocimiento",
+      "tr": "bilgi ağacı",
+      "uk": "дерево знань"
+    },
+    "description": {
+      "en": "Learn to cultivate the ancient Tree of Knowledge and bind its resonant timber with magicyte ink at a Scribing Table to produce Notes of Development for the Colony Atlas.",
+      "ru": "Позволяет высаживать Дерево Знаний в зонах выращивания и изготавливать из его древесины и магицита «Заметки о развитии» на магическом печатном станке.",
+      "zh": "学习培育古老的知识之树，并在抄写台用其蕴含共鸣的木材与魔晶墨水装订制作殖民地图谱所需的发展手记。",
+      "ja": "古の『知識の樹』を栽培し、その共鳴する木材を書写台でマジサイトインクと共に製本して、コロニーアトラス用の『発展の手記』を作成する方法を学ぶ。",
+      "pt": "Aprende a cultivar a antiga Árvore do Conhecimento e a unir a sua madeira ressonante com tinta de magicita numa Mesa de Escrita para produzir Notas de Desenvolvimento para o Atlas da Colónia.",
+      "pt-BR": "Aprenda a cultivar a antiga Árvore do Conhecimento e a combinar sua madeira ressonante com tinta de magicita em uma mesa de escrita para produzir Notas de Desenvolvimento para o Atlas da Colônia.",
+      "es": "Aprende a cultivar el antiguo árbol del conocimiento y a combinar su madera resonante con tinta de magicita en una mesa de escritura para producir notas de desarrollo para el Atlas de la colonia.",
+      "tr": "Büyütme alanlarında Bilgi Ağacı dikilmesini ve odunu ile Majisitten büyülü baskı tezgâhında «Gelişim Notları» üretilmesini sağlar.",
+      "uk": "Дозволяє висаджувати Дерево Знань у зонах вирощування та виготовляти з його деревини й магіциту «Нотатки про розвиток» на магічному друкарському верстаті."
+    }
+  },
+  "TM_ColonyHeartResearch": {
+    "label": {
+      "en": "heart of the colony",
+      "ru": "сердце колонии",
+      "zh": "殖民地之心",
+      "ja": "コロニーの心臓",
+      "pt": "coração da colónia",
+      "pt-BR": "coração da colônia",
+      "es": "corazón de la colonia",
+      "tr": "Koloninin Kalbi",
+      "uk": "серце колонії"
+    },
+    "description": {
+      "en": "Architect the monumental Heart of the Colony and its surrounding Atlas Sub-Cores, and inscribe Aether Codices at a Scribing Table to awaken and expand the Colony Atlas.",
+      "ru": "Позволяет возводить монументальное «Сердце Колонии» и окружающие его «Субядра Атласа», а также создавать «Эфирные Скрижали» на столе переписчика для глубокого развития Атласа Колонии.",
+      "zh": "解锁建造宏伟的「殖民地之心」与「星图副核心」，并可在抄写台铭刻「以太法典」以开启深层殖民地星图。",
+      "ja": "コロニーの心臓とアトラス・サブコアの建設、およびエーテル聖典の作成を解放します。",
+      "pt": "Permite construir o Coração da Colónia e os Subnúcleos do Atlas, e inscrever Códices Etéreos.",
+      "pt-BR": "Permite construir o Coração da Colónia e os Subnúcleos do Atlas, e inscrever Códices Etéreos.",
+      "es": "Permite construir el Corazón de la Colonia y los Subnúcleos del Atlas, e inscribir Códices Etéreos.",
+      "tr": "Anıtsal «Koloninin Kalbi»nin ve çevresindeki «Atlas Alt Çekirdekleri»nin inşa edilmesini, ayrıca Koloni Atlasının derin gelişimi için kâtip masasında «Eter Kodeksi» hazırlanmasını sağlar.",
+      "uk": "Дозволяє будувати Серце Колонії, Суб'ядра Атласу та створювати Ефірні Скрижалі для глибокого розвитку Атласу Колонії."
+    }
+  },
+  "TM_HeartStabilization_I": {
+    "label": {
+      "en": "heart stabilization I",
+      "ru": "стабилизация сердца I",
+      "zh": "核心稳定化 I",
+      "ja": "心臓安定化 I",
+      "pt": "estabilização do coração I",
+      "pt-BR": "estabilização do coração I",
+      "es": "estabilización del corazón I",
+      "tr": "kalp stabilizasyonu I",
+      "uk": "стабілізація серця I"
+    },
+    "description": {
+      "en": "Harmonize the primary ley-lattices inside the Heart of the Colony, permanently reducing its passive mana consumption by 20%.",
+      "ru": "Гармонизирует первичные контуры лей-линий внутри Сердца Колонии, навсегда снижая пассивное потребление маны на 20%.",
+      "zh": "调谐殖民地之心内部的初级灵脉晶格，永久降低其 20% 的被动魔力消耗。",
+      "ja": "コロニーの心臓の霊脈格子を調律し、常時マナ消費を永続的に20%軽減します。",
+      "pt": "Harmoniza o Coração da Colónia, reduzindo permanentemente o consumo passivo de mana em 20%.",
+      "pt-BR": "Harmoniza o Coração da Colónia, reduzindo permanentemente o consumo passivo de mana em 20%.",
+      "es": "Armoniza el Corazón de la Colonia, reduciendo permanentemente su consumo pasivo de maná en un 20%.",
+      "tr": "Koloninin Kalbi içindeki birincil ley hattı devrelerini uyumlu hale getirerek pasif mana tüketimini kalıcı olarak %20 azaltır.",
+      "uk": "Гармонізує контури Серця Колонії, назавжди зменшуючи пасивне споживання мани на 20%."
+    }
+  },
+  "TM_HeartStabilization_II": {
+    "label": {
+      "en": "heart stabilization II",
+      "ru": "стабилизация сердца II",
+      "zh": "核心稳定化 II",
+      "ja": "心臓安定化 II",
+      "pt": "estabilização do coração II",
+      "pt-BR": "estabilização do coração II",
+      "es": "estabilización del corazón II",
+      "tr": "kalp stabilizasyonu II",
+      "uk": "стабілізація серця II"
+    },
+    "description": {
+      "en": "Refine dual-phase aether containment rings within the Heart of the Colony, permanently reducing its passive mana consumption by 40%.",
+      "ru": "Выстраивает двухфазные кольца удержания эфира в Сердце Колонии, навсегда снижая пассивное потребление маны на 40%.",
+      "zh": "完善殖民地之心的双相以太约束环，永久降低其 40% 的被动魔力消耗。",
+      "ja": "二相エーテル制御環を精密化し、コロニーの心臓の常時マナ消費を永続的に40%軽減します。",
+      "pt": "Refina a contenção etérea do Coração da Colónia, reduzindo permanentemente o consumo passivo de mana em 40%.",
+      "pt-BR": "Refina a contenção etérea do Coração da Colónia, reduzindo permanentemente o consumo passivo de mana em 40%.",
+      "es": "Refina la contención etérea del Corazón de la Colonia, reduciendo permanentemente su consumo pasivo de maná en un 40%.",
+      "tr": "Koloninin Kalbinde çift fazlı eter tutma halkaları kurarak pasif mana tüketimini kalıcı olarak %40 azaltır.",
+      "uk": "Вдосконалює утримання ефіру в Серці Колонії, назавжди зменшуючи пасивне споживання мани на 40%."
+    }
+  },
+  "TM_HeartStabilization_III": {
+    "label": {
+      "en": "heart stabilization III",
+      "ru": "стабилизация сердца III",
+      "zh": "核心稳定化 III",
+      "ja": "心臓安定化 III",
+      "pt": "estabilização do coração III",
+      "pt-BR": "estabilização do coração III",
+      "es": "estabilización del corazón III",
+      "tr": "kalp stabilizasyonu III",
+      "uk": "стабілізація серця III"
+    },
+    "description": {
+      "en": "Achieve near-lossless superconducting resonance in the Heart of the Colony, permanently reducing its passive mana consumption by 60%.",
+      "ru": "Переводит Сердце Колонии в режим сверхпроводящего резонанса, навсегда снижая пассивное потребление маны на 60%.",
+      "zh": "令殖民地之心达到近乎无损的超导共鸣，永久降低其 60% 的被动魔力消耗。",
+      "ja": "超伝導共鳴を確立し、コロニーの心臓の常時マナ消費を永続的に60%軽減します。",
+      "pt": "Atinge ressonância supercondutora no Coração da Colónia, reduzindo permanentemente o consumo passivo de mana em 60%.",
+      "pt-BR": "Atinge ressonância supercondutora no Coração da Colónia, reduzindo permanentemente o consumo passivo de mana em 60%.",
+      "es": "Logra resonancia superconductora en el Corazón de la Colonia, reduciendo permanentemente su consumo pasivo de maná en un 60%.",
+      "tr": "Koloninin Kalbini süper iletken rezonans moduna geçirerek pasif mana tüketimini kalıcı olarak %60 azaltır.",
+      "uk": "Досягає надпровідного резонансу в Серці Колонії, назавжди зменшуючи пасивне споживання мани на 60%."
+    }
+  },
+  "TM_BoneGolemRD": {
+    "label": {
+      "en": "bone golem",
+      "ru": "костяной голем",
+      "zh": "骨魔像",
+      "ja": "ボーンゴーレム",
+      "pt": "golem de ossos",
+      "pt-BR": "golem de ossos",
+      "es": "gólem de hueso",
+      "tr": "kemik golem",
+      "uk": "кістяний голем"
+    },
+    "description": {
+      "en": "Golem theory applied to the dead: a magicyte core is set inside an existing carcass and the bones are bound to move. The result is a slow, dull servant for simple chores. Enables the bone golem at the art bench.",
+      "ru": "Теория големов в применении к мёртвым: ядро из магицита помещается внутрь трупа, а кости связываются для движения. В результате получается медлительный, простоватый слуга для несложных поручений. Открывает создание костяного голема на столе скульптора.",
+      "zh": "将魔像理论应用于死者：把魔法原石核心置入现有尸体之中，并将骨骼束缚起来使其活动。由此造出的是一种行动迟缓、木讷的仆从，只能胜任简单的杂务。解锁在雕塑台制造骨魔像。",
+      "ja": "ゴーレム理論を死体に応用した技術。既存の死体の内部にマギサイトの核を据え、骨を繋ぎ合わせて動かす。出来上がるのは単純な雑用をこなす、動きが遅く鈍重な下僕である。彫刻台でボーンゴーレムを製作できるようになる。",
+      "pt": "Teoria dos golens aplicada aos mortos: um núcleo de magicita é colocado dentro de uma carcaça existente e os ossos são ligados para se moverem. O resultado é um servo lento e obtuso para tarefas simples. Permite criar o golem de ossos na bancada de arte.",
+      "pt-BR": "Teoria dos golens aplicada aos mortos: um núcleo de magicita é colocado dentro de uma carcaça existente e os ossos são ligados para se moverem. O resultado é um servo lento e obtuso para tarefas simples. Permite criar o golem de ossos na bancada de arte.",
+      "es": "Teoría de gólems aplicada a los muertos: se coloca un núcleo de magicita dentro de un cadáver existente y los huesos se atan para moverse. El resultado es un sirviente lento y torpe para tareas simples. Permite crear el gólem de hueso en la mesa de arte.",
+      "tr": "Ölülere uygulanan golem teorisi: mevcut bir cesedin içine bir majisit çekirdeği yerleştirilir ve kemikler hareket edecek şekilde bağlanır. Sonuç, basit işler için yavaş ve anlayışı kıt bir hizmetkârdır. Heykel tezgâhında kemik golem yapımını açar.",
+      "uk": "Теорія големів, застосована до мертвих: ядро з магіциту вміщується всередину трупа, а кістки зв'язуються для руху. У результаті виходить повільний, нетямущий слуга для простих доручень. Відкриває створення кістяного голема на столі скульптора."
+    }
+  },
+  "TM_PlantCultivation": {
+    "label": {
+      "en": "cultivation",
+      "ru": "выращивание",
+      "zh": "灵植栽培",
+      "ja": "魔草栽培",
+      "pt": "cultivo",
+      "pt-BR": "cultivo",
+      "es": "cultivo",
+      "tr": "yetiştiricilik",
+      "uk": "вирощування"
+    },
+    "description": {
+      "en": "Invest research into botany to gain an understanding of how to cultivate plants with properties relevant to magic and use their resources to supplement or fuel the arcane arts.",
+      "ru": "Исследуйте ботанику, чтобы получить представление о том, как выращивать растения со свойствами, имеющими отношение к магии, и использовать их ресурсы для дополнения или подпитки тайных искусств.",
+      "zh": "钻研植物学知识，掌握培育魔法植物的技巧，并利用其产出的资源来辅助或供给奥术技艺。",
+      "ja": "植物学の研究を進め、魔法に関わる特性を持つ植物の栽培方法と、その収穫物を秘術の補助や触媒として活用する知識を習得する。",
+      "pt": "Explore o botânico para ter uma ideia de como cultivar plantas com propriedades relevantes para a magia e usar seus recursos para complementar ou alimentar as artes secretas.",
+      "pt-BR": "Explore o botânico para ter uma ideia de como cultivar plantas com propriedades relevantes para a magia e usar seus recursos para complementar ou alimentar as artes secretas.",
+      "es": "Invierte investigación en botánica para comprender cómo cultivar plantas con propiedades relevantes para la magia y usar sus recursos para complementar o alimentar las artes arcanas.",
+      "tr": "Büyüyle ilgili özelliklere sahip bitkileri nasıl yetiştireceğinizi ve kaynaklarını gizemli sanatları desteklemek veya beslemek için nasıl kullanacağınızı anlamak üzere botaniğe araştırma yatırımı yapın.",
+      "uk": "Досліджуйте ботаніку, щоб отримати уявлення про те, як вирощувати рослини з властивостями, що мають відношення до магії, і використовувати їх ресурси для доповнення або підживлення таємних мистецтв."
+    }
+  },
+  "TM_ArcaneConstruction": {
+    "label": {
+      "en": "arcane facilities",
+      "ru": "чародейский зал",
+      "zh": "奥术设施",
+      "ja": "魔導設備",
+      "pt": "Sala de feijoada",
+      "pt-BR": "Sala de feijoada",
+      "es": "instalaciones arcanas",
+      "tr": "arkana tesisleri",
+      "uk": "чародійський зал"
+    },
+    "description": {
+      "en": "Opens research into various facilities and workbenches that enabled the creation of unique magical items and effects.",
+      "ru": "Открывает исследования различных объектов и верстаков, которые позволили создать уникальные магические предметы и эффекты.",
+      "zh": "解锁多种魔法设施与工作台的研究，可用于制造独特的魔法物品并施展特殊效果。",
+      "ja": "固有の魔法アイテムや魔法効果を生み出すための各種設備や作業台の研究を解放する。",
+      "pt": "Abre pesquisas sobre vários objetos e verstacos que permitiram criar objetos e efeitos mágicos únicos.",
+      "pt-BR": "Abre pesquisas sobre vários objetos e verstacos que permitiram criar objetos e efeitos mágicos únicos.",
+      "es": "Abre la investigación de diversas instalaciones y mesas de trabajo que permiten crear objetos y efectos mágicos únicos.",
+      "tr": "Benzersiz büyülü eşyalar ve etkiler yaratmayı sağlayan çeşitli tesis ve çalışma tezgâhlarının araştırmasını açar.",
+      "uk": "Відкриває дослідження різних об'єктів і верстаків, які дозволили створити унікальні магічні предмети та ефекти."
+    }
+  },
+  "TM_ArcaneFundamentals": {
+    "label": {
+      "en": "arcane fundamentals",
+      "ru": "основы чародейства",
+      "zh": "奥术基础",
+      "ja": "秘術の基礎",
+      "pt": "fundamentos da feiticaria",
+      "pt-BR": "fundamentos da feiticaria",
+      "es": "fundamentos arcanos",
+      "tr": "arkana temelleri",
+      "uk": "основи чародійства"
+    },
+    "description": {
+      "en": "Basic research on how arcane power is linked to the physical realm and to other mages.",
+      "ru": "Фундаментальные исследования того, как тайная сила связана с материальным миром и другими магами.",
+      "zh": "研究奥术力量如何与物质位面以及其他魔法师相互关联的基础理论。",
+      "ja": "秘術の力が物質世界や他の魔術師とどのように結びついているかを探る基礎研究。",
+      "pt": "Estudos fundamentais sobre como o poder mágico está ligado aos magos físicos.",
+      "pt-BR": "Estudos fundamentais sobre como o poder mágico está ligado aos magos físicos.",
+      "es": "Investigación básica sobre cómo el poder arcano se vincula con el plano físico y con otros magos.",
+      "tr": "Gizemli gücün fiziksel dünyaya ve diğer büyücülere nasıl bağlandığına dair temel araştırma.",
+      "uk": "Фундаментальні дослідження про те, як магічна сила пов'язана з фізичною магами."
+    }
+  },
+  "TM_MagicCircle": {
+    "label": {
+      "en": "Magic Circle",
+      "ru": "магический круг",
+      "zh": "魔法阵",
+      "ja": "魔法陣",
+      "pt": "Círculo mágico",
+      "pt-BR": "Círculo mágico",
+      "es": "círculo mágico",
+      "tr": "Büyü Çemberi",
+      "uk": "магічне коло"
+    },
+    "description": {
+      "en": "Advanced research on the geometry and symmetry of ley lines that enables magic users to combine their energy to create incredible effects.",
+      "ru": "Передовые исследования геометрии и симметрии линий, которые позволяют магам объединять свою энергию для создания невероятных эффектов.",
+      "zh": "深入研究魔网地脉的几何构造与对称法则，使多名魔法师能够汇聚彼此的魔力，引发不可思议的宏大法术效果。",
+      "ja": "レイラインの幾何学と対称性に関する高度な研究。術者同士が魔力を結集し、強大な現象を引き起こせるようにする。",
+      "pt": "Estudos avançados de geometria e simetria de linhas que permitem que os magos combinem sua energia para criar efeitos incríveis.",
+      "pt-BR": "Estudos avançados de geometria e simetria de linhas que permitem que os magos combinem sua energia para criar efeitos incríveis.",
+      "es": "Investigación avanzada sobre la geometría y la simetría de las líneas de poder, que permite a los usuarios de magia combinar su energía para crear efectos increíbles.",
+      "tr": "Büyü kullanıcılarının enerjilerini birleştirerek inanılmaz etkiler yaratmasını sağlayan ley hatlarının geometrisi ve simetrisi üzerine ileri araştırma.",
+      "uk": "Передові дослідження геометрії та симетрії ліній, які дозволяють магам об'єднувати свою енергію для створення неймовірних ефектів."
+    }
+  },
+  "TM_Portals": {
+    "label": {
+      "en": "portals",
+      "ru": "порталы",
+      "zh": "传送门",
+      "ja": "ポータル",
+      "pt": "portais",
+      "pt-BR": "portais",
+      "es": "portales",
+      "tr": "portallar",
+      "uk": "портали"
+    },
+    "description": {
+      "en": "Allows the construction of a portal - a powerful artifact that enables instant travel between colonies.\n\nRequires an Arcane Mage trained in Gateways to activate.",
+      "ru": "Позволяет построить портал - мощный артефакт, обеспечивающий мгновенные перемещения между поселениями.\n\nДля активации нужен тайный маг, обученный искусству Врат.",
+      "zh": "允许建造一个传送门 - 一个强大的造物，使在殖民地之间瞬间移动变得可能.\n\n要求一个受过训练的奥术法师来激活传送门。",
+      "ja": "コロニー間の即時移動を可能にする強力なアーティファクト「ポータル」の建設を可能にする。\n\n起動には「ゲートウェイ」を習得したアルカニストが必要。",
+      "pt": "Permite construir um portal, um artefato poderoso que permite que você navegue instantaneamente entre as colónias .\n\n Requer mágicos secretos treinados para ativar o portão.",
+      "pt-BR": "Permite construir um portal, um artefato poderoso que permite que você navegue instantaneamente entre as colónias .\n\n Requer mágicos secretos treinados para ativar o portão.",
+      "es": "Permite construir un portal: un poderoso artefacto que permite viajar al instante entre colonias.\n\nRequiere un mago arcano entrenado en puertas de enlace para activarlo.",
+      "tr": "Koloniler arasında anında seyahat sağlayan güçlü bir eser olan portalın inşasını mümkün kılar.\n\nEtkinleştirmek için Geçitler konusunda eğitimli bir Arkana Büyücüsü gerekir.",
+      "uk": "Дозволяє побудувати портал - потужний артефакт, що дозволяє миттєво переміщатися між колоніями .\n\n Вимагає таємних магів, що навчалися воротам для активації."
+    }
+  },
+  "TM_ManaStorage": {
+    "label": {
+      "en": "mana storage",
+      "ru": "хранилище маны",
+      "zh": "法力储存",
+      "ja": "マナ貯蔵",
+      "pt": "armazenamento de maná",
+      "pt-BR": "armazenamento de maná",
+      "es": "almacenamiento de maná",
+      "tr": "mana depolama",
+      "uk": "сховище мани"
+    },
+    "description": {
+      "en": "Develops ways to store mana.",
+      "ru": "Разрабатывает способы хранения маны.",
+      "zh": "研发储存法力的方法与设施。",
+      "ja": "マナを貯蔵する方法を開発する。",
+      "pt": "Desenvolve formas de armazenar maná.",
+      "pt-BR": "Desenvolve formas de armazenar maná.",
+      "es": "Desarrolla formas de almacenar maná.",
+      "tr": "Mana depolama yöntemlerini geliştirir.",
+      "uk": "Розробляє способи зберігання мани."
+    }
+  },
+  "TM_ArcaneForging": {
+    "label": {
+      "en": "Arcane Forge",
+      "ru": "Тайная кузница",
+      "zh": "奥术锻炉",
+      "ja": "魔導鍛冶炉",
+      "pt": "Forja secreta",
+      "pt-BR": "Forja secreta",
+      "es": "forja arcana",
+      "tr": "Arkana Ocağı",
+      "uk": "Таємна кузня"
+    },
+    "description": {
+      "en": "Develop the means of using arcane power to craft various items and equipment. Completion of this research will also reveal how to make Manaweave, a unique material that enhances arcane power.",
+      "ru": "Развивайте средства использования тайной силы для создания различных предметов и оборудования. Завершение этого исследования также раскроет, как сделать манаткань - уникальный материал, который усиливает магическую силу.",
+      "zh": "研究利用奥术力量锻造各类物品与装备的方法。完成此项研究还将解锁魔纹布的制作工艺——一种能够强化奥术力量的特殊材料。",
+      "ja": "秘術の力を用いて様々な物品や装備を鍛造する手段を確立する。この研究を完了すると、魔力を高める特殊素材「マナウィーブ」の製法も明らかになる。",
+      "pt": "Desenvolva ferramentas de uso de poder secreto para criar vários itens e equipamentos. A conclusão deste estudo também revelará como fazer manatkan - um material único que reforça o poder mágico.",
+      "pt-BR": "Desenvolva ferramentas de uso de poder secreto para criar vários itens e equipamentos. A conclusão deste estudo também revelará como fazer manatkan - um material único que reforça o poder mágico.",
+      "es": "Desarrolla los medios para usar el poder arcano en la fabricación de diversos objetos y equipo. Al completar esta investigación también se descubrirá cómo hacer tejido de maná, un material único que potencia el poder arcano.",
+      "tr": "Çeşitli eşya ve ekipman üretmek için arkana gücünü kullanma yöntemlerini geliştirin. Bu araştırmanın tamamlanması ayrıca büyülü gücü artıran benzersiz bir malzeme olan Manadoku'nun nasıl yapılacağını da ortaya çıkarır.",
+      "uk": "Розвивайте засоби використання таємної сили для створення різних предметів і обладнання. Завершення цього дослідження також розкриє, як зробити манаткань - унікальний матеріал, який посилює магічну силу."
+    }
+  },
+  "TM_ForgeReplication": {
+    "label": {
+      "en": "Forge Replication",
+      "ru": "Кузница репликации",
+      "zh": "锻炉复制",
+      "ja": "鍛冶炉複製技術",
+      "pt": "Forja de replicação",
+      "pt-BR": "Forja de replicação",
+      "es": "replicación de forja",
+      "tr": "Ocak Kopyalama",
+      "uk": "Кузня реплікації"
+    },
+    "description": {
+      "en": "Enhances the Arcane Forge with a technique that allows it to extract the design from any craftable item and duplicate it at the forge.",
+      "ru": "Усиливает тайную кузницу техникой, позволяющей извлекать устройство любого создаваемого предмета и воспроизводить его прямо в кузнице.",
+      "zh": "为奥术锻炉增设复制技术，使其能够提取任意可制作物品的构造蓝图，并直接在锻炉中加以复制。",
+      "ja": "あらゆる製作可能アイテムから設計構造を抽出し、炉でそのまま複製できるようにする技術で魔導鍛冶炉を強化する。",
+      "pt": "Reforça a forja secreta com uma técnica que lhe permite extrair o design de qualquer objeto artesanal e duplicá-lo na forja.",
+      "pt-BR": "Reforça a forja secreta com uma técnica que lhe permite extrair o design de qualquer objeto artesanal e duplicá-lo na forja.",
+      "es": "Mejora la forja arcana con una técnica que le permite extraer el diseño de cualquier objeto fabricable y duplicarlo en la forja.",
+      "tr": "Arkana Ocağı'nı, üretilebilir herhangi bir eşyanın tasarımını çıkarıp doğrudan ocakta çoğaltmasını sağlayan bir teknikle geliştirir.",
+      "uk": "Підсилює таємну кузню за допомогою техніки, яка дозволяє їй витягувати дизайн з будь-якого ремісничого предмета і дублювати його в кузні."
+    }
+  },
+  "TM_ArcaneCrafting": {
+    "label": {
+      "en": "arcane crafting",
+      "ru": "тайное ремесло",
+      "zh": "奥术打造",
+      "ja": "魔導クラフト",
+      "pt": "artesanato secreto",
+      "pt-BR": "artesanato secreto",
+      "es": "artesanía arcana",
+      "tr": "arkana zanaatı",
+      "uk": "таємне ремесло"
+    },
+    "description": {
+      "en": "The first step in understanding the link between the arcane and physical. Enables construction of powerful gems of insight and magical equipment.",
+      "ru": "Первый шаг в понимании связи между тайным и физическим. Позволяет создавать мощные драгоценные камни прозрения и магическое оборудование.",
+      "zh": "理解链接奥术与肉体的能量并运用其打造出洞察宝石.",
+      "ja": "秘術と物質世界の結びつきを理解するための第一歩。強力な洞察の宝玉や魔法装備の製作を可能にする。",
+      "pt": "O primeiro passo para compreender a ligação entre o segredo e o físico. Permite a criação de pedras preciosas de epifania e equipamentos mágicos.",
+      "pt-BR": "O primeiro passo para compreender a ligação entre o segredo e o físico. Permite a criação de pedras preciosas de epifania e equipamentos mágicos.",
+      "es": "El primer paso para comprender el vínculo entre lo arcano y lo físico. Permite construir poderosas gemas de conocimiento y equipo mágico.",
+      "tr": "Gizemli ile fiziksel arasındaki bağı anlamanın ilk adımı. Güçlü sezgi taşlarının ve büyülü ekipmanların yapımını mümkün kılar.",
+      "uk": "Перший крок у розумінні зв'язку між таємним і фізичним. Дозволяє створювати потужні дорогоцінні камені прозріння і магічне обладнання."
+    }
+  },
+  "TM_ArcaneApparel": {
+    "label": {
+      "en": "magical equipment",
+      "ru": "магическое снаряжение",
+      "zh": "魔法装备",
+      "ja": "魔導装備",
+      "pt": "Equipamento mágico",
+      "pt-BR": "Equipamento mágico",
+      "es": "equipo mágico",
+      "tr": "büyülü ekipman",
+      "uk": "магічне снаряжеїні"
+    },
+    "description": {
+      "en": "Applies knowledge of arcane crafting and enchantments to learn how to recreate equipment with more powerful magical properties.",
+      "ru": "Применяет знания тайного ремесла и чар, чтобы научиться воссоздавать оборудование с более мощными магическими свойствами.",
+      "zh": "允许重铸出具有魔法属性的装备.",
+      "ja": "魔導クラフトとエンチャントの知識を応用し、より強力な魔法特性を備えた装備の再現方法を確立する。",
+      "pt": "Aplica conhecimento de artesanato secreto e encantamento para aprender a recriar equipamentos com propriedades mágicas mais poderosas.",
+      "pt-BR": "Aplica conhecimento de artesanato secreto e encantamento para aprender a recriar equipamentos com propriedades mágicas mais poderosas.",
+      "es": "Aplica los conocimientos de artesanía arcana y encantamientos para aprender a recrear equipo con propiedades mágicas más poderosas.",
+      "tr": "Daha güçlü büyülü özelliklere sahip ekipmanları yeniden üretmeyi öğrenmek için arkana zanaatı ve efsun bilgisini uygular.",
+      "uk": "Застосовує знання таємного ремесла і чар, щоб навчитися відтворювати обладнання з більш потужними магічними властивостями."
+    }
+  },
+  "TM_ArcaneArtifacts": {
+    "label": {
+      "en": "arcane artifacts",
+      "ru": "тайные артефакты",
+      "zh": "奥术制品",
+      "ja": "秘術アーティファクト",
+      "pt": "artífacto secreto",
+      "pt-BR": "artífacto secreto",
+      "es": "artefactos arcanos",
+      "tr": "arkana eserleri",
+      "uk": "таємні артифакти"
+    },
+    "description": {
+      "en": "Enables the recreation of arcane artifacts through extensive research combining knowledge of enchantments, ancient designs, runes, and rumors.",
+      "ru": "Позволяет воссоздавать тайные артефакты с помощью обширных исследований, объединяющих знания о чарах, древних рисунках, рунах и слухах.",
+      "zh": "通过广泛地研究掌握如何制造出奥术制品.",
+      "ja": "エンチャント、古代の設計図、ルーン、伝承に関する幅広い研究を統合し、秘術アーティファクトの再現を可能にする。",
+      "pt": "Permite recriar artefatos secretos através de vastas pesquisas que combinam conhecimento sobre encantos, desenhos antigos, runas e boatos.",
+      "pt-BR": "Permite recriar artefatos secretos através de vastas pesquisas que combinam conhecimento sobre encantos, desenhos antigos, runas e boatos.",
+      "es": "Permite recrear artefactos arcanos mediante una extensa investigación que combina conocimientos sobre encantamientos, diseños antiguos, runas y rumores.",
+      "tr": "Efsunlar, kadim tasarımlar, rünler ve söylentiler hakkındaki bilgileri birleştiren kapsamlı araştırmalarla arkana eserlerinin yeniden yaratılmasını sağlar.",
+      "uk": "Дозволяє відтворювати таємні артефакти за допомогою великих досліджень, що об'єднують знання про чари, стародавні малюнки, руни і чутки."
+    }
+  },
+  "TM_MagicyteRefining": {
+    "label": {
+      "en": "magicyte refining",
+      "ru": "Обработка магицита",
+      "zh": "魔法原石加工",
+      "ja": "マギサイト精製",
+      "pt": "Processamento de Magicita",
+      "pt-BR": "Processamento de Magicita",
+      "es": "refinado de magicita",
+      "tr": "Majisit işleme",
+      "uk": "Обробка магіциту"
+    },
+    "description": {
+      "en": "Experimental research that identifies ways to use magicyte to create magical items. Develops recipes to create mana potions at the stove or gemcrafting table.",
+      "ru": "Экспериментальное исследование, которое определяет способы использования магицита для создания магических предметов. Открывает рецепт создания зелья маны в лаборатории.",
+      "zh": "允许宝石工匠把魔法原石磨碎成粉并可以用来吸收。",
+      "ja": "マギサイトを用いて魔法アイテムを作り出す方法を探る実験的研究。コンロや宝石加工台でマナポーションを調合するレシピを確立する。",
+      "pt": "Um estudo experimental que define formas de usar o Magicite para criar objetos mágicos. Abre uma receita para criar uma poção de maná no laboratório.",
+      "pt-BR": "Um estudo experimental que define formas de usar o Magicite para criar objetos mágicos. Abre uma receita para criar uma poção de maná no laboratório.",
+      "es": "Investigación experimental que identifica formas de usar la magicita para crear objetos mágicos. Desarrolla recetas para crear pociones de maná en la cocina o en la mesa de gemas.",
+      "tr": "Büyülü eşyalar yaratmak için majisiti kullanma yollarını belirleyen deneysel araştırma. Laboratuvarda mana iksiri üretme tarifini açar.",
+      "uk": "Експериментальне дослідження, яке визначає способи використання магіциту для створення магічних предметів. Відкриває рецепт створення зілля мани в лабораторії."
+    }
+  },
+  "TM_MagicScribing": {
+    "label": {
+      "en": "scribing",
+      "ru": "магическое письмо",
+      "zh": "刻绘",
+      "ja": "魔導書写",
+      "pt": "Gravação!",
+      "pt-BR": "Gravação!",
+      "es": "transcripción",
+      "tr": "büyülü yazım",
+      "uk": "Гравіювання!"
+    },
+    "description": {
+      "en": "Develop the knowledge to mix ink with powdered magicyte and apply it through specially design press capable of reproducing scrolls and books that can contain the power of magic comprehension.",
+      "ru": "Развивайте знания, чтобы смешивать чернила с порошкообразным магицитом и применять его через специально сконструированный пресс, способный воспроизводить свитки и книги, которые могут содержать силу магии.",
+      "zh": "将墨汁与魔法原石粉末混合并用于刻绘新的具有魔法能量的卷轴和书籍.",
+      "ja": "粉末状にしたマギサイトをインクに混ぜ合わせ、特別設計の印刷機を用いて魔法理解の力を宿す巻物や書物を複製する知識を確立する。",
+      "pt": "Desenvolva o conhecimento para misturar tinta com magicismo em pó e usá-lo através de um abdominal especialmente construído, capaz de reproduzir pergaminhos e livros que podem conter o poder da magia.",
+      "pt-BR": "Desenvolva o conhecimento para misturar tinta com magicismo em pó e usá-lo através de um abdominal especialmente construído, capaz de reproduzir pergaminhos e livros que podem conter o poder da magia.",
+      "es": "Desarrolla el conocimiento para mezclar tinta con magicita en polvo y aplicarla mediante una prensa especialmente diseñada, capaz de reproducir pergaminos y libros que contengan el poder de la comprensión mágica.",
+      "tr": "Mürekkebi toz majisitle karıştırma ve büyü anlayışının gücünü içerebilen parşömenler ile kitaplar üretebilen özel tasarımlı bir pres aracılığıyla uygulama bilgisini geliştirin.",
+      "uk": "Розвивайте знання, щоб змішувати чорнило з порошкоподібним магіцитом і застосовувати його через спеціально сконструйований прес, здатний відтворювати сувої і книги, які можуть містити силу магії."
+    }
+  },
+  "TM_AdvancedScribing": {
+    "label": {
+      "en": "advanced scribing",
+      "ru": "улучшенное магическое письмо",
+      "zh": "高级刻绘",
+      "ja": "上級魔導書写",
+      "pt": "Gravura melhorada",
+      "pt-BR": "Gravura melhorada",
+      "es": "transcripción avanzada",
+      "tr": "gelişmiş büyülü yazım",
+      "uk": "Покращене гравірвоання"
+    },
+    "description": {
+      "en": "Allows the use of higher quality material to develop more powerful books and scrolls.",
+      "ru": "Позволяет использовать более качественный материал для написания более мощных книг и свитков.",
+      "zh": "允许殖民者使用更优质的材料刻绘出更高等级的卷轴和书籍.",
+      "ja": "より高品質な素材を用いて、さらに強力な書物や巻物を執筆できるようにする。",
+      "pt": "Permite usar melhor material para escrever livros e pergaminhos mais potentes.",
+      "pt-BR": "Permite usar melhor material para escrever livros e pergaminhos mais potentes.",
+      "es": "Permite usar materiales de mayor calidad para desarrollar libros y pergaminos más poderosos.",
+      "tr": "Daha güçlü kitaplar ve parşömenler yazmak için daha yüksek kaliteli malzemelerin kullanılmasını sağlar.",
+      "uk": "Дозволяє використовувати більш якісний матеріал для написання більш потужних книг і сувоїв."
+    }
+  },
+  "TM_MasterScribing": {
+    "label": {
+      "en": "master scribing",
+      "ru": "мастерское магическое письмо",
+      "zh": "大师级刻绘",
+      "ja": "達人魔導書写",
+      "pt": "Assistente de gravação",
+      "pt-BR": "Assistente de gravação",
+      "es": "transcripción maestra",
+      "tr": "usta büyülü yazım",
+      "uk": "Майстер гравіювання"
+    },
+    "description": {
+      "en": "Allows the scribing of master spells.",
+      "ru": "Позволяет создавать свитки мастера",
+      "zh": "允许刻绘大师级技能.",
+      "ja": "達人呪文の書写を可能にする。",
+      "pt": "Permite criar pergaminhos do assistente",
+      "pt-BR": "Permite criar pergaminhos do assistente",
+      "es": "Permite transcribir hechizos maestros.",
+      "tr": "Usta parşömenlerin yazılmasını sağlar.",
+      "uk": "Дозволяє створювати сувої майстра"
+    }
+  },
+  "TM_Enchanting": {
+    "label": {
+      "en": "enchanting",
+      "ru": "зачарование",
+      "zh": "附魔",
+      "ja": "エンチャント",
+      "pt": "Encantamento!",
+      "pt-BR": "Encantamento!",
+      "es": "encantamiento",
+      "tr": "efsunlama",
+      "uk": "Зачарування!"
+    },
+    "description": {
+      "en": "Enables construction of the gemcutting bench and the crafting of tier I enchanting gems.",
+      "ru": "Позволяет построить верстак для огранки драгоценных камней и создавать зачарованные драгоценные камни уровня I.",
+      "zh": "允许建造研究台以及打造第一排的附魔。",
+      "ja": "宝石加工台の建設と、ティアIのエンチャントジェムの製作を可能にする。",
+      "pt": "Permite construir uma verstaca de corte de pedras preciosas e criar pedras preciosas de nível I.",
+      "pt-BR": "Permite construir uma verstaca de corte de pedras preciosas e criar pedras preciosas de nível I.",
+      "es": "Permite construir el banco de talla de gemas y fabricar gemas de encantamiento de nivel I.",
+      "tr": "Mücevher kesme tezgâhının inşasını ve I. seviye efsun taşlarının üretimini sağlar.",
+      "uk": "Дозволяє побудувати верстак для огранювання дорогоцінного каміння і створювати зачаровані дорогоцінні камені рівня I."
+    }
+  },
+  "TM_AdvancedEnchanting": {
+    "label": {
+      "en": "advanced enchanting",
+      "ru": "Улучшенные зачарования",
+      "zh": "高级附魔",
+      "ja": "上級エンチャント",
+      "pt": "Encantamentos melhorados",
+      "pt-BR": "Encantamentos melhorados",
+      "es": "encantamiento avanzado",
+      "tr": "Gelişmiş efsunlama",
+      "uk": "Покращені зачарування"
+    },
+    "description": {
+      "en": "Enables crafting to tier II enchanting gems.",
+      "ru": "Позволяет создавать зачарованные камни уровня II.",
+      "zh": "允许打造第二排的附魔。",
+      "ja": "ティアIIのエンチャントジェムの製作を可能にする。",
+      "pt": "Permite criar pedras de nível II encantadas",
+      "pt-BR": "Permite criar pedras de nível II encantadas",
+      "es": "Permite fabricar gemas de encantamiento de nivel II.",
+      "tr": "II. seviye efsun taşlarının üretimini sağlar.",
+      "uk": "Дозволяє створювати зачаровані камені рівня II"
+    }
+  },
+  "TM_ExpertEnchanting": {
+    "label": {
+      "en": "expert enchanting",
+      "ru": "мастер зачарований",
+      "zh": "专业附魔",
+      "ja": "熟練エンチャント",
+      "pt": "mestre de enchentes",
+      "pt-BR": "mestre de enchentes",
+      "es": "encantamiento experto",
+      "tr": "uzman efsunlama",
+      "uk": "майстер зачарувань"
+    },
+    "description": {
+      "en": "Enables crafting of tier III enchanting gems.",
+      "ru": "Позволяет создавать зачарованные камни уровня III.",
+      "zh": "允许打造第三排的附魔。",
+      "ja": "ティアIIIのエンチャントジェムの製作を可能にする。",
+      "pt": "Permite criar pedras encantadas de nível III",
+      "pt-BR": "Permite criar pedras encantadas de nível III",
+      "es": "Permite fabricar gemas de encantamiento de nivel III.",
+      "tr": "III. seviye efsun taşlarının üretimini sağlar.",
+      "uk": "Дозволяє створювати зачаровані камені рівня III"
+    }
+  },
+  "TM_GolemCraftRD": {
+    "label": {
+      "en": "golem theory",
+      "ru": "теория голема",
+      "zh": "魔像理论",
+      "ja": "ゴーレム理論",
+      "pt": "teoria do golem",
+      "pt-BR": "teoria do golem",
+      "es": "teoría de gólems",
+      "tr": "golem teorisi",
+      "uk": "теорія голему"
+    },
+    "description": {
+      "en": "Golem crafting is a brand of enchanting that diverges from passive enhancements and researches theories of manipulating magical enchantments for active purposes. This research will develop concepts of how to apply active enhancements to create magical creatures. Basic straw, wood, and silk golems require no research and can be crafted at a crafting spot, tailoring bench, smithy, or arcane forge. This research enables construction of the stone and maharal golems at the stonecutter's table (or crafting spot for maharal), and unlocks additional upgrades for straw, wood, and silk golems.",
+      "ru": "Создание големов — это разновидность чар, которая отличается от пассивных улучшений и исследует теории манипулирования магическими чарами в активных целях. Базовые соломенные, деревянные и шёлковые големы не требуют исследований и создаются на месте крафта, портняжном верстаке, в кузнице или в тайной кузнице. Это исследование открывает создание каменных и махаральских големов на камнерезном станке (махарала — также на месте крафта) и дополнительные улучшения для базовых големов.",
+      "zh": "魔像制造是附魔学的一个分支，旨在将魔法附魔用于主动驱动造物。基础的稻草魔像、木魔像和丝绸魔像无需研究，可在手工制作点、裁缝台、铁匠铺或奥术锻炉制作。该研究解锁在切石台制作石魔像与玛哈拉魔像（玛哈拉魔像也可在手工制作点制作），并解锁基础魔像的进阶升级。",
+      "ja": "ゴーレム製作は受動的な付与効果から分岐したエンチャントの一分野であり、魔力の付与を能動的な目的で操る理論を研究する。本研究では能動的付与を応用して魔法生物を創造する概念を確立する。基本的なストロー・ウッド・シルクゴーレムは研究不要で、工作場所、裁縫台、鍛冶場、または魔導鍛冶炉で製作できる。この研究により、ストーンカッター作業台でのストーンゴーレムおよびマハラルゴーレム（マハラルは工作場所でも可）の製作が可能になり、ストロー・ウッド・シルクゴーレムの追加強化も解放される。",
+      "pt": "A criação de golens é um ramo do encantamento que difere de melhorias passivas e explora teorias de manipulação de encantamentos mágicos para fins ativos. Os golens básicos de palha, madeira e seda não exigem pesquisa e podem ser criados num local de fabrico, bancada de alfaiate, forja ou forja arcana. Esta pesquisa permite criar golens de pedra e maharal na bancada de canteiro (o maharal também num local de fabrico) e desbloqueia melhorias adicionais para os golens básicos.",
+      "pt-BR": "A criação de golens é um ramo do encantamento que difere de melhorias passivas e explora teorias de manipulação de encantamentos mágicos para fins ativos. Os golens básicos de palha, madeira e seda não exigem pesquisa e podem ser criados em um local de fabricação, bancada de alfaiate, forja ou forja arcana. Esta pesquisa permite criar golens de pedra e maharal na mesa de pedreiro (o maharal também em um local de fabricação) e libera melhorias adicionais para os golens básicos.",
+      "es": "La fabricación de gólems es una rama del encantamiento que se aparta de las mejoras pasivas e investiga teorías para manipular encantamientos mágicos con fines activos. Los gólems básicos de paja, madera y seda no requieren investigación y pueden fabricarse en un punto de fabricación, banco de sastrería, herrería o forja arcana. Esta investigación permite construir los gólems de piedra y maharal en la mesa de cantería (el maharal también en un punto de fabricación) y habilita mejoras adicionales para los gólems básicos.",
+      "tr": "Golem yapımı, pasif geliştirmelerden ayrılan ve büyülü efsunları aktif amaçlarla yönlendirme teorilerini araştıran bir efsun dalıdır. Temel saman, ahşap ve ipek golemler araştırma gerektirmez ve üretim alanında, terzi tezgâhında, demirci ocağında veya arkana ocağında yapılır. Bu araştırma, taş kesme tezgâhında taş ve maharal golemlerinin (maharal ayrıca üretim alanında da) yapımını ve temel golemler için ek geliştirmeleri açar.",
+      "uk": "Створення големів — це різновид чар, який відрізняється від пасивних поліпшень і досліджує теорії маніпулювання магічними чарами в активних цілях. Базові солом'яні, дерев'яні та шовкові големи не потребують досліджень і створюються на місці крафту, кравецькому верстаті, у кузні або в таємній кузні. Це дослідження дозволяє створювати кам'яних і махаральських големів за столом каменотеса (махарала — також на місці крафту) та відкриває додаткові поліпшення для базових големів."
+    }
+  },
+  "TM_HollowGolemRD": {
+    "label": {
+      "en": "hollow golem",
+      "ru": "полый голем",
+      "zh": "虚空魔像",
+      "ja": "ホロウゴーレム",
+      "pt": "vazio nu",
+      "pt-BR": "vazio nu",
+      "es": "gólem hueco",
+      "tr": "boş golem",
+      "uk": "порожній голем"
+    },
+    "description": {
+      "en": "A magical approach to golem crafting which researches how to animate raw energy. Crafting this type of golem will require an arcane forge.",
+      "ru": "Магический подход к созданию големов, который исследует, как оживить сырую энергию. Для создания такого типа голема потребуется тайная кузница.",
+      "zh": "从纯粹魔法的角度切入魔像制造，研究如何赋予纯粹能量以活性。制造此类魔像需要使用奥术锻炉。",
+      "ja": "純粋なエネルギーそのものに命を吹き込む方法を研究する、魔法的アプローチのゴーレム製作技術。この種のゴーレムの製作には魔導鍛冶炉が必要となる。",
+      "pt": "Uma abordagem mágica para a criação de golems que explora como reanimar a energia crua. É preciso uma forja secreta para criar este tipo de golem.",
+      "pt-BR": "Uma abordagem mágica para a criação de golems que explora como reanimar a energia crua. É preciso uma forja secreta para criar este tipo de golem.",
+      "es": "Un enfoque mágico de la fabricación de gólems que investiga cómo animar energía en bruto. Fabricar este tipo de gólem requerirá una forja arcana.",
+      "tr": "Ham enerjinin nasıl canlandırılacağını araştıran büyülü bir golem yapım yaklaşımıdır. Bu tür bir golem üretmek için bir arkana ocağı gerekir.",
+      "uk": "Магічний підхід до створення големів, який досліджує, як оживити сиру енергію. Для створення такого типу голему буде потрібна таємна кузня."
+    }
+  },
+  "TM_HollowGolemEquipmentRD": {
+    "label": {
+      "en": "hollow equipment",
+      "ru": "полое оборудование",
+      "zh": "虚空装备",
+      "ja": "ホロウゴーレム装備",
+      "pt": "Equipamento cativo",
+      "pt-BR": "Equipamento cativo",
+      "es": "equipo hueco",
+      "tr": "boş ekipman",
+      "uk": "статеве обладнання"
+    },
+    "description": {
+      "en": "Researches weapons and armor that may be attached to a hollow golem for further enhancement or capabilities.",
+      "ru": "Исследует оружие и броню, которые могут быть прикреплены к полому голему для дальнейшего улучшения или расширения возможностей.",
+      "zh": "研究可装配于虚空魔像身上的武器与护甲，以进一步强化其战力或扩展其职能。",
+      "ja": "ホロウゴーレムの性能や機能をさらに強化するための装着武装および装甲を研究する。",
+      "pt": "Pesquisa de armas e armaduras que podem ser fixadas no holofote para melhorar ou expandir as capacidades.",
+      "pt-BR": "Pesquisa de armas e armaduras que podem ser fixadas no holofote para melhorar ou expandir as capacidades.",
+      "es": "Investiga armas y armaduras que pueden acoplarse a un gólem hueco para mejorarlo o dotarlo de nuevas capacidades.",
+      "tr": "Daha fazla geliştirme veya yetenek için boş bir goleme takılabilecek silah ve zırhları araştırır.",
+      "uk": "Досліджує зброю і броню, які можуть бути прикріплені до пового голему для подальшого поліпшення або розширення можливостей."
+    }
+  },
+  "TM_HollowGolemArtifactsRD": {
+    "label": {
+      "en": "hollow artifacts",
+      "ru": "полые артефакты",
+      "zh": "虚空神器",
+      "ja": "ホロウアーティファクト",
+      "pt": "artefatos cativos",
+      "pt-BR": "artefatos cativos",
+      "es": "artefactos huecos",
+      "tr": "boş eserler",
+      "uk": "порожні артефакти"
+    },
+    "description": {
+      "en": "Research into the union of arcane artifacts with golem behavior allow the hollow golem to fuel artifacts with its own magical energy.",
+      "ru": "Исследования связи тайных артефактов с поведением голема позволяют полому голему подпитывать артефакты своей собственной магической энергией.",
+      "zh": "研究如何将奥术神器与魔像机制融为一体，使虚空魔像能够用自身的魔力为神器供能。",
+      "ja": "秘術アーティファクトとゴーレムの挙動の融合を研究し、ホロウゴーレムが自身の魔力エネルギーでアーティファクトを駆動できるようにする。",
+      "pt": "A investigação da ligação dos artefatos secretos com o comportamento do golem permite que o Holem alimente os artefatos com a sua própria energia mágica.",
+      "pt-BR": "A investigação da ligação dos artefatos secretos com o comportamento do golem permite que o Holem alimente os artefatos com a sua própria energia mágica.",
+      "es": "La investigación de la unión entre los artefactos arcanos y el comportamiento de los gólems permite que el gólem hueco alimente artefactos con su propia energía mágica.",
+      "tr": "Arkana eserlerinin golem davranışıyla birleşimi üzerine yapılan araştırmalar, boş golemin eserleri kendi büyülü enerjisiyle beslemesini sağlar.",
+      "uk": "Дослідження зв'язку таємних артефактів з поведінкою голему дозволяють статеві голему підживлювати артефакти своєю власною магічною енергією."
+    }
+  },
+  "TM_MechaGolemRD": {
+    "label": {
+      "en": "mecha golem",
+      "ru": "механический голем",
+      "zh": "机械魔像",
+      "ja": "メカゴーレム",
+      "pt": "golem mecânico",
+      "pt-BR": "golem mecânico",
+      "es": "gólem mecánico",
+      "tr": "mekanik golem",
+      "uk": "механічний голем"
+    },
+    "description": {
+      "en": "Combines electrical and mechanical engineering with golem craft to create a robotic golem. A machine table is expected to be required to craft the components of the mecha golem.",
+      "ru": "Сочетает в себе электротехнику и машиностроение с големным ремеслом для создания робота-голема. Ожидаемо, что для изготовления компонентов меха-голема потребуется машинный стол.",
+      "zh": "将电气工程、机械工程与魔像工艺相结合，打造出机器人般的机械魔像。制造机械魔像的零部件需要使用机械加工台。",
+      "ja": "電気・機械工学とゴーレム製作技術を融合させ、機械仕掛けのゴーレムを創造する。メカゴーレムの部品製作には精密工作機械が必要となる。",
+      "pt": "Combina engenharia elétrica e engenharia mecânica com artesanato holograma para criar um robô golem. Espera-se que os componentes de peles-golem precisem de uma mesa de máquinas.",
+      "pt-BR": "Combina engenharia elétrica e engenharia mecânica com artesanato holograma para criar um robô golem. Espera-se que os componentes de peles-golem precisem de uma mesa de máquinas.",
+      "es": "Combina la ingeniería eléctrica y mecánica con la fabricación de gólems para crear un gólem robótico. Es de esperar que se necesite una mesa de máquinas para fabricar los componentes del gólem mecánico.",
+      "tr": "Robotik bir golem yaratmak için elektrik ve makine mühendisliğini golem zanaatıyla birleştirir. Meka golem bileşenlerini üretmek için bir makine tezgâhı gerekmesi beklenir.",
+      "uk": "Поєднує в собі електротехніку і машинобудування з големним ремеслом для створення робота-голему. Очікувано, що для виготовлення компонентів хутра-голему буде потрібен машинний стіл."
+    }
+  },
+  "TM_MechaGolemEquipmentRD": {
+    "label": {
+      "en": "mecha attachments",
+      "ru": "механическое навесное оборудование",
+      "zh": "机械组件",
+      "ja": "メカゴーレム装着装備",
+      "pt": "Equipamento de cabeceira mecânica",
+      "pt-BR": "Equipamento de cabeceira mecânica",
+      "es": "accesorios mecánicos",
+      "tr": "mekanik eklentiler",
+      "uk": "механічне навісне обладнання"
+    },
+    "description": {
+      "en": "Researches methods of crafting attachments and armor to further enhance the mecha golem.",
+      "ru": "Исследует методы создания навесного оборудования и брони для дальнейшего улучшения меха-голема.",
+      "zh": "研究制造各类外挂组件与护甲的工艺，以进一步强化机械魔像。",
+      "ja": "メカゴーレムをさらに強化するためのアタッチメントおよび装甲の製作手法を研究する。",
+      "pt": "Pesquisa técnicas de construção de equipamentos e armaduras para melhorar ainda mais peles-golem.",
+      "pt-BR": "Pesquisa técnicas de construção de equipamentos e armaduras para melhorar ainda mais peles-golem.",
+      "es": "Investiga métodos para fabricar accesorios y armaduras que mejoren aún más al gólem mecánico.",
+      "tr": "Meka golemi daha da geliştirmek için eklenti ve zırh üretme yöntemlerini araştırır.",
+      "uk": "Досліджує методи створення навісного обладнання і броні для подальшого поліпшення хутра-голему."
+    }
+  },
+  "TM_FleshGolemRD": {
+    "label": {
+      "en": "flesh golem",
+      "ru": "голем из плоти",
+      "zh": "血肉魔像",
+      "ja": "フレッシュゴーレム",
+      "pt": "golem de carne",
+      "pt-BR": "golem de carne",
+      "es": "gólem de carne",
+      "tr": "et golem",
+      "uk": "голем з плоті"
+    },
+    "description": {
+      "en": "A biological approach to golems which researches how to mold the flesh and bones of dead organisms into a bipedal, animated construct. A simple butchers table should suffice for the crafting of a flesh golem.",
+      "ru": "Биологический подход к големам, который исследует, как превратить плоть и кости мертвых организмов в двуногую анимированную конструкцию. Простого мясницкого стола должно хватить для создания голема из плоти.",
+      "zh": "从生物学角度切入魔像制造，研究如何将死去生物的血肉与骨骼塑造成双足行走的活化造物。只需一张简易的屠宰台即可拼合制造血肉魔像。",
+      "ja": "生物学的アプローチからゴーレムに迫り、死んだ生物の肉と骨を二足歩行の動く構造体へと成形する技術を研究する。フレッシュゴーレムの製作には簡素な食肉加工台があれば十分だろう。",
+      "pt": "Uma abordagem biológica dos golems que explora como transformar carne e ossos de organismos mortos em uma estrutura animada de duas pernas. Uma simples mesa de carne deve ser suficiente para criar um golem de carne.",
+      "pt-BR": "Uma abordagem biológica dos golems que explora como transformar carne e ossos de organismos mortos em uma estrutura animada de duas pernas. Uma simples mesa de carne deve ser suficiente para criar um golem de carne.",
+      "es": "Un enfoque biológico de los gólems que investiga cómo moldear la carne y los huesos de organismos muertos para formar una construcción bípeda animada. Una simple mesa de carnicero debería bastar para fabricar un gólem de carne.",
+      "tr": "Ölü organizmaların et ve kemiklerinin iki ayaklı, canlandırılmış bir yapıya nasıl dönüştürüleceğini araştıran biyolojik bir golem yaklaşımıdır. Bir et golem yapmak için basit bir kasap masası yeterli olmalıdır.",
+      "uk": "Біологічний підхід до голем, який досліджує, як перетворити плоть і кістки мертвих організмів на двоногу анімовану конструкцію. Простого м'ясницького столу повинно вистачити для створення голему з плоті."
+    }
+  },
+  "TM_FleshGolemEquipmentRD": {
+    "label": {
+      "en": "flesh attachments",
+      "ru": "плотские улучшения",
+      "zh": "血肉组件",
+      "ja": "フレッシュゴーレム装着装備",
+      "pt": "anexos de densidade",
+      "pt-BR": "anexos de densidade",
+      "es": "accesorios de carne",
+      "tr": "et eklentileri",
+      "uk": "плотські вкладення"
+    },
+    "description": {
+      "en": "Researches weapons and armor that may be attached to a flesh golem for further enhancement or capabilities.",
+      "ru": "Исследует оружие и броню, которые могут быть прикреплены к голему из плоти для дальнейшего улучшения или расширения возможностей.",
+      "zh": "研究可加装于血肉魔像身上的武器与护甲，以进一步强化其战力或扩展其职能。",
+      "ja": "フレッシュゴーレムの性能や機能をさらに強化するための装着武装および装甲を研究する。",
+      "pt": "Pesquisa armas e armaduras que podem ser fixadas em um golem de carne para melhorar ou potencializar ainda mais.",
+      "pt-BR": "Pesquisa armas e armaduras que podem ser fixadas em um golem de carne para melhorar ou potencializar ainda mais.",
+      "es": "Investiga armas y armaduras que pueden acoplarse a un gólem de carne para mejorarlo o dotarlo de nuevas capacidades.",
+      "tr": "Daha fazla geliştirme veya yetenek için bir et goleme takılabilecek silah ve zırhları araştırır.",
+      "uk": "Досліджує зброю і броню, які можуть бути прикріплені до голему з плоті для подальшого поліпшення або розширення можливостей."
+    }
+  },
+  "TM_ArcaneProstheticsRD": {
+    "label": {
+      "en": "arcane prosthetics",
+      "ru": "магическое протезирование",
+      "zh": "奥术义肢学",
+      "ja": "秘術義肢学",
+      "pt": "próteses arcanas",
+      "pt-BR": "próteses arcanas",
+      "es": "prótesis arcanas",
+      "tr": "büyülü protezleme",
+      "uk": "магічне протезування"
+    },
+    "description": {
+      "en": "Applies runic inscription, magicyte circuitry, and manaweave ligatures to craft magical prosthetics, arcane surrogate organs, and the single-use Lesser Arcane Implanter capable of bonding prosthetics without surgical trauma or anesthetic coma.",
+      "ru": "Применение рунической гравировки, контуров из магицита и связок из манаткани для создания магических протезов конечностей, арканных замен внутренних органов и одноразового Малого арканного имплантатора, вживляющего протезы без операционной и наркозной комы.",
+      "zh": "运用符文铭刻、魔晶回路与魔纹布韧带制作魔法义肢、奥术人工器官以及一次性小型奥术植入器——无需手术创伤或麻醉昏迷即可完成植入。",
+      "ja": "ルーン刻印、マジサイト回路、マナウィーブ靭帯を応用し、魔法の義肢や秘術人工臓器、さらに手術外傷や麻酔昏睡なしに義肢を接合できる使い切りの『下級秘術インプランター』を製作可能にする。",
+      "pt": "Aplica inscrições rúnicas, circuitos de magicita e ligaduras de tecido de mana para criar próteses mágicas, órgãos substitutos arcanos e o implantador arcano menor de utilização única, capaz de fundir próteses sem trauma cirúrgico nem coma anestésico.",
+      "pt-BR": "Aplica inscrições rúnicas, circuitos de magicita e ligaduras de tecido de mana para criar próteses mágicas, órgãos substitutos arcanos e o implantador arcano menor de uso único, capaz de vincular próteses sem trauma cirúrgico nem coma anestésico.",
+      "es": "Aplica inscripciones rúnicas, circuitos de magicita y ligaduras de tejido de maná para fabricar prótesis mágicas, órganos sustitutos arcanos y el implantador arcano menor de un solo uso, capaz de vincular prótesis sin trauma quirúrgico ni coma anestésico.",
+      "tr": "Ameliyathane ve anestezi koması olmadan protez yerleştiren tek kullanımlık Küçük Arkana İmplantlayıcı, büyülü uzuv protezleri ve arkana iç organ ikameleri üretmek için rün oymacılığı, Majisit devreleri ve mana kumaşı bağları kullanımı.",
+      "uk": "Застосування рунічного гравіювання, контурів із магіциту та зв’язок із манатканини для створення магічних протезів, арканних замінників внутрішніх органів та одноразового Малого арканного імплантатора, здатного вживлювати протези без хірургічної травми чи наркозної коми."
+    }
+  },
+  "TM_SovereignImplantsRD": {
+    "label": {
+      "en": "sovereign arcana-bionics",
+      "ru": "суверенная аркано-бионика",
+      "zh": "至尊奥术仿生学",
+      "ja": "至高の秘術バイオニクス",
+      "pt": "arcanobiónica soberana",
+      "pt-BR": "arcanobiônica soberana",
+      "es": "arcanobiónica soberana",
+      "tr": "egemen arkana-biyonik",
+      "uk": "суверенна аркано-біоніка"
+    },
+    "description": {
+      "en": "Masterwork arcalleum and astral core engineering that unlocks Tier III Sovereign Mage-Arms, Aether Strider Legs, Sovereign Oculi, Leyline Mana-Hearts, and the Greater Arcane Implanter capable of instantly bonding any bionic or archotech implant.",
+      "ru": "Высшая инженерия аркаллеума и астральных ядер: открывает суверенные маго-руки, ноги странника, очи провидца, мана-сердца лей-линий и Великий арканный имплантатор, способный мгновенно вживить любую бионику или архотек-имплант.",
+      "zh": "大师级奥金与星界核心工程学，解锁三阶至尊奥金义肢臂、行者义肢腿、先知真眼、地脉魔力之心，以及能够瞬间融合任何仿生体或超凡植入体的大型奥术植入器。",
+      "ja": "アルカレウムと星界核の至高の工学。ティアIIIの『至高のアルカレウム義手』、『エーテルストライダー義足』、『至高の予見の魔眼』、『レイライン・マナ心臓』に加え、あらゆるバイオニックやアルコテックのインプラントを瞬時に接合できる『上級秘術インプランター』を解放する。",
+      "pt": "Engenharia magistral de arcalleum e núcleos astrais que desbloqueia braços mágicos soberanos de patamar III, pernas de caminheiro, óculos videntes, corações de mana de linha ley e o implantador arcano maior, capaz de fundir instantaneamente qualquer implante biónico ou arqueotecnológico.",
+      "pt-BR": "Engenharia magistral de arcalleum e núcleos astrais que desbloqueia braços mágicos soberanos de nível III, pernas de andarilho, óculos videntes, corações de mana de linha ley e o implantador arcano maior, capaz de vincular instantaneamente qualquer implante biônico ou arqueotecnológico.",
+      "es": "Ingeniería magistral de arcalleum y núcleos astrales que desbloquea brazos mágicos soberanos de nivel III, piernas de caminante, óculos videntes, corazones de maná de línea ley y el implantador arcano mayor, capaz de vincular al instante cualquier implante biónico o arqueotecnológico.",
+      "tr": "Arkalleum ve astral çekirdeklerin üstün mühendisliği: egemen büyücü kollarını, gezgin bacaklarını, kâhin gözlerini, ley hattı mana kalplerini ve herhangi bir biyonik veya arkotek implantı anında yerleştirebilen Büyük Arkana İmplantlayıcıyı açar.",
+      "uk": "Майстерна інженерія аркаллеуму й астральних ядер, що відкриває суверенні маго-руки III рівня, ноги мандрівника, очі провидця, мана-серця лей-ліній та Великий арканний імплантатор, здатний миттєво вживити будь-який біонічний чи архотек-імплант."
+    }
+  }
+}

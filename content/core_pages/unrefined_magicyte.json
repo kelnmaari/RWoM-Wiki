@@ -1,0 +1,62 @@
+{
+  "id": "RWoM/Equipment_and_Items/Notable_Items/Unrefined_Magicyte",
+  "section": "RWoM Core",
+  "sidebarOrder": 20,
+  "sources": [
+    {
+      "label": "RWoM/v1.7/Defs/ThingDefs/Item_EnchantmentStones.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/ThingDefs/Item_EnchantmentStones.xml"
+    },
+    {
+      "label": "RWoM/v1.7/Defs/RecipeDefs/Recipes_ArcaneForge_Alternates.xml",
+      "url": "https://github.com/kelnmaari/RWoM/blob/main/v1.7/Defs/RecipeDefs/Recipes_ArcaneForge_Alternates.xml"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Unrefined Magicyte",
+      "snippet": "Unrefined Magicyte (RawMagicyte): base magical mineral. Market value 5, mass 0.1. Used in crafting, refining and enchantment gems.",
+      "body": "## Overview\n\nA stone that seems to wrap itself in a dull, glassy surface, as if a mysterious power has cloaked itself in the center of the stone. Seemingly composed of the same stone it was cut from, this fairly unremarkable stone shimmers slightly, even in the dark, and it emits an energy signature that mages can detect when touching the stone.\n \nRaw Magicyte can be refined to make a variety of enchanting gems at the gemcutting table.\n\n## Base Stats\n\n| Stat | Value |\n| --- | --- |\n| **DefName** | `RawMagicyte` |\n| **Category** | Resource / Material |\n| **Market Value** | `5` |\n| **Mass** | `0.1` |\n\n## Crafting\n\n- **Recipe:** `ArcaneForge_ChunkToMagicyte`\n- **Workbenches:** `TableArcaneForge`\n- **Work to Make:** `4000`\n- Also obtained through mining, trading, and quests, and refined into enchantment gems at the gemcutting table.\n\n## See Also\n\nCrafting and Production (`RWoM/Systems/Crafting_and_Production`) · Equipment & Items\n"
+    },
+    "ru": {
+      "title": "Необработанный магицит",
+      "snippet": "Необработанный магицит (RawMagicyte): базовый магический минерал. Цена 5, масса 0.1. Основа крафта, зелий и камней зачарования.",
+      "body": "## Описание\n\nНевзрачный на первый взгляд камень, внутри которого будто дремлет тусклое свечение. Даже в темноте магицит едва заметно мерцает и оставляет при прикосновении характерный энергетический след, который чувствуют маги. Необработанный магицит можно очистить и огранить на столе камнереза, получив основу для множества зачарованных самоцветов.\n\n## Базовые характеристики\n\n| Параметр | Значение |\n| --- | --- |\n| **DefName** | `RawMagicyte` |\n| **Категория** | Ресурс / Материал |\n| **Рыночная стоимость** | `5` |\n| **Масса** | `0.1` |\n\n## Изготовление\n\n- **Рецепт:** `ArcaneForge_ChunkToMagicyte`\n- **Верстаки:** `TableArcaneForge`\n- **Трудозатраты:** `4000`\n- Также добывается в шахтах, торговлей и в заданиях; очищается в камни зачарования на камнерезном столе.\n\n## См. также\n\nПроизводство и крафт (`RWoM/Systems/Crafting_and_Production`) · Снаряжение и предметы\n"
+    },
+    "zh": {
+      "title": "粗糙的魔法原石",
+      "snippet": "粗糙的魔法原石（RawMagicyte）：基础魔晶矿物。价值 5，质量 0.1，用于合成、药剂与附魔宝石精炼。",
+      "body": "## 概述\n\n一块看起来在自我缠绕着的石头， 拥有着玻璃般的外观， 在石头的中心似乎有一股神秘力量隐藏在其中. 它看似与挖掘地点附近的石头的构成一样， 但这种平凡的石头可以在黑暗中散发着点点微光， 并且当魔法师触碰石头时可以察觉到它在发射一种能量信号。\n\n## 基础属性\n\n| 属性 | 数值 |\n| --- | --- |\n| **DefName** | `RawMagicyte` |\n| **类别** | 资源 / 材料 |\n| **市场价值** | `5` |\n| **质量** | `0.1` |\n\n## 制作配方\n\n- **配方:** `ArcaneForge_ChunkToMagicyte`\n- **工作台:** `TableArcaneForge`\n- **工作量:** `4000`\n- 也可通过采矿、交易和任务获得，并可在宝石切割台精炼为各类附魔宝石。\n\n## 另见\n\n制作与生产（`RWoM/Systems/Crafting_and_Production`）· 装备与物品\n"
+    },
+    "ja": {
+      "title": "未加工マジサイト",
+      "snippet": "未加工マジサイト（RawMagicyte）：基本魔導鉱物。価値5、質量0.1。クラフトやエンチャント宝石精製に使用。",
+      "body": "## 概要\n\n鈍いガラス質の膜に覆われたような石。その中心には神秘的な力が秘められているかのようである。切り出された母岩と同じ石に見える平凡な外観ながら、暗闇の中でもわずかに煌めき、メイジが触れれば魔力の波長を感知できる。\n\n未加工マジサイトは宝石加工台で精製し、さまざまな付呪の宝玉を作り出すことができる。\n\n## 基本性能\n\n| 項目 | 値 |\n| --- | --- |\n| **DefName** | `RawMagicyte` |\n| **種別** | 資源 / 素材 |\n| **市場価値** | `5` |\n| **質量** | `0.1` |\n\n## クラフト\n\n- **レシピ:** `ArcaneForge_ChunkToMagicyte`\n- **作業台:** `TableArcaneForge`\n- **作業量:** `4000`\n- 採掘・交易・クエストでも入手でき、宝石加工台で各種エンチャント宝石に精製できます。\n\n## 関連項目\n\nクラフトと生産（`RWoM/Systems/Crafting_and_Production`）・装備とアイテム\n"
+    },
+    "pt": {
+      "title": "Magicita não processada",
+      "snippet": "Magicita não processada (RawMagicyte): mineral mágico base. Valor 5, massa 0.1. Usado em fabrico e gemas de encantamento.",
+      "body": "## Visão Geral\n\nUma pedra que parece enrolar-se numa superfície de vidro, como se a força misteriosa estivesse envolta no centro da pedra. Aparentemente composta pela mesma pedra da qual foi esculpida, esta pedra bastante indecente é levemente suja, mesmo no escuro, e emite uma assinatura de energia que os mágicos podem detectar ao tocar na pedra.\n\nMagicite não processado pode ser limpo para fazer muitas pedras preciosas encantadoras na mesa de corte de pedras preciosas.\n\n## Atributos Base\n\n| Atributo | Valor |\n| --- | --- |\n| **DefName** | `RawMagicyte` |\n| **Categoria** | Recurso / Material |\n| **Valor de mercado** | `5` |\n| **Massa** | `0.1` |\n\n## Fabrico\n\n- **Receita:** `ArcaneForge_ChunkToMagicyte`\n- **Bancadas:** `TableArcaneForge`\n- **Trabalho:** `4000`\n- Também obtido por mineração, comércio e missões; refinado em gemas de encantamento na mesa de lapidação.\n\n## Ver também\n\nFabrico e Produção (`RWoM/Systems/Crafting_and_Production`) · Equipamento e Itens\n"
+    },
+    "pt-BR": {
+      "title": "Magicita não processada",
+      "snippet": "Magicita não processada (RawMagicyte): mineral mágico base. Valor 5, massa 0.1. Usado em fabricação e gemas de encantamento.",
+      "body": "## Visão Geral\n\nUma pedra que parece enrolar-se numa superfície de vidro, como se a força misteriosa estivesse envolta no centro da pedra. Aparentemente composta pela mesma pedra da qual foi esculpida, esta pedra bastante indecente é levemente suja, mesmo no escuro, e emite uma assinatura de energia que os mágicos podem detectar ao tocar na pedra.\n\nMagicite não processado pode ser limpo para fazer muitas pedras preciosas encantadoras na mesa de corte de pedras preciosas.\n\n## Atributos Base\n\n| Atributo | Valor |\n| --- | --- |\n| **DefName** | `RawMagicyte` |\n| **Categoria** | Recurso / Material |\n| **Valor de mercado** | `5` |\n| **Massa** | `0.1` |\n\n## Fabricação\n\n- **Receita:** `ArcaneForge_ChunkToMagicyte`\n- **Bancadas:** `TableArcaneForge`\n- **Trabalho:** `4000`\n- Também obtido por mineração, comércio e missões; refinado em gemas de encantamento na mesa de lapidação.\n\n## Veja também\n\nFabricação e Produção (`RWoM/Systems/Crafting_and_Production`) · Equipamentos e Itens\n"
+    },
+    "es": {
+      "title": "magicita sin refinar",
+      "snippet": "Magicita sin refinar (RawMagicyte): mineral mágico base. Valor 5, masa 0.1. Se refina en gemas de encantamiento.",
+      "body": "## Resumen\n\nUna piedra que parece envolverse en una superficie opaca y vítrea, como si un poder misterioso se hubiera ocultado en su centro. Aparentemente compuesta de la misma roca de la que fue extraída, esta piedra poco llamativa centellea levemente incluso en la oscuridad y emite una firma de energía que los magos pueden detectar al tocarla.\n\nLa magicita en bruto puede refinarse para fabricar diversas gemas de encantamiento en la mesa de talla de gemas.\n\n## Estadísticas base\n\n| Estadística | Valor |\n| --- | --- |\n| **DefName** | `RawMagicyte` |\n| **Categoría** | Recurso / Material |\n| **Valor de mercado** | `5` |\n| **Masa** | `0.1` |\n\n## Fabricación\n\n- **Receta:** `ArcaneForge_ChunkToMagicyte`\n- **Bancos de trabajo:** `TableArcaneForge`\n- **Trabajo:** `4000`\n- También se obtiene mediante minería, comercio y misiones; se refina en gemas de encantamiento en la mesa de tallado.\n\n## Ver también\n\nFabricación y producción (`RWoM/Systems/Crafting_and_Production`) · Equipo y objetos\n"
+    },
+    "tr": {
+      "title": "Ham majisit",
+      "snippet": "Ham majisit (RawMagicyte): temel büyü minerali. Değer 5, kütle 0.1. Üretim ve büyü taşı işlemede kullanılır.",
+      "body": "## Genel Bakış\n\nİlk bakışta sıradan görünen, içinde sönük bir ışıltı uyuyormuş gibi duran bir taş. Karanlıkta bile majisit zar zor fark edilir biçimde parıldar ve dokunulduğunda büyücülerin hissedebildiği belirgin bir enerji izi bırakır. Ham majisit, taş kesme masasında işlenip kesilerek pek çok büyülü değerli taşın temelini oluşturabilir.\n\n## Temel İstatistikler\n\n| Özellik | Değer |\n| --- | --- |\n| **DefName** | `RawMagicyte` |\n| **Kategori** | Kaynak / Malzeme |\n| **Piyasa değeri** | `5` |\n| **Kütle** | `0.1` |\n\n## Üretim\n\n- **Tarif:** `ArcaneForge_ChunkToMagicyte`\n- **Tezgahlar:** `TableArcaneForge`\n- **İş miktarı:** `4000`\n- Madencilik, ticaret ve görevlerden de edinilir; taş kesme masasında büyü mücevherlerine işlenir.\n\n## Ayrıca bakınız\n\nÜretim ve Zanaat (`RWoM/Systems/Crafting_and_Production`) · Ekipman ve Eşyalar\n"
+    },
+    "uk": {
+      "title": "Необроблений магіцит",
+      "snippet": "Необроблений магіцит (RawMagicyte): базовий магічний мінерал. Ціна 5, маса 0.1. Основа крафту та каменів зачарування.",
+      "body": "## Огляд\n\nКамінь, який, здається, огортає себе тьмяною, скляною поверхнею, ніби таємнича сила огорнула себе в центрі каменю. Здавалося б, складений з того ж самого каменю, з якого він був вирізаний, цей досить непримітний камінь злегка мерехтить навіть в темряві, і він випускає енергетичну сигнатуру, яку маги можуть виявити при дотику до каменю.\n\nНеоброблений Магіцит може бути очищений, щоб зробити безліч чарівних дорогоцінних каменів на столі для різання дорогоцінного каміння.\n\n## Базові характеристики\n\n| Параметр | Значення |\n| --- | --- |\n| **DefName** | `RawMagicyte` |\n| **Категорія** | Ресурс / Матеріал |\n| **Ринкова вартість** | `5` |\n| **Маса** | `0.1` |\n\n## Виготовлення\n\n- **Рецепт:** `ArcaneForge_ChunkToMagicyte`\n- **Верстати:** `TableArcaneForge`\n- **Трудовитрати:** `4000`\n- Також добувається в шахтах, торгівлею та завданнями; очищується у камені зачарування на каменерізному столі.\n\n## Див. також\n\nВиробництво і крафт (`RWoM/Systems/Crafting_and_Production`) · Спорядження та предмети\n"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "Addons/RWOM-Metamagic/Rarity_and_Visuals",
+  "section": "Addons",
+  "sidebarOrder": 50,
+  "sources": [
+    {
+      "label": "RWOM-Metamagic/About/About.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Metamagic/blob/main/About/About.xml"
+    },
+    {
+      "label": "RWOM-Metamagic/v1.7/Defs/MetamagicAspectDefs.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Metamagic/blob/main/v1.7/Defs/MetamagicAspectDefs.xml"
+    },
+    {
+      "label": "RWOM-Metamagic/Source/TorannMagic.Metamagic/MetamagicDefs.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Metamagic/blob/main/Source/TorannMagic.Metamagic/MetamagicDefs.cs"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Aspect Rarity, Filters & VFX",
+      "snippet": "Independent rarity rolls for all 18 Aspects (1.00× to 1.75×), library rarity filtering, Grimoire integration, and dynamic spell tint/radius VFX.",
+      "body": "Every individual deciphered Aspect instance rolls a rarity tier independently — any of the **18** Aspects can appear at any rarity tier!\n\n## Rarity Scaling\n\n| Rarity | Positive Scaling |\n| --- | --- |\n| Common | `1.00×` |\n| Uncommon | `1.15×` |\n| Rare | `1.30×` |\n| Epic | `1.50×` |\n| Legendary | `1.75×` |\n\n## UI & Visual Features\n\n- **Rarity Filter in Altar of Aspects:** Filter your unlocked Aspect Library directly by rarity tier.\n- **Grimoire Display:** Active Metamagic Aspects appear right inside each spell's Grimoire entry.\n- **Subtle Decipher Glow:** Deciphering an Unknown Aspect emits a soft rarity-colored glow around the pawn (kept deliberately subtle).\n- **Dynamic Spell Color & Radius:** Equipped Element and Impact Aspects dynamically adjust spell effect tints and effective radius.\n"
+    },
+    "ru": {
+      "title": "Редкость аспектов, фильтры и визуальные эффекты",
+      "snippet": "Независимый бросок редкости для всех 18 аспектов (1.00×–1.75×), фильтр редкости в библиотеке, отображение в Гримуаре и динамические оттенки/радиусы заклинаний.",
+      "body": "Каждый расшифрованный экземпляр аспекта получает уровень редкости независимо — любой из **18** аспектов может выпасть любого качества!\n\n## Масштабирование по редкости\n\n| Редкость | Усиление положительных эффектов |\n| --- | --- |\n| Обычный (Common) | `1.00×` |\n| Необычный (Uncommon) | `1.15×` |\n| Редкий (Rare) | `1.30×` |\n| Эпический (Epic) | `1.50×` |\n| Легендарный (Legendary) | `1.75×` |\n\n## Интерфейс и визуальные эффекты\n\n- **Фильтр редкости на Алтаре аспектов:** фильтруйте открытую библиотеку аспектов напрямую по уровню редкости.\n- **Отображение в Гримуаре:** активные аспекты метамагии показываются прямо в карточке каждого заклинания.\n- **Мягкое свечение расшифровки:** при расшифровке неизвестного аспекта вокруг пешки появляется лёгкое свечение цвета редкости (намеренно сдержанное).\n- **Динамический цвет и радиус заклинаний:** экипированные аспекты Стихии и Воздействия динамически меняют оттенок эффектов и рабочий радиус заклинаний.\n"
+    },
+    "zh": {
+      "title": "位面稀有度、筛选与视觉特效",
+      "snippet": "全部 18 种位面的独立稀有度掷骰（1.00× 至 1.75×）、库内筛选、魔典显示以及动态法术色调与半径。",
+      "body": "每一份破译出的位面实例都会独立掷出稀有度等级——全部 **18** 种位面都可以出现在任意稀有度等级！\n\n## 稀有度缩放\n\n| 稀有度 | 正向缩放 |\n| --- | --- |\n| 普通 (Common) | `1.00×` |\n| 优秀 (Uncommon) | `1.15×` |\n| 稀有 (Rare) | `1.30×` |\n| 史诗 (Epic) | `1.50×` |\n| 传说 (Legendary) | `1.75×` |\n\n## 界面与视觉特性\n\n- **位面祭坛稀有度筛选：** 直接按稀有度等级筛选已解锁的位面库。\n- **魔典显示：** 激活的超魔法位面会直接显示在对应法术的魔典条目中。\n- **柔和破译微光：** 破译未知位面时，殖民者周围会出现柔和的稀有度颜色光晕（刻意保持克制）。\n- **动态法术色彩与半径：** 装备的元素与冲击位面会动态调整法术特效色调和有效半径。\n"
+    },
+    "ja": {
+      "title": "アスペクトのレアリティ・フィルター・VFX",
+      "snippet": "全18アスペクトの独立レアリティ抽選（1.00×〜1.75×）、ライブラリ絞り込み、魔導書表示、動的な呪文の色調と半径。",
+      "body": "解読されたアスペクトは個別にレアリティが抽選されます。**18** 種すべてのアスペクトがどのレアリティでも出現し得ます！\n\n## レアリティ倍率\n\n| レアリティ | 正の効果倍率 |\n| --- | --- |\n| コモン (Common) | `1.00×` |\n| アンコモン (Uncommon) | `1.15×` |\n| レア (Rare) | `1.30×` |\n| エピック (Epic) | `1.50×` |\n| レジェンダリー (Legendary) | `1.75×` |\n\n## UIと視覚効果\n\n- **アスペクトの祭壇でのレアリティフィルター：** 解放済みアスペクトライブラリをレアリティ別に直接絞り込めます。\n- **魔導書（Grimoire）表示：** 有効なメタマジック・アスペクトは各呪文の魔導書項目内に表示されます。\n- **控えめな解読の光：** 未知のアスペクトを解読すると、入植者の周囲にレアリティに応じた柔らかな光が現れます（意図的に控えめな演出です）。\n- **動的な呪文色と効果範囲：** 装備した元素・衝撃アスペクトに応じて、呪文エフェクトの色調と有効半径が動的に変化します。\n"
+    },
+    "pt": {
+      "title": "Raridade de Aspetos, Filtros e VFX",
+      "snippet": "Sorteios independentes de raridade para os 18 Aspetos (1.00× a 1.75×), filtragem na biblioteca, integração no Grimório e cor/raio dinâmicos.",
+      "body": "Cada instância individual de Aspeto decifrado sorteia um nível de raridade de forma independente — qualquer um dos **18** Aspetos pode surgir em qualquer raridade!\n\n## Escalonamento de Raridade\n\n| Raridade | Escalonamento Positivo |\n| --- | --- |\n| Comum (Common) | `1.00×` |\n| Incomum (Uncommon) | `1.15×` |\n| Raro (Rare) | `1.30×` |\n| Épico (Epic) | `1.50×` |\n| Lendário (Legendary) | `1.75×` |\n\n## Funcionalidades de Interface e Visuais\n\n- **Filtro de Raridade no Altar dos Aspetos:** filtre a Biblioteca de Aspetos desbloqueada diretamente por nível de raridade.\n- **Exibição no Grimório:** os Aspetos de Metamagia ativos aparecem diretamente na entrada do Grimório de cada feitiço.\n- **Brilho Subtil ao Decifrar:** decifrar um Aspeto Desconhecido emite um brilho suave da cor da raridade em torno do colono (mantido deliberadamente discreto).\n- **Cor e Raio Dinâmicos de Feitiço:** os Aspetos de Elemento e Impacto equipados ajustam dinamicamente a tonalidade e o raio efetivo dos efeitos mágicos.\n"
+    },
+    "pt-BR": {
+      "title": "Raridade de Aspectos, Filtros e VFX",
+      "snippet": "Sorteios independentes de raridade para os 18 Aspectos (1.00× a 1.75×), filtragem na biblioteca, exibição no Grimório e cor/raio dinâmicos.",
+      "body": "Cada instância individual de Aspecto decifrado sorteia um nível de raridade de forma independente — qualquer um dos **18** Aspectos pode aparecer em qualquer raridade!\n\n## Escalonamento de Raridade\n\n| Raridade | Escalonamento Positivo |\n| --- | --- |\n| Comum (Common) | `1.00×` |\n| Incomum (Uncommon) | `1.15×` |\n| Raro (Rare) | `1.30×` |\n| Épico (Epic) | `1.50×` |\n| Lendário (Legendary) | `1.75×` |\n\n## Recursos de Interface e Visuais\n\n- **Filtro de Raridade no Altar dos Aspectos:** filtre sua Biblioteca de Aspectos desbloqueada diretamente por nível de raridade.\n- **Exibição no Grimório:** Aspectos de Metamagia ativos aparecem diretamente na entrada do Grimório de cada feitiço.\n- **Brilho Sutil ao Decifrar:** decifrar um Aspecto Desconhecido emite um brilho suave da cor da raridade ao redor do colono (propositalmente discreto).\n- **Cor e Raio Dinâmicos de Feitiço:** Aspectos de Elemento e Impacto equipados ajustam dinamicamente a tonalidade e o raio efetivo dos efeitos mágicos.\n"
+    },
+    "es": {
+      "title": "Rareza de Aspectos, Filtros y VFX",
+      "snippet": "Tiradas independientes de rareza para los 18 Aspectos (1.00× a 1.75×), filtro en la biblioteca, Grimorio y tinte/radio dinámico de hechizos.",
+      "body": "Cada instancia individual de Aspecto descifrado obtiene una rareza de forma independiente: ¡cualquiera de los **18** Aspectos puede aparecer en cualquier nivel de rareza!\n\n## Escalado por rareza\n\n| Rareza | Escalado positivo |\n| --- | --- |\n| Común (Common) | `1.00×` |\n| Poco común (Uncommon) | `1.15×` |\n| Raro (Rare) | `1.30×` |\n| Épico (Epic) | `1.50×` |\n| Legendario (Legendary) | `1.75×` |\n\n## Funciones de interfaz y visuales\n\n- **Filtro de rareza en el Altar de Aspectos:** filtra tu Biblioteca de Aspectos desbloqueada directamente por nivel de rareza.\n- **Visualización en el Grimorio:** los Aspectos de Metamagia activos aparecen directamente dentro de la entrada de cada hechizo.\n- **Brillo sutil al descifrar:** descifrar un Aspecto Desconocido emite un suave resplandor del color de la rareza alrededor del colono (intencionadamente discreto).\n- **Color y radio dinámicos:** los Aspectos de Elemento e Impacto equipados ajustan dinámicamente el tinte de los efectos y el radio efectivo de los hechizos.\n"
+    },
+    "tr": {
+      "title": "Veçhe Nadirliği, Filtreler ve VFX",
+      "snippet": "18 Veçhenin tamamı için bağımsız nadirlik zarları (1.00× - 1.75×), kütüphane filtresi, Büyü Kitabı görünümü ve dinamik büyü rengi/yarıçapı.",
+      "body": "Çözülen her bir Veçhe örneği bağımsız olarak bir nadirlik seviyesi belirler — **18** Veçhenin her biri herhangi bir nadirlikte ortaya çıkabilir!\n\n## Nadirlik Ölçeklendirmesi\n\n| Nadirlik | Pozitif Ölçeklendirme |\n| --- | --- |\n| Yaygın (Common) | `1.00×` |\n| Sıradışı (Uncommon) | `1.15×` |\n| Nadir (Rare) | `1.30×` |\n| Epik (Epic) | `1.50×` |\n| Efsanevi (Legendary) | `1.75×` |\n\n## Arayüz ve Görsel Özellikler\n\n- **Veçhe Sunağında Nadirlik Filtresi:** Açılan Veçhe Kütüphanenizi doğrudan nadirlik seviyesine göre filtreleyin.\n- **Büyü Kitabı Gösterimi:** Etkin Metamagic Veçheleri her büyünün Büyü Kitabı kaydının içinde görünür.\n- **Hafif Çözme Parıltısı:** Bilinmeyen bir Veçheyi çözmek, piyonun etrafında nadirlik renginde yumuşak bir parıltı yayar (kasıtlı olarak sade tutulmuştur).\n- **Dinamik Büyü Rengi ve Yarıçapı:** Kuşanılan Element ve Etki Veçheleri, büyü efekti renk tonlarını ve etkili yarıçapı dinamik olarak ayarlar.\n"
+    },
+    "uk": {
+      "title": "Рідкісність аспектів, фільтри та візуальні ефекти",
+      "snippet": "Незалежний кидок рідкісності для всіх 18 аспектів (1.00×–1.75×), фільтр рідкісності в бібліотеці, відображення в Грімуарі та динамічні відтінки/радіуси заклинань.",
+      "body": "Кожен розшифрований екземпляр аспекту отримує рівень рідкісності незалежно — будь-який із **18** аспектів може випасти будь-якої якості!\n\n## Масштабування за рідкісністю\n\n| Рідкісність | Посилення позитивних ефектів |\n| --- | --- |\n| Звичайний (Common) | `1.00×` |\n| Незвичайний (Uncommon) | `1.15×` |\n| Рідкісний (Rare) | `1.30×` |\n| Епічний (Epic) | `1.50×` |\n| Легендарний (Legendary) | `1.75×` |\n\n## Інтерфейс та візуальні ефекти\n\n- **Фільтр рідкісності на Вівтарі аспектів:** фільтруйте відкриту бібліотеку аспектів безпосередньо за рівнем рідкісності.\n- **Відображення в Грімуарі:** активні аспекти метамагії показуються просто в картці кожного заклинання.\n- **М'яке сяйво розшифрування:** під час розшифрування невідомого аспекту навколо пішака з'являється легке сяйво кольору рідкісності (навмисно стримане).\n- **Динамічний колір і радіус заклинань:** споряджені аспекти Стихії та Впливу динамічно змінюють відтінок ефектів і робочий радіус заклинань.\n"
+    }
+  }
+}
