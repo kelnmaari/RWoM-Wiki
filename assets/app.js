@@ -200,6 +200,22 @@
     location.hash = `#/${state.lang}/${view}${rest ? "/" + rest : ""}`;
   }
 
+  function activeTopSection(r) {
+    if (r.view === "home") return "home";
+    if (r.view === "items" || r.view === "item") return "items";
+    if (r.view === "addons" || r.view === "addon") return "addons";
+    if (r.view === "bestiary") return "bestiary";
+    if (r.view === "calculator") return "calculator";
+    if (r.view === "page") {
+      if (r.rest.startsWith("RWoM/Systems/")) return "systems";
+      if (r.rest.startsWith("Addons/")) return "addons";
+      if (r.rest.startsWith("RWoM/Classes/") || r.rest.startsWith("RWoM/Spells/")) return "classes";
+      if (r.rest.startsWith("RWoM/World_and_Factions/") || r.rest.startsWith("Core/") || r.rest.startsWith("Integrations/")) return "world";
+      if (r.rest.startsWith("RWoM/Buildings/") || r.rest.startsWith("RWoM/Equipment_and_Items/") || r.rest.startsWith("RWoM/Golems/") || r.rest.startsWith("RWoM/Research/")) return "items";
+    }
+    return "home";
+  }
+
   function updateChrome(activeRoute) {
     const sel = document.getElementById("lang-select");
     if (sel.value !== state.lang) sel.value = state.lang;
@@ -207,17 +223,15 @@
     document.getElementById("search-input").placeholder = t("search_ph");
     const navMap = {
       home: [t("nav_home"), `#/${state.lang}/home`],
+      systems: [t("nav_systems"), `#/${state.lang}/page/RWoM/Systems/Aether_Flow`],
       items: [t("nav_items"), `#/${state.lang}/items`],
       addons: [t("nav_addons"), `#/${state.lang}/addons`],
       bestiary: [t("nav_bestiary"), `#/${state.lang}/bestiary`],
-      calculator: [t("nav_calc"), `#/${state.lang}/calculator`],
-      systems: [t("nav_systems"), `#/${state.lang}/page/RWoM/Systems/Aether_Flow`]
+      classes: [t("nav_classes"), `#/${state.lang}/page/RWoM/Classes/Classes_Index`],
+      world: [t("nav_world"), `#/${state.lang}/page/RWoM/World_and_Factions/Factions_and_Enemies`],
+      calculator: [t("nav_calc"), `#/${state.lang}/calculator`]
     };
-    let topActive = activeRoute.view;
-    if (activeRoute.view === "addon") topActive = "addons";
-    else if (activeRoute.view === "item") topActive = "items";
-    else if (activeRoute.view === "page" && activeRoute.rest.startsWith("RWoM/Systems/")) topActive = "systems";
-    else if (activeRoute.view === "page" && activeRoute.rest.startsWith("Addons/")) topActive = "addons";
+    const topActive = activeTopSection(activeRoute);
     document.querySelectorAll("#topnav a").forEach((a) => {
       const k = a.dataset.nav;
       if (!navMap[k]) return;
@@ -229,106 +243,125 @@
 
   function renderSidebar(activeRoute) {
     const sb = document.getElementById("sidebar");
-    sb.querySelectorAll("details.nav-group[data-group]").forEach((det) => {
-      state.sidebarOpen[det.dataset.group] = det.open;
-    });
     const prevScroll = sb.scrollTop;
-
+    const sec = activeTopSection(activeRoute);
     const addons = state.ecosystem?.addons || [];
-    const bySec = (sec) => state.pagesMeta.filter((p) => p.section === sec);
-
-    const sysPages = bySec("Systems");
-    const catalogIds = [
-      "RWoM/Buildings/Aether_Infrastructure",
-      "RWoM/Buildings/Arcane_Power_and_Defense",
-      "RWoM/Buildings/Portals_and_Utility",
-      "RWoM/Buildings/Production_Buildings",
-      "RWoM/Equipment_and_Items/Weapons_and_Staves",
-      "RWoM/Equipment_and_Items/Apparel_and_Artifacts",
-      "RWoM/Equipment_and_Items/Consumables_and_Materials",
-      "RWoM/Equipment_and_Items/Gems_and_Enchantments",
-      "RWoM/Equipment_and_Items/Scrolls_and_Tomes",
-      "RWoM/Equipment_and_Items/Prosthetics_and_Implants",
-      "RWoM/Golems/Golems_Overview",
-      "RWoM/Golems/Golem_Types",
-      "RWoM/Golems/Golem_Upgrades",
-      "RWoM/Research/Research_Tree"
-    ];
+    const bySec = (s) => state.pagesMeta.filter((p) => p.section === s);
     const metaById = Object.fromEntries(state.pagesMeta.map((p) => [p.id, p]));
-    const catalogPages = catalogIds.map((id) => metaById[id]).filter(Boolean);
-    const worldPages = bySec("World & Factions").concat(bySec("Core")).concat(bySec("Integrations"));
-    const clsPages = bySec("Classes").slice(0, 45);
+    const hdr = (txt) => `<div class="sb-section-title">${esc(txt)}</div>`;
 
-    if (["home", "items", "addons", "bestiary", "calculator"].includes(activeRoute.view)) state.sidebarOpen.core = true;
-    if (activeRoute.view === "addon" || (activeRoute.view === "page" && activeRoute.rest.startsWith("Addons/"))) state.sidebarOpen.addons = true;
-    if (activeRoute.view === "page") {
-      if (sysPages.some((p) => p.id === activeRoute.rest)) state.sidebarOpen.systems = true;
-      else if (catalogIds.includes(activeRoute.rest)) state.sidebarOpen.catalogs = true;
-      else if (worldPages.some((p) => p.id === activeRoute.rest)) state.sidebarOpen.world = true;
-      else if (clsPages.some((p) => p.id === activeRoute.rest)) state.sidebarOpen.classes = true;
+    let html = "";
+
+    if (sec === "systems") {
+      html = hdr(t("g_systems")) + bySec("Systems").map((p) => {
+        const lbl = (p.titles && p.titles[state.lang]) || p.title;
+        return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span></a>`;
+      }).join("");
+    } else if (sec === "items") {
+      const kinds = ["All", "Building", "Weapon", "Apparel", "Consumable", "Material", "Artifact", "Scroll", "Prosthetic", "Plant", "Creature"];
+      const catalogIds = [
+        "RWoM/Buildings/Aether_Infrastructure",
+        "RWoM/Buildings/Arcane_Power_and_Defense",
+        "RWoM/Buildings/Portals_and_Utility",
+        "RWoM/Buildings/Production_Buildings",
+        "RWoM/Equipment_and_Items/Weapons_and_Staves",
+        "RWoM/Equipment_and_Items/Apparel_and_Artifacts",
+        "RWoM/Equipment_and_Items/Consumables_and_Materials",
+        "RWoM/Equipment_and_Items/Gems_and_Enchantments",
+        "RWoM/Equipment_and_Items/Scrolls_and_Tomes",
+        "RWoM/Equipment_and_Items/Prosthetics_and_Implants",
+        "RWoM/Golems/Golems_Overview",
+        "RWoM/Golems/Golem_Types",
+        "RWoM/Golems/Golem_Upgrades",
+        "RWoM/Research/Research_Tree"
+      ];
+      const catLinks = catalogIds.map((id) => metaById[id]).filter(Boolean).map((p) => {
+        const lbl = (p.titles && p.titles[state.lang]) || p.title;
+        return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span></a>`;
+      }).join("");
+      const kindBtns = kinds.map((k) =>
+        `<a href="#/${state.lang}/items" data-sb-kind="${k}" class="${activeRoute.view === "items" && state.ifKind === k ? "active" : ""}"><span>${esc(t("k_" + k) || k)}</span></a>`
+      ).join("");
+      html = hdr(t("nav_items")) + kindBtns + `<div class="sb-divider"></div>` + hdr(t("g_catalogs")) + catLinks;
+    } else if (sec === "addons") {
+      html = hdr(`${t("g_addons")}`) + addons.map((a) => {
+        const locName = (a.titles && a.titles[state.lang]) || a.about.name.replace(/^RWoM:\s*/i, "");
+        const isAct = (activeRoute.view === "addon" && activeRoute.rest === a.id) || (activeRoute.view === "page" && activeRoute.rest.startsWith(`Addons/${a.id}/`));
+        const shortSum = (a.summaries && (a.summaries[state.lang] || a.summaries.en)) || "";
+        const subs = (isAct && a.subPages && a.subPages.length)
+          ? a.subPages.map((sp) => {
+              const st = (sp.titles && (sp.titles[state.lang] || sp.titles.en)) || sp.id.split("/").pop();
+              return `<a href="#/${state.lang}/page/${sp.id}" class="nav-sublink ${activeRoute.rest === sp.id ? "active" : ""}">↳ ${esc(st)}</a>`;
+            }).join("")
+          : "";
+        return `<a href="#/${state.lang}/addon/${a.id}" class="addon-nav-link ${activeRoute.view === "addon" && activeRoute.rest === a.id ? "active" : ""}">
+          <span class="nav-addon-left"><span>${esc(locName.replace(/^RWoM:\s*/i, ""))}</span>${shortSum ? `<span class="nav-addon-desc">${esc(shortSum.slice(0, 56))}${shortSum.length > 56 ? "…" : ""}</span>` : ""}</span>
+          <span class="nav-ver">${esc(a.about.version || "")}</span>
+        </a>${subs}`;
+      }).join("");
+    } else if (sec === "bestiary") {
+      const data = state.bestiary || { affinityLabels: {}, reproLabels: {} };
+      const affs = ["All", "Pure", "Anima", "Wild", "Necrotic", "Void"];
+      const repros = ["All", "Viviparous", "Oviparous", "CorpseParasite", "BuddingFission", "SporeBloom"];
+      const afLbl = (af) => af === "All" ? t("filter_all") : (data.affinityLabels[af]?.[state.lang] || data.affinityLabels[af]?.en || af);
+      const rpLbl = (rp) => rp === "All" ? t("filter_all") : (data.reproLabels[rp]?.[state.lang] || data.reproLabels[rp]?.en || rp);
+      html = hdr(t("nav_bestiary"))
+        + affs.map((af) => `<a href="#/${state.lang}/bestiary" data-sb-af="${af}" class="${state.bfAffinity === af ? "active" : ""}"><span>${esc(afLbl(af))}</span></a>`).join("")
+        + `<div class="sb-divider"></div>`
+        + repros.map((rp) => `<a href="#/${state.lang}/bestiary" data-sb-rp="${rp}" class="${state.bfRepro === rp ? "active" : ""}"><span>${esc(rpLbl(rp))}</span></a>`).join("");
+    } else if (sec === "classes") {
+      html = hdr(t("g_classes")) + bySec("Classes").map((p) => {
+        const lbl = (p.titles && p.titles[state.lang]) || p.title;
+        return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}">${esc(lbl)}</a>`;
+      }).join("");
+    } else if (sec === "world") {
+      const worldPages = bySec("World & Factions").concat(bySec("Core")).concat(bySec("Integrations"));
+      html = hdr(t("g_world")) + worldPages.map((p) => {
+        const lbl = (p.titles && p.titles[state.lang]) || p.title;
+        return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span></a>`;
+      }).join("");
+    } else if (sec === "calculator") {
+      html = hdr(t("nav_calc"))
+        + `<a href="#/${state.lang}/calculator" class="active">${esc(t("calc_title"))}</a>`
+        + `<a href="#/${state.lang}/page/RWoM/Systems/Aether_Flow">${esc((metaById["RWoM/Systems/Aether_Flow"]?.titles?.[state.lang]) || "Aether Flow")}</a>`
+        + `<a href="#/${state.lang}/addon/RWOM-Aether-Medicine">RWoM: Aether Medicine</a>`
+        + `<a href="#/${state.lang}/bestiary">${esc(t("nav_bestiary"))}</a>`;
+    } else {
+      // Home: clean compact section directory
+      html = hdr(t("g_core"))
+        + `<a href="#/${state.lang}/home" class="active">${esc(t("nav_home"))}</a>`
+        + `<a href="#/${state.lang}/page/RWoM/Systems/Aether_Flow">${esc(t("nav_systems"))} (13)</a>`
+        + `<a href="#/${state.lang}/items">${esc(t("nav_items"))} (${Object.keys(state.itemsDb || {}).length})</a>`
+        + `<a href="#/${state.lang}/addons">${esc(t("nav_addons"))} (14)</a>`
+        + `<a href="#/${state.lang}/bestiary">${esc(t("nav_bestiary"))} (50)</a>`
+        + `<a href="#/${state.lang}/page/RWoM/Classes/Classes_Index">${esc(t("nav_classes"))} (43)</a>`
+        + `<a href="#/${state.lang}/page/RWoM/World_and_Factions/Factions_and_Enemies">${esc(t("nav_world"))}</a>`
+        + `<a href="#/${state.lang}/calculator">${esc(t("nav_calc"))}</a>`;
     }
 
-    const group = (key, title, itemsHtml) =>
-      `<details class="nav-group" data-group="${key}" ${state.sidebarOpen[key] ? "open" : ""}><summary>${esc(title)}</summary>${itemsHtml}</details>`;
-
-    const coreLinks = [
-      `<a href="#/${state.lang}/home" class="${activeRoute.view === "home" ? "active" : ""}">${esc(t("nav_home"))}</a>`,
-      `<a href="#/${state.lang}/items" class="${activeRoute.view === "items" || activeRoute.view === "item" ? "active" : ""}">${esc(t("nav_items"))}</a>`,
-      `<a href="#/${state.lang}/addons" class="${activeRoute.view === "addons" ? "active" : ""}">${esc(t("nav_addons"))}</a>`,
-      `<a href="#/${state.lang}/bestiary" class="${activeRoute.view === "bestiary" ? "active" : ""}">${esc(t("nav_bestiary"))}</a>`,
-      `<a href="#/${state.lang}/calculator" class="${activeRoute.view === "calculator" ? "active" : ""}">${esc(t("nav_calc"))}</a>`
-    ].join("");
-
-    const sysLinks = sysPages.map((p) => {
-      const lbl = (p.titles && p.titles[state.lang]) || p.title;
-      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span></a>`;
-    }).join("");
-
-    const catLinks = catalogPages.map((p) => {
-      const lbl = (p.titles && p.titles[state.lang]) || p.title;
-      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span></a>`;
-    }).join("");
-
-    const addonLinks = addons.map((a) => {
-      const locName = (a.titles && a.titles[state.lang]) || a.about.name.replace(/^RWoM:\s*/i, "");
-      const isAct = (activeRoute.view === "addon" && activeRoute.rest === a.id) || (activeRoute.view === "page" && activeRoute.rest.startsWith(`Addons/${a.id}/`));
-      const shortSum = (a.summaries && (a.summaries[state.lang] || a.summaries.en)) || "";
-      const subs = (isAct && a.subPages && a.subPages.length)
-        ? a.subPages.map((sp) => {
-            const st = (sp.titles && (sp.titles[state.lang] || sp.titles.en)) || sp.id.split("/").pop();
-            return `<a href="#/${state.lang}/page/${sp.id}" class="nav-sublink ${activeRoute.rest === sp.id ? "active" : ""}">↳ ${esc(st)}</a>`;
-          }).join("")
-        : "";
-      return `<a href="#/${state.lang}/addon/${a.id}" class="addon-nav-link ${activeRoute.view === "addon" && activeRoute.rest === a.id ? "active" : ""}">
-        <span class="nav-addon-left"><span>${esc(locName.replace(/^RWoM:\s*/i, ""))}</span>${shortSum ? `<span class="nav-addon-desc">${esc(shortSum.slice(0, 52))}${shortSum.length > 52 ? "…" : ""}</span>` : ""}</span>
-        <span class="nav-ver">${esc(a.about.version || "")}</span>
-      </a>${subs}`;
-    }).join("");
-
-    const worldLinks = worldPages.map((p) => {
-      const lbl = (p.titles && p.titles[state.lang]) || p.title;
-      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span></a>`;
-    }).join("");
-
-    const clsLinks = clsPages.map((p) => {
-      const lbl = (p.titles && p.titles[state.lang]) || p.title;
-      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}">${esc(lbl)}</a>`;
-    }).join("");
-
-    sb.innerHTML =
-      group("core", t("g_core"), coreLinks) +
-      group("systems", t("g_systems"), sysLinks) +
-      group("catalogs", t("g_catalogs"), catLinks) +
-      group("addons", t("g_addons"), addonLinks) +
-      group("world", t("g_world"), worldLinks) +
-      group("classes", t("g_classes"), clsLinks);
-
-    sb.querySelectorAll("details.nav-group[data-group]").forEach((det) => {
-      det.addEventListener("toggle", () => { state.sidebarOpen[det.dataset.group] = det.open; });
-    });
+    sb.innerHTML = `<div class="nav-group">${html}</div>`;
+    sb.querySelectorAll("[data-sb-kind]").forEach((a) => a.addEventListener("click", (e) => {
+      e.preventDefault();
+      state.ifKind = a.dataset.sbKind;
+      if (activeRoute.view !== "items") go("items");
+      else { renderSidebar(activeRoute); renderItemsExplorer(); }
+    }));
+    sb.querySelectorAll("[data-sb-af]").forEach((a) => a.addEventListener("click", (e) => {
+      e.preventDefault();
+      state.bfAffinity = a.dataset.sbAf;
+      if (activeRoute.view !== "bestiary") go("bestiary");
+      else { renderSidebar(activeRoute); renderBestiary(); }
+    }));
+    sb.querySelectorAll("[data-sb-rp]").forEach((a) => a.addEventListener("click", (e) => {
+      e.preventDefault();
+      state.bfRepro = a.dataset.sbRp;
+      if (activeRoute.view !== "bestiary") go("bestiary");
+      else { renderSidebar(activeRoute); renderBestiary(); }
+    }));
     sb.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => sb.classList.remove("open")));
 
-    sb.scrollTop = prevScroll;
+    if (state._lastSbSec === sec) sb.scrollTop = prevScroll;
+    else { sb.scrollTop = 0; state._lastSbSec = sec; }
     const activeEl = sb.querySelector("a.active");
     if (activeEl) {
       const sRect = sb.getBoundingClientRect();

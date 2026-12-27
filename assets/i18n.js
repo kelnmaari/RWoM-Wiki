@@ -13,7 +13,7 @@ window.RWOM_LANGS = [
 
 window.RWOM_UI = {
   en: {
-    nav_home: "Home", nav_items: "Items & Craft", nav_addons: "Addons (14)", nav_bestiary: "Bestiary (50)", nav_calc: "Aether Calc", nav_systems: "Systems",
+    nav_home: "Home", nav_items: "Items", nav_addons: "Addons", nav_bestiary: "Bestiary", nav_classes: "Classes", nav_world: "World", nav_calc: "Calc", nav_systems: "Mechanics",
     items_title: "Items, Buildings & Crafting Explorer", items_sub: "Browse all extracted items, buildings, weapons, apparel, scrolls, and potions with real in-game icons and full crafting chains.",
     search_items: "Search items, buildings, weapons, defNames…", only_recipes: "With recipes only",
     crafted_from: "Crafted / Built From", used_in: "Used To Craft / Build", no_recipes: "No direct crafting recipes in XML (loot, quest, or natural source).",
@@ -43,7 +43,7 @@ window.RWOM_UI = {
     g_core: "Ecosystem", g_systems: "Core Mechanics", g_addons: "All 14 Addons", g_classes: "Classes", g_world: "World & Factions", g_docs: "Spells, Items & More"
   },
   ru: {
-    nav_home: "Главная", nav_items: "Предметы", nav_addons: "Аддоны (14)", nav_bestiary: "Бестиарий (50)", nav_calc: "Калькулятор", nav_systems: "Системы",
+    nav_home: "Главная", nav_items: "Предметы", nav_addons: "Аддоны", nav_bestiary: "Бестиарий", nav_classes: "Классы", nav_world: "Мир", nav_calc: "Калькулятор", nav_systems: "Механики",
     items_title: "Предметы, постройки и крафт", items_sub: "Каталог всех предметов, построек, оружия, брони, свитков и зелий с реальными иконками из игры и цепочками крафта.",
     search_items: "Поиск предметов, построек, оружия, defName…", only_recipes: "Только с рецептами",
     crafted_from: "Из чего крафтится / строится", used_in: "Что можно скрафтить из этого", no_recipes: "Прямых рецептов в XML нет (добыча, квесты или природный источник).",
@@ -73,7 +73,7 @@ window.RWOM_UI = {
     g_core: "Экосистема", g_systems: "Механики ядра", g_addons: "Все 14 аддонов", g_classes: "Классы", g_world: "Мир и фракции", g_docs: "Заклинания и прочее"
   },
   zh: {
-    nav_home: "首页", nav_items: "物品与合成", nav_addons: "扩展 (14)", nav_bestiary: "兽典 (50)", nav_calc: "以太计算器", nav_systems: "核心机制",
+    nav_home: "首页", nav_items: "物品", nav_addons: "扩展", nav_bestiary: "兽典", nav_classes: "职业", nav_world: "世界", nav_calc: "计算器", nav_systems: "机制",
     items_title: "物品、建筑与合成百科", items_sub: "收录全部物品、建筑、武器、护甲、卷轴与药剂，附游戏原版图标与完整合成链。",
     search_items: "搜索物品、建筑、武器、defName…", only_recipes: "仅显示有配方",
     crafted_from: "合成/建造来源", used_in: "可用于合成/建造", no_recipes: "XML 中无直接配方（掉落、任务或自然获取）。",
@@ -103,7 +103,7 @@ window.RWOM_UI = {
     g_core: "生态系统", g_systems: "核心机制", g_addons: "全部 14 个扩展", g_classes: "职业", g_world: "世界与派系", g_docs: "法术与物品"
   },
   ja: {
-    nav_home: "ホーム", nav_items: "アイテム", nav_addons: "アドオン (14)", nav_bestiary: "魔獣図鑑 (50)", nav_calc: "エーテル計算", nav_systems: "仕組み",
+    nav_home: "ホーム", nav_items: "アイテム", nav_addons: "アドオン", nav_bestiary: "魔獣図鑑", nav_classes: "クラス", nav_world: "世界", nav_calc: "計算機", nav_systems: "仕組み",
     items_title: "アイテム・建築・クラフト図鑑", items_sub: "全アイテム・建築・武器・防具・巻物・薬を実アイコンとレシピ付きで閲覧。",
     search_items: "アイテム・建築・defNameで検索…", only_recipes: "レシピありのみ",
     crafted_from: "作成・建築素材", used_in: "作成可能なもの", no_recipes: "XML上に直接レシピなし。",
@@ -133,7 +133,7 @@ window.RWOM_UI = {
     g_core: "エコシステム", g_systems: "コアシステム", g_addons: "全14アドオン", g_classes: "クラス", g_world: "世界と派閥", g_docs: "呪文・アイテム"
   },
   pt: {
-    nav_home: "Início", nav_items: "Itens", nav_addons: "Addons (14)", nav_bestiary: "Bestiário (50)", nav_calc: "Calc. Éter", nav_systems: "Sistemas",
+    nav_home: "Início", nav_items: "Itens", nav_addons: "Addons", nav_bestiary: "Bestiário", nav_classes: "Classes", nav_world: "Mundo", nav_calc: "Calc.", nav_systems: "Mecânicas",
     items_title: "Itens, Construções e Fabrico", items_sub: "Explore todos os itens, construções, armas, armaduras, pergaminhos e poções com ícones reais e receitas.",
     search_items: "Pesquisar itens, construções, defNames…", only_recipes: "Apenas com receitas",
     crafted_from: "Fabricado / Construído com", used_in: "Usado para criar / construir", no_recipes: "Sem receitas diretas no XML.",
@@ -163,7 +163,7 @@ window.RWOM_UI = {
     g_core: "Ecossistema", g_systems: "Mecânicas Principais", g_addons: "Todos os 14 Addons", g_classes: "Classes", g_world: "Mundo e Facções", g_docs: "Magias e Itens"
   },
   "pt-BR": {
-    nav_home: "Início", nav_items: "Itens", nav_addons: "Addons (14)", nav_bestiary: "Bestiário (50)", nav_calc: "Calc. Éter", nav_systems: "Sistemas",
+    nav_home: "Início", nav_items: "Itens", nav_addons: "Addons", nav_bestiary: "Bestiário", nav_classes: "Classes", nav_world: "Mundo", nav_calc: "Calc.", nav_systems: "Mecânicas",
     items_title: "Itens, Construções e Criação", items_sub: "Explore todos os itens, construções, armas, armaduras, pergaminhos e poções com ícones reais e receitas.",
     search_items: "Buscar itens, construções, defNames…", only_recipes: "Somente com receitas",
     crafted_from: "Feito / Construído com", used_in: "Usado para criar / construir", no_recipes: "Sem receitas diretas no XML.",
@@ -193,7 +193,7 @@ window.RWOM_UI = {
     g_core: "Ecossistema", g_systems: "Mecânicas Principais", g_addons: "Todos os 14 Addons", g_classes: "Classes", g_world: "Mundo e Facções", g_docs: "Magias e Itens"
   },
   es: {
-    nav_home: "Inicio", nav_items: "Objetos", nav_addons: "Addons (14)", nav_bestiary: "Bestiario (50)", nav_calc: "Calc. Éter", nav_systems: "Sistemas",
+    nav_home: "Inicio", nav_items: "Objetos", nav_addons: "Addons", nav_bestiary: "Bestiario", nav_classes: "Clases", nav_world: "Mundo", nav_calc: "Calc.", nav_systems: "Mecánicas",
     items_title: "Objetos, Edificios y Fabricación", items_sub: "Explora todos los objetos, edificios, armas, armaduras, pergaminhos y pociones con iconos reales y recetas.",
     search_items: "Buscar objetos, edificios, defNames…", only_recipes: "Solo con recetas",
     crafted_from: "Fabricado / Construido con", used_in: "Usado para crear / construir", no_recipes: "Sin recetas directas en XML.",
@@ -223,7 +223,7 @@ window.RWOM_UI = {
     g_core: "Ecosistema", g_systems: "Mecánicas Básicas", g_addons: "Los 14 Addons", g_classes: "Clases", g_world: "Mundo y Facciones", g_docs: "Hechizos y Objetos"
   },
   tr: {
-    nav_home: "Ana Sayfa", nav_items: "Eşyalar", nav_addons: "Eklentiler (14)", nav_bestiary: "Yaratıklar (50)", nav_calc: "Eter Hesap", nav_systems: "Sistemler",
+    nav_home: "Ana Sayfa", nav_items: "Eşyalar", nav_addons: "Eklentiler", nav_bestiary: "Yaratıklar", nav_classes: "Sınıflar", nav_world: "Dünya", nav_calc: "Hesap", nav_systems: "Mekanik",
     items_title: "Eşyalar, Yapılar ve Üretim", items_sub: "Gerçek oyun simgeleri ve üretim zincirleriyle tüm eşya, yapı, silah, zırh, parşömen ve iksirler.",
     search_items: "Eşya, yapı, silah, defName ara…", only_recipes: "Yalnızca tarifli",
     crafted_from: "Üretim / İnşa Malzemeleri", used_in: "Şunları üretmekte kullanılır", no_recipes: "XML'de doğrudan tarif yok.",
@@ -253,7 +253,7 @@ window.RWOM_UI = {
     g_core: "Ekosistem", g_systems: "Temel Mekanikler", g_addons: "14 Eklenti", g_classes: "Sınıflar", g_world: "Dünya ve Gruplar", g_docs: "Büyüler ve Eşyalar"
   },
   uk: {
-    nav_home: "Головна", nav_items: "Предмети", nav_addons: "Адони (14)", nav_bestiary: "Бестіарій (50)", nav_calc: "Калькулятор", nav_systems: "Системи",
+    nav_home: "Головна", nav_items: "Предмети", nav_addons: "Адони", nav_bestiary: "Бестіарій", nav_classes: "Класи", nav_world: "Світ", nav_calc: "Калькулятор", nav_systems: "Механіки",
     items_title: "Предмети, будівлі та крафт", items_sub: "Каталог усіх предметів, будівель, зброї, броні, сувоїв і зілля з реальними іконками та ланцюжками крафту.",
     search_items: "Пошук предметів, будівель, зброї, defName…", only_recipes: "Лише з рецептами",
     crafted_from: "З чого крафтиться / будується", used_in: "Що можна скрафтити з цього", no_recipes: "Прямих рецептів у XML немає.",
