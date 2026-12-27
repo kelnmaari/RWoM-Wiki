@@ -1,0 +1,31 @@
+{
+  "id": "Addons/RWOM-Race-Support/Overview",
+  "section": "Addons",
+  "sidebarOrder": 14,
+  "sources": [
+    { "label": "RWOM-Race-Support/About/About.xml", "url": "https://github.com/kelnmaari/RWOM-Race-Support/blob/main/About/About.xml" },
+    { "label": "RWOM-Race-Support/Source/TorannMagic.RaceSupport/RaceSupportEngine.cs", "url": "https://github.com/kelnmaari/RWOM-Race-Support/blob/main/Source/TorannMagic.RaceSupport/RaceSupportEngine.cs" },
+    { "label": "RWOM-Race-Support/Source/TorannMagic.RaceSupport/ArchetypePresets.cs", "url": "https://github.com/kelnmaari/RWOM-Race-Support/blob/main/Source/TorannMagic.RaceSupport/ArchetypePresets.cs" },
+    { "label": "RWOM-Race-Support/Source/TorannMagic.RaceSupport/FantasyCeBridge.cs", "url": "https://github.com/kelnmaari/RWOM-Race-Support/blob/main/Source/TorannMagic.RaceSupport/FantasyCeBridge.cs" },
+    { "label": "RWOM-Race-Support/Source/TorannMagic.RaceSupport/CustomPresetShare.cs", "url": "https://github.com/kelnmaari/RWOM-Race-Support/blob/main/Source/TorannMagic.RaceSupport/CustomPresetShare.cs" }
+  ],
+  "locales": {
+    "en": {
+      "title": "RWoM: Xenotype & Race Support",
+      "snippet": "Universal runtime framework for Biotech xenotypes & HAR races: 11 archetypes, point-buy balance, 21 multipliers, per-colony seed, RWOM-RS1 preset sharing, and FantasyCE bridge.",
+      "body": "**RWoM: Xenotype & Race Support** (`huginn.rwom.racesupport`, **v1.7.0.3**) ships **zero hardcoded XML race patches** — instead, it discovers every loaded Biotech `XenotypeDef` (`xeno:<defName>`) and humanlike `ThingDef` race (`race:<defName>`) at runtime with O(1) `ConditionalWeakTable` caching.\n\n## Multipliers & Limits\n\n- **Stack modes:** `XenotypeOverridesRace` (default), `RaceOverridesXenotype`, `CombineMultiplicative`.\n- **3 Class spawn chances (`0..5×`):** Mage, Fighter, Support.\n- **7 Magic multipliers:** `maxMP`, `mpRegen`, `arcaneDmg`, `magicXP` (`0.25..3.0×`), `mpCost`, `magicCD`, `arcaneRes` (`0.40..2.50×`).\n- **6 Might multipliers:** `maxSP`, `spRegen`, `mightPwr`, `mightXP` (`0.25..3.0×`), `spCost`, `mightCD` (`0.40..2.50×`).\n- **8 RimWorld stats:** `PsychicSensitivity`, `MoveSpeed`, `MeleeDamageFactor`, `RangedWeapon_Cooldown`, `IncomingDamageFactor`, `GlobalLearningFactor`, `MentalBreakThreshold`, `WorkSpeedGlobal`.\n\n## Per-Colony Randomizer, 11 Archetypes & Presets\n\n- Rolls **once** on `Game.InitNewGame()` using deterministic FNV-1a `StableHash(seed, profileKey)` and saves inside `WorldComponent_RaceSupport` *(never rerolls on load!)*.\n- **11 auto-detected archetypes** (`ArcaneElfFey`, `SturdyDwarfGolem`, `BrutalOrcWarrior`, `DarkVampireUndead`, `DraconicReptilian`, `NimbleBeastkin`, `SyntheticConstruct`, `ExoticBioInsectSlime`, `CelestialAngelic`, `InfernalDemonic`, `BalancedNomad`) with optional **Point-Buy balance** (up to `240` iterations).\n- Share custom packs via **`RWOM-RS1:`** clipboard strings or XML under `Config/RWoM_RaceSupport_Presets/`. Includes zero-dependency **FantasyCE** bridge (`SmartRespect`, `FullDeferClassRolls`, `IgnoreFantasyCe`).\n"
+    },
+    "ru": {
+      "title": "RWoM: Поддержка ксенотипов и рас",
+      "snippet": "Универсальный фреймворк для любых ксенотипов Biotech и рас HAR: 11 архетипов, point-buy баланс, 21 множитель, обмен пресетами RWOM-RS1 и мост FantasyCE.",
+      "body": "**RWoM: Xenotype & Race Support** (`huginn.rwom.racesupport`, **v1.7.0.3**) **не** содержит жёстких патчей под конкретные моды — он автоматически находит **все** загруженные ксенотипы Biotech (`xeno:`) и гуманоидные расы HAR (`race:`).\n\n- **Множители:** 3 шанса спавна классов (`0..5×`), 7 магических, 6 воинских и 8 ванильных статов.\n- **11 архетипов** + опциональный **Point-Buy баланс** (до `240` итераций). Случайные профили генерируются **один раз** при старте новой игры и сохраняются в `WorldComponent_RaceSupport`.\n- **Обмен пресетами:** строки `RWOM-RS1:` или XML в `Config/RWoM_RaceSupport_Presets/`. Встроен мост к **FantasyCE** (`SmartRespect`).\n"
+    },
+    "zh": { "title": "RWoM：异种与种族支持", "snippet": "通用 Biotech/HAR 运行时框架：11 种原型、点数平衡、21 项倍率与 RWOM-RS1 预设。", "body": "无硬编码补丁，运行时自动发现所有 **Biotech** 异种与 **HAR** 种族。内置 **11** 种原型、点数平衡、开局一次性随机种子、`RWOM-RS1:` 预设分享及 **FantasyCE** 桥接。\n" },
+    "ja": { "title": "RWoM：ゼノタイプ・種族サポート", "snippet": "汎用Biotech/HARフレームワーク：11原型、ポイントバイ、21倍率、RWOM-RS1共有。", "body": "全 **Biotech** ゼノタイプと **HAR** 種族を自動検出。**11** 原型、ポイントバイ均衡、ワールド開始時1回のみロール、`RWOM-RS1:` プリセット共有に対応。\n" },
+    "pt": { "title": "RWoM: Suporte a Xenotipos e Raças", "snippet": "Framework universal Biotech/HAR: 11 arquétipos, 21 multiplicadores e presets RWOM-RS1.", "body": "Descobre todos os xenotipos **Biotech** e raças **HAR** em tempo de execução. **11** arquétipos, equilíbrio point-buy e partilha `RWOM-RS1:`.\n" },
+    "pt-BR": { "title": "RWoM: Suporte a Xenótipos e Raças", "snippet": "Framework universal Biotech/HAR: 11 arquétipos, 21 multiplicadores e presets RWOM-RS1.", "body": "Descobre todos os xenótipos **Biotech** e raças **HAR** em tempo de execução. **11** arquétipos, equilíbrio point-buy e presets `RWOM-RS1:`.\n" },
+    "es": { "title": "RWoM: Soporte de Xenotipos y Razas", "snippet": "Framework universal Biotech/HAR: 11 arquetipos, 21 multiplicadores y presets RWOM-RS1.", "body": "Detecta automáticamente todos los xenotipos **Biotech** y razas **HAR**. **11** arquetipos, balance point-buy y presets `RWOM-RS1:`.\n" },
+    "tr": { "title": "RWoM: Ksenotip ve Irk Desteği", "snippet": "Evrensel Biotech/HAR çerçevesi: 11 arketip, 21 çarpan ve RWOM-RS1 ön ayarları.", "body": "Tüm **Biotech** ksenotiplerini ve **HAR** ırklarını otomatik bulur. **11** arketip, puan dengesi ve `RWOM-RS1:` paylaşımı.\n" },
+    "uk": { "title": "RWoM: Підтримка ксенотипів і рас", "snippet": "Універсальний фреймворк Biotech/HAR: 11 архетипів, 21 множник і пресети RWOM-RS1.", "body": "Автоматично знаходить усі **Biotech**-ксенотипи та **HAR**-раси. **11** архетипів, баланс point-buy та обмін `RWOM-RS1:`.\n" }
+  }
+}

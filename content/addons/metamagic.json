@@ -1,0 +1,31 @@
+{
+  "id": "Addons/RWOM-Metamagic/Overview",
+  "section": "Addons",
+  "sidebarOrder": 13,
+  "sources": [
+    { "label": "RWOM-Metamagic/About/About.xml", "url": "https://github.com/kelnmaari/RWOM-Metamagic/blob/main/About/About.xml" },
+    { "label": "RWOM-Metamagic/v1.7/Defs/MetamagicAspectDefs.xml", "url": "https://github.com/kelnmaari/RWOM-Metamagic/blob/main/v1.7/Defs/MetamagicAspectDefs.xml" },
+    { "label": "RWOM-Metamagic/Source/TorannMagic.Metamagic/MetamagicDefs.cs", "url": "https://github.com/kelnmaari/RWOM-Metamagic/blob/main/Source/TorannMagic.Metamagic/MetamagicDefs.cs" },
+    { "label": "RWOM-Metamagic/Source/TorannMagic.Metamagic/MetamagicPatches.cs", "url": "https://github.com/kelnmaari/RWOM-Metamagic/blob/main/Source/TorannMagic.Metamagic/MetamagicPatches.cs" },
+    { "label": "RWOM-Metamagic/Source/TorannMagic.Metamagic/AltarAndJobs.cs", "url": "https://github.com/kelnmaari/RWOM-Metamagic/blob/main/Source/TorannMagic.Metamagic/AltarAndJobs.cs" }
+  ],
+  "locales": {
+    "en": {
+      "title": "RWoM: Metamagic",
+      "snippet": "5 rarity tiers (1.00× to 1.75×), exact exponential reduction formula, all 18 aspects (Element/Impact/Aether), Altar of Aspects, and cross-addon drops.",
+      "body": "**RWoM: Metamagic** (`huginn.rwom.metamagic`, **v1.7.2.1**) lets you decipher `TM_MM_UnknownAspect` at the `TM_MM_AltarOfAspects` (`1,800` base ticks scaled by `ResearchSpeed`) into permanent colony-library modifiers slotted into **3 class-locked slots per skill** (`Element`, `Impact`, `Aether`).\n\n## 5 Rarity Tiers & Exact Scaling Formulas\n\n| Rarity | Weight | Share | Positive Scale |\n| --- | ---: | ---: | ---: |\n| Common | `55` | `55.0%` | `1.00×` |\n| Uncommon | `28` | `28.0%` | `1.15×` |\n| Rare | `11` | `11.0%` | `1.30×` |\n| Epic | `4.5` | `4.5%` | `1.50×` |\n| Legendary | `1.5` | `1.5%` | **`1.75×`** |\n\n```text\nBonus element dmg:  baseFraction * scale                (linear)\nIncreases (>1.0):   1 + (base - 1) * scale              (linear)\nReductions (<1.0):  max(floor, pow(base, scale))        (EXPONENTIAL! floor = 0.10 warmup, 0.20 cd/cost)\nDrawbacks:          stay unscaled at base value\n```\n\n## All 18 Aspects (Equal Roll Weight)\n\n| Slot | Aspects (Base Positive | Drawback) |\n| --- | --- |\n| **Element (6)** | `Pyre` (+20% Flame, cost 1.15×) · `Crush` (+25% Blunt, warm 0.95×, cost 1.20×) · `Frost` (+15% Frostbite, cost 1.15×) · `Blight` (+20% AcidBurn, cost 1.15×, CD 1.10×) · `Storm` (+20% EMP, cost 1.20×) · `Tremor` (+15% Stun, cost 1.20×, CD 1.15×) |\n| **Impact (6)** | `Reach` (range 1.35×, cost 1.15×) · `Expansion` (rad 1.35×, CD 1.25×) · `Potency` (dmg 1.25×, cost 1.30×, CD 1.15×) · `Precision` (dmg 1.30×, range 1.10×, rad 0.75×) · `Wave` (rad 1.55×, dmg 0.85×, cost 1.20×) · `Cataclysm` (dmg 1.40×, rad 1.20×, cost 1.50×, CD 1.40×) |\n| **Aether (6)** | `Conservation` (cost 0.75×, dmg 0.90×) · `Swiftcast` (warm 0.50×, cost 1.35×) · `Haste` (CD 0.75×, cost 1.25×) · `Equilibrium` (cost/warm/CD 0.85×, dmg 0.90×) · `Thrift` (cost 0.60×, warm 1.20×, CD 1.30×) · `Snap` (warm 0.25×, CD 1.30×, cost 1.25×) |\n\n> [!TIP] `Snap` (`0.25`) on **Legendary (`1.75×`)** evaluates to `0.25^1.75 ≈ 0.088`, clamped at the **`0.10` floor (`-90%` warmup)**. Multipliers stack **multiplicatively** across the 3 slots and work on all **18** [[addon:RWOM-Aether-Crystalloid|Crystalloid]] racial spells too. Sources of `UnknownAspect`: **Trade** (`25%`), **Voyages** (`20%` after Relic roll), and quest rewards.\n"
+    },
+    "ru": {
+      "title": "RWoM: Метамагия",
+      "snippet": "5 уровней редкости (1.00×..1.75×), экспоненциальная формула снижений, все 18 аспектов и Алтарь аспектов.",
+      "body": "**RWoM: Metamagic** (`huginn.rwom.metamagic`, **v1.7.2.1**) позволяет расшифровывать `TM_MM_UnknownAspect` на `TM_MM_AltarOfAspects` (`1 800` тиков / `ResearchSpeed`) и вставлять постоянные аспекты в **3 слота на навык** (`Element`, `Impact`, `Aether`).\n\n- **Редкости:** Common `55%` (`1.00×`), Uncommon `28%` (`1.15×`), Rare `11%` (`1.30×`), Epic `4.5%` (`1.50×`), Legendary **`1.5%` (`1.75×`)**.\n- **Формулы:** усиления — линейно `1 + (base-1)×scale`; снижения — **экспоненциально `max(floor, base^scale)`** (пол `0.10` каст / `0.20` КД и цена). Штрафы **не** растут с редкостью!\n- Добыча `UnknownAspect`: **Trade** (`25%`), **Voyages** (`20%` после броска реликвии), награды квестов.\n"
+    },
+    "zh": { "title": "RWoM：超魔", "snippet": "5 级稀有度（1.00×–1.75×）、指数缩减公式与 18 个方面（Element/Impact/Aether）。", "body": "在 `TM_MM_AltarOfAspects` 破译 `TM_MM_UnknownAspect`（`1,800` ticks），每个技能拥有 **3** 个槽位（`Element / Impact / Aether`）。增幅线性缩放，缩减采用指数 **`max(floor, base^scale)`**（前摇下限 `0.10`），负面效果不缩放。\n" },
+    "ja": { "title": "RWoM：メタマジック", "snippet": "5段階レア度（1.00×〜1.75×）、指数短縮式、全18アスペクト。", "body": "`AltarOfAspects` で `UnknownAspect` を解読し、スキル毎の3枠（`Element / Impact / Aether`）に装着。減少系は指数 **`max(floor, base^scale)`**（詠唱下限 `0.10`）。\n" },
+    "pt": { "title": "RWoM: Metamagia", "snippet": "5 raridades (1.00×–1.75×), fórmula exponencial e 18 aspetos.", "body": "Decifre `UnknownAspect` no `AltarOfAspects` para 3 slots (`Element / Impact / Aether`). Reduções usam **`max(floor, base^scale)`**.\n" },
+    "pt-BR": { "title": "RWoM: Metamagia", "snippet": "5 raridades (1.00×–1.75×), fórmula exponencial e 18 aspectos.", "body": "Decifre `UnknownAspect` no `AltarOfAspects` para 3 slots (`Element / Impact / Aether`). Reduções usam **`max(floor, base^scale)`**.\n" },
+    "es": { "title": "RWoM: Metamagia", "snippet": "5 rarezas (1.00×–1.75×), fórmula exponencial y 18 aspectos.", "body": "Descifra `UnknownAspect` en `AltarOfAspects` para 3 ranuras (`Element / Impact / Aether`). Las reducciones usan **`max(floor, base^scale)`**.\n" },
+    "tr": { "title": "RWoM: Metamaji", "snippet": "5 nadirlik (1.00×–1.75×), üstel formül ve 18 görünüm.", "body": "`AltarOfAspects` ile `UnknownAspect` çözüp 3 yuvaya (`Element / Impact / Aether`) takın. Azaltmalar **`max(floor, base^scale)`** kullanır.\n" },
+    "uk": { "title": "RWoM: Метамагія", "snippet": "5 рідкостей (1.00×–1.75×), експоненційна формула і 18 аспектів.", "body": "Розшифруйте `UnknownAspect` на `AltarOfAspects` у 3 слоти (`Element / Impact / Aether`). Зменшення використовують **`max(floor, base^scale)`**.\n" }
+  }
+}

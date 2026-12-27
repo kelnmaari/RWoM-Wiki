@@ -1,0 +1,29 @@
+{
+  "id": "Addons/RWOM-Aether-Voyages/Overview",
+  "section": "Addons",
+  "sidebarOrder": 9,
+  "sources": [
+    { "label": "RWOM-Aether-Voyages/About/About.xml", "url": "https://github.com/kelnmaari/RWOM-Aether-Voyages/blob/main/About/About.xml" },
+    { "label": "RWOM-Aether-Voyages/v1.7/Defs/AetherVoyages_Defs.xml", "url": "https://github.com/kelnmaari/RWOM-Aether-Voyages/blob/main/v1.7/Defs/AetherVoyages_Defs.xml" },
+    { "label": "RWOM-Aether-Voyages/Source/TorannMagic.AetherVoyages/AetherVoyages.cs", "url": "https://github.com/kelnmaari/RWOM-Aether-Voyages/blob/main/Source/TorannMagic.AetherVoyages/AetherVoyages.cs" }
+  ],
+  "locales": {
+    "en": {
+      "title": "RWoM: Aether Voyages",
+      "snippet": "Portable Field Mana Beacon (r=6.5) and Astral Direction Finder (1d CD, front crystal drop, 20% Relic / 16% eff. Metamagic aspect).",
+      "body": "**RWoM: Aether Voyages** (`huginn.rwom.aethervoyages`, **v1.7.2.0**) adds **2** expedition/survey buildings with no research prerequisites:\n\n| Building | Cost | Mechanics |\n| --- | --- | --- |\n| **`TM_AV_FieldManaBeacon`** (1×1, minifyable) | `25 Steel, 20 RawMagicyte` | Every `500t` in Euclidean radius **`6.5`**: boosts density by `+min(0.05, 0.90 - d)` if `< 0.80` and scrubs `-0.025` Wild Surge per cell. |\n| **`TM_AV_AstralDirectionFinder`** (2×2, fixed) | `50 Marble, 50 Steel, 2 Pure` | **`1 day` (`60,000t`) cooldown** *(first scan immediate!)*. Drops a Mana Crystal matching the tile's planetary front: `Storm→Wild`, `Dead Zone→Void`, `ImpurityPlume→Anima`, else `Pure`. |\n\n> [!NOTE] **Mutually exclusive bonus roll (`if / else if`):** **`20%`** chance to drop `TM_AR_SealedRelic` ([[addon:RWOM-Aether-Relics|Aether Relics]]); **else `20%`** chance (`16%` effective if both addons are installed) for `TM_MM_UnknownAspect` ([[addon:RWOM-Metamagic|Metamagic]]).\n"
+    },
+    "ru": {
+      "title": "RWoM: Эфирные странствия",
+      "snippet": "Переносной полевой маяк маны (r=6.5) и Астральный пеленгатор (КД 1д, кристалл фронта, 20% реликвия / 16% аспект).",
+      "body": "**RWoM: Aether Voyages** (`huginn.rwom.aethervoyages`, **v1.7.2.0**) добавляет **2** экспедиционные постройки без требований к исследованиям:\n\n- **`TM_AV_FieldManaBeacon` (1×1, переносной):** каждые `500t` в радиусе **`6.5`** поднимает плотность до `0.90` (если `< 0.80`) и снимает `-0.025` Wild Surge.\n- **`TM_AV_AstralDirectionFinder` (2×2):** КД **`1` день** *(первый скан мгновенный!)*. Выдаёт кристалл фронта (`Storm→Wild`, `Dead Zone→Void`, `ImpurityPlume→Anima`, иначе `Pure`) + **`20%`** `SealedRelic` (**иначе `20%`**, т. е. **`16%`** эфф., `UnknownAspect`).\n"
+    },
+    "zh": { "title": "RWoM：以太远航", "snippet": "便携魔力信标（r=6.5）与星界寻向仪（1d CD、20% 遗物 / 16% 方面）。", "body": "`FieldManaBeacon`（可打包，`r=6.5`）维持密度并清除 Wild。`AstralDirectionFinder`（**`1` 天冷却**，首次立即可用）掉落对应水晶，并互斥掷骰 **`20%`** 封印遗物 / **`20%`** 未知方面（同装时实际 `16%`）。\n" },
+    "ja": { "title": "RWoM：エーテル航海", "snippet": "携帯マナビーコン（r=6.5）と星界探知儀（1日CD・20%遺物）。", "body": "`FieldManaBeacon`（移動可、`r=6.5`）と `AstralDirectionFinder`（**1日CD**、初回即時、**20%** 遺物 / 排他 **`20%`** 未知のアスペクト）。\n" },
+    "pt": { "title": "RWoM: Viagens de Éter", "snippet": "Baliza portátil (r=6.5) e Localizador Astral (1d, 20% relíquia).", "body": "`FieldManaBeacon` (`r=6.5`) e `AstralDirectionFinder` (**1d**, primeiro uso imediato, **`20%`** relíquia / **`16%`** aspeto).\n" },
+    "pt-BR": { "title": "RWoM: Viagens de Éter", "snippet": "Baliza portátil (r=6.5) e Localizador Astral (1d, 20% relíquia).", "body": "`FieldManaBeacon` (`r=6.5`) e `AstralDirectionFinder` (**1d**, primeiro uso imediato, **`20%`** relíquia / **`16%`** aspeto).\n" },
+    "es": { "title": "RWoM: Viajes de Éter", "snippet": "Baliza portátil (r=6.5) y Buscador Astral (1d, 20% reliquia).", "body": "`FieldManaBeacon` (`r=6.5`) y `AstralDirectionFinder` (**1d**, primer uso inmediato, **`20%`** reliquia / **`16%`** aspecto).\n" },
+    "tr": { "title": "RWoM: Eter Yolculukları", "snippet": "Taşınabilir işaret (r=6.5) ve Yıldız Bulucu (1g, %20 kalıntı).", "body": "`FieldManaBeacon` (`r=6.5`) ve `AstralDirectionFinder` (**1g**, ilk tarama anında, **`%20`** kalıntı / **`%16`** görünüm).\n" },
+    "uk": { "title": "RWoM: Ефірні мандри", "snippet": "Переносний маяк (r=6.5) і Астральний пеленгатор (1д, 20% реліквія).", "body": "`FieldManaBeacon` (`r=6.5`) та `AstralDirectionFinder` (**1д**, перший скан одразу, **`20%`** реліквія / **`16%`** аспект).\n" }
+  }
+}

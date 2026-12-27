@@ -188,11 +188,16 @@
     const a = state.ecosystem.addons.find((x) => x.id === addonId);
     if (!a) { renderHome(); return; }
     const overviewId = `Addons/${addonId}/Overview`;
-    let overviewHtml = "";
+    let overviewPage = null;
     try {
-      const p = await loadPage(overviewId);
-      overviewHtml = p.html;
-    } catch { overviewHtml = ""; }
+      overviewPage = await loadPage(overviewId, state.lang);
+    } catch { overviewPage = null; }
+
+    const isLoc = Boolean(overviewPage && overviewPage.localized && overviewPage.lang === state.lang);
+    const overviewHtml = overviewPage ? overviewPage.html : "";
+    const overviewNotice = overviewHtml && state.lang !== "en" && !isLoc
+      ? `<div class="notice">${esc(t("fallback_note"))}</div>`
+      : "";
 
     const catalogRows = (a.catalog || []).slice(0, 120).map((e) => `
       <tr>
@@ -201,27 +206,43 @@
         <td>${esc(e.description)}</td>
       </tr>`).join("");
 
+    const srcItems = [];
+    const seenUrls = new Set();
+    const pushSrc = (it) => {
+      const url = typeof it === "string" ? it : it.url;
+      if (!url || seenUrls.has(url)) return;
+      seenUrls.add(url);
+      srcItems.push(it);
+    };
+    if (overviewPage && overviewPage.sources) overviewPage.sources.forEach(pushSrc);
+    (a.sourceFiles || []).forEach((f) => pushSrc({
+      label: `${a.id}/${f}`,
+      url: `${a.repoUrl || ("https://github.com/kelnmaari/" + a.id)}/blob/main/${f}`
+    }));
+
+    const titleText = (isLoc && overviewPage.title) ? overviewPage.title : a.about.name;
     document.getElementById("toc").innerHTML = "";
     document.getElementById("content").innerHTML = `
       <article class="article">
-        <h1>${esc(a.about.name)} <span class="badge badge-gold">v${esc(a.about.version || "?")}</span></h1>
+        <h1>${esc(titleText)} <span class="badge badge-gold">v${esc(a.about.version || "?")}</span></h1>
         <p>
           Package ID: <code>${esc(a.about.packageId)}</code> ·
           C# files: <code>${a.csFiles}</code> ·
           Defs: <code>${a.counts.BuildingDef} bld / ${a.counts.ThingDef} things / ${a.counts.RecipeDef} recipes / ${a.counts.PawnKindDef} pawns</code>
         </p>
-        ${overviewHtml ? `<div class="notice">${esc(t("fallback_note"))}</div>${overviewHtml}` : ""}
+        ${overviewNotice}${overviewHtml}
         <h2>${esc(t("live_defs"))} (${a.catalogCount})</h2>
         <div class="table-wrap"><table class="wikitable">
           <tr><th>Type</th><th>Name / DefName</th><th>Description (XML)</th></tr>
           ${catalogRows || '<tr><td colspan="3">Pure C# / harmony patch addon (no standalone Defs).</td></tr>'}
         </table></div>
-        ${renderSourcesFooter((a.sourceFiles || []).map((f) => ({
-          label: `${a.id}/${f}`,
-          url: `${a.repoUrl || ("https://github.com/kelnmaari/" + a.id)}/blob/main/${f}`
-        })))}
+        ${renderSourcesFooter(srcItems)}
       </article>
     `;
+    document.getElementById("content").querySelectorAll("a.wikilink").forEach((lnk) => {
+      const href = lnk.getAttribute("href") || "";
+      lnk.setAttribute("href", href.replace(/^#\/en\//, `#/${state.lang}/`));
+    });
   }
 
   function renderBestiary() {
