@@ -9,7 +9,14 @@
     pageCache: new Map(),
     bfAffinity: "All",
     bfRepro: "All",
-    bfQuery: ""
+    bfQuery: "",
+    sidebarOpen: {
+      core: true,
+      systems: true,
+      addons: true,
+      world: false,
+      classes: false
+    }
   };
 
   const t = (k) => (window.RWOM_UI[state.lang] && window.RWOM_UI[state.lang][k]) || window.RWOM_UI.en[k] || k;
@@ -87,7 +94,7 @@
     location.hash = `#/${state.lang}/${view}${rest ? "/" + rest : ""}`;
   }
 
-  function updateChrome(activeView) {
+  function updateChrome(activeRoute) {
     const sel = document.getElementById("lang-select");
     if (sel.value !== state.lang) sel.value = state.lang;
     document.getElementById("search-label").textContent = t("search_btn");
@@ -99,21 +106,45 @@
       calculator: [t("nav_calc"), `#/${state.lang}/calculator`],
       systems: [t("nav_systems"), `#/${state.lang}/page/RWoM/Systems/Aether_Flow`]
     };
+    let topActive = activeRoute.view;
+    if (activeRoute.view === "addon") topActive = "addons";
+    else if (activeRoute.view === "page" && activeRoute.rest.startsWith("RWoM/Systems/")) topActive = "systems";
     document.querySelectorAll("#topnav a").forEach((a) => {
       const k = a.dataset.nav;
       a.textContent = navMap[k][0];
       a.href = navMap[k][1];
-      a.classList.toggle("active", k === activeView);
+      a.classList.toggle("active", k === topActive);
     });
   }
 
   function renderSidebar(activeRoute) {
     const sb = document.getElementById("sidebar");
+    // Preserve current open/closed toggles & scroll position across re-renders
+    sb.querySelectorAll("details.nav-group[data-group]").forEach((det) => {
+      state.sidebarOpen[det.dataset.group] = det.open;
+    });
+    const prevScroll = sb.scrollTop;
+
     const addons = state.ecosystem?.addons || [];
     const bySec = (sec) => state.pagesMeta.filter((p) => p.section === sec);
 
-    const group = (title, itemsHtml, open = false) =>
-      `<details class="nav-group" ${open ? "open" : ""}><summary>${esc(title)}</summary>${itemsHtml}</details>`;
+    const sysPages = bySec("Systems");
+    const worldPages = bySec("World & Factions").concat(bySec("Core")).concat(bySec("Integrations"));
+    const clsPages = bySec("Classes").slice(0, 45);
+
+    // Ensure the group containing the active route stays expanded
+    if (["home", "addons", "bestiary", "calculator"].includes(activeRoute.view)) {
+      state.sidebarOpen.core = true;
+    } else if (activeRoute.view === "addon") {
+      state.sidebarOpen.addons = true;
+    } else if (activeRoute.view === "page") {
+      if (sysPages.some((p) => p.id === activeRoute.rest)) state.sidebarOpen.systems = true;
+      else if (worldPages.some((p) => p.id === activeRoute.rest)) state.sidebarOpen.world = true;
+      else if (clsPages.some((p) => p.id === activeRoute.rest)) state.sidebarOpen.classes = true;
+    }
+
+    const group = (key, title, itemsHtml) =>
+      `<details class="nav-group" data-group="${key}" ${state.sidebarOpen[key] ? "open" : ""}><summary>${esc(title)}</summary>${itemsHtml}</details>`;
 
     const coreLinks = [
       `<a href="#/${state.lang}/home" class="${activeRoute.view === "home" ? "active" : ""}">${esc(t("nav_home"))}</a>`,
@@ -122,38 +153,53 @@
       `<a href="#/${state.lang}/calculator" class="${activeRoute.view === "calculator" ? "active" : ""}">${esc(t("nav_calc"))}</a>`
     ].join("");
 
-    const sysLinks = bySec("Systems").map((p) => {
+    const sysLinks = sysPages.map((p) => {
       const lbl = (p.titles && p.titles[state.lang]) || p.title;
       const mark = p.localized ? `<span class="nav-ver" style="color:var(--aether);">●</span>` : "";
-      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span>${mark}</a>`;
+      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span>${mark}</a>`;
     }).join("");
 
     const addonLinks = addons.map((a) =>
-      `<a href="#/${state.lang}/addon/${a.id}" class="${activeRoute.rest === a.id ? "active" : ""}">
+      `<a href="#/${state.lang}/addon/${a.id}" class="${activeRoute.view === "addon" && activeRoute.rest === a.id ? "active" : ""}">
         <span>${esc(a.id.replace("RWOM-", ""))}</span>
         <span class="nav-ver">${esc(a.about.version || "")}</span>
       </a>`
     ).join("");
 
-    const worldLinks = bySec("World & Factions").concat(bySec("Core")).concat(bySec("Integrations")).map((p) => {
+    const worldLinks = worldPages.map((p) => {
       const lbl = (p.titles && p.titles[state.lang]) || p.title;
       const mark = p.localized ? `<span class="nav-ver" style="color:var(--aether);">●</span>` : "";
-      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span>${mark}</a>`;
+      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}"><span>${esc(lbl)}</span>${mark}</a>`;
     }).join("");
 
-    const clsLinks = bySec("Classes").slice(0, 45).map((p) => {
+    const clsLinks = clsPages.map((p) => {
       const lbl = (p.titles && p.titles[state.lang]) || p.title;
-      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}">${esc(lbl)}</a>`;
+      return `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.view === "page" && activeRoute.rest === p.id ? "active" : ""}">${esc(lbl)}</a>`;
     }).join("");
 
     sb.innerHTML =
-      group(t("g_core"), coreLinks, true) +
-      group(t("g_systems"), sysLinks, true) +
-      group(t("g_addons"), addonLinks, true) +
-      group(t("g_world"), worldLinks, false) +
-      group(t("g_classes"), clsLinks, false);
+      group("core", t("g_core"), coreLinks) +
+      group("systems", t("g_systems"), sysLinks) +
+      group("addons", t("g_addons"), addonLinks) +
+      group("world", t("g_world"), worldLinks) +
+      group("classes", t("g_classes"), clsLinks);
 
+    sb.querySelectorAll("details.nav-group[data-group]").forEach((det) => {
+      det.addEventListener("toggle", () => {
+        state.sidebarOpen[det.dataset.group] = det.open;
+      });
+    });
     sb.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => sb.classList.remove("open")));
+
+    sb.scrollTop = prevScroll;
+    const activeEl = sb.querySelector("a.active");
+    if (activeEl) {
+      const sRect = sb.getBoundingClientRect();
+      const aRect = activeEl.getBoundingClientRect();
+      if (aRect.top < sRect.top || aRect.bottom > sRect.bottom) {
+        activeEl.scrollIntoView({ block: "nearest" });
+      }
+    }
   }
 
   function renderHome() {
@@ -493,7 +539,7 @@
 
   async function route() {
     const r = parseRoute();
-    updateChrome(r.view);
+    updateChrome(r);
     renderSidebar(r);
     const lay = document.querySelector(".layout");
     if (r.view === "page") {

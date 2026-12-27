@@ -141,10 +141,18 @@ code {
   gap: 6px;
   padding: 5px 10px;
   border-radius: 6px;
+  border-left: 3px solid transparent;
   color: var(--muted);
   font-size: 0.86rem;
 }
-.nav-group a:hover, .nav-group a.active { background: var(--bg-card); color: var(--text); text-decoration: none; }
+.nav-group a:hover { background: var(--bg-card); color: var(--text); text-decoration: none; }
+.nav-group a.active {
+  background: rgba(92, 225, 230, 0.14);
+  border-left-color: var(--aether);
+  color: var(--aether);
+  font-weight: 600;
+  text-decoration: none;
+}
 .nav-ver { font-family: var(--mono); font-size: 0.7rem; color: var(--muted); opacity: 0.8; }
 
 .content {
