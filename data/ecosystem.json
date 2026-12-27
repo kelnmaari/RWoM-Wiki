@@ -1,0 +1,4021 @@
+{
+  "generatedAt": "2026-12-27 15:02 UTC",
+  "mainMod": {
+    "about": {
+      "name": "A RimWorld of Magic: Aetheric",
+      "packageId": "Torann.ARimworldOfMagic",
+      "version": "1.7.2.128",
+      "supportedVersions": [
+        "1.6",
+        "1.7"
+      ],
+      "dependencies": [],
+      "loadAfter": [
+        "VanillaExpanded.VPsycastsE",
+        "OskarPotocki.VanillaFactionsExpanded.Core",
+        "vanillaexpanded.gravship",
+        "vanillaexpanded.gravship2",
+        "astryl.AsAboveSoBelow2",
+        "brrainz.harmony",
+        "Ludeon.RimWorld",
+        "Ludeon.RimWorld.Royalty",
+        "Ludeon.RimWorld.Ideology",
+        "Ludeon.RimWorld.Biotech",
+        "Ludeon.RimWorld.Anomaly",
+        "Ludeon.RimWorld.Odyssey",
+        "UnlimitedHugs.HugsLib",
+        "jecrell.jecstools",
+        "zal.jecsliterwom",
+        "huginn.rwom.core",
+        "zetrith.multiplayer",
+        "rwmt.multiplayer",
+        "JellyCreative.IsekaiLeveling",
+        "Poupun.IsekaiCreaturesAddon",
+        "Poupun.IsekaiDungeonsAddon",
+        "Poupun.GuildFactionAddon",
+        "jk.rmt.soulchronicle",
+        "RimWorks.RimLogging"
+      ],
+      "workshopId": "3823345404"
+    },
+    "counts": {
+      "ThingDef": 1193,
+      "BuildingDef": 108,
+      "RecipeDef": 328,
+      "ResearchProjectDef": 35,
+      "PawnKindDef": 70,
+      "HediffDef": 527,
+      "TraitDef": 56,
+      "AbilityDef": 1434
+    },
+    "classDisciplineDefs": 0
+  },
+  "core": {
+    "about": {
+      "name": "RWoM Core: Aetheric",
+      "packageId": "huginn.rwom.core",
+      "version": "1.7.2.7",
+      "supportedVersions": [
+        "1.7"
+      ],
+      "dependencies": [
+        {
+          "packageId": "brrainz.harmony",
+          "displayName": "Harmony"
+        }
+      ],
+      "loadAfter": [
+        "brrainz.harmony"
+      ],
+      "workshopId": "3833946439"
+    }
+  },
+  "integrations": {
+    "about": {
+      "name": "RWoM Integrations: Aetheric",
+      "packageId": "huginn.rwom.integrations",
+      "version": "1.7.2.48",
+      "supportedVersions": [
+        "1.7"
+      ],
+      "dependencies": [
+        {
+          "packageId": "huginn.rwom.core",
+          "displayName": "RWoM Core"
+        },
+        {
+          "packageId": "Torann.ARimworldOfMagic",
+          "displayName": "A RimWorld of Magic (Continued)"
+        }
+      ],
+      "loadAfter": [
+        "CETeam.CombatExtended",
+        "equivalentexchange.rimisekai.creationssmithing",
+        "doug.nojobauthors",
+        "b4ttl3m3ds.gizmofinder",
+        "huginn.rwom.core",
+        "Torann.ARimworldOfMagic",
+        "Kure.AROM",
+        "vanillaexpanded.gravship",
+        "vanillaexpanded.gravship2",
+        "OskarPotocki.VanillaFactionsExpanded.Core",
+        "VanillaExpanded.VPsycastsE",
+        "erdelf.HumanoidAlienRaces",
+        "MemeGoddess.GiddyUp",
+        "Dreadarm.SimpleSidearms",
+        "zetrith.multiplayer",
+        "rwmt.multiplayer",
+        "Poupun.IsekaiDungeonsAddon",
+        "JellyCreative.IsekaiLeveling",
+        "RimWorks.RimLogging",
+        "saintwacko.AbilityAI",
+        "void.charactereditor",
+        "astryl.ModernCC",
+        "astryl.AsAboveSoBelow2",
+        "MRK.spellbook",
+        "tanyavonhart.kindred",
+        "neko.discordpresence",
+        "Evyatar108.DistinctNeedBars",
+        "Evyatar108.DistinctNeedBarsAnimated",
+        "kikohi.jewelry",
+        "vanillaexpanded.achievements",
+        "asunib.RulesOfEngagement",
+        "Aliza.VanillaMeleeModes",
+        "DankPyon.Medieval.Overhaul",
+        "Sierra.RF.HouseDoyle",
+        "det.epochsgolems"
+      ],
+      "workshopId": "3833946677"
+    },
+    "modules": [
+      "AbilityAICompat",
+      "AchievementsCompat",
+      "CECompat",
+      "CombatExtendedCompat",
+      "ComplexJobsCompat",
+      "DiscordPresenceCompat",
+      "EpochsGolemsCompat",
+      "ImmersiveFarmingCompat",
+      "IsekaiCompat",
+      "IsekaiLevelingCompat",
+      "JewelryCompat",
+      "KindredCompat",
+      "MedievalOverhaulCompat",
+      "MicroDesignationsCompat",
+      "ModernCCCompat",
+      "MultiplayerCompat",
+      "NeedBarsAnimatedCompat",
+      "NeedBarsCompat",
+      "RimFantasyHouseDoyleCompat",
+      "RimHUDCompat",
+      "RoECompat",
+      "RoyaltyCompat",
+      "UIRethemedColonistCardCompat",
+      "UIRethemedCoreCompat",
+      "UIRethemedResearchCompat",
+      "VanillaMeleeModesCompat",
+      "VGECompat"
+    ]
+  },
+  "addonCount": 14,
+  "addons": [
+    {
+      "id": "RWOM-Aether-Appliance",
+      "about": {
+        "name": "RWoM: Aether Appliances",
+        "packageId": "huginn.rwom.aetherappliances",
+        "version": "1.7.2.6",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic"
+        ],
+        "workshopId": "3860258171"
+      },
+      "counts": {
+        "ThingDef": 23,
+        "BuildingDef": 16,
+        "RecipeDef": 0,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 0,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 9,
+      "preview": "addons/RWOM-Aether-Appliance_Preview.png",
+      "catalogCount": 21,
+      "catalog": [
+        {
+          "kind": "Item",
+          "defName": "TM_AA_Smithy",
+          "label": "aether smithy",
+          "description": "An arcane forging station powered by pressurized Aether pipes instead of electricity. Immune to solar flares and EMP bursts. Supports all smithing recipes.",
+          "extra": {},
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AA_Stove",
+          "label": "aether stove",
+          "description": "A clean arcane stovetop with four sapphire heating rings fed by pressurized Aether pipes. Immune to solar flares and produces zero smoke. Supports all electric stove recipes.",
+          "extra": {},
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AA_Smelter",
+          "label": "aether smelter",
+          "description": "A high-output arcane crucible smelter driven by pressurized Aether. Immune to solar flares. Extracts metal from slag and smelts weapons or apparel.",
+          "extra": {},
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AA_MachiningTable",
+          "label": "aether machining table",
+          "description": "A precision mill and assembly table run on pressurized Aether conduits. Immune to solar flares. Supports all machining table recipes.",
+          "extra": {},
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AA_Crematorium",
+          "label": "aether crematorium",
+          "description": "An arcane incineration chamber powered by pressurized Aether. Immune to solar flares. Runs 40% faster when supplied with Necrotic Miasma.",
+          "extra": {},
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AA_Refinery",
+          "label": "aether refinery",
+          "description": "An arcane distillation rig that refines chemfuel from wood or organics using pressurized Aether. Immune to solar flares.",
+          "extra": {},
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_StandingLamp",
+          "label": "aether lamp",
+          "description": "A sleek slate-steel lantern glowing with pressurized Aether. Immune to solar flares. Glow color shifts when fed impurity-rich Aether.",
+          "extra": {
+            "cost": {
+              "Steel": "20",
+              "RawMagicyte": "5"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_WallLamp",
+          "label": "aether wall lamp",
+          "description": "A wall-mounted sapphire Aether sconce that lights corridors without consuming electricity. Immune to solar flares.",
+          "extra": {
+            "cost": {
+              "Steel": "15",
+              "RawMagicyte": "4"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_FloodLight",
+          "label": "aether floodlight",
+          "description": "A wide-beam sapphire arcane projector that illuminates large courtyards and workshops. Immune to solar flares.",
+          "extra": {
+            "cost": {
+              "Steel": "40",
+              "RawMagicyte": "8",
+              "ComponentIndustrial": "1"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_SunLamp",
+          "label": "aether sun lamp",
+          "description": "A high-intensity sapphire emitter bright enough to grow crops indoors using pressurized Aether pipes. Immune to solar flares. Automatically rests at night.",
+          "extra": {
+            "cost": {
+              "Steel": "50",
+              "RawMagicyte": "15",
+              "ComponentIndustrial": "1"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_Heater",
+          "label": "aether heater",
+          "description": "Converts pressurized Aether into clean radiant heat. Immune to solar flares and EMP bursts. Efficiency scales with dissolved Aether impurities.",
+          "extra": {
+            "cost": {
+              "Steel": "50",
+              "RawMagicyte": "10",
+              "ComponentIndustrial": "1"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_Cooler",
+          "label": "aether cooler",
+          "description": "A wall-embedded arcane heat exchanger powered by pressurized Aether. Chills one side while venting waste heat behind. Immune to solar flares.",
+          "extra": {
+            "cost": {
+              "Steel": "90",
+              "RawMagicyte": "15",
+              "ComponentIndustrial": "3"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_Generator",
+          "label": "aether generator",
+          "description": "Converts pressurized Aether from connected pipes directly into steady colony electricity (1200 W on Pure Mana). Output scales with dissolved impurities — Anima Grace boosts output while reducing drain, Wild Surge grants +35% power with overload risk.",
+          "extra": {
+            "size": "(2,2)",
+            "cost": {
+              "Steel": "140",
+              "RawMagicyte": "35",
+              "ComponentIndustrial": "4"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AA_FabricationBench",
+          "label": "aether fabrication bench",
+          "description": "A wide precision arcane assembly bench equipped with dual articulated brass manipulators driven by pressurized Aether. Immune to solar flares and EMP bursts. Supports all fabrication bench recipes.",
+          "extra": {},
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_HiTechResearchBench",
+          "label": "aether hi-tech research bench",
+          "description": "An arcane laboratory desk fitted with a luminous Aether display, brass optics, and pressurized reagent tubes. Immune to solar flares. Links to both vanilla and Aether Multi-Analyzers.",
+          "extra": {
+            "size": "(5,2)",
+            "cost": {
+              "Steel": "260",
+              "Plasteel": "40",
+              "RawMagicyte": "40",
+              "ComponentIndustrial": "8"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_MultiAnalyzer",
+          "label": "aether multi-analyzer",
+          "description": "An astrolabe-ringed sapphire prism powered by pressurized Aether pipes. Boosts research speed of nearby vanilla and Aether hi-tech research benches by +10%, even during solar flares.",
+          "extra": {
+            "size": "(2,2)",
+            "cost": {
+              "Steel": "45",
+              "Plasteel": "50",
+              "Gold": "20",
+              "RawMagicyte": "35",
+              "ComponentIndustrial": "5"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_ShipLandingBeacon",
+          "label": "aether ship landing beacon",
+          "description": "A reinforced landing pad marker projecting a bright sapphire beacon from pressurized Aether pipes. Guides friendly spacecraft even during solar flares.",
+          "extra": {
+            "cost": {
+              "Steel": "35",
+              "RawMagicyte": "12",
+              "ComponentIndustrial": "1"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_PonderingOrb",
+          "label": "pondering orb",
+          "description": "An ornate slate-steel claw pedestal cradling a luminous Aether crystal sphere swirling with miniature starlight. Colonists (including patients in nearby beds) can ponder the orb for rich recreation even during solar flares.",
+          "extra": {
+            "cost": {
+              "Steel": "45",
+              "Silver": "40",
+              "RawMagicyte": "25",
+              "TM_ManaCrystal_Pure": "2"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_GroundPenetratingScanner",
+          "label": "aether ground-penetrating scanner",
+          "description": "A sonar-enhanced arcane array powered by pressurized Aether pipes. Locates deep underground mineral deposits without electricity and remains immune to solar flares.",
+          "extra": {
+            "size": "(3,3)",
+            "cost": {
+              "Steel": "160",
+              "RawMagicyte": "45",
+              "ComponentIndustrial": "4",
+              "ComponentSpacer": "1"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_LongRangeMineralScanner",
+          "label": "aether long-range mineral scanner",
+          "description": "A tilted crystalline dish array fed by pressurized Aether pipes. Detects distant mineral lumps on the world map without electricity and remains immune to solar flares.",
+          "extra": {
+            "size": "(3,3)",
+            "cost": {
+              "Steel": "200",
+              "RawMagicyte": "50",
+              "ComponentIndustrial": "6",
+              "ComponentSpacer": "2"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AA_DeepDrill",
+          "label": "aether deep drill",
+          "description": "A tripod mining drill with twin pressurized sapphire cylinders. Extracts deep underground minerals without electricity and stays immune to solar flares.",
+          "extra": {
+            "size": "(1,1)",
+            "cost": {
+              "Steel": "100",
+              "RawMagicyte": "20",
+              "ComponentIndustrial": "2"
+            }
+          },
+          "source": "TM_AetherAppliances_Defs.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Aether-Bastion",
+      "about": {
+        "name": "RWoM: Aether Bastion",
+        "packageId": "huginn.rwom.aetherbastion",
+        "version": "1.7.2.0",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 6,
+        "BuildingDef": 3,
+        "RecipeDef": 0,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 0,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 3,
+      "preview": "addons/RWOM-Aether-Bastion_Preview.png",
+      "catalogCount": 5,
+      "catalog": [
+        {
+          "kind": "Building",
+          "defName": "TM_AB_SluiceGate",
+          "label": "aether sluice gate",
+          "description": "A manually toggled stone-and-brass valve built into a wall line. Open to let Aether and miasma flow through (82% permeability); close to hermetically seal the cell (0%). Integrates directly with Aether Flow topology.",
+          "extra": {
+            "cost": {
+              "Steel": "35",
+              "RawMagicyte": "15"
+            }
+          },
+          "source": "AetherBastion_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AB_BarrierPylon",
+          "label": "aether barrier pylon",
+          "description": "A protective arcane pylon that gently stabilizes local Aether density and scrubs harmful impurities in a 5.9-cell radius. Toggle Quarantine mode to consume stored Raw Magicyte and drain the zone into an anti-magic vacuum that silences hostile mages and grants Antimagic Clarity to ordinary defenders.",
+          "extra": {
+            "cost": {
+              "Steel": "60",
+              "RawMagicyte": "40",
+              "TM_ManaCrystal_Pure": "2"
+            }
+          },
+          "source": "AetherBastion_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_TrapNecroticMine",
+          "label": "necrotic miasma mine",
+          "description": "A pressure-triggered canister of condensed Necrotic Miasma. Chills living raiders inside its blast radius while mending friendly shamblers and undead.",
+          "extra": {},
+          "source": "AetherBastion_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_TrapWildDischarger",
+          "label": "wild aether discharger",
+          "description": "A volatile brass coil primed with Wild Surge energy. Triggers an EMP blast and Aether Overload wave on hostile intruders.",
+          "extra": {},
+          "source": "AetherBastion_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_TrapVacuumCutter",
+          "label": "vacuum cutter trap",
+          "description": "An antimagic snare that collapses local Aether density into a brief silence pocket, muting hostile casters and granting Antimagic Clarity to nearby ordinary defenders.",
+          "extra": {},
+          "source": "AetherBastion_Defs.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Aether-Crystalloid",
+      "about": {
+        "name": "RWoM: Aetheric Crystalloid",
+        "packageId": "huginn.rwom.aethericcrystalloid",
+        "version": "1.7.0.1",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Ludeon.RimWorld.Biotech",
+            "displayName": "Biotech"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "Ludeon.RimWorld.Biotech",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 53,
+        "BuildingDef": 13,
+        "RecipeDef": 2,
+        "ResearchProjectDef": 10,
+        "PawnKindDef": 20,
+        "HediffDef": 20,
+        "TraitDef": 4,
+        "AbilityDef": 18
+      },
+      "csFiles": 8,
+      "preview": "addons/RWOM-Aether-Crystalloid_Preview.png",
+      "catalogCount": 88,
+      "catalog": [
+        {
+          "kind": "Item",
+          "defName": "TM_AC_Proj_ShatterShard",
+          "label": "resonant shard",
+          "description": "",
+          "extra": {},
+          "source": "TM_AC_Abilities.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_ConstructStasisHD",
+          "label": "aether stasis",
+          "description": "This construct's hub has lost Aether pressure. Rather than collapsing, the construct enters low-power stasis until flow is restored.",
+          "extra": {},
+          "source": "TM_AC_ConstructHediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_AspectAnimaHD",
+          "label": "anima-infused shell",
+          "description": "Forged from Anima Grace flow. Gradually repairs crystalline fractures.",
+          "extra": {},
+          "source": "TM_AC_ConstructHediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_AspectWildHD",
+          "label": "wild-surged core",
+          "description": "Charged by Wild Surge Aether. Moves and strikes faster at the cost of stability.",
+          "extra": {},
+          "source": "TM_AC_ConstructHediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_AspectNecroticHD",
+          "label": "necrotic-etched lattice",
+          "description": "Touched by Necrotic Miasma. Harder to shatter but slightly sluggish.",
+          "extra": {},
+          "source": "TM_AC_ConstructHediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_AspectVoidHD",
+          "label": "void-phased prism",
+          "description": "Tuned to Void Haze. Shifts slightly out of phase, evading hits and striking harder in close combat.",
+          "extra": {},
+          "source": "TM_AC_ConstructHediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_AetherResonanceHD",
+          "label": "aether resonance",
+          "description": "Active crystalline attunement to RWoM's ambient Aether currents. Replaces standalone psionic fields by syncing directly with the local fluid density and dominant aspect.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_AetherAscensionHD",
+          "label": "aether ascension",
+          "description": "Progressive crystalline refinement earned through prolonged exposure to dense Aether and Void Haze by carriers of the Aether Ascension Seed archogene. Tuned for RWoM endgame balance.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_EnvelopHD",
+          "label": "crystalline envelop",
+          "description": "A temporary lattice of hardened Aether crystal shielding the wearer against sharp and blunt impacts.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_InfusionHD",
+          "label": "aether infusion",
+          "description": "Channeled Aether stabilizes mind and limbs, boosting focus, work speed, and natural healing. Scales subtly with the ambient fluid aspect at cast time.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_SunderedArmorHD",
+          "label": "sundered armor",
+          "description": "Resonant beam impacts fracture protective plating and leave the target vulnerable to follow-up attacks.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_PrismTetherHD",
+          "label": "resonant tether",
+          "description": "A temporary Aether construct bound to its summoner's resonance. Dissipates safely when the tether expires.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_PsychicSecretsHD",
+          "label": "ekrian secrets",
+          "description": "Permanent resonance echoes learned by communing with an Ekrian Monolith. Each stack deepens psychic power and consciousness at the cost of rising mental strain (capped at 5 stacks for balance).",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_CommuneRecoilHD",
+          "label": "ekrian recoil",
+          "description": "Lingering cognitive fatigue after opening a channel to an Ekrian Monolith. Replaces prolonged psychic coma so the caster remains mobile while recovering.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_EmpowerHD",
+          "label": "ekrian empowerment",
+          "description": "Raw energy from a consumed Ekrian Shard courses through the caster, sharpening combat prowess, resilience, and work speed for an extended period.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_ExsanguinateHD",
+          "label": "crystal exsanguination",
+          "description": "Microscopic crystal shards lodged in open wounds force rapid blood loss across affected targets.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_TourniquetHD",
+          "label": "crystalline tourniquet",
+          "description": "A thin psychic-crystal constriction around injured limbs drastically slows bleeding at the cost of fine manipulation.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_RegenerationHD",
+          "label": "lithic regeneration",
+          "description": "Sustained Biolith resonance accelerates tissue repair, dampens bleeding and pain, and gradually mends permanent scars.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_RapidRefreshHD",
+          "label": "rapid refresh",
+          "description": "A brief, intense surge of lithic ichor supercharges cellular regeneration during combat.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_DiminishHD",
+          "label": "aetheric drain",
+          "description": "A crushing aura siphons vitality and power from living creatures and mechanoids alike, slowing movement and exhausting reserves.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AC_WitherHD",
+          "label": "withering",
+          "description": "Extreme biolithic stress collapses the target's vigor, capping mobility and manipulation while rapidly draining energy and hunger.",
+          "extra": {},
+          "source": "TM_AC_Hediffs.xml"
+        },
+        {
+          "kind": "ResearchProjectDef",
+          "defName": "TM_AC_Research_Reconfiguration",
+          "label": "aetheric reconfiguration",
+          "description": "Realign raw resonant crystal under pressurized Aether to forge Crysteel and attune raw Magicyte.",
+          "extra": {
+            "baseCost": "750",
+            "techLevel": "Industrial"
+          },
+          "source": "TM_AC_Research.xml"
+        },
+        {
+          "kind": "ResearchProjectDef",
+          "defName": "TM_AC_Research_ResonanceTapping",
+          "label": "aether resonance tapping",
+          "description": "Tap ambient Aether currents and conduits to drive Resonance Generators, Spires, and Resonance Lenses.",
+          "extra": {
+            "baseCost": "1000",
+            "techLevel": "Industrial"
+          },
+          "source": "TM_AC_Research.xml"
+        },
+        {
+          "kind": "ResearchProjectDef",
+          "defName": "TM_AC_Research_ShardWeaponry",
+          "label": "shard weaponry",
+          "description": "Craft high-velocity crystalline shard launchers tailored against unarmored foes.",
+          "extra": {
+            "baseCost": "600",
+            "techLevel": "Industrial"
+          },
+          "source": "TM_AC_Research.xml"
+        },
+        {
+          "kind": "ResearchProjectDef",
+          "defName": "TM_AC_Research_Weaving",
+          "label": "crystalline weaving",
+          "description": "Draw molten resonant crystal into flexible Crystalsilk filaments using a pressurized Strand Extractor.",
+          "extra": {
+            "baseCost": "450",
+            "techLevel": "Industrial"
+          },
+          "source": "TM_AC_Research.xml"
+        },
+        {
+          "kind": "ResearchProjectDef",
+          "defName": "TM_AC_Research_AetherBeam",
+          "label": "aether-beam weaponry",
+          "description": "Channel pressurized Aether through crystalline optics into armor-sundering resonant beams.",
+          "extra": {
+            "baseCost": "1000",
+            "techLevel": "Spacer"
+          },
+          "source": "TM_AC_Research.xml"
+        },
+        {
+          "kind": "ResearchProjectDef",
+          "defName": "TM_AC_Research_Constructs",
+          "label": "construct basics",
+          "description": "Fabricate an Aether-fed Construct Hub capable of manifesting and tethering defensive Micro Prisms.",
+          "extra": {
+            "baseCost": "1600",
+            "techLevel": "Spacer"
+          },
+          "source": "TM_AC_Research.xml"
+        },
+        {
+          "kind": "ResearchProjectDef",
+          "defName": "TM_AC_Research_ConstructsAdv",
+          "label": "advanced construct design",
+          "description": "Deploy Preserver Stations to maintain heavy autonomous crystal defenders fueled directly by Aether conduits.",
+          "extra": {
+            "baseCost": "2400",
+            "techLevel": "Ultra"
+          },
+          "source": "TM_AC_Research.xml"
+        },
+        {
+          "kind": "ResearchProjectDef",
+          "defName": "TM_AC_Research_EkrianDesigns",
+          "label": "ekrian designs",
+          "description": "Unlock high-tier Ekrian synthesis tubes, defensive plating, and specialized crystalline optics.",
+          "extra": {
+            "baseCost": "2800",
+            "techLevel": "Ultra"
+          },
+          "source": "TM_AC_Research.xml"
+        },
+        {
+          "kind": "ResearchProjectDef",
+          "defName": "TM_AC_Research_AnimaMutation",
+          "label": "anima mutation",
+          "description": "Cultivate living Anima Prisms through either the classic flesh-sample cultivator or a peaceful Anima Grace incubator.",
+          "extra": {
+            "baseCost": "1600",
+            "techLevel": "Ultra"
+          },
+          "source": "TM_AC_Research.xml"
+        },
+        {
+          "kind": "ResearchProjectDef",
+          "defName": "TM_AC_Research_EkrianShard",
+          "label": "ekrian shard synthesis",
+          "description": "Synthesize rare Ekrian Shards manually at a Fabrication Bench, or coax bonus shards out of Synthesis Tubes fed with Void Haze.",
+          "extra": {
+            "baseCost": "1700",
+            "techLevel": "Ultra"
+          },
+          "source": "TM_AC_Research.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_CrysteelRefinery",
+          "label": "crysteel refinery",
+          "description": "Refines raw Resonant Crystal into Crysteel using pressurized Aether pipes instead of electricity. Immune to solar flares; reacts to all 5 Aether fluid aspects.",
+          "extra": {
+            "size": "(2, 1)",
+            "cost": {
+              "Steel": "120",
+              "TM_AC_Crystal": "40",
+              "ComponentIndustrial": "2"
+            }
+          },
+          "source": "TM_AC_Buildings.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_StrandExtractor",
+          "label": "strand extractor",
+          "description": "Draws flexible Crystalsilk filaments from raw Resonant Crystal using pressurized Aether pipes instead of electricity. Immune to solar flares.",
+          "extra": {
+            "size": "(2, 1)",
+            "cost": {
+              "Steel": "110",
+              "TM_AC_Crystal": "40",
+              "ComponentIndustrial": "2"
+            }
+          },
+          "source": "TM_AC_Buildings.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_SynthesisTubes",
+          "label": "synthesis tubes",
+          "description": "Condenses raw Resonant Crystal directly from pressurized Aether pipes without electrical power. Feeding Void Haze grants a 12% chance to precipitate a bonus Ekrian Shard at the cost of ambient Void Haze leakage.",
+          "extra": {
+            "size": "(2, 2)",
+            "cost": {
+              "Steel": "100",
+              "TM_AC_Crysteel": "140",
+              "ComponentSpacer": "4"
+            }
+          },
+          "source": "TM_AC_Buildings.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_ResonanceGenerator",
+          "label": "resonance generator",
+          "description": "Converts live ambient Aether currents (and optional pressurized pipe boosts) straight into steady electrical power. Replaces standalone psionic field generators.",
+          "extra": {
+            "size": "(2, 2)",
+            "cost": {
+              "Steel": "100",
+              "TM_AC_Crysteel": "25",
+              "ComponentIndustrial": "3"
+            }
+          },
+          "source": "TM_AC_Buildings.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_ResonanceSpire",
+          "label": "resonance spire",
+          "description": "Massive crystalline collector array that turns dense ambient Aether and conduit pressure into immense colony electricity. Explodes violently if destroyed.",
+          "extra": {
+            "size": "(4, 4)",
+            "cost": {
+              "Steel": "280",
+              "TM_AC_Crysteel": "110",
+              "ComponentIndustrial": "7",
+              "ComponentSpacer": "2"
+            }
+          },
+          "source": "TM_AC_Buildings.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_ResonanceLens",
+          "label": "resonance lens",
+          "description": "Compact crystalline sensor reporting the live ambient Aether density and dominant fluid aspect at its cell.",
+          "extra": {
+            "size": "(1, 1)",
+            "cost": {
+              "Steel": "40",
+              "TM_AC_Crystal": "20",
+              "ComponentIndustrial": "1"
+            }
+          },
+          "source": "TM_AC_Buildings.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_PanelWall",
+          "label": "crystalline panel wall",
+          "description": "Faceted architectural wall designed for Crysteel and Resonant Crystal. Angled panels deflect bullets harmlessly away, though explosions still crack them.",
+          "extra": {},
+          "source": "TM_AC_Buildings.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_ConstructHub",
+          "label": "construct hub",
+          "description": "Aether-fed defensive station maintaining up to three Micro Prisms. If Aether pressure drops, tethered constructs enter stasis rather than shattering. Inherits fluid aspect bonuses from its connected conduit.",
+          "extra": {
+            "size": "(1, 1)",
+            "cost": {
+              "Steel": "160",
+              "TM_AC_Crysteel": "50",
+              "ComponentIndustrial": "4"
+            }
+          },
+          "source": "TM_AC_ConstructBuildings.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_PreserverStation",
+          "label": "preserver station",
+          "description": "Heavy Aether-fed construct cradle that sustains a single elite Preserver defender. Applies aspect infusions based on the connected fluid.",
+          "extra": {
+            "size": "(2, 2)",
+            "cost": {
+              "Steel": "260",
+              "TM_AC_Crysteel": "120",
+              "ComponentIndustrial": "8"
+            }
+          },
+          "source": "TM_AC_ConstructBuildings.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_AnimaIncubator",
+          "label": "anima incubator",
+          "description": "Peaceful alternative to flesh slicing: grows a docile Anima Prism over 2 days from 30 Resonant Crystal and pressurized Aether (50% faster on Anima Grace). Warning: Void Haze or Necrotic Miasma births a hostile Prism!",
+          "extra": {
+            "size": "(1, 1)",
+            "cost": {
+              "Steel": "80",
+              "TM_AC_Crysteel": "50",
+              "ComponentIndustrial": "2"
+            }
+          },
+          "source": "TM_AC_ConstructBuildings.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_AnimaCultivator",
+          "label": "anima cultivator",
+          "description": "Single-use crystalline scalpel that lifts a non-fatal tissue sample from a Silica Matrix carrier or Anima Prism to seed a growing Anima Bud.",
+          "extra": {
+            "marketValue": "780"
+          },
+          "source": "TM_AC_ConstructBuildings.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_AnimaBud",
+          "label": "anima prism bud",
+          "description": "A living crystalline sample rapidly maturing into a docile Anima Prism.",
+          "extra": {
+            "marketValue": "120"
+          },
+          "source": "TM_AC_ConstructBuildings.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_ShipPartIncoming",
+          "label": "collective siege hub (incoming)",
+          "description": "",
+          "extra": {},
+          "source": "TM_AC_ConstructBuildings.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_CollectiveSiegeHub",
+          "label": "ekrian siege hub",
+          "description": "Hostile Ekrian Collective drop-station that poisons ambient Aether with Void Haze while manufacturing attacking crystalline constructs. Destroy it promptly!",
+          "extra": {
+            "size": "(4, 4)"
+          },
+          "source": "TM_AC_ConstructBuildings.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_AnimusCrystal",
+          "label": "animus crystal",
+          "description": "A tall resonant crystal spire acting as a powerful natural/artistic meditation focus for Crystalloids and psycasters.",
+          "extra": {
+            "size": "(1, 1)",
+            "cost": {
+              "TM_AC_Crystal": "60",
+              "TM_AC_Crysteel": "15"
+            }
+          },
+          "source": "TM_AC_Royalty.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_EkrianMonolith",
+          "label": "ekrian monolith",
+          "description": "An imposing monolith forged from Ekrian Shards. Grants exceptional meditation focus and serves as the ceremonial anchor for aspiring Ascendants.",
+          "extra": {
+            "size": "(2, 2)",
+            "cost": {
+              "TM_AC_Crysteel": "80",
+              "TM_AC_EkrianShard": "2"
+            }
+          },
+          "source": "TM_AC_Royalty.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_ShieldBelt",
+          "label": "psi-shield belt",
+          "description": "Crystalline projectile-repulsion field belt. Recharges up to +65% faster when bathed in dense ambient Aether flows.",
+          "extra": {},
+          "source": "TM_AC_Apparel.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_Jumpsuit",
+          "label": "crystalloid jumpsuit",
+          "description": "Form-fitting underlayer tailored for crystalline weaves such as Crystalsilk. Lightweight and resilient.",
+          "extra": {},
+          "source": "TM_AC_Apparel.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_ArmorMantle",
+          "label": "crystalline mantle",
+          "description": "Faceted outer mantle reinforced with Crysteel or metallic plates. Signature attire of Ekrian troops.",
+          "extra": {},
+          "source": "TM_AC_Apparel.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_Crystal",
+          "label": "resonant crystal",
+          "description": "Lightweight organomineralized silica crystal attuned to ambient Aether. Shed in small quantities when Silica Matrix carriers die, and refined in later stages into Crysteel, Crystalsilk, and Ekrian Shards.",
+          "extra": {
+            "marketValue": "2.5"
+          },
+          "source": "TM_AC_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_MineableCrystal",
+          "label": "compacted resonant crystal",
+          "description": "A dense mineral seam of organomineralized silica crystal that hums faintly in ambient Aether.",
+          "extra": {},
+          "source": "TM_AC_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_Crysteel",
+          "label": "crysteel",
+          "description": "Chemically and aetherically aligned panels of resonant crystal. Lightweight, non-flammable, sharply armored, and prized for fast crystalline doors and constructs.",
+          "extra": {
+            "marketValue": "8.5"
+          },
+          "source": "TM_AC_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_Crystalsilk",
+          "label": "crystalsilk",
+          "description": "Ultra-fine crystalline filaments drawn under Aether pressure and woven into shimmering, resilient fabric.",
+          "extra": {
+            "marketValue": "6.2"
+          },
+          "source": "TM_AC_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_EkrianShard",
+          "label": "ekrian shard",
+          "description": "A rare hyper-resonant crystal catalyst reacting violently with psychic and Void Haze currents. Used in high-tier Ekrian devices, monoliths, and construct stations.",
+          "extra": {
+            "marketValue": "350"
+          },
+          "source": "TM_AC_Items.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AC_MakeEkrianShard",
+          "label": "synthesize ekrian shard",
+          "description": "Condense raw resonant crystal, gold, and industrial components into a single Ekrian Shard.",
+          "extra": {
+            "workAmount": "9000",
+            "products": {
+              "TM_AC_EkrianShard": "1"
+            }
+          },
+          "source": "TM_AC_Items.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AC_AttuneMagicyte",
+          "label": "attune magicyte into crystal",
+          "description": "Realign raw Magicyte shards into usable Resonant Crystal.",
+          "extra": {
+            "workAmount": "1200",
+            "products": {
+              "TM_AC_Crystal": "10"
+            }
+          },
+          "source": "TM_AC_Items.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AC_ConjuredCrystal",
+          "label": "conjured crystal node",
+          "description": "A volatile cluster of condensed Aether crystal manifested by a Resonant caster. Detonate it with Detonate Crystal for a focused shatter blast, or let it dissipate back into ambient Aether.",
+          "extra": {
+            "size": "(1, 1)"
+          },
+          "source": "TM_AC_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_Proj_Shard",
+          "label": "crystal shard",
+          "description": "",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_Proj_ShardHeavy",
+          "label": "heavy shard",
+          "description": "",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_Proj_PsiBeam",
+          "label": "psicharge beam",
+          "description": "",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_Proj_PsiBeamHeavy",
+          "label": "heavy psicharge beam",
+          "description": "",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_Proj_Colossus",
+          "label": "aetheric barrage",
+          "description": "",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_ShardPistol",
+          "label": "shard pistol",
+          "description": "Compact sidearm propelling razor slivers of resonant crystal. Tears through unarmored foes.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_ShardRifle",
+          "label": "shard rifle",
+          "description": "Reliable crystal-shard repeater firing rapid three-round bursts.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_ShardScatterer",
+          "label": "shard scatterer",
+          "description": "Close-quarters shard projector blanketing targets in crystalline shrapnel.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_ShardCaster",
+          "label": "shard caster",
+          "description": "Heavy shard marksman rifle launching dense piercing crystal spikes.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_PsichargeRifle",
+          "label": "psicharge rifle",
+          "description": "Standard Ekrian energy rifle firing armor-sundering resonant beams.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_PsichargeLancer",
+          "label": "psicharge lancer",
+          "description": "Focused long-barrel beam rifle designed to fracture armored targets from range.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_PsichargeHeavyLancer",
+          "label": "heavy psicharge lancer",
+          "description": "Masterwork Ekrian beam sniper requiring an Ekrian Shard focusing lens.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_CycleCannon",
+          "label": "cycle cannon",
+          "description": "Rotary crystalline beam emitter built to suppress dense assault waves.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_PsiBeamCaster",
+          "label": "psibeam caster",
+          "description": "Formerly Biotech-exclusive beam emitter reimagined for universal Aetheric use. Inflicts severe Sundered Armor.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_AnnihilationStaff",
+          "label": "annihilation staff",
+          "description": "Rare Ekrian ceremonial staff projecting concussive aetheric blasts across a wide area.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_PrismZapper",
+          "label": "psicharge siphon",
+          "description": "Integrated crystalline emitter mounted on Prism constructs.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_PreserverZapper",
+          "label": "heavy psicharge siphon",
+          "description": "Integrated beam array mounted on Preserver constructs.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AC_ColossusCannon",
+          "label": "colossus cannon",
+          "description": "Heavy artillery emitter mounted on Colossus siege constructs.",
+          "extra": {},
+          "source": "TM_AC_Weapons.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "TM_AC_MicroPrism",
+          "label": "micro prism",
+          "description": "Tiny autonomous crystal drone manifested by a Construct Hub to skirmish intruders.",
+          "extra": {
+            "bodySize": "0.30"
+          },
+          "source": "TM_AC_Constructs.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "TM_AC_Prism",
+          "label": "prism",
+          "description": "Light levitating crystalline construct deployed en masse by the Ekrian Collective or corrupted incubators.",
+          "extra": {
+            "bodySize": "0.70"
+          },
+          "source": "TM_AC_Constructs.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "TM_AC_AnimaPrism",
+          "label": "anima prism",
+          "description": "Docile living crystalline entity that feeds on ambient Aether and periodically sheds raw Resonant Crystal. Grows 40% faster inside Anima Grace flows.",
+          "extra": {
+            "bodySize": "1.2"
+          },
+          "source": "TM_AC_Constructs.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "TM_AC_Guardian",
+          "label": "guardian",
+          "description": "Heavy armored crystalline brawler deployed to anchor Ekrian Collective assault formations.",
+          "extra": {
+            "bodySize": "1.25"
+          },
+          "source": "TM_AC_Constructs.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "TM_AC_Specter",
+          "label": "specter",
+          "description": "Swift void-attuned construct capable of closing distances rapidly through dense Aether.",
+          "extra": {
+            "bodySize": "0.95"
+          },
+          "source": "TM_AC_Constructs.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "TM_AC_Preserver",
+          "label": "preserver",
+          "description": "Elite heavy ranged construct maintained by a Preserver Station. Wields a heavy psicharge siphon.",
+          "extra": {
+            "bodySize": "1.3"
+          },
+          "source": "TM_AC_Constructs.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "TM_AC_Colossus",
+          "label": "colossus",
+          "description": "Towering crystalline siege construct fielded only by the Ekrian Collective. Armed with devastating aetheric artillery.",
+          "extra": {
+            "bodySize": "2.6"
+          },
+          "source": "TM_AC_Constructs.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "TM_AC_ThetaPrism",
+          "label": "theta prism",
+          "description": "A compact levitating crystalline construct condensed from ambient Aether by a Resonant caster. Defends its summoner with sharp shard strikes before dissolving back into the flow.",
+          "extra": {
+            "bodySize": "0.6"
+          },
+          "source": "TM_AC_ThetaPrism.xml"
+        },
+        {
+          "kind": "TraitDef",
+          "defName": "TM_AC_Attunement",
+          "label": "TM_AC_Attunement",
+          "description": "",
+          "extra": {},
+          "source": "TM_AC_Traits.xml"
+        },
+        {
+          "kind": "TraitDef",
+          "defName": "TM_AC_Resonant",
+          "label": "TM_AC_Resonant",
+          "description": "",
+          "extra": {},
+          "source": "TM_AC_Traits.xml"
+        },
+        {
+          "kind": "TraitDef",
+          "defName": "TM_AC_Ekris",
+          "label": "TM_AC_Ekris",
+          "description": "",
+          "extra": {},
+          "source": "TM_AC_Traits.xml"
+        },
+        {
+          "kind": "TraitDef",
+          "defName": "TM_AC_Biolith",
+          "label": "TM_AC_Biolith",
+          "description": "",
+          "extra": {},
+          "source": "TM_AC_Traits.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Aether-Ecology",
+      "about": {
+        "name": "RWoM: Aether Ecology",
+        "packageId": "huginn.rwom.aetherecology",
+        "version": "1.7.2.2",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 17,
+        "BuildingDef": 1,
+        "RecipeDef": 0,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 0,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 3,
+      "preview": "addons/RWOM-Aether-Ecology_Preview.png",
+      "catalogCount": 16,
+      "catalog": [
+        {
+          "kind": "Item",
+          "defName": "TM_AE_AnimaFrond",
+          "label": "anima frond",
+          "description": "Luminous fern fronds infused with Anima Grace. Used as a calming herbal reagent, and doubles as an enhanced ingredient in RWoM: Aether Medicine.",
+          "extra": {
+            "marketValue": "4.5"
+          },
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_AnimaFern",
+          "label": "anima fern",
+          "description": "A luminous emerald fern that thrives in Anima Grace air (+65% growth) and gently neutralizes Necrotic Miasma around it. Harvests into Anima Fronds.",
+          "extra": {},
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_Wildbloom",
+          "label": "wildbloom",
+          "description": "A crackling violet blossom that thrives in Wild Surge currents (+75% growth). Yields Raw Magicyte when harvested, with a small spark risk in heavy surge air.",
+          "extra": {},
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_MiasmaCap",
+          "label": "miasma cap",
+          "description": "A pale necrotic fungus that grows in darkness and feeds on Necrotic Miasma (+80% growth). Yields a Necrotic Mana Crystal shard.",
+          "extra": {},
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_VoidTendril",
+          "label": "void tendril",
+          "description": "A crystalline obsidian shrub that thrives in Void Haze or low-density anti-magic pockets (+75% growth). Yields a Void Mana Crystal shard.",
+          "extra": {},
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AE_ResonancePlanter",
+          "label": "resonance planter",
+          "description": "A carved stone-and-brass planter conduit that draws gentle Aether into nearby soil, boosting Aether flora growth by +25% within 2 tiles.",
+          "extra": {
+            "cost": {
+              "BlocksGranite": "25",
+              "RawMagicyte": "20"
+            }
+          },
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_VoidPod",
+          "label": "bitter void pods",
+          "description": "Dark violet seed pods grown in Void Haze or thin Aether. Bitter and purgative; used in Aether Medicine to expel Aether Parasites and brew void bitters or void gin.",
+          "extra": {
+            "marketValue": "5.5"
+          },
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_AmberBerry",
+          "label": "amber berries",
+          "description": "Warm golden-amber berry clusters harvested from amber hops. Calms erratic energy; used in Aether Medicine to stabilize Wild Aether Infection and ferment Aether Wine.",
+          "extra": {
+            "marketValue": "5.0"
+          },
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_LightleafBud",
+          "label": "lightleaf buds",
+          "description": "Luminous emerald-cyan buds rich in gentle Anima vitality. Used in Aether Medicine to brew Lightleaf Infusion against Necrotic Blight, soothing Anima Tea, and Aether Brandy.",
+          "extra": {
+            "marketValue": "5.5"
+          },
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_QuicksilverDew",
+          "label": "quicksilver dew",
+          "description": "Condensed silvery-blue droplets collected from quicksilver moss in dense Aether. Used in Aether Medicine to restore depleted channels during Void Sickness.",
+          "extra": {
+            "marketValue": "6.5"
+          },
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_SolventResin",
+          "label": "solvent resin",
+          "description": "Translucent golden-teal crystalline sap drawn from weeping resin flowers. Used in Aether Medicine to dissolve Arcane Crystallosis deposits.",
+          "extra": {
+            "marketValue": "7.0"
+          },
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_BitterVoidvine",
+          "label": "bitter voidvine",
+          "description": "A hardy obsidian-violet vine that thrives in Void Haze or low-density Aether (+65% growth). Yields bitter void pods for Aether Medicine.",
+          "extra": {},
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_AmberHop",
+          "label": "amber hop",
+          "description": "A climbing golden hop vine that thrives in balanced, calm Aether (40-140% density, +60% growth). Yields amber berries for stabilizers, ale, and wine.",
+          "extra": {},
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_Lightleaf",
+          "label": "lightleaf",
+          "description": "A luminous mint-emerald medicinal bush that thrives in Anima Grace air (+65% growth) and gently purifies nearby Necrotic Miasma. Yields lightleaf buds.",
+          "extra": {},
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_QuicksilverMoss",
+          "label": "quicksilver moss",
+          "description": "A shimmering silvery-blue moss that thrives in dense Aether (115%+ density, +70% growth). Yields quicksilver dew used to treat Void Sickness.",
+          "extra": {},
+          "source": "AetherEcology_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AE_WeepingResin",
+          "label": "weeping resin flower",
+          "description": "A slow-growing bronze-barked flower that exudes golden-teal solvent resin capable of dissolving crystal deposits in mana channels.",
+          "extra": {},
+          "source": "AetherEcology_Defs.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Aether-Medicine",
+      "about": {
+        "name": "RWoM: Aether Medicine",
+        "packageId": "huginn.rwom.aethermedicine",
+        "version": "1.7.2.1",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic",
+          "huginn.rwom.aetherecology",
+          "VanillaExpanded.VBrewE"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 14,
+        "BuildingDef": 1,
+        "RecipeDef": 13,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 9,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 4,
+      "preview": "addons/RWOM-Aether-Medicine_Preview.png",
+      "catalogCount": 34,
+      "catalog": [
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AM_AetherParasites",
+          "label": "aether parasites",
+          "description": "Tiny mana-feeding parasites nestled in the body's energy channels. They continuously drain mana (or cause mild fatigue in non-mages), and cause worsening pain in steps of 25% whenever local Aether density rises above 50%. Cured by Void Vermifuge or by resting in thin Aether (0-40%) for 24 hours. Grants 15 days of immunity once cured.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AM_AetherParasitesImmunity",
+          "label": "aether parasite immunity",
+          "description": "Temporary resistance after recovering from Aether Parasites. Prevents re-infection for 15 days.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AM_WildAetherInfection",
+          "label": "wild aether infection",
+          "description": "Erratic wild energy resonating inside the nervous system, contracted after spending over 6 hours in heavy Wild Surge air (50%+). Causes periodic mana sparks and work penalties. Cured by Amber Stabilizer or bed rest until immunity reaches 100%.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AM_NecroticBlight",
+          "label": "necrotic blight",
+          "description": "Corrupting necrotic resonance contracted in thick Necrotic Miasma (45%+ for over 8 hours). Suppresses blood filtration and mood. Cured by Lightleaf Infusion or tended bed rest.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AM_VoidSickness",
+          "label": "void sickness",
+          "description": "A hollow exhaustion caused by extended exposure to Void Haze (50%+ for 6 hours) or Aether Vacuum (under 15% for 12 hours). Cured by Aether Tide Tonic or by spending 24 hours in balanced Aether (40-110%).",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AM_ArcaneCrystallosis",
+          "label": "arcane crystallosis",
+          "description": "Fine crystalline deposits forming inside mana channels after sustained Aether overload or density above 220%. Causes stiffness and pain. Slowly recedes below 100% Aether, or dissolved rapidly by Crystal Solvent.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AM_AetherProphylaxis",
+          "label": "aether prophylaxis",
+          "description": "Protective herbal or alcoholic infusion slowing exposure buildup to all Aether diseases and reducing the chance of random Aether Parasite outbreaks.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_VoidVermifuge",
+          "label": "void vermifuge",
+          "description": "A bitter violet draught that purges Aether Parasites and grants 15 days of immunity once cured.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_AmberStabilizer",
+          "label": "amber stabilizer",
+          "description": "A warm golden tonic that calms and cures Wild Aether Infection.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_LightleafInfusion",
+          "label": "lightleaf infusion",
+          "description": "An emerald restorative brew that clears Necrotic Blight from the body.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_AetherTideTonic",
+          "label": "aether tide tonic",
+          "description": "A shimmering silver-blue tonic that restores depleted channels and cures Void Sickness.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_CrystalSolvent",
+          "label": "crystal solvent",
+          "description": "A sharp golden-teal solvent that dissolves crystalline deposits caused by Arcane Crystallosis.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_MakeVoidVermifuge",
+          "label": "brew void vermifuge",
+          "description": "Brew Void Vermifuge to cure Aether Parasites.",
+          "extra": {
+            "products": {
+              "TM_AM_VoidVermifuge": "2"
+            }
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_MakeAmberStabilizer",
+          "label": "brew amber stabilizer",
+          "description": "Brew Amber Stabilizer to cure Wild Aether Infection.",
+          "extra": {
+            "products": {
+              "TM_AM_AmberStabilizer": "2"
+            }
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_MakeLightleafInfusion",
+          "label": "brew lightleaf infusion",
+          "description": "Brew Lightleaf Infusion to cure Necrotic Blight.",
+          "extra": {
+            "products": {
+              "TM_AM_LightleafInfusion": "2"
+            }
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_MakeAetherTideTonic",
+          "label": "brew aether tide tonic",
+          "description": "Brew Aether Tide Tonic to cure Void Sickness.",
+          "extra": {
+            "products": {
+              "TM_AM_AetherTideTonic": "2"
+            }
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_MakeCrystalSolvent",
+          "label": "brew crystal solvent",
+          "description": "Brew Crystal Solvent to cure Arcane Crystallosis.",
+          "extra": {
+            "products": {
+              "TM_AM_CrystalSolvent": "2"
+            }
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AM_AnimaCalmHD",
+          "label": "anima calm",
+          "description": "A soothing warmth from Anima Tea. Slight mood and rest recovery comfort.",
+          "extra": {},
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_AnimaTea",
+          "label": "anima tea",
+          "description": "A calming emerald herbal tea that lifts mood, eases fatigue, and grants 12 hours of mild Aether prophylaxis (45%).",
+          "extra": {
+            "marketValue": "14"
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_SparkJoint",
+          "label": "spark joint",
+          "description": "A rolled aromatic herb smoke infused with a pinch of magicyte. Relaxes the mind, restores a splash of mana, and grants 12 hours of Aether prophylaxis (45%).",
+          "extra": {
+            "marketValue": "16"
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_VoidBitters",
+          "label": "void bitters",
+          "description": "A strong purple herbal tincture that dulls stress and pain and grants 24 hours of Aether prophylaxis (60%). Lightly intoxicating.",
+          "extra": {
+            "marketValue": "22"
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_AetherAle",
+          "label": "aether ale",
+          "description": "A frothy, faintly glowing herbal ale. Brings cheer and warmth along with 12 hours of Aether prophylaxis (40%).",
+          "extra": {
+            "marketValue": "15"
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_MakeAnimaTea",
+          "label": "brew anima tea",
+          "description": "Brew soothing Anima Tea with mild Aether prophylaxis.",
+          "extra": {
+            "workAmount": "400",
+            "products": {
+              "TM_AM_AnimaTea": "2"
+            }
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_MakeSparkJoint",
+          "label": "roll spark joints",
+          "description": "Roll relaxing Spark Joints infused with magicyte.",
+          "extra": {
+            "workAmount": "400",
+            "products": {
+              "TM_AM_SparkJoint": "2"
+            }
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_MakeVoidBitters",
+          "label": "brew void bitters",
+          "description": "Brew Void Bitters herbal tincture for 24h Aether prophylaxis.",
+          "extra": {
+            "workAmount": "500",
+            "products": {
+              "TM_AM_VoidBitters": "2"
+            }
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_MakeAetherAle",
+          "label": "brew aether ale",
+          "description": "Brew frothy Aether Ale infused with herbal essence.",
+          "extra": {
+            "workAmount": "500",
+            "products": {
+              "TM_AM_AetherAle": "4"
+            }
+          },
+          "source": "AetherDiseases_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AM_StabilizationPod",
+          "label": "aether stabilization pod",
+          "description": "A warm-stone and brass luminous basin fueled by Pure or Anima Mana Crystals. Gradually purges Arcane Weakness, Aether Overload, Necrotic Chill, Void Dread, and Aether Mute from friendly colonists within 2.9 tiles.",
+          "extra": {
+            "size": "(2,2)",
+            "cost": {
+              "BlocksMarble": "60",
+              "Steel": "40",
+              "TM_ManaCrystal_Anima": "2"
+            }
+          },
+          "source": "AetherMedicine_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_AntimagicDamper",
+          "label": "antimagic damper",
+          "description": "An obsidian-and-silver neural implant that shields the mind and body from Necrotic Chill, Void Dread, and Aether Overload. Grants mild Antimagic Clarity to ordinary colonists even outside vacuum zones.",
+          "extra": {
+            "marketValue": "480"
+          },
+          "source": "AetherMedicine_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AM_AntimagicDamperHD",
+          "label": "antimagic damper",
+          "description": "An installed antimagic damper mitigating Aether hazards and stabilizing non-gifted pawns.",
+          "extra": {},
+          "source": "AetherMedicine_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_InstallAntimagicDamper",
+          "label": "install antimagic damper",
+          "description": "Install an antimagic damper in the brain.",
+          "extra": {
+            "workAmount": "2500"
+          },
+          "source": "AetherMedicine_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_AnimaCompress",
+          "label": "anima compress",
+          "description": "A soothing linen compress infused with luminous Anima essence. Relieves Arcane Weakness and Aether Overload and grants gentle Anima Grace.",
+          "extra": {
+            "marketValue": "28"
+          },
+          "source": "AetherMedicine_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AM_MiasmaPurifier",
+          "label": "miasma purifier elixir",
+          "description": "A cleansing amber-cyan tonic that flushes Necrotic Chill, Void Dread, and mild Aether Mute from the body.",
+          "extra": {
+            "marketValue": "32"
+          },
+          "source": "AetherMedicine_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_MakeAnimaCompress",
+          "label": "craft anima compress",
+          "description": "Craft soothing Anima compresses to ease Arcane Weakness and Overload.",
+          "extra": {
+            "workAmount": "600",
+            "products": {
+              "TM_AM_AnimaCompress": "2"
+            }
+          },
+          "source": "AetherMedicine_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AM_MakeMiasmaPurifier",
+          "label": "brew miasma purifier",
+          "description": "Brew an elixir that flushes Necrotic Chill and Void Dread.",
+          "extra": {
+            "workAmount": "700",
+            "products": {
+              "TM_AM_MiasmaPurifier": "2"
+            }
+          },
+          "source": "AetherMedicine_Defs.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Aether-Realms",
+      "about": {
+        "name": "RWoM: Aether Realms",
+        "packageId": "huginn.rwom.aetherrealms",
+        "version": "1.7.2.3",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic"
+        ],
+        "workshopId": "3860261079"
+      },
+      "counts": {
+        "ThingDef": 4,
+        "BuildingDef": 4,
+        "RecipeDef": 0,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 10,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 19,
+      "preview": "addons/RWOM-Aether-Realms_Preview.png",
+      "catalogCount": 14,
+      "catalog": [
+        {
+          "kind": "Building",
+          "defName": "TM_AR_RiftGate",
+          "label": "aether rift gate",
+          "description": "A fractured magicyte crystal archway that opens pocket-dimension expeditions powered by pressurized Aether pipes. The fluid fed into the gate determines the destination Realm — Pure Mana (Azure Sanctuary), Anima Grace (Verdant Grove), Wild Surge (Tempest Shard), Necrotic Miasma (Ashen Reliquary), or Void Haze (Abyssal Fold).",
+          "extra": {
+            "size": "(3,3)",
+            "cost": {
+              "Steel": "120",
+              "RawMagicyte": "60",
+              "ComponentIndustrial": "4"
+            }
+          },
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AR_RiftExit",
+          "label": "aether rift return gate",
+          "description": "The return crystal archway leading safely back to your colony map.",
+          "extra": {
+            "size": "(3,3)"
+          },
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AR_CrystalOutcrop",
+          "label": "aether crystal outcrop",
+          "description": "A luminous cluster of magicyte crystals saturated with this Realm's aspect. Glows in a 5-cell radius and yields raw magicyte plus one aspect mana crystal when mined.",
+          "extra": {},
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AR_Reliquary",
+          "label": "sealed aether reliquary",
+          "description": "An arcane vault bound to the life force of this Realm's guardian boss. Shatters open once the boss is slain, spilling guaranteed Colony Atlas relics and rare treasures.",
+          "extra": {
+            "size": "(2,1)"
+          },
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AR_Mutant_PureHD",
+          "label": "aether-touched mutation",
+          "description": "Saturated with pure arcane currents. Turns hostile when colonists approach and emits weak Arcane Pulses in combat.",
+          "extra": {},
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AR_Mutant_AnimaHD",
+          "label": "anima-bound mutation",
+          "description": "Bound to overgrown Anima currents. Turns hostile on approach and weaves weak Binding Roots that briefly slow prey.",
+          "extra": {},
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AR_Mutant_WildHD",
+          "label": "surge-warped mutation",
+          "description": "Crackling with volatile Wild Surge energy. Aggressively rushes intruders and discharges weak Static Jolts that briefly stun.",
+          "extra": {},
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AR_Mutant_NecroticHD",
+          "label": "blight-risen mutation",
+          "description": "Rotting with Necrotic Miasma. Turns hostile on approach and spits weak Miasma clouds causing mild toxic buildup.",
+          "extra": {},
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AR_Mutant_VoidHD",
+          "label": "void-tainted mutation",
+          "description": "Warped by Void Haze. Highly aggressive and casts weak Dread Gazes that cloud consciousness and sight.",
+          "extra": {},
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AR_BindHD",
+          "label": "anima roots",
+          "description": "Tangling spectral roots briefly slow movement.",
+          "extra": {},
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AR_BossHD",
+          "label": "realm guardian",
+          "description": "Empowered guardian of an Aether Realm sanctuary. Takes greatly reduced damage and drops extra aspect crystals plus an Atlas relic when slain.",
+          "extra": {},
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AR_BossBarrierHD",
+          "label": "aether barrier",
+          "description": "A temporary shell of dense Pure Mana absorbs most incoming damage.",
+          "extra": {},
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AR_BossHasteHD",
+          "label": "grove surge",
+          "description": "Infused with restorative Anima sap, moving noticeably faster for a short time.",
+          "extra": {},
+          "source": "TM_AetherRealms_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AR_DreadHD",
+          "label": "void dread",
+          "description": "Creeping dread from a void-tainted beast clouds sight and focus.",
+          "extra": {},
+          "source": "TM_AetherRealms_Defs.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Aether-Relics",
+      "about": {
+        "name": "RWoM: Aether Relics",
+        "packageId": "huginn.rwom.aetherrelics",
+        "version": "1.7.2.0",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 8,
+        "BuildingDef": 2,
+        "RecipeDef": 0,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 0,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 3,
+      "preview": "addons/RWOM-Aether-Relics_Preview.png",
+      "catalogCount": 7,
+      "catalog": [
+        {
+          "kind": "Item",
+          "defName": "TM_AR_SealedRelic",
+          "label": "sealed relic",
+          "description": "An ancient bronze-and-obsidian reliquary bound in containment chains. Unseal it at a Reliquary Bench to awaken one of 4 powerful Aether Relics with real atmospheric tradeoffs.",
+          "extra": {
+            "marketValue": "300"
+          },
+          "source": "AetherRelics_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AR_Relic_AshSeal",
+          "label": "ash seal",
+          "description": "An awakened talisman that radiates Wild Surge energy into its room, fueling Wildbloom and spell power at the cost of overload risk. Store near a Lead Containment Casket to suppress it.",
+          "extra": {},
+          "source": "AetherRelics_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AR_Relic_SilenceHeart",
+          "label": "heart of silence",
+          "description": "An awakened antimagic relic that drains local Aether density into a protective hush, granting Antimagic Clarity to ordinary colonists while starving nearby mages.",
+          "extra": {},
+          "source": "AetherRelics_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AR_Relic_AnimaLantern",
+          "label": "anima lantern",
+          "description": "An awakened radiant relic that enriches local air with Anima Grace and soothes nearby colonists.",
+          "extra": {},
+          "source": "AetherRelics_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AR_Relic_BlightIdol",
+          "label": "blight idol",
+          "description": "A cursed necrotic relic that emits Necrotic Miasma, mending friendly shamblers and undead while chilling unprotected living pawns.",
+          "extra": {},
+          "source": "AetherRelics_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AR_ReliquaryBench",
+          "label": "reliquary bench",
+          "description": "A stone-and-brass examination bench used to unseal ancient Aether Relics safely.",
+          "extra": {
+            "size": "(2,1)",
+            "cost": {
+              "BlocksGranite": "40",
+              "Steel": "30",
+              "RawMagicyte": "25"
+            }
+          },
+          "source": "AetherRelics_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AR_LeadCasket",
+          "label": "lead containment casket",
+          "description": "A heavy lead-and-iron lockbox lined with silver ward runes. Suppresses the ambient Aether aura of any relic within 2 tiles.",
+          "extra": {
+            "cost": {
+              "Steel": "55",
+              "Silver": "20"
+            }
+          },
+          "source": "AetherRelics_Defs.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Aether-Trade",
+      "about": {
+        "name": "RWoM: Aether Trade & Guilds",
+        "packageId": "huginn.rwom.aethertrade",
+        "version": "1.7.2.0",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic",
+          "huginn.rwom.metamagic"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 8,
+        "BuildingDef": 2,
+        "RecipeDef": 0,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 0,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 3,
+      "preview": "addons/RWOM-Aether-Trade_Preview.png",
+      "catalogCount": 7,
+      "catalog": [
+        {
+          "kind": "Item",
+          "defName": "TM_AT_Canister_Pure",
+          "label": "pure aether canister",
+          "description": "A sealed brass-and-glass tank holding compressed pure Aether. Valuable in trade, or crack it open to restore local Aether density.",
+          "extra": {},
+          "source": "AetherTrade_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AT_Canister_Anima",
+          "label": "anima aether canister",
+          "description": "Compressed Aether rich in Anima Grace. Valuable to healers and traders, or vent it to soothe colonists and nourish Anima flora.",
+          "extra": {
+            "marketValue": "115"
+          },
+          "source": "AetherTrade_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AT_Canister_Wild",
+          "label": "wild surge canister",
+          "description": "Crackling compressed Wild Surge vapor. Sought by arcane artificers, or release it to supercharge local spell power and Wildbloom crops.",
+          "extra": {
+            "marketValue": "110"
+          },
+          "source": "AetherTrade_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AT_Canister_Necrotic",
+          "label": "necrotic miasma canister",
+          "description": "Pressurized Necrotic Miasma. Prized by necromancers; releasing it chills living foes and mends friendly shamblers and undead.",
+          "extra": {
+            "marketValue": "105"
+          },
+          "source": "AetherTrade_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AT_Canister_Void",
+          "label": "void haze canister",
+          "description": "Dense dark Void Haze bottled under pressure. Sells well to occultists, or vent it to unsettle mortals and grow Void Tendrils.",
+          "extra": {
+            "marketValue": "120"
+          },
+          "source": "AetherTrade_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AT_BottlingPress",
+          "label": "aether bottling press",
+          "description": "A stone-and-brass compression bench that siphons local ambient Aether and its dominant impurity into sealed portable canisters for trade or tactical release.",
+          "extra": {
+            "size": "(2,1)",
+            "cost": {
+              "Steel": "65",
+              "RawMagicyte": "30"
+            }
+          },
+          "source": "AetherTrade_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AT_ContractBoard",
+          "label": "guild contract board",
+          "description": "A carved oak-and-brass arcane notice board posting canister delivery contracts tied to active planetary Aether fronts. Rewards silver and (with RWoM: Metamagic) a chance for an Unknown Aspect.",
+          "extra": {
+            "size": "(2,1)",
+            "cost": {
+              "WoodLog": "50",
+              "Steel": "20",
+              "RawMagicyte": "15"
+            }
+          },
+          "source": "AetherTrade_Defs.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Aether-Voyages",
+      "about": {
+        "name": "RWoM: Aether Voyages",
+        "packageId": "huginn.rwom.aethervoyages",
+        "version": "1.7.2.0",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic",
+          "huginn.rwom.metamagic",
+          "huginn.rwom.aetherrelics"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 2,
+        "BuildingDef": 2,
+        "RecipeDef": 0,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 0,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 3,
+      "preview": "addons/RWOM-Aether-Voyages_Preview.png",
+      "catalogCount": 2,
+      "catalog": [
+        {
+          "kind": "Building",
+          "defName": "TM_AV_FieldManaBeacon",
+          "label": "field mana beacon",
+          "description": "A portable brass-and-crystal caravan lantern that gently stabilizes local Aether density and suppresses Wild Surge turbulence within 6.5 tiles.",
+          "extra": {
+            "cost": {
+              "Steel": "25",
+              "RawMagicyte": "20"
+            }
+          },
+          "source": "AetherVoyages_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AV_AstralDirectionFinder",
+          "label": "astral direction finder",
+          "description": "A stone-and-brass circular armillary compass tracking active planetary Aether fronts. Run a daily leyline survey to recover condensed mana crystals and occasionally discover Unknown Aspects (Metamagic) or Sealed Relics (Aether Relics).",
+          "extra": {
+            "size": "(2,2)",
+            "cost": {
+              "BlocksMarble": "50",
+              "Steel": "50",
+              "TM_ManaCrystal_Pure": "2"
+            }
+          },
+          "source": "AetherVoyages_Defs.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Aetheric-Bestiary",
+      "about": {
+        "name": "RWoM: Aetheric Bestiary",
+        "packageId": "huginn.rwom.aethericbestiary",
+        "version": "1.7.2.0",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic",
+          "huginn.rwom.aethertrade",
+          "ludeon.rimworld.odyssey"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 94,
+        "BuildingDef": 1,
+        "RecipeDef": 0,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 50,
+        "HediffDef": 1,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 8,
+      "preview": "addons/RWOM-Aetheric-Bestiary_Preview.png",
+      "catalogCount": 92,
+      "catalog": [
+        {
+          "kind": "Building",
+          "defName": "TM_AB_BestiaryStand",
+          "label": "aetheric bestiary stand",
+          "description": "A compact 1x1 scholar's lectern cataloging all 50 Aetheric creatures, their drops, crafting and guild contract uses, reproduction modes, and links to the internal RWoM Grimoire Wiki.",
+          "extra": {
+            "size": "(1,1)",
+            "cost": {
+              "WoodLog": "35",
+              "Steel": "15",
+              "RawMagicyte": "15"
+            }
+          },
+          "source": "Buildings_Bestiary.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AB_ParasiteBroodHD",
+          "label": "parasite brood",
+          "description": "Dormant eggs laid inside flesh by a necrotic or void parasite.",
+          "extra": {},
+          "source": "Hediffs_Bestiary.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_LeshyStag",
+          "label": "anima leshy-stag",
+          "description": "A stately forest stag whose antlers sprout green shoots and tiny glowing mushrooms. Its presence subtly encourages nearby plants to grow.",
+          "extra": {
+            "bodySize": "1.35"
+          },
+          "source": "Races_Anima.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Jackalope",
+          "label": "aether jackalope",
+          "description": "A nimble long-eared rabbit crowned with miniature antlers. Breeds quickly, tames easily as livestock, and yields soft fur.",
+          "extra": {
+            "bodySize": "0.3"
+          },
+          "source": "Races_Anima.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Phoenix",
+          "label": "anima phoenix",
+          "description": "A sacred bird of living flame. Upon death it leaves behind a warm ash egg (with a long rebirth cooldown) and is prized by healers for its down.",
+          "extra": {
+            "bodySize": "1.2"
+          },
+          "source": "Races_Anima.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Sphinx",
+          "label": "sun-anima sphinx",
+          "description": "A winged lion with a regal profile and calm gaze. Basks upon desert dunes by day and attacks only those who trespass on its domain.",
+          "extra": {
+            "bodySize": "1.65"
+          },
+          "source": "Races_Anima.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_DryadBoar",
+          "label": "briarback boar",
+          "description": "A stocky boar crested with living bark and curling vines. Uncovers truffles and roots eagerly and bowls foes over when provoked.",
+          "extra": {
+            "bodySize": "0.95"
+          },
+          "source": "Races_Anima.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_MandrakeHound",
+          "label": "mandragora hound",
+          "description": "A canine construct woven from living roots, leaves, and yellow buds. Runs in packs and drops a spore pod and prized root on death.",
+          "extra": {
+            "bodySize": "0.65"
+          },
+          "source": "Races_Anima.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_TurtleIsland",
+          "label": "grove tortoise",
+          "description": "A vast, peaceful tortoise carrying a miniature grove on its back. Immensely durable; its heavy plates forge sturdy armor and shields.",
+          "extra": {
+            "bodySize": "2.4"
+          },
+          "source": "Races_Anima.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_SirinOwl",
+          "label": "anima owlbear",
+          "description": "A massive owl-bear hybrid nesting in deep boreal woods. Fierce and territorial, capable of shattering armor with a single swipe.",
+          "extra": {
+            "bodySize": "1.5"
+          },
+          "source": "Races_Anima.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_MoonHare",
+          "label": "jade moon-hare",
+          "description": "A graceful translucent hare with jade eyes. Beneath the full moon it gathers drops of Aetheric dew valued by alchemists.",
+          "extra": {
+            "bodySize": "0.35"
+          },
+          "source": "Races_Anima.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_SelkieSeal",
+          "label": "tide selkie-otter",
+          "description": "A playful coastal-marsh beast that glides effortlessly through water and mud. Its pelt makes peerless cloaks against rain and cold.",
+          "extra": {
+            "bodySize": "0.65"
+          },
+          "source": "Races_Anima.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Hellhound",
+          "label": "necrotic hellhound",
+          "description": "A vicious necrotic hound with smoldering ribs and burning eyes. Hunts in packs across graveyards and scorched scarlands.",
+          "extra": {
+            "bodySize": "0.95"
+          },
+          "source": "Races_Necrotic.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_BarrowBear",
+          "label": "barrow-bear",
+          "description": "A heavy bear steeped in the miasma of ancient barrows. Pale bone plates armor its chest and hunched shoulders.",
+          "extra": {
+            "bodySize": "1.7"
+          },
+          "source": "Races_Necrotic.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_CarrionBeetle",
+          "label": "necrotic carrion beetle",
+          "description": "A glossy scavenger beetle the size of a hound. Drawn to fresh flesh, it implants eggs in corpses — burn bodies before a swarm erupts.",
+          "extra": {
+            "bodySize": "0.5"
+          },
+          "source": "Races_Necrotic.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_BoneStalker",
+          "label": "hollow wendigo",
+          "description": "A gaunt antlered predator of the northern taiga. Stalks silently through blizzards, preying upon stragglers.",
+          "extra": {
+            "bodySize": "1.35"
+          },
+          "source": "Races_Necrotic.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_PlagueRaven",
+          "label": "plague raven",
+          "description": "A large raven with a pale bone beak and faint greenish mist drifting off its plumage. Flocks descend swiftly on battlefields.",
+          "extra": {
+            "bodySize": "0.35"
+          },
+          "source": "Races_Necrotic.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_GraveHyena",
+          "label": "ghoul hyena",
+          "description": "A cowardly yet brazen pack hyena with patchy grey hide and a ragged mane. Scavenges carrion and worries the wounded.",
+          "extra": {
+            "bodySize": "0.85"
+          },
+          "source": "Races_Necrotic.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_MireKelpie",
+          "label": "drowned kelpie",
+          "description": "A gaunt marsh horse draped in black weed-like hair. Hard to spot through fog, dragging careless travelers beneath the mire.",
+          "extra": {
+            "bodySize": "1.3"
+          },
+          "source": "Races_Necrotic.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Chupacabra",
+          "label": "blood chupacabra",
+          "description": "A hairless spined nocturnal hunter that feeds on livestock blood. Bounds effortlessly over low fences and panics herds.",
+          "extra": {
+            "bodySize": "0.65"
+          },
+          "source": "Races_Necrotic.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_BansheeMoth",
+          "label": "banshee death-moth",
+          "description": "A large night moth marked with a pale skull across its back. Its wings emit a faint mournful whisper that unnerves nearby foes.",
+          "extra": {
+            "bodySize": "0.45"
+          },
+          "source": "Races_Necrotic.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_CryptCentipede",
+          "label": "crypt scolopendra",
+          "description": "An armored giant scolopendra haunting caves and bogs. Its mandibles drip toxin, and its brood matures rapidly inside carrion.",
+          "extra": {
+            "bodySize": "1.4"
+          },
+          "source": "Races_Necrotic.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Pegasus",
+          "label": "aether pegasus",
+          "description": "A winged steed born in streams of Pure Aether. Prefers open meadows and rarely attacks first, soaring to strike with its hooves when defending its herd.",
+          "extra": {
+            "bodySize": "1.25"
+          },
+          "source": "Races_Pure.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Unicorn",
+          "label": "lumen unicorn",
+          "description": "A rare beast whose spiral horn purifies water and slows Aether corruption nearby. Appears in pairs in quiet forests; shy, yet dangerous in melee.",
+          "extra": {
+            "bodySize": "1.15"
+          },
+          "source": "Races_Pure.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Griffin",
+          "label": "skybound griffin",
+          "description": "A mighty predator with a lion's body and an eagle's head that nests on rocky ledges. Guards its territory in small pairs, prized by guilds for sturdy hide and feathers.",
+          "extra": {
+            "bodySize": "1.45"
+          },
+          "source": "Races_Pure.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Hippogriff",
+          "label": "aether hippogriff",
+          "description": "A gentler kin of the griffin, easier to tame and well suited as a swift caravan mount. Thrives across temperate grasslands.",
+          "extra": {
+            "bodySize": "1.2"
+          },
+          "source": "Races_Pure.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Kirin",
+          "label": "qilin / kirin",
+          "description": "A noble creature bearing stag antlers and carp scales. Its presence heralds pure Aether nearby; its hooves leave barely a trace on the earth.",
+          "extra": {
+            "bodySize": "1.3"
+          },
+          "source": "Races_Pure.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Simurgh",
+          "label": "aether simurgh",
+          "description": "An ancient giant bird with a peacock tail fan and a radiant breast. Resists ordinary gunfire well; its feathers are woven into masterwork robes.",
+          "extra": {
+            "bodySize": "2.1"
+          },
+          "source": "Races_Pure.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_SleipnirColt",
+          "label": "riftstrider steed",
+          "description": "Descendant of the mythic eight-legged steed, able to cross snow and shallows without slowing. An extraordinarily enduring mount.",
+          "extra": {
+            "bodySize": "1.35"
+          },
+          "source": "Races_Pure.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_StarFox",
+          "label": "celestial kitsune",
+          "description": "A cunning multi-tailed fox tipped with Aetheric wisps. Hunts small game and vanishes swiftly at the first sign of danger.",
+          "extra": {
+            "bodySize": "0.6"
+          },
+          "source": "Races_Pure.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Alkonost",
+          "label": "dawn alkonost",
+          "description": "A bird of paradise with softly glowing wings. Its song calms nearby animals and colonists, while its feathers are prized for enchantments.",
+          "extra": {
+            "bodySize": "0.55"
+          },
+          "source": "Races_Pure.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_AetherManta",
+          "label": "cloud manta",
+          "description": "A graceful Aetheric ray that glides above open fields like a manta beneath the sea. Feeds on thin Pure Aether and rarely fights.",
+          "extra": {
+            "bodySize": "1.0"
+          },
+          "source": "Races_Pure.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_VoidStalker",
+          "label": "void displacer",
+          "description": "A six-legged panther sporting twin dorsal tentacles. Warps light around its frame to spoil gunfire and closes distance in blinking leaps.",
+          "extra": {
+            "bodySize": "1.35"
+          },
+          "source": "Races_Void.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_BeholderKin",
+          "label": "void eye-beast",
+          "description": "A floating sphere bearing a single massive eye and a crown of stalks. Keeps enemies at bay with focused beams of Void energy.",
+          "extra": {
+            "bodySize": "1.1"
+          },
+          "source": "Races_Void.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_MimicCrab",
+          "label": "rift mimic",
+          "description": "An ambush shapeshifter resembling an old crate or chest etched with Void runes. Lunges suddenly when prey draws near.",
+          "extra": {
+            "bodySize": "0.9"
+          },
+          "source": "Races_Void.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_NullSerpent",
+          "label": "null serpent",
+          "description": "A colossal serpent clad in black star-flecked scales. Absorbs ambient Aether in its wake, leaving eerie silence behind.",
+          "extra": {
+            "bodySize": "2.2"
+          },
+          "source": "Races_Void.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_RiftMantis",
+          "label": "phase mantis",
+          "description": "A tall predatory mantis wielding shimmering scythe-blades. Dashes briefly between strikes, slicing easily through light armor.",
+          "extra": {
+            "bodySize": "0.95"
+          },
+          "source": "Races_Void.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_AstralJelly",
+          "label": "void jelly",
+          "description": "A silent hovering jellyfish trailing bioluminescent tendrils. Drifts lazily over cold plains, casting a soft nocturnal glow.",
+          "extra": {
+            "bodySize": "0.55"
+          },
+          "source": "Races_Void.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_StarHound",
+          "label": "void angle-hound",
+          "description": "An angular crystalline hound with cold blue fire flickering within its jaws. Steps out of sharp rifts in reality.",
+          "extra": {
+            "bodySize": "0.9"
+          },
+          "source": "Races_Void.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_ShoggothSlime",
+          "label": "abyssal ooze",
+          "description": "An iridescent mass dotted with wandering eyes. Creeps slowly over carrion and splits into smaller oozes when well fed.",
+          "extra": {
+            "bodySize": "1.1"
+          },
+          "source": "Races_Void.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_WhisperSpider",
+          "label": "void weaver",
+          "description": "A silent eight-legged weaver with violet markings across its abdomen. Its Void silk makes superlative cloth for arcane robes.",
+          "extra": {
+            "bodySize": "0.85"
+          },
+          "source": "Races_Void.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_UmbralDrake",
+          "label": "void dragonet",
+          "description": "An apex predator of the Void — a sleek winged dragon painted like the midnight sky. Hurls bolts of eclipse energy and yields priceless trophies.",
+          "extra": {
+            "bodySize": "2.05"
+          },
+          "source": "Races_Void.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Wyvern",
+          "label": "wild wyvern",
+          "description": "A two-legged winged reptile sporting a venomous tail stinger. Circles arid badlands and preys upon wandering herds.",
+          "extra": {
+            "bodySize": "1.75"
+          },
+          "source": "Races_Wild.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Drake",
+          "label": "ember drake",
+          "description": "A wingless four-legged dragon that breathes bolts of Wild Aether. Unfazed by heat and leaves scorched tracks across battlefields.",
+          "extra": {
+            "bodySize": "1.6"
+          },
+          "source": "Races_Wild.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_FrostWyrm",
+          "label": "frost lindworm",
+          "description": "A long wingless serpent-dragon of the frozen north that burrows through snowdrifts seeking warmth. Its scales are treasured for cold protection.",
+          "extra": {
+            "bodySize": "2.15"
+          },
+          "source": "Races_Wild.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Chimera",
+          "label": "wild chimera",
+          "description": "A ferocious hybrid of lion, goat, and serpent tail. A deadly solitary hunter capable of unleashing searing blasts.",
+          "extra": {
+            "bodySize": "1.7"
+          },
+          "source": "Races_Wild.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Manticore",
+          "label": "wild manticore",
+          "description": "A winged tawny lion with a scorpion tail that flings barbed venomous quills. One of the deadliest ambush predators of the desert.",
+          "extra": {
+            "bodySize": "1.55"
+          },
+          "source": "Races_Wild.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Basilisk",
+          "label": "stone basilisk",
+          "description": "A crested reptile with a numbing gaze and a toxic bite. Lurks in damp thickets and sun-baked sands alike.",
+          "extra": {
+            "bodySize": "1.1"
+          },
+          "source": "Races_Wild.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Cockatrice",
+          "label": "wild cockatrice",
+          "description": "A small yet fiercely aggressive rooster-serpent with a razor crest. In flocks, cockatrices can peck down much larger foes.",
+          "extra": {
+            "bodySize": "0.55"
+          },
+          "source": "Races_Wild.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Thunderbird",
+          "label": "aether thunderbird",
+          "description": "A colossal eagle whose wingbeats crackle with arcs of lightning and Wild Aether. Appears ahead of storms across northern wastes and prairies.",
+          "extra": {
+            "bodySize": "2.0"
+          },
+          "source": "Races_Wild.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Hydra",
+          "label": "aether hydra",
+          "description": "A three-headed swamp horror with staggering regeneration. Alchemists and guilds pay dearly for vials of its potent blood.",
+          "extra": {
+            "bodySize": "2.25"
+          },
+          "source": "Races_Wild.xml"
+        },
+        {
+          "kind": "Creature",
+          "defName": "AB_Roc",
+          "label": "giant roc",
+          "description": "A legendary bird big enough to lift an elephant. Haunts vast deserts; claiming its trophies is a feat for an entire colony.",
+          "extra": {
+            "bodySize": "2.6"
+          },
+          "source": "Races_Wild.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Meat_Pure",
+          "label": "pure aether meat",
+          "description": "Light, shimmering meat from creatures infused with Pure Aether.",
+          "extra": {
+            "marketValue": "3.4"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Meat_Anima",
+          "label": "anima meat",
+          "description": "Vitalizing meat from forest and life-spirit creatures.",
+          "extra": {
+            "marketValue": "3.2"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Meat_Wild",
+          "label": "wild-beast meat",
+          "description": "Dense, gamey meat from storm and dragon-kin beasts.",
+          "extra": {
+            "marketValue": "3.0"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Meat_Necrotic",
+          "label": "tainted grave meat",
+          "description": "Dark, pungent flesh harvested from necrotic beasts. Best cooked thoroughly.",
+          "extra": {
+            "marketValue": "2.2"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Meat_Void",
+          "label": "void flesh",
+          "description": "Cold, faintly shimmering flesh from aberrations of the Void.",
+          "extra": {
+            "marketValue": "3.6"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Hide_Pure",
+          "label": "pure aether hide",
+          "description": "Silken pale hide infused with Pure Aether.",
+          "extra": {
+            "marketValue": "5.6"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Hide_Anima",
+          "label": "anima pelt",
+          "description": "Supple living-tinted pelt prized by druids and wardens.",
+          "extra": {
+            "marketValue": "5.0"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Hide_Wild_Scales",
+          "label": "wild-wyrm scales",
+          "description": "Tough overlapping scales shed by dragons, drakes, and hydras.",
+          "extra": {
+            "marketValue": "7.2"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Hide_Necrotic_Chitin",
+          "label": "necrotic chitin",
+          "description": "Rigid dark chitin harvested from tomb insects and undead beasts.",
+          "extra": {
+            "marketValue": "5.4"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Hide_Void_Scales",
+          "label": "void scales",
+          "description": "Starless, light-drinking scales from Void horrors and dragonets.",
+          "extra": {
+            "marketValue": "8.0"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_AetherBone",
+          "label": "heavy aether bone",
+          "description": "Dense, faintly resonant bone taken from large or colossal mythic beasts. Valued by builders, craftsmen, and guild traders.",
+          "extra": {
+            "marketValue": "3.8"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Trophy_Pure",
+          "label": "pure aether crest",
+          "description": "Radiant feather, pearl, or crest from a Pure Aether creature.",
+          "extra": {
+            "marketValue": "65"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Trophy_Anima",
+          "label": "anima heartwood shard",
+          "description": "Living botanical or spirit relic gathered from Anima beasts.",
+          "extra": {
+            "marketValue": "60"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Trophy_Wild",
+          "label": "wild tempest gland",
+          "description": "Volatile fang, quill, or venom gland from a Wild monster.",
+          "extra": {
+            "marketValue": "75"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Trophy_Necrotic",
+          "label": "grave-bound relic",
+          "description": "Cursed bead, ichor, or resin prized by necromancers and guilds.",
+          "extra": {
+            "marketValue": "70"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Trophy_Void",
+          "label": "void anomaly core",
+          "description": "Shifting shard torn from an entity of the Void.",
+          "extra": {
+            "marketValue": "90"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_UnicornHorn",
+          "label": "unicorn horn",
+          "description": "A spiral pearlescent horn that radiates calming Pure Aether.",
+          "extra": {
+            "marketValue": "240"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_PhoenixAsh",
+          "label": "phoenix ash vial",
+          "description": "Warm crimson-gold ash from an Anima Phoenix.",
+          "extra": {
+            "marketValue": "180"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_HydraBlood",
+          "label": "hydra blood vial",
+          "description": "Potent regenerative ichor sought by alchemists and guilds.",
+          "extra": {
+            "marketValue": "150"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_VoidSilk",
+          "label": "void silk",
+          "description": "Weightless star-flecked silk spun by a Void Weaver.",
+          "extra": {
+            "marketValue": "18"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_DragonHeart",
+          "label": "eclipse dragon heart",
+          "description": "A cold, resonant heart taken from a Void Dragonet.",
+          "extra": {
+            "marketValue": "380"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_MandrakePod",
+          "label": "mandragora spore pod",
+          "description": "A living knotted seed pod dropped by a Mandragora Hound. Left on fertile soil, it sprouts into a young hound in roughly 3 days.",
+          "extra": {
+            "marketValue": "35"
+          },
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Griffin",
+          "label": "skybound griffin egg (fert.)",
+          "description": "Fertilized egg of a Skybound Griffin. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Hippogriff",
+          "label": "aether hippogriff egg (fert.)",
+          "description": "Fertilized egg of a Aether Hippogriff. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Simurgh",
+          "label": "aether simurgh egg (fert.)",
+          "description": "Fertilized egg of a Aether Simurgh. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Alkonost",
+          "label": "dawn alkonost egg (fert.)",
+          "description": "Fertilized egg of a Dawn Alkonost. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Phoenix",
+          "label": "anima phoenix egg (fert.)",
+          "description": "Fertilized egg of a Anima Phoenix. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_TurtleIsland",
+          "label": "grove tortoise egg (fert.)",
+          "description": "Fertilized egg of a Grove Tortoise. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_SirinOwl",
+          "label": "anima owlbear egg (fert.)",
+          "description": "Fertilized egg of a Anima Owlbear. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Wyvern",
+          "label": "wild wyvern egg (fert.)",
+          "description": "Fertilized egg of a Wild Wyvern. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Drake",
+          "label": "ember drake egg (fert.)",
+          "description": "Fertilized egg of a Ember Drake. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_FrostWyrm",
+          "label": "frost lindworm egg (fert.)",
+          "description": "Fertilized egg of a Frost Lindworm. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Basilisk",
+          "label": "stone basilisk egg (fert.)",
+          "description": "Fertilized egg of a Stone Basilisk. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Cockatrice",
+          "label": "wild cockatrice egg (fert.)",
+          "description": "Fertilized egg of a Wild Cockatrice. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Thunderbird",
+          "label": "aether thunderbird egg (fert.)",
+          "description": "Fertilized egg of a Aether Thunderbird. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Hydra",
+          "label": "aether hydra egg (fert.)",
+          "description": "Fertilized egg of a Aether Hydra. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_Roc",
+          "label": "giant roc egg (fert.)",
+          "description": "Fertilized egg of a Giant Roc. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_PlagueRaven",
+          "label": "plague raven egg (fert.)",
+          "description": "Fertilized egg of a Plague Raven. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_NullSerpent",
+          "label": "null serpent egg (fert.)",
+          "description": "Fertilized egg of a Null Serpent. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AB_Egg_AB_UmbralDrake",
+          "label": "void dragonet egg (fert.)",
+          "description": "Fertilized egg of a Void Dragonet. Incubates into a young creature.",
+          "extra": {},
+          "source": "Things_Items.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Arcane-Academy",
+      "about": {
+        "name": "RWoM: Arcane Academy",
+        "packageId": "huginn.rwom.arcaneacademy",
+        "version": "1.7.2.1",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic",
+          "huginn.rwom.metamagic"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 3,
+        "BuildingDef": 2,
+        "RecipeDef": 1,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 2,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 3,
+      "preview": "addons/RWOM-Arcane-Academy_Preview.png",
+      "catalogCount": 6,
+      "catalog": [
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AAc_LessonBuffHD",
+          "label": "arcane lecture",
+          "description": "Inspired by a recent lecture at the Mentor's Lectern. Boosts research speed and learning rate.",
+          "extra": {},
+          "source": "ArcaneAcademy_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AAc_LegacyInsightHD",
+          "label": "heirloom insight",
+          "description": "Enlightened by an Heirloom Grimoire. Grants a lasting boost to learning, research, and mental clarity.",
+          "extra": {},
+          "source": "ArcaneAcademy_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AAc_MentorLectern",
+          "label": "mentor's lectern",
+          "description": "An ornate mahogany-and-brass lectern that radiates scholarly focus to nearby colonists, granting Intellectual XP and the Arcane Lecture buff. Amplified by nearby Archive Bookcases and Unknown Aspects from RWoM: Metamagic.",
+          "extra": {
+            "size": "(2,1)",
+            "cost": {
+              "WoodLog": "55",
+              "Steel": "20",
+              "RawMagicyte": "25"
+            }
+          },
+          "source": "ArcaneAcademy_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AAc_ArchiveBookcase",
+          "label": "archive bookcase",
+          "description": "A carved arcane bookshelf stocked with gilded spell tomes. Boosts nearby Mentor's Lecterns and beautifies study rooms.",
+          "extra": {
+            "size": "(2,1)",
+            "cost": {
+              "WoodLog": "65",
+              "RawMagicyte": "15"
+            }
+          },
+          "source": "ArcaneAcademy_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AAc_HeirloomGrimoire",
+          "label": "heirloom grimoire",
+          "description": "A sapphire-bound heirloom spellbook inscribed with accumulated arcane wisdom. Right-click with a colonist to study it for Heirloom Insight and Intellectual XP.",
+          "extra": {
+            "marketValue": "220"
+          },
+          "source": "ArcaneAcademy_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_AAc_TranscribeGrimoire",
+          "label": "transcribe heirloom grimoire",
+          "description": "Bind an Heirloom Grimoire using Manaweave and Raw Magicyte to preserve colony knowledge.",
+          "extra": {
+            "workAmount": "2400",
+            "products": {
+              "TM_AAc_HeirloomGrimoire": "1"
+            }
+          },
+          "source": "ArcaneAcademy_Defs.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Elemental-Aether",
+      "about": {
+        "name": "RWoM: Elemental Aether",
+        "packageId": "huginn.rwom.elementalaether",
+        "version": "1.7.2.1",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic",
+          "huginn.rwom.aetherbastion"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 11,
+        "BuildingDef": 1,
+        "RecipeDef": 13,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 4,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 3,
+      "preview": "addons/RWOM-Elemental-Aether_Preview.png",
+      "catalogCount": 27,
+      "catalog": [
+        {
+          "kind": "Item",
+          "defName": "TM_EA_Crystal_Fire",
+          "label": "pyro aether crystal",
+          "description": "Pure mana condensed inside a pocket of fiery aether (from open flames or rooms at 45C+). Used in alternative crafting recipes for fire wands, blazing staves, and fireball scrolls/staves.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_EA_Crystal_Frost",
+          "label": "cryo aether crystal",
+          "description": "Pure mana condensed inside a cold pocket of frost aether (rooms at -10C or below, or heavy blizzards). Used for ice wands, Winter's Reign, and Frost Shard scrolls/staves.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_EA_Crystal_Lightning",
+          "label": "storm aether crystal",
+          "description": "Pure mana condensed from lightning-struck ground or near an arcane lightning rod. Used for lightning wands and lightning scrolls/staves.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_EA_Crystal_Gale",
+          "label": "gale aether crystal",
+          "description": "Pure mana condensed in howling winds outdoors. Used to craft Gale Burst scrolls and staves that knock foes back, extinguish fires, and disperse miasma.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_EA_FireAetherHD",
+          "label": "pyro aether",
+          "description": "Ambient fiery aether warms the body and sharpens combat edge, though heavy saturation causes heat strain.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_EA_FrostAetherHD",
+          "label": "cryo aether",
+          "description": "Crisp frost aether shields against heat and preserves nearby food, though dense pockets chill limbs.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_EA_LightningAetherHD",
+          "label": "storm aether",
+          "description": "Crackling static quickens reflexes and work speed, but heavy saturation strains concentration.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_EA_GaleAetherHD",
+          "label": "gale aether",
+          "description": "Rushing wind aether carries pawns faster and disperses surrounding vapors, slightly disrupting aim at peak gusts.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_EA_LightningRod",
+          "label": "arcane lightning rod",
+          "description": "A grounded copper-and-steel spire that attracts nearby lightning strikes during thunderstorms (65% chance within 22 cells) and condenses them into a rich cloud of Storm Aether. Place next to an Aether Crystallizer to harvest Storm Aether Crystals reliably.",
+          "extra": {
+            "size": "(1,1)",
+            "cost": {
+              "Steel": "45",
+              "RawMagicyte": "20"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_EA_FrostShardProjectile",
+          "label": "frost shard",
+          "description": "",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_EA_CastScroll_Frost",
+          "label": "frost shard scroll",
+          "description": "Single-use scroll infused with cryo aether. Launches a Frost Shard (16 frostbite damage, chills targets, leaves a pocket of Frost Aether). Anyone can use it without mana or learning.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_EA_SpellStaff_Frost",
+          "label": "charged frost shard staff",
+          "description": "A charged staff holding 10 Frost Shard casts (16 frostbite damage, chills targets, leaves a pocket of Frost Aether). Anyone can use it without mana or learning.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_EA_CastScroll_Gale",
+          "label": "gale burst scroll",
+          "description": "Single-use scroll infused with gale aether. Unleashes a burst of wind that knocks enemies back, extinguishes fires, and leaves Gale Aether to clear miasma. Anyone can use it without mana or learning.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_EA_SpellStaff_Gale",
+          "label": "charged gale burst staff",
+          "description": "A charged staff holding 10 Gale Burst casts that knock foes back, extinguish fires, and disperse miasma. Anyone can use it without mana or learning.",
+          "extra": {},
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_MakeScroll_Frost",
+          "label": "craft frost shard scroll",
+          "description": "Craft a Frost Shard cast scroll using a Cryo Aether Crystal (no learned spell required).",
+          "extra": {
+            "workAmount": "700",
+            "products": {
+              "TM_EA_CastScroll_Frost": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_MakeStaff_Frost",
+          "label": "craft charged frost shard staff",
+          "description": "Bind Cryo Aether Crystals into a 10-charge Frost Shard staff.",
+          "extra": {
+            "workAmount": "3600",
+            "products": {
+              "TM_EA_SpellStaff_Frost": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_MakeScroll_Gale",
+          "label": "craft gale burst scroll",
+          "description": "Craft a Gale Burst cast scroll using a Gale Aether Crystal (no learned spell required).",
+          "extra": {
+            "workAmount": "700",
+            "products": {
+              "TM_EA_CastScroll_Gale": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_MakeStaff_Gale",
+          "label": "craft charged gale burst staff",
+          "description": "Bind Gale Aether Crystals into a 10-charge Gale Burst staff.",
+          "extra": {
+            "workAmount": "3600",
+            "products": {
+              "TM_EA_SpellStaff_Gale": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_AltFireWand",
+          "label": "craft Wand of Fire (pyro crystal)",
+          "description": "Alternative Wand of Fire recipe using a Pyro Aether Crystal to reduce raw magicyte cost.",
+          "extra": {
+            "workAmount": "8000",
+            "products": {
+              "TM_FireWand": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_AltIceWand",
+          "label": "craft Wand of Ice (cryo crystal)",
+          "description": "Alternative Wand of Ice recipe using a Cryo Aether Crystal to reduce raw magicyte cost.",
+          "extra": {
+            "workAmount": "8000",
+            "products": {
+              "TM_IceWand": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_AltLightningWand",
+          "label": "craft Wand of Lightning (storm crystal)",
+          "description": "Alternative Wand of Lightning recipe using a Storm Aether Crystal to reduce raw magicyte cost.",
+          "extra": {
+            "workAmount": "8000",
+            "products": {
+              "TM_LightningWand": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_AltBlazingStaff",
+          "label": "craft Staff of Blazing Power (pyro crystals)",
+          "description": "Alternative Staff of Blazing Power recipe using Pyro Aether Crystals.",
+          "extra": {
+            "workAmount": "55000",
+            "products": {
+              "TM_BlazingPowerStaff": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_AltWinterStaff",
+          "label": "craft Winter's Reign (cryo crystals)",
+          "description": "Alternative Winter's Reign recipe using Cryo Aether Crystals.",
+          "extra": {
+            "workAmount": "60000",
+            "products": {
+              "TM_WinterStaff": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_AltFireballScroll",
+          "label": "craft fireball scroll (pyro crystal)",
+          "description": "Alternative Fireball cast scroll recipe using a Pyro Aether Crystal (no learned spell required).",
+          "extra": {
+            "workAmount": "700",
+            "products": {
+              "TM_CastScroll_Fireball": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_AltFireballStaff",
+          "label": "craft charged fireball staff (pyro crystals)",
+          "description": "Alternative charged Fireball staff recipe using Pyro Aether Crystals.",
+          "extra": {
+            "workAmount": "3600",
+            "products": {
+              "TM_SpellStaff_Fireball": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_AltLightningScroll",
+          "label": "craft lightning scroll (storm crystal)",
+          "description": "Alternative Lightning cast scroll recipe using a Storm Aether Crystal (no learned spell required).",
+          "extra": {
+            "workAmount": "700",
+            "products": {
+              "TM_CastScroll_Lightning": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        },
+        {
+          "kind": "RecipeDef",
+          "defName": "TM_EA_AltLightningStaff",
+          "label": "craft charged lightning staff (storm crystals)",
+          "description": "Alternative charged Lightning staff recipe using Storm Aether Crystals.",
+          "extra": {
+            "workAmount": "3600",
+            "products": {
+              "TM_SpellStaff_Lightning": "1"
+            }
+          },
+          "source": "ElementalAether_Defs.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Metamagic",
+      "about": {
+        "name": "RWoM: Metamagic",
+        "packageId": "huginn.rwom.metamagic",
+        "version": "1.7.2.1",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 2,
+        "BuildingDef": 1,
+        "RecipeDef": 0,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 0,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 9,
+      "preview": "addons/RWOM-Metamagic_Preview.png",
+      "catalogCount": 4,
+      "catalog": [
+        {
+          "kind": "Item",
+          "defName": "TM_MM_UnknownAspect",
+          "label": "unknown aspect",
+          "description": "An enigmatic arcane imprint sealed in shifting runes. Bring it to an Altar of Aspects to decipher it and permanently add the revealed Aspect to your colony's Aspect Library.",
+          "extra": {
+            "marketValue": "650"
+          },
+          "source": "MetamagicBuildingsAndItems.xml"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_MM_AltarOfAspects",
+          "label": "altar of aspects",
+          "description": "An inscribed arcane altar holding the colony's shared Aspect Library. Decipher Unknown Aspects here to unlock new Metamagic Aspects, then send any pawn to drag-and-drop unlocked Aspects into their ability slots.",
+          "extra": {
+            "size": "(2,2)",
+            "cost": {
+              "Steel": "60",
+              "RawMagicyte": "40",
+              "Gold": "15"
+            }
+          },
+          "source": "MetamagicBuildingsAndItems.xml"
+        },
+        {
+          "kind": "JobDef",
+          "defName": "TM_MM_UseAltar",
+          "label": "TM_MM_UseAltar",
+          "description": "",
+          "extra": {},
+          "source": "MetamagicBuildingsAndItems.xml"
+        },
+        {
+          "kind": "JobDef",
+          "defName": "TM_MM_DecipherAspect",
+          "label": "TM_MM_DecipherAspect",
+          "description": "",
+          "extra": {},
+          "source": "MetamagicBuildingsAndItems.xml"
+        }
+      ]
+    },
+    {
+      "id": "RWOM-Race-Support",
+      "about": {
+        "name": "RWoM: Xenotype & Race Support",
+        "packageId": "huginn.rwom.racesupport",
+        "version": "1.7.0.3",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "Ludeon.RimWorld.Royalty",
+          "Ludeon.RimWorld.Ideology",
+          "Ludeon.RimWorld.Biotech",
+          "Ludeon.RimWorld.Anomaly",
+          "Ludeon.RimWorld.Odyssey",
+          "erdelf.HumanoidAlienRaces",
+          "OskarPotocki.VanillaFactionsExpanded.Core",
+          "RedMattis.BetterPrerequisites",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic",
+          "huginn.rwom.integrations",
+          "huginn.rwom.aethericcrystalloid",
+          "Kure.AROM",
+          "local.fantasyce.combinedtest"
+        ],
+        "workshopId": ""
+      },
+      "counts": {
+        "ThingDef": 0,
+        "BuildingDef": 0,
+        "RecipeDef": 0,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 1,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 16,
+      "preview": "addons/RWOM-Race-Support_Preview.png",
+      "catalogCount": 1,
+      "catalog": [
+        {
+          "kind": "HediffDef",
+          "defName": "TM_RS_RacialBonus",
+          "label": "racial affinity",
+          "description": "Innate RWoM racial and xenotype modifiers active for this colony. Exact values are determined when a new game starts and remain fixed across saves and loads unless manually changed in Mod Settings.",
+          "extra": {},
+          "source": "RaceSupport_Hediffs.xml"
+        }
+      ]
+    }
+  ]
+}

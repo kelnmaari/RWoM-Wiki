@@ -1,0 +1,484 @@
+(function () {
+  const state = {
+    lang: "en",
+    ecosystem: null,
+    bestiary: null,
+    pagesMeta: [],
+    searchIndex: [],
+    pageCache: new Map(),
+    bfAffinity: "All",
+    bfRepro: "All",
+    bfQuery: ""
+  };
+
+  const t = (k) => (window.RWOM_UI[state.lang] && window.RWOM_UI[state.lang][k]) || window.RWOM_UI.en[k] || k;
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  function parseRoute() {
+    const raw = (location.hash || "#/en/home").replace(/^#\/?/, "");
+    const parts = raw.split("/");
+    const valid = window.RWOM_LANGS.some((l) => l.code === parts[0]);
+    if (valid) {
+      state.lang = parts[0];
+      const view = parts[1] || "home";
+      const rest = parts.slice(2).join("/");
+      return { lang: state.lang, view, rest };
+    }
+    return { lang: state.lang, view: parts[0] || "home", rest: parts.slice(1).join("/") };
+  }
+
+  function go(view, rest = "") {
+    location.hash = `#/${state.lang}/${view}${rest ? "/" + rest : ""}`;
+  }
+
+  function updateChrome(activeView) {
+    const sel = document.getElementById("lang-select");
+    if (sel.value !== state.lang) sel.value = state.lang;
+    document.getElementById("search-label").textContent = t("search_btn");
+    document.getElementById("search-input").placeholder = t("search_ph");
+    const navMap = {
+      home: [t("nav_home"), `#/${state.lang}/home`],
+      addons: [t("nav_addons"), `#/${state.lang}/addons`],
+      bestiary: [t("nav_bestiary"), `#/${state.lang}/bestiary`],
+      calculator: [t("nav_calc"), `#/${state.lang}/calculator`],
+      systems: [t("nav_systems"), `#/${state.lang}/page/RWoM/Systems/Aether_Flow`]
+    };
+    document.querySelectorAll("#topnav a").forEach((a) => {
+      const k = a.dataset.nav;
+      a.textContent = navMap[k][0];
+      a.href = navMap[k][1];
+      a.classList.toggle("active", k === activeView);
+    });
+  }
+
+  function renderSidebar(activeRoute) {
+    const sb = document.getElementById("sidebar");
+    const addons = state.ecosystem?.addons || [];
+    const bySec = (sec) => state.pagesMeta.filter((p) => p.section === sec);
+
+    const group = (title, itemsHtml, open = false) =>
+      `<details class="nav-group" ${open ? "open" : ""}><summary>${esc(title)}</summary>${itemsHtml}</details>`;
+
+    const coreLinks = [
+      `<a href="#/${state.lang}/home" class="${activeRoute.view === "home" ? "active" : ""}">${esc(t("nav_home"))}</a>`,
+      `<a href="#/${state.lang}/addons" class="${activeRoute.view === "addons" ? "active" : ""}">${esc(t("nav_addons"))}</a>`,
+      `<a href="#/${state.lang}/bestiary" class="${activeRoute.view === "bestiary" ? "active" : ""}">${esc(t("nav_bestiary"))}</a>`,
+      `<a href="#/${state.lang}/calculator" class="${activeRoute.view === "calculator" ? "active" : ""}">${esc(t("nav_calc"))}</a>`
+    ].join("");
+
+    const sysLinks = bySec("Systems").map((p) =>
+      `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}">${esc(p.title)}</a>`
+    ).join("");
+
+    const addonLinks = addons.map((a) =>
+      `<a href="#/${state.lang}/addon/${a.id}" class="${activeRoute.rest === a.id ? "active" : ""}">
+        <span>${esc(a.id.replace("RWOM-", ""))}</span>
+        <span class="nav-ver">${esc(a.about.version || "")}</span>
+      </a>`
+    ).join("");
+
+    const worldLinks = bySec("World & Factions").concat(bySec("Core")).concat(bySec("Integrations")).map((p) =>
+      `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}">${esc(p.title)}</a>`
+    ).join("");
+
+    const clsLinks = bySec("Classes").slice(0, 40).map((p) =>
+      `<a href="#/${state.lang}/page/${p.id}" class="${activeRoute.rest === p.id ? "active" : ""}">${esc(p.title)}</a>`
+    ).join("");
+
+    sb.innerHTML =
+      group(t("g_core"), coreLinks, true) +
+      group(t("g_systems"), sysLinks, true) +
+      group(t("g_addons"), addonLinks, true) +
+      group(t("g_world"), worldLinks, false) +
+      group(t("g_classes"), clsLinks, false);
+
+    sb.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => sb.classList.remove("open")));
+  }
+
+  function renderHome() {
+    const eco = state.ecosystem;
+    const mm = eco.mainMod;
+    const bestCount = state.bestiary?.creatures?.length || 0;
+    document.getElementById("toc").innerHTML = "";
+    document.getElementById("content").innerHTML = `
+      <section class="hero">
+        <h1>${esc(t("hero_title"))}</h1>
+        <p>${esc(t("hero_sub"))}</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#/${state.lang}/addons">${esc(t("btn_addons"))}</a>
+          <a class="btn" href="#/${state.lang}/bestiary">${esc(t("btn_bestiary"))}</a>
+          <a class="btn" href="#/${state.lang}/calculator">${esc(t("btn_calc"))}</a>
+          <a class="btn" href="https://github.com/kelnmaari/RWoM" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn" href="https://discord.gg/H2KPpBn4w6" target="_blank" rel="noopener">Discord ↗</a>
+        </div>
+      </section>
+
+      <div class="stat-grid">
+        <div class="stat-card"><div class="stat-num">${eco.addonCount}</div><div class="stat-lbl">${esc(t("st_addons"))}</div></div>
+        <div class="stat-card"><div class="stat-num">${bestCount}</div><div class="stat-lbl">${esc(t("st_bestiary"))}</div></div>
+        <div class="stat-card"><div class="stat-num">${mm.counts.AbilityDef}</div><div class="stat-lbl">${esc(t("st_abilities"))}</div></div>
+        <div class="stat-card"><div class="stat-num">${mm.counts.BuildingDef}</div><div class="stat-lbl">${esc(t("st_buildings"))}</div></div>
+        <div class="stat-card"><div class="stat-num">${mm.counts.ThingDef}</div><div class="stat-lbl">${esc(t("st_items"))}</div></div>
+        <div class="stat-card"><div class="stat-num">${mm.counts.RecipeDef}</div><div class="stat-lbl">${esc(t("st_recipes"))}</div></div>
+        <div class="stat-card"><div class="stat-num">${eco.integrations.modules.length}</div><div class="stat-lbl">${esc(t("st_compat"))}</div></div>
+      </div>
+
+      <h2>${esc(t("addons_title"))}</h2>
+      <div class="card-grid">
+        ${eco.addons.map(renderAddonCard).join("")}
+      </div>
+
+      <p style="margin-top:28px;color:var(--muted);font-size:0.82rem;">
+        ${esc(t("synced_at"))} <code>${esc(eco.generatedAt)}</code> ·
+        Main <code>${esc(mm.about.version)}</code> · Core <code>${esc(eco.core.about.version)}</code> · Integrations <code>${esc(eco.integrations.about.version)}</code>
+      </p>
+    `;
+  }
+
+  function renderAddonCard(a) {
+    const img = a.preview ? `<img src="${esc(a.preview)}" alt="${esc(a.about.name)}" loading="lazy" />` : "";
+    return `
+      <div class="addon-card">
+        ${img}
+        <div class="addon-card-body">
+          <h3><a href="#/${state.lang}/addon/${a.id}">${esc(a.about.name)}</a></h3>
+          <div class="addon-meta">
+            <span class="badge badge-gold">v${esc(a.about.version || "?")}</span>
+            <span class="badge">${a.counts.BuildingDef} bld · ${a.counts.ThingDef} def · ${a.counts.RecipeDef} rec</span>
+          </div>
+          <div class="addon-meta"><code>${esc(a.about.packageId)}</code></div>
+        </div>
+      </div>`;
+  }
+
+  function renderAddons() {
+    document.getElementById("toc").innerHTML = "";
+    const eco = state.ecosystem;
+    document.getElementById("content").innerHTML = `
+      <article class="article">
+        <h1>${esc(t("addons_title"))}</h1>
+        <p>${esc(t("synced_at"))} <code>${esc(eco.generatedAt)}</code></p>
+        <div class="card-grid">${eco.addons.map(renderAddonCard).join("")}</div>
+      </article>
+    `;
+  }
+
+  async function renderAddonDetail(addonId) {
+    const a = state.ecosystem.addons.find((x) => x.id === addonId);
+    if (!a) { renderHome(); return; }
+    const overviewId = `Addons/${addonId}/Overview`;
+    let overviewHtml = "";
+    try {
+      const p = await loadPage(overviewId);
+      overviewHtml = p.html;
+    } catch { overviewHtml = ""; }
+
+    const catalogRows = (a.catalog || []).slice(0, 120).map((e) => `
+      <tr>
+        <td><span class="badge">${esc(e.kind)}</span></td>
+        <td><strong>${esc(e.label)}</strong><br/><code>${esc(e.defName)}</code></td>
+        <td>${esc(e.description)}</td>
+      </tr>`).join("");
+
+    document.getElementById("toc").innerHTML = "";
+    document.getElementById("content").innerHTML = `
+      <article class="article">
+        <h1>${esc(a.about.name)} <span class="badge badge-gold">v${esc(a.about.version || "?")}</span></h1>
+        <p>
+          Package ID: <code>${esc(a.about.packageId)}</code> ·
+          C# files: <code>${a.csFiles}</code> ·
+          Defs: <code>${a.counts.BuildingDef} bld / ${a.counts.ThingDef} things / ${a.counts.RecipeDef} recipes / ${a.counts.PawnKindDef} pawns</code>
+        </p>
+        ${overviewHtml ? `<div class="notice">${esc(t("fallback_note"))}</div>${overviewHtml}` : ""}
+        <h2>${esc(t("live_defs"))} (${a.catalogCount})</h2>
+        <div class="table-wrap"><table class="wikitable">
+          <tr><th>Type</th><th>Name / DefName</th><th>Description (XML)</th></tr>
+          ${catalogRows || '<tr><td colspan="3">Pure C# / harmony patch addon (no standalone Defs).</td></tr>'}
+        </table></div>
+      </article>
+    `;
+  }
+
+  function renderBestiary() {
+    const data = state.bestiary;
+    const affs = ["All", "Pure", "Anima", "Wild", "Necrotic", "Void"];
+    const repros = ["All", "Viviparous", "Oviparous", "CorpseParasite", "BuddingFission", "SporeBloom"];
+    const afLbl = (af) => af === "All" ? t("filter_all") : (data.affinityLabels[af]?.[state.lang] || data.affinityLabels[af]?.en || af);
+    const rpLbl = (rp) => rp === "All" ? t("filter_all") : (data.reproLabels[rp]?.[state.lang] || data.reproLabels[rp]?.en || rp);
+
+    document.getElementById("toc").innerHTML = "";
+    const filtered = data.creatures.filter((c) => {
+      if (state.bfAffinity !== "All" && c.affinity !== state.bfAffinity) return false;
+      if (state.bfRepro !== "All" && c.reproduction !== state.bfRepro) return false;
+      if (state.bfQuery) {
+        const q = state.bfQuery.toLowerCase();
+        const name = (c.labels[state.lang] || c.labels.en || c.defName).toLowerCase();
+        const desc = (c.descriptions[state.lang] || c.descriptions.en || "").toLowerCase();
+        const biomes = Object.keys(c.biomes || {}).join(" ").toLowerCase();
+        if (!name.includes(q) && !desc.includes(q) && !c.defName.toLowerCase().includes(q) && !biomes.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const cards = filtered.map((c) => {
+      const name = c.labels[state.lang] || c.labels.en || c.defName;
+      const desc = c.descriptions[state.lang] || c.descriptions.en || "";
+      const biomes = Object.entries(c.biomes || {}).map(([b, w]) => `${b} (${w})`).join(", ");
+      const draw = (c.drawSizes || []).slice(-1)[0] || "?";
+      return `
+        <div class="creature-card">
+          <div class="creature-views">
+            <img src="${esc(c.sprites.east || "")}" alt="${esc(name)} E" title="East" loading="lazy" />
+            <img src="${esc(c.sprites.north || "")}" alt="${esc(name)} N" title="North" loading="lazy" />
+            <img src="${esc(c.sprites.south || "")}" alt="${esc(name)} S" title="South" loading="lazy" />
+          </div>
+          <h3><span>${esc(name)}</span><span class="badge badge-${esc(c.affinity)}">${esc(afLbl(c.affinity))}</span></h3>
+          <div class="creature-stats">
+            <code>${esc(c.defName)}</code>
+            <span class="badge">${esc(rpLbl(c.reproduction))}</span>
+            <span>Size ${c.bodySize} · Draw ${draw}</span>
+            <span>HP×${c.healthScale} · Spd ${c.moveSpeed}</span>
+          </div>
+          <p class="creature-desc">${esc(desc)}</p>
+          <div class="addon-meta"><strong>Biomes:</strong> ${esc(biomes || "fallback only")}</div>
+          <div class="addon-meta"><strong>Group:</strong> ${esc(c.wildGroupSize)} · <strong>Drops:</strong> <code>${esc(c.meatDef)}</code>, <code>${esc(c.leatherDef)}</code>${Object.keys(c.butcherProducts || {}).map((k) => `, <code>${esc(k)}</code>`).join("")}</div>
+        </div>`;
+    }).join("");
+
+    document.getElementById("content").innerHTML = `
+      <article class="article">
+        <h1>${esc(t("bestiary_title"))}</h1>
+        <div class="filter-bar">
+          <input id="bf-q" type="text" value="${esc(state.bfQuery)}" placeholder="${esc(t("search_creatures"))}" />
+          ${affs.map((af) => `<button class="chip ${state.bfAffinity === af ? "active" : ""}" data-af="${af}">${esc(afLbl(af))}</button>`).join("")}
+          <select id="bf-repro">${repros.map((rp) => `<option value="${rp}" ${state.bfRepro === rp ? "selected" : ""}>${esc(rpLbl(rp))}</option>`).join("")}</select>
+          <span class="badge badge-gold">${filtered.length} / ${data.creatures.length}</span>
+        </div>
+        <div class="creature-grid">${cards}</div>
+      </article>
+    `;
+
+    document.getElementById("bf-q").addEventListener("input", (e) => {
+      state.bfQuery = e.target.value;
+      const pos = e.target.selectionStart;
+      renderBestiary();
+      const inp = document.getElementById("bf-q");
+      inp.focus(); inp.setSelectionRange(pos, pos);
+    });
+    document.querySelectorAll("[data-af]").forEach((b) => b.addEventListener("click", () => {
+      state.bfAffinity = b.dataset.af;
+      renderBestiary();
+    }));
+    document.getElementById("bf-repro").addEventListener("change", (e) => {
+      state.bfRepro = e.target.value;
+      renderBestiary();
+    });
+  }
+
+  function renderCalculator() {
+    document.getElementById("toc").innerHTML = "";
+    document.getElementById("content").innerHTML = `
+      <article class="article">
+        <h1>${esc(t("calc_title"))}</h1>
+        <p>${esc(t("calc_desc"))}</p>
+        <div class="calc-grid">
+          <div class="calc-box">
+            <h3>Aether Parasite Pain Scaling (Medicine)</h3>
+            <label>Local Aether Density: <strong id="c-dens-v">120%</strong></label>
+            <input id="c-dens" type="range" min="0" max="250" step="5" value="120" />
+            <label>Dominant Impurity</label>
+            <select id="c-imp" style="width:100%;padding:7px;border-radius:7px;background:var(--bg);color:var(--text);border:1px solid var(--border);">
+              <option value="Pure">Pure Mana (-1)</option>
+              <option value="Anima">Anima Grace (0)</option>
+              <option value="Wild">Wild Aether (1)</option>
+              <option value="Necrotic">Necrotic Miasma (2)</option>
+              <option value="Void">Void Haze (3)</option>
+            </select>
+            <div class="calc-out" id="c-out"></div>
+          </div>
+          <div class="calc-box">
+            <h3>Bestiary Adult DrawSize Formula</h3>
+            <label>baseBodySize: <strong id="b-sz-v">1.25</strong></label>
+            <input id="b-sz" type="range" min="0.2" max="3.0" step="0.05" value="1.25" />
+            <label>Sprite Aspect (W/H): <strong id="b-asp-v">1.60</strong></label>
+            <input id="b-asp" type="range" min="0.8" max="2.8" step="0.05" value="1.60" />
+            <div class="calc-out" id="b-out"></div>
+          </div>
+        </div>
+      </article>`;
+
+    const updateCalc = () => {
+      const d = Number(document.getElementById("c-dens").value);
+      const imp = document.getElementById("c-imp").value;
+      document.getElementById("c-dens-v").textContent = d + "%";
+      const steps = d > 50 ? Math.floor((d - 50) / 25) + 1 : 0;
+      const risk = d > 180 ? "HIGH — >180% for 6h can trigger Aether Parasites" : (d <= 40 ? "SAFE — 0–40% clears parasites in 24h" : "Moderate");
+      const wildRisk = imp === "Wild" && d >= 50 ? "YES — ≥50% Wild Aether for 6h can trigger Wild Corruption" : "No";
+      const appMult = imp === "Anima" ? "+10% efficiency / lower drain" : imp === "Wild" ? "+35% speed (overload risk)" : imp === "Necrotic" ? "140% Crematorium speed" : imp === "Void" ? "Corrosive / Abyssal Fold fuel" : "1.0× baseline";
+      document.getElementById("c-out").innerHTML =
+        `Parasite pain steps (>50%, +25%): <b>+${steps}</b><br/>Parasite status: <b>${risk}</b><br/>Wild corruption risk: <b>${wildRisk}</b><br/>Appliance modifier: <b>${appMult}</b>`;
+
+      const bs = Number(document.getElementById("b-sz").value);
+      const asp = Number(document.getElementById("b-asp").value);
+      document.getElementById("b-sz-v").textContent = bs.toFixed(2);
+      document.getElementById("b-asp-v").textContent = asp.toFixed(2);
+      const am = Math.min(1.25, Math.max(0.96, Math.pow(asp, 0.25)));
+      const adult = Math.min(4.6, (1.05 + 1.05 * bs) * am);
+      document.getElementById("b-out").innerHTML =
+        `aspect_mult = ${am.toFixed(2)}<br/>baby = <b>${Math.max(0.85, adult * 0.52).toFixed(2)}</b> · juv = <b>${Math.max(1.05, adult * 0.76).toFixed(2)}</b> · adult = <b>${adult.toFixed(2)}</b>`;
+    };
+    ["c-dens", "c-imp", "b-sz", "b-asp"].forEach((id) => document.getElementById(id).addEventListener("input", updateCalc));
+    updateCalc();
+  }
+
+  async function loadPage(pid) {
+    if (state.pageCache.has(pid)) return state.pageCache.get(pid);
+    const res = await fetch(`data/pages/${pid}.json`);
+    if (!res.ok) throw new Error("Page not found: " + pid);
+    const data = await res.json();
+    state.pageCache.set(pid, data);
+    return data;
+  }
+
+  async function renderPage(pid) {
+    const content = document.getElementById("content");
+    const tocEl = document.getElementById("toc");
+    content.innerHTML = `<div class="loading">Loading…</div>`;
+    try {
+      const p = await loadPage(pid);
+      const fallback = state.lang !== "en" ? `<div class="notice">${esc(t("fallback_note"))}</div>` : "";
+      content.innerHTML = `<article class="article">${fallback}${p.html}</article>`;
+      // Rewrite wikilinks inside page to preserve active language
+      content.querySelectorAll("a.wikilink").forEach((a) => {
+        const href = a.getAttribute("href") || "";
+        a.setAttribute("href", href.replace(/^#\/en\//, `#/${state.lang}/`));
+      });
+      if (p.toc && p.toc.length > 0) {
+        tocEl.innerHTML = `<h4>${esc(t("toc_title"))}</h4>` +
+          p.toc.map((h) => `<a class="lvl-${h.level}" href="#${h.id}">${esc(h.title)}</a>`).join("");
+        tocEl.querySelectorAll("a").forEach((a) => a.addEventListener("click", (e) => {
+          e.preventDefault();
+          const target = document.getElementById(a.getAttribute("href").slice(1));
+          if (target) target.scrollIntoView({ behavior: "smooth" });
+        }));
+      } else {
+        tocEl.innerHTML = "";
+      }
+    } catch (err) {
+      tocEl.innerHTML = "";
+      content.innerHTML = `<div class="notice">Page not found: <code>${esc(pid)}</code></div>`;
+    }
+  }
+
+  async function route() {
+    const r = parseRoute();
+    updateChrome(r.view);
+    renderSidebar(r);
+    const lay = document.querySelector(".layout");
+    if (r.view === "page") {
+      lay.classList.remove("no-toc");
+      await renderPage(r.rest);
+      if (!document.getElementById("toc").innerHTML.trim()) lay.classList.add("no-toc");
+    } else {
+      lay.classList.add("no-toc");
+      if (r.view === "home") renderHome();
+      else if (r.view === "addons") renderAddons();
+      else if (r.view === "addon") await renderAddonDetail(r.rest);
+      else if (r.view === "bestiary") renderBestiary();
+      else if (r.view === "calculator") renderCalculator();
+      else renderHome();
+    }
+    window.scrollTo(0, 0);
+  }
+
+  function setupSearch() {
+    const modal = document.getElementById("search-modal");
+    const input = document.getElementById("search-input");
+    const results = document.getElementById("search-results");
+    const open = () => { modal.classList.remove("hidden"); input.focus(); input.select(); renderResults(input.value); };
+    const close = () => modal.classList.add("hidden");
+
+    const renderResults = (q) => {
+      const ql = (q || "").trim().toLowerCase();
+      const hits = [];
+      // Addons first
+      for (const a of (state.ecosystem?.addons || [])) {
+        const hay = `${a.id} ${a.about.name} ${a.about.packageId}`.toLowerCase();
+        if (!ql || hay.includes(ql)) {
+          hits.push({ href: `#/${state.lang}/addon/${a.id}`, title: a.about.name, sec: `Addon v${a.about.version}`, desc: a.about.packageId });
+        }
+      }
+      // Bestiary creatures
+      for (const c of (state.bestiary?.creatures || [])) {
+        const nm = c.labels[state.lang] || c.labels.en || c.defName;
+        if (ql && `${nm} ${c.defName} ${c.affinity}`.toLowerCase().includes(ql)) {
+          hits.push({ href: `#/${state.lang}/bestiary`, title: nm, sec: `Bestiary · ${c.affinity}`, desc: c.defName });
+        }
+      }
+      // Pages
+      for (const p of state.searchIndex) {
+        if (!ql && p.s !== "Systems") continue;
+        if (!ql || `${p.t} ${p.s} ${p.d} ${p.id}`.toLowerCase().includes(ql)) {
+          hits.push({ href: `#/${state.lang}/page/${p.id}`, title: p.t, sec: p.s, desc: p.d });
+        }
+        if (hits.length >= 40) break;
+      }
+      results.innerHTML = hits.slice(0, 40).map((h) =>
+        `<a class="search-hit" href="${h.href}"><span class="badge">${esc(h.sec)}</span><strong>${esc(h.title)}</strong><small>${esc(h.desc)}</small></a>`
+      ).join("") || `<div class="search-hit">No matches.</div>`;
+      results.querySelectorAll("a").forEach((a) => a.addEventListener("click", close));
+    };
+
+    document.getElementById("search-btn").addEventListener("click", open);
+    document.getElementById("search-close").addEventListener("click", close);
+    modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
+    input.addEventListener("input", () => renderResults(input.value));
+    window.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); open(); }
+      else if (e.key === "/" && document.activeElement.tagName !== "INPUT" && document.activeElement.tagName !== "TEXTAREA") { e.preventDefault(); open(); }
+      else if (e.key === "Escape") close();
+    });
+  }
+
+  async function init() {
+    const sel = document.getElementById("lang-select");
+    sel.innerHTML = window.RWOM_LANGS.map((l) => `<option value="${l.code}">${l.name}</option>`).join("");
+    sel.addEventListener("change", () => {
+      const r = parseRoute();
+      state.lang = sel.value;
+      go(r.view, r.rest);
+    });
+
+    document.getElementById("theme-btn").addEventListener("click", () => {
+      const h = document.documentElement;
+      const next = h.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      h.setAttribute("data-theme", next);
+      localStorage.setItem("rwom_wiki_theme", next);
+    });
+    const savedTheme = localStorage.getItem("rwom_wiki_theme");
+    if (savedTheme) document.documentElement.setAttribute("data-theme", savedTheme);
+
+    document.getElementById("menu-btn").addEventListener("click", () => {
+      document.getElementById("sidebar").classList.toggle("open");
+    });
+
+    const [eco, best, meta, idx] = await Promise.all([
+      fetch("data/ecosystem.json").then((r) => r.json()),
+      fetch("data/bestiary.json").then((r) => r.json()),
+      fetch("data/pages_meta.json").then((r) => r.json()),
+      fetch("data/search_index.json").then((r) => r.json())
+    ]);
+    state.ecosystem = eco;
+    state.bestiary = best;
+    state.pagesMeta = meta;
+    state.searchIndex = idx;
+
+    setupSearch();
+    window.addEventListener("hashchange", route);
+    route();
+  }
+
+  init().catch((err) => {
+    document.getElementById("content").innerHTML = `<div class="notice">Failed to load Wiki data: ${esc(err.message)}</div>`;
+  });
+})();

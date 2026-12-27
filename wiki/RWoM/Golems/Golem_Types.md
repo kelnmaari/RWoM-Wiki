@@ -1,0 +1,87 @@
+= Golem Types and Roles =
+
+[[File:RWOMA_Slide_Golems_Ecosystem.png|center|820px|Golem Ecosystem overview]]
+
+Every golem with melee attacks can parry melee hits from the front, and sometimes strikes back. That is all of them except the ghost and the spheres. The chance is the same for each golem: see "Golem parry chance" in the mod settings. Combat Extended changes this.
+
+=== Workers ===
+
+Straw golem: grows, hauls and cleans. Cheap and fragile.
+
+* '''TM_StrawGolem'''
+
+Wood golem: handles animals, cooks, builds, hauls and cleans. Fit one tool at a time: a woodcutter's axe adds plant cutting, a pickaxe adds mining, a shovel adds growing, a multi-tool adds crafting and art. A tool only unlocks the work; skill enhancement raises the skill (mining, crafting and artistic +2 per level, plants +1 per level). The tool's material adds to its skill: stone +0 (not for the multi-tool), steel +2, steel with components +3, plasteel +4, plasteel with components +5, crysteel +4 (with Aether Crystalloid), arcalleum +5. The shovel comes only in bone, stone or steel, so straw golems remain the better farmers.
+
+* '''TM_WoodGolem'''
+
+Silk golem: works as a warden, hauls and cleans.
+
+* '''TM_SilkGolem'''
+
+Bone golem: made from a humanlike corpse. A slow servant that hauls and cleans; its skills start at 0, and each skull carving raises cooking, animals, plants, mining, crafting and artistic by 1, up to 3 (it cannot tame). Fit one tool at a time: pickaxe to mine, axe to cut plants, shovel to grow, multi-tool to craft and make art. Its tools are made of bone or stone blocks (the multi-tool of bone only) and add nothing to the skill, so it never goes above 3. It is ugly to have around.
+
+* '''TM_BoneGolem'''
+
+Crab hauler: carries very large loads at home and in caravans, builds and repairs. It never starts a fight.
+
+* '''TM_CrabHaulerGolem'''
+
+=== Fighters ===
+
+Stone golem: slow and tough. It smashes the ground around its target. A compactor upgrade lets it crush chunks into blocks while dormant.
+
+The material decides the variant. Sandstone, limestone, granite, slate and marble blocks each give their own golem. Any other stony material, such as jade, gives the plain stone golem.
+
+* '''TM_StoneGolem'''
+
+* '''TM_SandstoneGolem'''
+
+* '''TM_LimestoneGolem'''
+
+* '''TM_GraniteGolem'''
+
+* '''TM_SlateGolem'''
+
+* '''TM_MarbleGolem'''
+
+Maharal golem: a light defender. With upgrades it gives power or heat to the base while dormant.
+
+* '''TM_MaharalGolem'''
+
+Mecha golem: hauls and cleans, and carries what you fit: a mining laser, a gatling gun, melee weapons and elemental cores. It is made at a machining table. The mod setting "Medieval mecha golem" moves it to a smithy or the Outland forge, makes its research Medieval, and replaces most components with steel and raw magicyte; the gatling gun and mining laser still need them.
+
+* '''TM_MechaGolem'''
+
+Flesh golem: a brawler that turns the damage it takes into rage for its abilities. Cleavers also let it harvest and chop.
+
+* '''TM_FleshGolem'''
+
+Hollow golem: a suit of armor run on mana. Give it an axe or a staff, then add gems, a cloak or crown, and artifacts that work while it is dormant.
+
+* '''TM_HollowGolem'''
+
+By default stone and Maharal golems also mine, haul and do basic work; flesh golems haul and do basic work. A separate setting, off by default, also lets flesh golems mine at skill 2. This is a mod setting and needs a restart to change.
+
+=== Support ===
+
+The ghost and the spheres float beside their golemancer, so assign a master. They do no colony work and have no melee attack: keep them behind your fighters.
+
+Ghost: slowly heals friendly creatures nearby and slips away when it is targeted.
+
+* '''TM_GhostGolem'''
+
+Magic sphere: casts bolts at its golemancer's target or the nearest enemy. The gem it is made from sets its element, and a spell scroll used in an attunement bill changes it. An ice sphere also puts out fires in the home area. Hold fire stops the bolts.
+
+* '''TM_MagicSphereGolem'''
+
+Ward sphere: tries to shoot down enemy projectiles that come into its ward. Each shot gets one chance to be stopped.
+
+* '''TM_WardSphereGolem'''
+
+Mana sphere: turns its own energy into mana, for its golemancer first and then for other mages close by.
+
+* '''TM_ManaSphereGolem'''
+
+{{RWoM}}
+[[Category:RWoM]]
+[[Category:Golems]]

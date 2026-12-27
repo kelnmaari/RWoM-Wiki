@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RWoM: Aetheric Wiki</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-btn" class="icon-btn mobile-only" aria-label="Toggle navigation">☰</button>
+      <a class="brand" href="#/en/home">
+        <span class="brand-glyph">✦</span>
+        <span class="brand-text">RWoM: Aetheric <small>Wiki</small></span>
+      </a>
+    </div>
+
+    <nav class="topnav" id="topnav">
+      <a href="#/en/home" data-nav="home"></a>
+      <a href="#/en/addons" data-nav="addons"></a>
+      <a href="#/en/bestiary" data-nav="bestiary"></a>
+      <a href="#/en/calculator" data-nav="calculator"></a>
+      <a href="#/en/page/RWoM/Systems/Aether_Flow" data-nav="systems"></a>
+    </nav>
+
+    <div class="topbar-right">
+      <button id="search-btn" class="search-trigger" title="Ctrl+K">
+        <span>⌕</span>
+        <span id="search-label">Search...</span>
+        <kbd>Ctrl+K</kbd>
+      </button>
+      <select id="lang-select" class="lang-select" aria-label="Language"></select>
+      <button id="theme-btn" class="icon-btn" title="Toggle theme">◐</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="content" id="content">
+      <div class="loading">Loading RWoM: Aetheric Wiki…</div>
+    </main>
+    <aside class="toc" id="toc"></aside>
+  </div>
+
+  <div class="modal-backdrop hidden" id="search-modal">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <span>⌕</span>
+        <input id="search-input" type="text" autocomplete="off" placeholder="Search pages, addons, defNames, creatures…" />
+        <button id="search-close" class="icon-btn">✕</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

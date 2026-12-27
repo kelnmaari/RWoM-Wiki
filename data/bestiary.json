@@ -1,0 +1,3246 @@
+{
+  "creatures": [
+    {
+      "defName": "AB_AetherManta",
+      "affinity": "Pure",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.0,
+      "healthScale": 1.25,
+      "moveSpeed": 3.9,
+      "marketValue": 240.0,
+      "wildness": 0.55,
+      "tempMin": -45.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Pure",
+      "leatherDef": "TM_AB_Hide_Pure",
+      "butcherProducts": {
+        "TM_AB_Trophy_Pure": 1
+      },
+      "biomes": {
+        "Tundra": 0.05,
+        "AridShrubland": 0.04,
+        "TemperateForest": 0.03
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Temperate",
+        "Arid"
+      ],
+      "labels": {
+        "en": "cloud manta",
+        "ru": "эфирный скат",
+        "zh": "云海魔鬼鱼",
+        "ja": "雲エイ",
+        "pt": "arraia das nuvens",
+        "pt-BR": "arraia das nuvens",
+        "es": "mantarraya de nubes",
+        "tr": "bulut vatozu",
+        "uk": "ефірний скат"
+      },
+      "descriptions": {
+        "en": "A graceful Aetheric ray that glides above open fields like a manta beneath the sea. Feeds on thin Pure Aether and rarely fights.",
+        "ru": "Парящий над полями эфирный скат, напоминающий морского манту. Питается разрежённым чистым эфиром и редко вступает в бой.",
+        "zh": "宛如海中魔鬼鱼般在原野上空滑翔的以太生物。以稀薄的纯净以太为食，很少主动战斗。",
+        "ja": "海のエイのように草原の上空を滑空するエーテル生物。希薄な純粋エーテルを糧とし、戦うことは少ない。",
+        "pt": "Elegante arraia etérea que plana sobre campos abertos. Alimenta-se de Éter Puro rarefeito e raramente luta.",
+        "pt-BR": "Elegante arraia etérea que plana sobre campos abertos. Alimenta-se de Éter Puro rarefeito e raramente luta.",
+        "es": "Elegante mantarraya etérea que planea sobre los campos. Se alimenta de Éter Puro tenue y rara vez combate.",
+        "tr": "Açık ovaların üzerinde deniz vatozu gibi süzülen zarif eterik vatoz. Seyrek Saf Eter ile beslenir ve nadiren savaşır.",
+        "uk": "Ширяючий над полями ефірний скат. Живиться розрідженим чистим ефіром і рідко вступає в бій."
+      },
+      "combatPower": 95.0,
+      "ecoSystemWeight": 0.55,
+      "wildGroupSize": "2~4",
+      "drawSizes": [
+        1.17,
+        1.71,
+        2.25
+      ],
+      "sprites": {
+        "east": "bestiary/AB_AetherManta_east.png",
+        "north": "bestiary/AB_AetherManta_north.png",
+        "south": "bestiary/AB_AetherManta_south.png"
+      }
+    },
+    {
+      "defName": "AB_Alkonost",
+      "affinity": "Pure",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Alkonost",
+      "bodySize": 0.55,
+      "healthScale": 0.69,
+      "moveSpeed": 4.8,
+      "marketValue": 132.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Pure",
+      "leatherDef": "TM_AB_Hide_Pure",
+      "butcherProducts": {
+        "TM_AB_Trophy_Pure": 1
+      },
+      "biomes": {
+        "TemperateSwamp": 0.04,
+        "TemperateForest": 0.04,
+        "BorealForest": 0.03
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Swamp"
+      ],
+      "labels": {
+        "en": "dawn alkonost",
+        "ru": "алконост",
+        "zh": "晨曦乐鸟",
+        "ja": "アルコノスト",
+        "pt": "alkonost da aurora",
+        "pt-BR": "alkonost da aurora",
+        "es": "alkonost del alba",
+        "tr": "şafak alkonostu",
+        "uk": "алконост"
+      },
+      "descriptions": {
+        "en": "A bird of paradise with softly glowing wings. Its song calms nearby animals and colonists, while its feathers are prized for enchantments.",
+        "ru": "Райская птица с мягким свечением на крыльях. Её пение успокаивает животных и колонистов неподалёку, а перья идут на зачарования.",
+        "zh": "双翼泛着柔和微光的天堂之鸟。歌声能安抚附近的动物与殖民者，羽毛常用于附魔。",
+        "ja": "柔らかく輝く翼を持つ楽園の鳥。その歌は周囲の動物や入植者を落ち着かせ、羽根は付与術に用いられる。",
+        "pt": "Ave do paraíso de asas levemente luminosas. Seu canto acalma animais e colonos próximos; suas penas são usadas em encantamentos.",
+        "pt-BR": "Ave do paraíso de asas levemente luminosas. Seu canto acalma animais e colonos próximos; suas penas são usadas em encantamentos.",
+        "es": "Ave del paraíso con alas de suave fulgor. Su canto calma a animales y colonos cercanos; sus plumas se usan en encantamientos.",
+        "tr": "Kanatları yumuşakça parlayan cennet kuşu. Şarkısı çevredeki hayvanları ve kolonicileri sakinleştirir; tüyleri büyüleme işlerinde kullanılır.",
+        "uk": "Райський птах із м'яким сяйвом на крилах. Його спів заспокоює тварин і колоністів поруч, а пір'я цінується для зачарувань."
+      },
+      "combatPower": 52.0,
+      "ecoSystemWeight": 0.3,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        0.9,
+        1.31,
+        1.73
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Alkonost_east.png",
+        "north": "bestiary/AB_Alkonost_north.png",
+        "south": "bestiary/AB_Alkonost_south.png"
+      }
+    },
+    {
+      "defName": "AB_AstralJelly",
+      "affinity": "Void",
+      "reproduction": "BuddingFission",
+      "eggDefName": "",
+      "bodySize": 0.55,
+      "healthScale": 0.69,
+      "moveSpeed": 4.8,
+      "marketValue": 132.0,
+      "wildness": 0.55,
+      "tempMin": -45.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Void",
+      "leatherDef": "TM_AB_Hide_Void_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Void": 1
+      },
+      "biomes": {
+        "IceSheet": 0.06,
+        "Tundra": 0.06,
+        "ColdBog": 0.05,
+        "Glowforest": 0.08
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Temperate",
+        "Swamp"
+      ],
+      "labels": {
+        "en": "void jelly",
+        "ru": "астральная медуза",
+        "zh": "星界水母",
+        "ja": "虚空クラゲ",
+        "pt": "água-viva do vazio",
+        "pt-BR": "água-viva do vazio",
+        "es": "medusa del vacío",
+        "tr": "hiçlik denizanası",
+        "uk": "астральна медуза"
+      },
+      "descriptions": {
+        "en": "A silent hovering jellyfish trailing bioluminescent tendrils. Drifts lazily over cold plains, casting a soft nocturnal glow.",
+        "ru": "Безмолвная парящая медуза со светящимися щупальцами. Медленно дрейфует над холодными равнинами, мягко освещая ночь.",
+        "zh": "拖着幽光触须无声漂浮的星界水母。缓慢飘过寒冷平原，散发出柔和夜光。",
+        "ja": "発光する触手を引く無音の浮遊クラゲ。寒冷な平原の上を漂い、夜を淡く照らし出す。",
+        "pt": "Água-viva silenciosa flutuante com tentáculos bioluminescentes. Flutua sobre planícies frias iluminando suavemente a noite.",
+        "pt-BR": "Água-viva silenciosa flutuante com tentáculos bioluminescentes. Flutua sobre planícies frias iluminando suavemente a noite.",
+        "es": "Medusa silenciosa flotante con tentáculos bioluminiscentes. Vaga sobre llanuras frías iluminando suavemente la noche.",
+        "tr": "Biyolüminesanslı dokungaçları sarkan sessiz uçan denizanası. Soğuk ovalar üzerinde süzülüp geceyi hafifçe aydınlatır.",
+        "uk": "Безмовна ширяюча медуза зі світними щупальцями. Повільно дрейфує над холодними рівнинами, м'яко освітлюючи ніч."
+      },
+      "combatPower": 52.0,
+      "ecoSystemWeight": 0.3,
+      "wildGroupSize": "2~5",
+      "drawSizes": [
+        0.86,
+        1.25,
+        1.65
+      ],
+      "sprites": {
+        "east": "bestiary/AB_AstralJelly_east.png",
+        "north": "bestiary/AB_AstralJelly_north.png",
+        "south": "bestiary/AB_AstralJelly_south.png"
+      }
+    },
+    {
+      "defName": "AB_BansheeMoth",
+      "affinity": "Necrotic",
+      "reproduction": "CorpseParasite",
+      "eggDefName": "",
+      "bodySize": 0.45,
+      "healthScale": 0.56,
+      "moveSpeed": 4.8,
+      "marketValue": 108.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Necrotic",
+      "leatherDef": "TM_AB_Hide_Necrotic_Chitin",
+      "butcherProducts": {
+        "TM_AB_Trophy_Necrotic": 1
+      },
+      "biomes": {
+        "TemperateSwamp": 0.06,
+        "ColdBog": 0.06,
+        "Glowforest": 0.08
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Swamp"
+      ],
+      "labels": {
+        "en": "banshee death-moth",
+        "ru": "мотылёк-плакальщик",
+        "zh": "女妖死神蛾",
+        "ja": "バンシー蛾",
+        "pt": "mariposa banshee",
+        "pt-BR": "mariposa banshee",
+        "es": "polilla banshee",
+        "tr": "banshee ölüm güvesi",
+        "uk": "метелик-плакальник"
+      },
+      "descriptions": {
+        "en": "A large night moth marked with a pale skull across its back. Its wings emit a faint mournful whisper that unnerves nearby foes.",
+        "ru": "Крупный ночной мотылёк с узором черепа на спине. Его крылья издают глухой жалобный шёпот, снижая настроение врагов рядом.",
+        "zh": "背部生有苍白骷髅纹的大型夜蛾。双翼发出哀怨低语，动摇附近敌人的心智。",
+        "ja": "背中に髑髏模様を浮かべる大きな夜蛾。羽音がかすかな嘆きの囁きとなり、周囲の敵の士気を削ぐ。",
+        "pt": "Grande mariposa noturna com estampa de crânio nas costas. Suas asas emitem um sussurro lamentoso que abate inimigos próximos.",
+        "pt-BR": "Grande mariposa noturna com estampa de crânio nas costas. Suas asas emitem um sussurro lamentoso que abate inimigos próximos.",
+        "es": "Gran polilla nocturna con dibujo de calavera en el dorso. Sus alas susurran un lamento que inquieta a los enemigos.",
+        "tr": "Sırtında soluk kafatası deseni bulunan iri gece güvesi. Kanatları yakın düşmanları huzursuz eden kederli bir fısıltı yayar.",
+        "uk": "Великий нічний метелик із візерунком черепа на спині. Його крила шепочуть тужливу пісню, пригнічуючи ворогів поруч."
+      },
+      "combatPower": 43.0,
+      "ecoSystemWeight": 0.25,
+      "wildGroupSize": "3~6",
+      "drawSizes": [
+        0.88,
+        1.28,
+        1.69
+      ],
+      "sprites": {
+        "east": "bestiary/AB_BansheeMoth_east.png",
+        "north": "bestiary/AB_BansheeMoth_north.png",
+        "south": "bestiary/AB_BansheeMoth_south.png"
+      }
+    },
+    {
+      "defName": "AB_BarrowBear",
+      "affinity": "Necrotic",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.7,
+      "healthScale": 2.12,
+      "moveSpeed": 3.3,
+      "marketValue": 408.0,
+      "wildness": 0.72,
+      "tempMin": -45.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Necrotic",
+      "leatherDef": "TM_AB_Hide_Necrotic_Chitin",
+      "butcherProducts": {
+        "TM_AB_Trophy_Necrotic": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "BorealForest": 0.04,
+        "Tundra": 0.04,
+        "ColdBog": 0.05
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Temperate",
+        "Swamp"
+      ],
+      "labels": {
+        "en": "barrow-bear",
+        "ru": "курганный медведь",
+        "zh": "古冢巨熊",
+        "ja": "塚熊",
+        "pt": "urso dos túmulos",
+        "pt-BR": "urso dos túmulos",
+        "es": "oso de los túmulos",
+        "tr": "höyük ayısı",
+        "uk": "курганний ведмідь"
+      },
+      "descriptions": {
+        "en": "A heavy bear steeped in the miasma of ancient barrows. Pale bone plates armor its chest and hunched shoulders.",
+        "ru": "Тяжёлый медведь, пропитанный миазмами древних курганов. Его грудь и плечи покрыты побелевшими костяными пластинами.",
+        "zh": "浸染古冢瘴气的沉重巨熊。胸肩覆有苍白骨板作为天然护甲。",
+        "ja": "古墳の瘴気を浴びた重厚な熊。胸と肩は白い骨板で覆われ、天然の鎧となっている。",
+        "pt": "Urso pesado impregnado pelo miasma de túmulos antigos. Placas pálidas de osso blindam seu peito e ombros.",
+        "pt-BR": "Urso pesado impregnado pelo miasma de túmulos antigos. Placas pálidas de osso blindam seu peito e ombros.",
+        "es": "Pesado oso impregnado del miasma de túmulos antiguos. Placas pálidas de hueso acorazan su pecho y hombros.",
+        "tr": "Kadim höyüklerin zehirli sisini emmiş ağır ayı. Göğsünü ve omuzlarını soluk kemik plakalar korur.",
+        "uk": "Важкий ведмідь, просякнутий міазмами давніх курганів. Його груди й плечі вкриті білими кістяними пластинами."
+      },
+      "combatPower": 162.0,
+      "ecoSystemWeight": 0.94,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        1.81,
+        2.65,
+        3.49
+      ],
+      "sprites": {
+        "east": "bestiary/AB_BarrowBear_east.png",
+        "north": "bestiary/AB_BarrowBear_north.png",
+        "south": "bestiary/AB_BarrowBear_south.png"
+      }
+    },
+    {
+      "defName": "AB_Basilisk",
+      "affinity": "Wild",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Basilisk",
+      "bodySize": 1.1,
+      "healthScale": 1.38,
+      "moveSpeed": 3.9,
+      "marketValue": 264.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Wild",
+      "leatherDef": "TM_AB_Hide_Wild_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Wild": 1
+      },
+      "biomes": {
+        "TropicalSwamp": 0.04,
+        "TropicalRainforest": 0.03,
+        "Desert": 0.02
+      },
+      "fallbackBiomes": [
+        "Swamp",
+        "Arid",
+        "Tropical"
+      ],
+      "labels": {
+        "en": "stone basilisk",
+        "ru": "василиск",
+        "zh": "石化鸡蛇",
+        "ja": "石バジリスク",
+        "pt": "basilisco pétreo",
+        "pt-BR": "basilisco pétreo",
+        "es": "basilisco pétreo",
+        "tr": "taş basiliski",
+        "uk": "василіск"
+      },
+      "descriptions": {
+        "en": "A crested reptile with a numbing gaze and a toxic bite. Lurks in damp thickets and sun-baked sands alike.",
+        "ru": "Гребнистый ящер с парализующим взглядом и токсичным укусом. Обитает в сырых зарослях и песках.",
+        "zh": "目光能使人麻痹、撕咬带剧毒的棘冠巨蜥。潜伏于潮湿丛林与炙热沙地。",
+        "ja": "麻痺の眼光と毒の牙を持つ鶏冠の大トカゲ。湿った藪にも乾いた砂地にも潜む。",
+        "pt": "Réptil de crista com olhar paralisante e mordida tóxica. Espreita tanto matagais úmidos quanto areias escaldantes.",
+        "pt-BR": "Réptil de crista com olhar paralisante e mordida tóxica. Espreita tanto matagais úmidos quanto areias escaldantes.",
+        "es": "Reptil crestado de mirada paralizante y mordedura tóxica. Acecha tanto en espesuras húmedas como en arenas ardientes.",
+        "tr": "Uyuşturan bakışlı ve zehirli ısırıklı ibikli sürüngen. Hem nemli çalılıklarda hem kavurucu kumlarda pusuya yatar.",
+        "uk": "Гребенястий ящір із паралізуючим поглядом і токсичним укусом. Мешкає в сирих хащах і пісках."
+      },
+      "combatPower": 105.0,
+      "ecoSystemWeight": 0.61,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        1.44,
+        2.1,
+        2.76
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Basilisk_east.png",
+        "north": "bestiary/AB_Basilisk_north.png",
+        "south": "bestiary/AB_Basilisk_south.png"
+      }
+    },
+    {
+      "defName": "AB_BeholderKin",
+      "affinity": "Void",
+      "reproduction": "BuddingFission",
+      "eggDefName": "",
+      "bodySize": 1.1,
+      "healthScale": 1.38,
+      "moveSpeed": 3.9,
+      "marketValue": 264.0,
+      "wildness": 0.72,
+      "tempMin": -45.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Void",
+      "leatherDef": "TM_AB_Hide_Void_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Void": 1
+      },
+      "biomes": {
+        "Underground": 0.07,
+        "ExtremeDesert": 0.02,
+        "IceSheet": 0.02,
+        "Scarlands": 0.05
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Arid",
+        "Underground"
+      ],
+      "labels": {
+        "en": "void eye-beast",
+        "ru": "око пустоты",
+        "zh": "虚空魔眼",
+        "ja": "虚空の目玉",
+        "pt": "olho do vazio",
+        "pt-BR": "olho do vazio",
+        "es": "ojo del vacío",
+        "tr": "hiçlik gözü",
+        "uk": "око порожнечі"
+      },
+      "descriptions": {
+        "en": "A floating sphere bearing a single massive eye and a crown of stalks. Keeps enemies at bay with focused beams of Void energy.",
+        "ru": "Левитирующий шар с одним огромным глазом и короной тонких стеблей. Удерживает врагов на дистанции лучами пустотной энергии.",
+        "zh": "生有一只巨眼与一圈眼柄的悬浮球体。以聚焦的虚空射线将敌人逼退。",
+        "ja": "巨大な単眼と触手の冠を持つ浮遊球体。収束した虚空光線で敵を遠ざける。",
+        "pt": "Esfera flutuante com um único olho imenso e coroa de hastes. Mantém inimigos à distância com feixes de energia do Vazio.",
+        "pt-BR": "Esfera flutuante com um único olho imenso e coroa de hastes. Mantém inimigos à distância com feixes de energia do Vazio.",
+        "es": "Esfera flotante con un ojo descomunal y corona de tallos. Mantiene a raya a los enemigos con rayos del Vacío.",
+        "tr": "Tek dev gözlü ve sap tacına sahip süzülen küre. Odaklı Hiçlik ışınlarıyla düşmanları uzakta tutar.",
+        "uk": "Левітуюча куля з одним велетенським оком і короною стебел. Тримає ворогів на відстані променями Порожнечі."
+      },
+      "combatPower": 105.0,
+      "ecoSystemWeight": 0.61,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        1.16,
+        1.69,
+        2.23
+      ],
+      "sprites": {
+        "east": "bestiary/AB_BeholderKin_east.png",
+        "north": "bestiary/AB_BeholderKin_north.png",
+        "south": "bestiary/AB_BeholderKin_south.png"
+      }
+    },
+    {
+      "defName": "AB_BoneStalker",
+      "affinity": "Necrotic",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.35,
+      "healthScale": 1.69,
+      "moveSpeed": 3.9,
+      "marketValue": 324.0,
+      "wildness": 0.72,
+      "tempMin": -45.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Necrotic",
+      "leatherDef": "TM_AB_Hide_Necrotic_Chitin",
+      "butcherProducts": {
+        "TM_AB_Trophy_Necrotic": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "BorealForest": 0.02,
+        "Tundra": 0.03,
+        "IceSheet": 0.03
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Temperate"
+      ],
+      "labels": {
+        "en": "hollow wendigo",
+        "ru": "костяной вендиго",
+        "zh": "骸骨温迪戈",
+        "ja": "骸ウェンディゴ",
+        "pt": "wendigo oco",
+        "pt-BR": "wendigo oco",
+        "es": "wendigo hueco",
+        "tr": "kemik wendigosu",
+        "uk": "кістяний вендіго"
+      },
+      "descriptions": {
+        "en": "A gaunt antlered predator of the northern taiga. Stalks silently through blizzards, preying upon stragglers.",
+        "ru": "Тощий рогатый хищник северной тайги. Бесшумно крадётся сквозь пургу и охотится на отбившихся путников.",
+        "zh": "游荡在北境针叶林的枯瘦角魔猎手。无声穿梭暴风雪，专猎掉队的旅人。",
+        "ja": "北方のタイガに棲む痩せ細った角の捕食者。吹雪の中を無音で忍び寄り、はぐれた旅人を狙う。",
+        "pt": "Predador esquálido e chifrudo da taiga boreal. Espreita silencioso nas nevascas atrás de retardatários.",
+        "pt-BR": "Predador esquálido e chifrudo da taiga boreal. Espreita silencioso nas nevascas atrás de retardatários.",
+        "es": "Enjuto depredador astado de la taiga boreal. Acecha en silencio entre ventiscas buscando rezagados.",
+        "tr": "Kuzey taygasının sıska boynuzlu yırtıcısı. Tipi içinde sessizce süzülüp geride kalanları avlar.",
+        "uk": "Худий рогатий хижак північної тайги. Безшумно крадеться крізь хуртовину й полює на подорожніх."
+      },
+      "combatPower": 128.0,
+      "ecoSystemWeight": 0.74,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        1.37,
+        2.0,
+        2.63
+      ],
+      "sprites": {
+        "east": "bestiary/AB_BoneStalker_east.png",
+        "north": "bestiary/AB_BoneStalker_north.png",
+        "south": "bestiary/AB_BoneStalker_south.png"
+      }
+    },
+    {
+      "defName": "AB_CarrionBeetle",
+      "affinity": "Necrotic",
+      "reproduction": "CorpseParasite",
+      "eggDefName": "",
+      "bodySize": 0.5,
+      "healthScale": 0.62,
+      "moveSpeed": 4.8,
+      "marketValue": 120.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Necrotic",
+      "leatherDef": "TM_AB_Hide_Necrotic_Chitin",
+      "butcherProducts": {
+        "TM_AB_Trophy_Necrotic": 1
+      },
+      "biomes": {
+        "Desert": 0.08,
+        "TemperateSwamp": 0.08,
+        "TropicalSwamp": 0.07,
+        "Scarlands": 0.1
+      },
+      "fallbackBiomes": [
+        "Swamp",
+        "Arid"
+      ],
+      "labels": {
+        "en": "necrotic carrion beetle",
+        "ru": "трупный скарабей",
+        "zh": "食腐死灵甲虫",
+        "ja": "腐肉甲虫",
+        "pt": "besouro carniceiro",
+        "pt-BR": "besouro carniceiro",
+        "es": "escarabajo carroñero",
+        "tr": "nekrotik leş böceği",
+        "uk": "трупний скарабей"
+      },
+      "descriptions": {
+        "en": "A glossy scavenger beetle the size of a hound. Drawn to fresh flesh, it implants eggs in corpses — burn bodies before a swarm erupts.",
+        "ru": "Блестящий падальщик размером с собаку. Чует свежую плоть и откладывает яйца прямо в трупы — если не сжечь тело, рой разрастётся.",
+        "zh": "犬般大小的油亮食腐甲虫。嗅到腐肉便将卵产入尸体——若不及时焚尸，虫群将迅速爆发。",
+        "ja": "犬ほどの大きさの艶やかな腐肉甲虫。新鮮な死体に卵を産み付けるため、焼却しなければ群れが爆発的に増える。",
+        "pt": "Besouro necrófago brilhante do tamanho de um cão. Deposita ovos em cadáveres frescos — queime os corpos antes que o enxame surja.",
+        "pt-BR": "Besouro necrófago brilhante do tamanho de um cão. Deposita ovos em cadáveres frescos — queime os corpos antes que o enxame surja.",
+        "es": "Escarabajo carroñero brillante del tamaño de un perro. Pone huevos en cadáveres frescos: quémalos antes de que surja un enjambre.",
+        "tr": "Köpek boyutunda parlak leş böceği. Taze ete çekilir ve cesetlere yumurta bırakır — sürü patlamadan bedenleri yakın.",
+        "uk": "Блискучий падальщик завбільшки з собаку. Відкладає яйця прямо в трупи — спаліть тіло, перш ніж розростеться рій."
+      },
+      "combatPower": 48.0,
+      "ecoSystemWeight": 0.28,
+      "wildGroupSize": "3~7",
+      "drawSizes": [
+        1.33,
+        1.94,
+        2.55
+      ],
+      "sprites": {
+        "east": "bestiary/AB_CarrionBeetle_east.png",
+        "north": "bestiary/AB_CarrionBeetle_north.png",
+        "south": "bestiary/AB_CarrionBeetle_south.png"
+      }
+    },
+    {
+      "defName": "AB_Chimera",
+      "affinity": "Wild",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.7,
+      "healthScale": 2.12,
+      "moveSpeed": 3.3,
+      "marketValue": 408.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Wild",
+      "leatherDef": "TM_AB_Hide_Wild_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Wild": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "AridShrubland": 0.02,
+        "Desert": 0.02,
+        "TemperateForest": 0.02
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Arid"
+      ],
+      "labels": {
+        "en": "wild chimera",
+        "ru": "химера",
+        "zh": "狂野奇美拉",
+        "ja": "荒野キメラ",
+        "pt": "quimera selvagem",
+        "pt-BR": "quimera selvagem",
+        "es": "quimera salvaje",
+        "tr": "vahşi kimera",
+        "uk": "химера"
+      },
+      "descriptions": {
+        "en": "A ferocious hybrid of lion, goat, and serpent tail. A deadly solitary hunter capable of unleashing searing blasts.",
+        "ru": "Свирепый гибрид льва, козла и змеиного хвоста. Крайне опасный одиночный хищник с мощной огненной атакой.",
+        "zh": "融合狮、羊与毒蛇尾的凶暴混种。极其危险的独行猎手，能释放灼热吐息。",
+        "ja": "獅子と山羊、毒蛇の尾を併せ持つ獰猛な混成獣。灼熱の息を吐く極めて危険な単独捕食者。",
+        "pt": "Híbrido feroz de leão, cabra e cauda de serpente. Caçador solitário mortal capaz de liberar baforadas escaldantes.",
+        "pt-BR": "Híbrido feroz de leão, cabra e cauda de serpente. Caçador solitário mortal capaz de liberar baforadas escaldantes.",
+        "es": "Feroz híbrido de león, cabra y cola de serpiente. Un letal depredador solitario capaz de lanzar ráfagas abrasadoras.",
+        "tr": "Aslan, keçi ve yılan kuyruğunun vahşi melezi. Yakıcı alev püskürtebilen ölümcül yalnız avcı.",
+        "uk": "Лютий гібрид лева, козла й зміїного хвоста. Вкрай небезпечний одинак із потужною вогняною атакою."
+      },
+      "combatPower": 162.0,
+      "ecoSystemWeight": 0.94,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        1.64,
+        2.39,
+        3.15
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Chimera_east.png",
+        "north": "bestiary/AB_Chimera_north.png",
+        "south": "bestiary/AB_Chimera_south.png"
+      }
+    },
+    {
+      "defName": "AB_Chupacabra",
+      "affinity": "Necrotic",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 0.65,
+      "healthScale": 0.81,
+      "moveSpeed": 4.8,
+      "marketValue": 156.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Necrotic",
+      "leatherDef": "TM_AB_Hide_Necrotic_Chitin",
+      "butcherProducts": {
+        "TM_AB_Trophy_Necrotic": 1
+      },
+      "biomes": {
+        "Desert": 0.05,
+        "AridShrubland": 0.06,
+        "TropicalRainforest": 0.04
+      },
+      "fallbackBiomes": [
+        "Arid",
+        "Tropical"
+      ],
+      "labels": {
+        "en": "blood chupacabra",
+        "ru": "чупакабра",
+        "zh": "嗜血卓柏卡布拉",
+        "ja": "チュパカブラ",
+        "pt": "chupacabra sangrento",
+        "pt-BR": "chupacabra sangrento",
+        "es": "chupacabras sangriento",
+        "tr": "kan çupakabrası",
+        "uk": "чупакабра"
+      },
+      "descriptions": {
+        "en": "A hairless spined nocturnal hunter that feeds on livestock blood. Bounds effortlessly over low fences and panics herds.",
+        "ru": "Бесшёрстный шипастый ночной хищник, питающийся кровью скота. Легко прыгает через низкие заборы и пугает стада.",
+        "zh": "无毛带刺、以牲畜鲜血为食的夜行猎手。能轻松跃过低矮围栏并惊扰兽群。",
+        "ja": "家畜の血を啜る毛のない棘背の夜行性捕食者。低い柵を軽々と飛び越え、家畜をパニックに陥れる。",
+        "pt": "Caçador noturno sem pelos e com espinhos que se alimenta do sangue de rebanhos. Salta cercas baixas facilmente.",
+        "pt-BR": "Caçador noturno sem pelos e com espinhos que se alimenta do sangue de rebanhos. Salta cercas baixas facilmente.",
+        "es": "Cazador nocturno sin pelo y con espinas que se alimenta de sangre de ganado. Salta cercas bajas con facilidad.",
+        "tr": "Sürü kanıyla beslenen tüysüz, dikenli gece avcısı. Alçak çitlerden kolayca atlar ve sürüleri paniğe sürükler.",
+        "uk": "Безшерстий шипастий нічний хижак, що живиться кров'ю худоби. Легко перестрибує низькі паркани й лякає стада."
+      },
+      "combatPower": 62.0,
+      "ecoSystemWeight": 0.36,
+      "wildGroupSize": "2~4",
+      "drawSizes": [
+        1.13,
+        1.65,
+        2.17
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Chupacabra_east.png",
+        "north": "bestiary/AB_Chupacabra_north.png",
+        "south": "bestiary/AB_Chupacabra_south.png"
+      }
+    },
+    {
+      "defName": "AB_Cockatrice",
+      "affinity": "Wild",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Cockatrice",
+      "bodySize": 0.55,
+      "healthScale": 0.69,
+      "moveSpeed": 4.8,
+      "marketValue": 132.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Wild",
+      "leatherDef": "TM_AB_Hide_Wild_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Wild": 1
+      },
+      "biomes": {
+        "TemperateSwamp": 0.06,
+        "AridShrubland": 0.05,
+        "TemperateForest": 0.05
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Swamp",
+        "Arid"
+      ],
+      "labels": {
+        "en": "wild cockatrice",
+        "ru": "кокатрис",
+        "zh": "狂野蛇鸡",
+        "ja": "コカトリス",
+        "pt": "cocatriz selvagem",
+        "pt-BR": "cocatriz selvagem",
+        "es": "cocatriz salvaje",
+        "tr": "vahşi kokatris",
+        "uk": "кокатрис"
+      },
+      "descriptions": {
+        "en": "A small yet fiercely aggressive rooster-serpent with a razor crest. In flocks, cockatrices can peck down much larger foes.",
+        "ru": "Маленький, но крайне задиристый петух с хвостом змеи и острым гребнем. Стаей способен заклевать крупного противника.",
+        "zh": "体型不大却极度好斗的蛇尾冠鸡。成群结队时足以啄倒体型远胜自身的强敌。",
+        "ja": "小柄だが極めて攻撃的な蛇尾の鶏。群れになれば自分よりずっと大きな敵も啄み倒す。",
+        "pt": "Pequeno galo-serpente extremamente agressivo com crista afiada. Em bando pode derrubar inimigos bem maiores.",
+        "pt-BR": "Pequeno galo-serpente extremamente agressivo com crista afiada. Em bando pode derrubar inimigos bem maiores.",
+        "es": "Pequeño pero fieramente agresivo gallo con cola de serpiente. En bandada puede derribar rivales mucho mayores.",
+        "tr": "Küçük ama son derece saldırgan yılan kuyruklu horoz. Sürü halindeyken kendinden çok büyük düşmanları devirebilir.",
+        "uk": "Малий, але надзвичайно задиристий півень зі зміїним хвостом і гострим гребенем. Зграєю здатен закльовувати великих ворогів."
+      },
+      "combatPower": 52.0,
+      "ecoSystemWeight": 0.3,
+      "wildGroupSize": "2~4",
+      "drawSizes": [
+        0.93,
+        1.35,
+        1.78
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Cockatrice_east.png",
+        "north": "bestiary/AB_Cockatrice_north.png",
+        "south": "bestiary/AB_Cockatrice_south.png"
+      }
+    },
+    {
+      "defName": "AB_CryptCentipede",
+      "affinity": "Necrotic",
+      "reproduction": "CorpseParasite",
+      "eggDefName": "",
+      "bodySize": 1.4,
+      "healthScale": 1.75,
+      "moveSpeed": 3.9,
+      "marketValue": 336.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Necrotic",
+      "leatherDef": "TM_AB_Hide_Necrotic_Chitin",
+      "butcherProducts": {
+        "TM_AB_Trophy_Necrotic": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "TropicalSwamp": 0.04,
+        "ColdBog": 0.03,
+        "Underground": 0.08
+      },
+      "fallbackBiomes": [
+        "Swamp",
+        "Underground"
+      ],
+      "labels": {
+        "en": "crypt scolopendra",
+        "ru": "склеповая сколопендра",
+        "zh": "墓穴蜈蚣",
+        "ja": "納骨堂の大ムカデ",
+        "pt": "escolopendra da cripta",
+        "pt-BR": "escolopendra da cripta",
+        "es": "escolopendra de la cripta",
+        "tr": "mahzen kırkayağı",
+        "uk": "склепова сколопендра"
+      },
+      "descriptions": {
+        "en": "An armored giant scolopendra haunting caves and bogs. Its mandibles drip toxin, and its brood matures rapidly inside carrion.",
+        "ru": "Длинная бронированная сколопендра, обитающая в пещерах и топях. Жала пропитывают добычу ядом, а кладка быстро созревает в падали.",
+        "zh": "栖息于洞窟与泥沼的巨型甲壳蜈蚣。腭部滴落毒液，卵群在腐肉中飞速孵化。",
+        "ja": "洞窟や湿地に潜む装甲の巨大ムカデ。顎から毒を滴らせ、死体の中で卵が素早く育つ。",
+        "pt": "Escolopendra gigante blindada que habita cavernas e pântanos. Suas mandíbulas pingam toxina e sua ninhada cresce rápido em carniça.",
+        "pt-BR": "Escolopendra gigante blindada que habita cavernas e pântanos. Suas mandíbulas pingam toxina e sua ninhada cresce rápido em carniça.",
+        "es": "Enorme escolopendra acorazada de cuevas y ciénagas. Sus mandíbulas gotean toxina y sus crías maduran rápido en la carroña.",
+        "tr": "Mağara ve bataklıklarda yaşayan zırhlı dev kırkayak. Çenelerinden zehir damlar ve larvaları leş içinde hızla olgunlaşır.",
+        "uk": "Довга броньована сколопендра з печер і боліт. Її щелепи отруюють здобич, а кладка швидко визріває в падалі."
+      },
+      "combatPower": 133.0,
+      "ecoSystemWeight": 0.77,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        1.49,
+        2.17,
+        2.86
+      ],
+      "sprites": {
+        "east": "bestiary/AB_CryptCentipede_east.png",
+        "north": "bestiary/AB_CryptCentipede_north.png",
+        "south": "bestiary/AB_CryptCentipede_south.png"
+      }
+    },
+    {
+      "defName": "AB_Drake",
+      "affinity": "Wild",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Drake",
+      "bodySize": 1.6,
+      "healthScale": 2.0,
+      "moveSpeed": 3.3,
+      "marketValue": 384.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Wild",
+      "leatherDef": "TM_AB_Hide_Wild_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Wild": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "Desert": 0.04,
+        "ExtremeDesert": 0.05,
+        "LavaField": 0.08
+      },
+      "fallbackBiomes": [
+        "Arid"
+      ],
+      "labels": {
+        "en": "ember drake",
+        "ru": "огненный дрейк",
+        "zh": "余烬亚龙",
+        "ja": "熾火ドレイク",
+        "pt": "draco das brasas",
+        "pt-BR": "draco das brasas",
+        "es": "draco de brasas",
+        "tr": "kor ejderi",
+        "uk": "вогняний дрейк"
+      },
+      "descriptions": {
+        "en": "A wingless four-legged dragon that breathes bolts of Wild Aether. Unfazed by heat and leaves scorched tracks across battlefields.",
+        "ru": "Бескрылый четвероногий дракон, выдыхающий сгустки дикого эфира. Не боится жары и оставляет раскалённые следы в бою.",
+        "zh": "能够喷吐狂野以太烈焰的无翼四足亚龙。不惧酷热，在战场上留下焦灼足迹。",
+        "ja": "荒野エーテルの火球を吐く翼のない四足竜。暑さをものともせず、戦場に焦げた跡を残す。",
+        "pt": "Dragão quadrúpede sem asas que cospe rajadas de Éter Selvagem. Imune ao calor, deixa trilhas chamuscadas nas batalhas.",
+        "pt-BR": "Dragão quadrúpede sem asas que cospe rajadas de Éter Selvagem. Imune ao calor, deixa trilhas chamuscadas nas batalhas.",
+        "es": "Dragón cuadrúpedo sin alas que exhala descargas de Éter Salvaje. Inmune al calor, deja huellas calcinadas tras combatir.",
+        "tr": "Vahşi Eter alevleri püskürten kanatsız dört ayaklı ejderha. Sıcaktan etkilenmez ve savaş alanında kavrulmuş izler bırakır.",
+        "uk": "Безкрилий чотириногий дракон, що видихає згустки дикого ефіру. Не боїться спеки й лишає розпечені сліди в бою."
+      },
+      "combatPower": 152.0,
+      "ecoSystemWeight": 0.88,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        2.65,
+        4.03,
+        5.3
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Drake_east.png",
+        "north": "bestiary/AB_Drake_north.png",
+        "south": "bestiary/AB_Drake_south.png"
+      }
+    },
+    {
+      "defName": "AB_DryadBoar",
+      "affinity": "Anima",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 0.95,
+      "healthScale": 1.19,
+      "moveSpeed": 3.9,
+      "marketValue": 228.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Anima",
+      "leatherDef": "TM_AB_Hide_Anima",
+      "butcherProducts": {
+        "TM_AB_Trophy_Anima": 1
+      },
+      "biomes": {
+        "TemperateForest": 0.12,
+        "TemperateSwamp": 0.1
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Swamp"
+      ],
+      "labels": {
+        "en": "briarback boar",
+        "ru": "эфирный кабан",
+        "zh": "荆背野猪",
+        "ja": "茨背イノシシ",
+        "pt": "javali espinhoso",
+        "pt-BR": "javali espinhoso",
+        "es": "jabalí zarzal",
+        "tr": "diken sırtlı yaban domuzu",
+        "uk": "ефірний кабан"
+      },
+      "descriptions": {
+        "en": "A stocky boar crested with living bark and curling vines. Uncovers truffles and roots eagerly and bowls foes over when provoked.",
+        "ru": "Коренастый кабан с гребнем из живой коры и лоз. Отлично роет трюфели и корни, при агрессии сбивает врагов тараном.",
+        "zh": "背脊覆有活体树皮与藤蔓的敦实野猪。擅长拱掘松露与块茎，激怒后会猛烈冲撞敌人。",
+        "ja": "生きた樹皮と蔦のたてがみを持つ頑健なイノシシ。トリュフや根を掘り返し、怒ると敵を体当たりで吹き飛ばす。",
+        "pt": "Javali robusto com crista de casca viva e cipós. Desenterra trufas e raízes com afinco e investe com força se provocado.",
+        "pt-BR": "Javali robusto com crista de casca viva e cipós. Desenterra trufas e raízes com afinco e investe com força se provocado.",
+        "es": "Robusto jabalí coronado de corteza viva y lianas. Desentierra trufas y raíces con entusiasmo y embiste si se le provoca.",
+        "tr": "Canlı kabuk ve sarmaşık yeleli tıknaz yaban domuzu. Trüf mantarı ve kök çıkarır; kışkırtıldığında düşmanları devirir.",
+        "uk": "Кремезний кабан із гребенем із живої кори та лоз. Вправно риє трюфелі й коріння, а в гніві збиває ворогів тараном."
+      },
+      "combatPower": 90.0,
+      "ecoSystemWeight": 0.52,
+      "wildGroupSize": "3~6",
+      "drawSizes": [
+        1.26,
+        1.84,
+        2.42
+      ],
+      "sprites": {
+        "east": "bestiary/AB_DryadBoar_east.png",
+        "north": "bestiary/AB_DryadBoar_north.png",
+        "south": "bestiary/AB_DryadBoar_south.png"
+      }
+    },
+    {
+      "defName": "AB_FrostWyrm",
+      "affinity": "Wild",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_FrostWyrm",
+      "bodySize": 2.15,
+      "healthScale": 3.87,
+      "moveSpeed": 3.3,
+      "marketValue": 1333.0,
+      "wildness": 0.88,
+      "tempMin": -45.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Wild",
+      "leatherDef": "TM_AB_Hide_Wild_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Wild": 1,
+        "TM_AB_AetherBone": 48
+      },
+      "biomes": {
+        "IceSheet": 0.04,
+        "SeaIce": 0.04,
+        "Tundra": 0.03,
+        "GlacialPlain": 0.05
+      },
+      "fallbackBiomes": [
+        "Cold"
+      ],
+      "labels": {
+        "en": "frost lindworm",
+        "ru": "ледяной линдворм",
+        "zh": "冰霜林德蠕龙",
+        "ja": "霜リンドヴルム",
+        "pt": "lindworm glacial",
+        "pt-BR": "lindworm glacial",
+        "es": "lindworm glacial",
+        "tr": "buz lindwormu",
+        "uk": "крижаний ліндворм"
+      },
+      "descriptions": {
+        "en": "A long wingless serpent-dragon of the frozen north that burrows through snowdrifts seeking warmth. Its scales are treasured for cold protection.",
+        "ru": "Длинный бескрылый змеедракон севера, прорывающий сугробы в поисках тепла. Его чешуя ценится на вес золота за защиту от холода.",
+        "zh": "潜行于极北雪堆中寻觅温暖的无翼长蛇龙。其鳞片因绝佳抗寒性而价值连城。",
+        "ja": "凍てつく北方の雪原を潜り暖を求める無翼の長竜。防寒性に優れた鱗は黄金並みの値が付く。",
+        "pt": "Longo dragão-serpente sem asas do norte gelado que escava a neve em busca de calor. Suas escamas valem ouro contra o frio.",
+        "pt-BR": "Longo dragão-serpente sem asas do norte gelado que escava a neve em busca de calor. Suas escamas valem ouro contra o frio.",
+        "es": "Largo dragón serpentino del norte helado que excava la nieve buscando calor. Sus escamas son valiosísimas contra el frío.",
+        "tr": "Donmuş kuzeyde sıcaklık arayıp karları yaran kanatsız uzun yılan-ejderha. Soğuk koruması sağlayan pulları çok değerlidir.",
+        "uk": "Довгий безкрилий змієдракон півночі, що пробиває замети в пошуках тепла. Його луска безцінна для захисту від холоду."
+      },
+      "combatPower": 387.0,
+      "ecoSystemWeight": 1.18,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        2.75,
+        4.18,
+        5.5
+      ],
+      "sprites": {
+        "east": "bestiary/AB_FrostWyrm_east.png",
+        "north": "bestiary/AB_FrostWyrm_north.png",
+        "south": "bestiary/AB_FrostWyrm_south.png"
+      }
+    },
+    {
+      "defName": "AB_GraveHyena",
+      "affinity": "Necrotic",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 0.85,
+      "healthScale": 1.06,
+      "moveSpeed": 3.9,
+      "marketValue": 204.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Necrotic",
+      "leatherDef": "TM_AB_Hide_Necrotic_Chitin",
+      "butcherProducts": {
+        "TM_AB_Trophy_Necrotic": 1
+      },
+      "biomes": {
+        "AridShrubland": 0.07,
+        "Desert": 0.06,
+        "Scarlands": 0.08
+      },
+      "fallbackBiomes": [
+        "Arid"
+      ],
+      "labels": {
+        "en": "ghoul hyena",
+        "ru": "могильная гиена",
+        "zh": "食尸鬣狗",
+        "ja": "グールハイエナ",
+        "pt": "hiena carniçal",
+        "pt-BR": "hiena carniçal",
+        "es": "hiena necrófaga",
+        "tr": "mezar sırtlanı",
+        "uk": "могильна гієна"
+      },
+      "descriptions": {
+        "en": "A cowardly yet brazen pack hyena with patchy grey hide and a ragged mane. Scavenges carrion and worries the wounded.",
+        "ru": "Трусливая, но наглая стайная гиена с обнажённой гривой и серыми пятнами. Питается падалью и атакует раненых.",
+        "zh": "斑驳灰皮、鬃毛凌乱的卑劣群居鬣狗。以腐肉为食，专挑伤者下手。",
+        "ja": "灰色の斑とボサボサのたてがみを持つ卑劣な群れのハイエナ。死肉を漁り、負傷者を襲う。",
+        "pt": "Hiena covarde porém audaciosa, de pelo cinzento manchado. Alimenta-se de carniça e persegue os feridos.",
+        "pt-BR": "Hiena covarde porém audaciosa, de pelo cinzento manchado. Alimenta-se de carniça e persegue os feridos.",
+        "es": "Hiena carroñera cobarde pero osada de pelaje grisáceo. Se alimenta de carroña y hostiga a los heridos.",
+        "tr": "Gri benekli, dağınık yeleli korkak ama yüzsüz sürü sırtlanı. Leş yer ve yaralıları rahatsız eder.",
+        "uk": "Боягузлива, але нахабна зграйна гієна з сірими плямами. Живиться падаллю й атакує поранених."
+      },
+      "combatPower": 81.0,
+      "ecoSystemWeight": 0.47,
+      "wildGroupSize": "3~6",
+      "drawSizes": [
+        1.21,
+        1.77,
+        2.33
+      ],
+      "sprites": {
+        "east": "bestiary/AB_GraveHyena_east.png",
+        "north": "bestiary/AB_GraveHyena_north.png",
+        "south": "bestiary/AB_GraveHyena_south.png"
+      }
+    },
+    {
+      "defName": "AB_Griffin",
+      "affinity": "Pure",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Griffin",
+      "bodySize": 1.45,
+      "healthScale": 1.81,
+      "moveSpeed": 3.9,
+      "marketValue": 348.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Pure",
+      "leatherDef": "TM_AB_Hide_Pure",
+      "butcherProducts": {
+        "TM_AB_Trophy_Pure": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "AridShrubland": 0.05,
+        "BorealForest": 0.04,
+        "TemperateForest": 0.03
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Arid"
+      ],
+      "labels": {
+        "en": "skybound griffin",
+        "ru": "небесный грифон",
+        "zh": "穹翼狮鹫",
+        "ja": "天翔グリフォン",
+        "pt": "grifo celeste",
+        "pt-BR": "grifo celeste",
+        "es": "grifo celeste",
+        "tr": "gök grifonu",
+        "uk": "небесний грифон"
+      },
+      "descriptions": {
+        "en": "A mighty predator with a lion's body and an eagle's head that nests on rocky ledges. Guards its territory in small pairs, prized by guilds for sturdy hide and feathers.",
+        "ru": "Могучий хищник с телом льва и головой орла, вьющий гнёзда на уступах. Охраняет территорию стайками по 1–2 особи, ценится гильдиями за прочную кожу и перья.",
+        "zh": "狮身鹰首的强悍掠食者，筑巢于岩崖之上。通常成对守护领地，公会重金收购其坚韧皮革与羽毛。",
+        "ja": "獅子の体と鷲の頭を持つ屈強な捕食者。岩棚に巣を作りつがいで縄張りを守り、頑丈な革と羽根がギルドに珍重される。",
+        "pt": "Predador poderoso com corpo de leão e cabeça de águia que faz ninhos em penhascos. Guarda o território aos pares; guildas valorizam seu couro e penas.",
+        "pt-BR": "Predador poderoso com corpo de leão e cabeça de águia que faz ninhos em penhascos. Guarda o território aos pares; guildas valorizam seu couro e penas.",
+        "es": "Poderoso depredador con cuerpo de león y cabeza de águila que anida en riscos. Defiende su territorio en parejas; los gremios valoran su cuero y plumas.",
+        "tr": "Aslan gövdeli ve kartal başlı, kayalık çıkıntılara yuva yapan güçlü bir yırtıcı. Bölgesini çiftler halinde korur; sağlam postu ve tüyleri loncalar için değerlidir.",
+        "uk": "Могутній хижак із тілом лева й головою орла, що в'є гнізда на скелях. Охороняє територію парами; цінується гільдіями за міцну шкіру та пір'я."
+      },
+      "combatPower": 138.0,
+      "ecoSystemWeight": 0.8,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        1.58,
+        2.3,
+        3.03
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Griffin_east.png",
+        "north": "bestiary/AB_Griffin_north.png",
+        "south": "bestiary/AB_Griffin_south.png"
+      }
+    },
+    {
+      "defName": "AB_Hellhound",
+      "affinity": "Necrotic",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 0.95,
+      "healthScale": 1.19,
+      "moveSpeed": 3.9,
+      "marketValue": 228.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Necrotic",
+      "leatherDef": "TM_AB_Hide_Necrotic_Chitin",
+      "butcherProducts": {
+        "TM_AB_Trophy_Necrotic": 1
+      },
+      "biomes": {
+        "TemperateSwamp": 0.05,
+        "ColdBog": 0.05,
+        "Scarlands": 0.08
+      },
+      "fallbackBiomes": [
+        "Swamp",
+        "Arid"
+      ],
+      "labels": {
+        "en": "necrotic hellhound",
+        "ru": "цербер-гончая",
+        "zh": "死灵地狱犬",
+        "ja": "冥界の猟犬",
+        "pt": "cão infernal necrótico",
+        "pt-BR": "cão infernal necrótico",
+        "es": "sabueso infernal necrótico",
+        "tr": "nekrotik cehennem tazısı",
+        "uk": "цербер-гонча"
+      },
+      "descriptions": {
+        "en": "A vicious necrotic hound with smoldering ribs and burning eyes. Hunts in packs across graveyards and scorched scarlands.",
+        "ru": "Злобный некротический пёс с тлеющими рёбрами и горящими глазами. Охотится стаями по кладбищам и выжженным землям.",
+        "zh": "肋骨燃烧着暗火、双眼赤红的凶恶死灵犬。成群游荡在墓地与焦土裂谷。",
+        "ja": "燻る肋骨と燃える瞳を持つ凶暴な死霊犬。墓地や焦土を群れで徘徊して狩りを行う。",
+        "pt": "Cão necrótico cruel de costelas fumegantes e olhos ardentes. Caça em matilhas por cemitérios e terras queimadas.",
+        "pt-BR": "Cão necrótico cruel de costelas fumegantes e olhos ardentes. Caça em matilhas por cemitérios e terras queimadas.",
+        "es": "Cruel sabueso necrótico de costillas humeantes y ojos ardientes. Caza en manadas por cementerios y tierras calcinadas.",
+        "tr": "Tüten kaburgalı ve yanan gözlü acımasız nekrotik tazı. Mezarlıklar ve yanık topraklarda sürü halinde avlanır.",
+        "uk": "Злісний некротичний пес із тліючими ребрами й палаючими очима. Полює зграями на цвинтарях і випалених землях."
+      },
+      "combatPower": 90.0,
+      "ecoSystemWeight": 0.52,
+      "wildGroupSize": "2~5",
+      "drawSizes": [
+        1.28,
+        1.88,
+        2.47
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Hellhound_east.png",
+        "north": "bestiary/AB_Hellhound_north.png",
+        "south": "bestiary/AB_Hellhound_south.png"
+      }
+    },
+    {
+      "defName": "AB_Hippogriff",
+      "affinity": "Pure",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Hippogriff",
+      "bodySize": 1.2,
+      "healthScale": 1.5,
+      "moveSpeed": 3.9,
+      "marketValue": 288.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Pure",
+      "leatherDef": "TM_AB_Hide_Pure",
+      "butcherProducts": {
+        "TM_AB_Trophy_Pure": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "TemperateForest": 0.06,
+        "AridShrubland": 0.05
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Arid"
+      ],
+      "labels": {
+        "en": "aether hippogriff",
+        "ru": "гиппогриф",
+        "zh": "以太骏鹰",
+        "ja": "エーテルヒッポグリフ",
+        "pt": "hipogrifo etéreo",
+        "pt-BR": "hipogrifo etéreo",
+        "es": "hipogrifo etéreo",
+        "tr": "eter hipogrifi",
+        "uk": "гіпогриф"
+      },
+      "descriptions": {
+        "en": "A gentler kin of the griffin, easier to tame and well suited as a swift caravan mount. Thrives across temperate grasslands.",
+        "ru": "Более миролюбивый родич грифона: легче приручается и подходит в качестве быстрого караванного скакуна. Легко уживается в умеренных лугах.",
+        "zh": "性情比狮鹫更温顺的近亲，更容易驯养，适合作为迅捷的商队坐骑，常见于温带草原。",
+        "ja": "グリフォンより温厚な近縁種。手懐けやすく迅速なキャラバン用の騎獣に適しており、温帯の草原に多く棲む。",
+        "pt": "Parente mais dócil do grifo, mais fácil de domesticar e ideal como montaria veloz de caravanas. Vive bem em pradarias temperadas.",
+        "pt-BR": "Parente mais dócil do grifo, mais fácil de domesticar e ideal como montaria veloz de caravanas. Vive bem em pradarias temperadas.",
+        "es": "Pariente más dócil del grifo, fácil de domesticar y excelente montura veloz para caravanas. Prospera en praderas templadas.",
+        "tr": "Grifonun daha uysal akrabası; kolay evcilleştirilir ve hızlı kervan bineği olarak uygundur. Ilıman çayırlarda rahat yaşar.",
+        "uk": "Більш лагідний родич грифона: легше приручається й підходить як швидкий караванний скакун на помірних луках."
+      },
+      "combatPower": 114.0,
+      "ecoSystemWeight": 0.66,
+      "wildGroupSize": "2~3",
+      "drawSizes": [
+        1.35,
+        1.98,
+        2.6
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Hippogriff_east.png",
+        "north": "bestiary/AB_Hippogriff_north.png",
+        "south": "bestiary/AB_Hippogriff_south.png"
+      }
+    },
+    {
+      "defName": "AB_Hydra",
+      "affinity": "Wild",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Hydra",
+      "bodySize": 2.25,
+      "healthScale": 4.05,
+      "moveSpeed": 3.3,
+      "marketValue": 1395.0,
+      "wildness": 0.88,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Wild",
+      "leatherDef": "TM_AB_Hide_Wild_Scales",
+      "butcherProducts": {
+        "TM_AB_HydraBlood": 3,
+        "TM_AB_AetherBone": 48
+      },
+      "biomes": {
+        "TropicalSwamp": 0.03,
+        "TemperateSwamp": 0.03,
+        "ColdBog": 0.02
+      },
+      "fallbackBiomes": [
+        "Swamp"
+      ],
+      "labels": {
+        "en": "aether hydra",
+        "ru": "болотная гидра",
+        "zh": "以太九头蛇",
+        "ja": "エーテルヒュドラ",
+        "pt": "hidra etérea",
+        "pt-BR": "hidra etérea",
+        "es": "hidra etérea",
+        "tr": "eter hidrası",
+        "uk": "болотяна гідра"
+      },
+      "descriptions": {
+        "en": "A three-headed swamp horror with staggering regeneration. Alchemists and guilds pay dearly for vials of its potent blood.",
+        "ru": "Трёхглавый болотный монстр с невероятной скоростью регенерации. Кровь гидры чрезвычайно востребована алхимиками и гильдиями.",
+        "zh": "拥有惊人再生能力的三头沼泽巨兽。炼金术士与公会愿为它的鲜血支付高价。",
+        "ja": "驚異的な再生力を持つ三つ首の沼の怪獣。その血は錬金術師やギルドが高値で買い求める。",
+        "pt": "Horror pantanoso de três cabeças com regeneração espantosa. Alquimistas e guildas pagam caro por frascos de seu sangue.",
+        "pt-BR": "Horror pantanoso de três cabeças com regeneração espantosa. Alquimistas e guildas pagam caro por frascos de seu sangue.",
+        "es": "Horror pantanoso de tres cabezas con asombrosa regeneración. Alquimistas y gremios pagan fortunas por su sangre.",
+        "tr": "Şaşırtıcı yenilenme gücüne sahip üç başlı bataklık dehşeti. Simyacılar ve loncalar kanı için yüksek bedel öder.",
+        "uk": "Триголове болотне чудовисько з неймовірною регенерацією. Кров гідри високо цінується алхіміками й гільдіями."
+      },
+      "combatPower": 405.0,
+      "ecoSystemWeight": 1.24,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        2.29,
+        3.34,
+        4.4
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Hydra_east.png",
+        "north": "bestiary/AB_Hydra_north.png",
+        "south": "bestiary/AB_Hydra_south.png"
+      }
+    },
+    {
+      "defName": "AB_Jackalope",
+      "affinity": "Anima",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 0.3,
+      "healthScale": 0.55,
+      "moveSpeed": 4.8,
+      "marketValue": 95.0,
+      "wildness": 0.55,
+      "tempMin": -45.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Anima",
+      "leatherDef": "TM_AB_Hide_Anima",
+      "butcherProducts": {
+        "TM_AB_Trophy_Anima": 1
+      },
+      "biomes": {
+        "AridShrubland": 0.18,
+        "TemperateForest": 0.14,
+        "Tundra": 0.08
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Temperate",
+        "Arid"
+      ],
+      "labels": {
+        "en": "aether jackalope",
+        "ru": "рогатый кролик",
+        "zh": "以太角兔",
+        "ja": "角ウサギ",
+        "pt": "lebre-cornuda etérea",
+        "pt-BR": "lebre-cornuda etérea",
+        "es": "leprílope etéreo",
+        "tr": "eter boynuzlu tavşanı",
+        "uk": "рогатий кролик"
+      },
+      "descriptions": {
+        "en": "A nimble long-eared rabbit crowned with miniature antlers. Breeds quickly, tames easily as livestock, and yields soft fur.",
+        "ru": "Юркий длинноухий кролик с миниатюрными оленьими рожками. Быстро плодится, легко приручается как фермерское животное и даёт хороший мех.",
+        "zh": "顶着迷你鹿角的敏捷长耳兔。繁殖迅速，容易驯养为家畜，出产柔软毛皮。",
+        "ja": "小さな鹿の角を戴く素早い長耳ウサギ。繁殖が早く家畜として手懐けやすく、柔らかな毛皮をもたらす。",
+        "pt": "Coelho ágil de orelhas longas coroado com pequenas galhadas. Reproduz-se rápido, domestica-se fácil e rende pelo macio.",
+        "pt-BR": "Coelho ágil de orelhas longas coroado com pequenas galhadas. Reproduz-se rápido, domestica-se fácil e rende pelo macio.",
+        "es": "Ágil conejo de largas orejas coronado con pequeñas astas. Se reproduce rápido, se domestica fácil y produce suave pelaje.",
+        "tr": "Minyatür geyik boynuzlu çevik uzun kulaklı tavşan. Hızlı ürer, çiftlik hayvanı olarak kolay evcilleştirilir ve yumuşak kürk verir.",
+        "uk": "Жвавий довговухий кролик із мініатюрними оленячими ріжками. Швидко розмножується, легко приручається та дає м'яке хутро."
+      },
+      "combatPower": 35.0,
+      "ecoSystemWeight": 0.25,
+      "wildGroupSize": "4~8",
+      "drawSizes": [
+        0.85,
+        1.08,
+        1.42
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Jackalope_east.png",
+        "north": "bestiary/AB_Jackalope_north.png",
+        "south": "bestiary/AB_Jackalope_south.png"
+      }
+    },
+    {
+      "defName": "AB_Kirin",
+      "affinity": "Pure",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.3,
+      "healthScale": 1.62,
+      "moveSpeed": 3.9,
+      "marketValue": 312.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Pure",
+      "leatherDef": "TM_AB_Hide_Pure",
+      "butcherProducts": {
+        "TM_AB_Trophy_Pure": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "TemperateForest": 0.02,
+        "TropicalRainforest": 0.02,
+        "Glowforest": 0.05
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Tropical"
+      ],
+      "labels": {
+        "en": "qilin / kirin",
+        "ru": "эфирный цилинь",
+        "zh": "以太麒麟",
+        "ja": "エーテル麒麟",
+        "pt": "qilin etéreo",
+        "pt-BR": "qilin etéreo",
+        "es": "qilin etéreo",
+        "tr": "eter kirini",
+        "uk": "ефірний цилінь"
+      },
+      "descriptions": {
+        "en": "A noble creature bearing stag antlers and carp scales. Its presence heralds pure Aether nearby; its hooves leave barely a trace on the earth.",
+        "ru": "Благородное создание с оленьими рогами и чешуёй карпа. Его появление сулит чистый эфир рядом; копыта почти не оставляют следов на земле.",
+        "zh": "生有鹿角与鲤鳞的高贵瑞兽。所到之处以太澄澈，蹄步踏地几乎不留痕迹。",
+        "ja": "鹿の角と鯉の鱗を持つ高貴な霊獣。その出現は純粋エーテルの兆しであり、蹄は大地にほとんど跡を残さない。",
+        "pt": "Criatura nobre com galhadas de cervo e escamas de carpa. Sua presença anuncia Éter Puro por perto; seus cascos quase não deixam rastros.",
+        "pt-BR": "Criatura nobre com galhadas de cervo e escamas de carpa. Sua presença anuncia Éter Puro por perto; seus cascos quase não deixam rastros.",
+        "es": "Noble criatura con astas de ciervo y escamas de carpa. Su presencia anuncia Éter Puro cercano; apenas deja huellas al caminar.",
+        "tr": "Geyik boynuzlu ve sazan pullu asil yaratık. Varlığı yakındaki Saf Eter'i müjdeler; toynakları toprakta neredeyse hiç iz bırakmaz.",
+        "uk": "Шляхетне створіння з оленячими рогами та лускою коропа. Його поява віщує чистий ефір поруч; копита майже не лишають слідів."
+      },
+      "combatPower": 124.0,
+      "ecoSystemWeight": 0.72,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        1.38,
+        2.01,
+        2.65
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Kirin_east.png",
+        "north": "bestiary/AB_Kirin_north.png",
+        "south": "bestiary/AB_Kirin_south.png"
+      }
+    },
+    {
+      "defName": "AB_LeshyStag",
+      "affinity": "Anima",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.35,
+      "healthScale": 1.69,
+      "moveSpeed": 3.9,
+      "marketValue": 324.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Anima",
+      "leatherDef": "TM_AB_Hide_Anima",
+      "butcherProducts": {
+        "TM_AB_Trophy_Anima": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "TemperateForest": 0.09,
+        "BorealForest": 0.08,
+        "Glowforest": 0.1
+      },
+      "fallbackBiomes": [
+        "Temperate"
+      ],
+      "labels": {
+        "en": "anima leshy-stag",
+        "ru": "олень лешего",
+        "zh": "林灵鹿",
+        "ja": "森霊の牡鹿",
+        "pt": "cervo leshy de ânima",
+        "pt-BR": "cervo leshy de ânima",
+        "es": "ciervo leshy de ánima",
+        "tr": "anima leşi geyiği",
+        "uk": "олень лісовика"
+      },
+      "descriptions": {
+        "en": "A stately forest stag whose antlers sprout green shoots and tiny glowing mushrooms. Its presence subtly encourages nearby plants to grow.",
+        "ru": "Статный лесной олень, на чьих рогах растут зелёные побеги и мелкие светящиеся грибы. Своим присутствием ускоряет рост растений рядом.",
+        "zh": "鹿角上生长着嫩枝与发光小蘑菇的森灵巨鹿。它的存在会悄然促进周围植物生长。",
+        "ja": "角から緑の若枝や光る小茸を生やした森の牡鹿。その存在は周囲の植物の成長をわずかに早める。",
+        "pt": "Cervo majestoso cujas galhadas brotam ramos verdes e pequenos cogumelos brilhantes. Sua presença estimula sutilmente o crescimento vegetal.",
+        "pt-BR": "Cervo majestoso cujas galhadas brotam ramos verdes e pequenos cogumelos brilhantes. Sua presença estimula sutilmente o crescimento vegetal.",
+        "es": "Majestuoso ciervo del bosque en cuyas astas brotan ramas verdes y hongos luminosos. Su presencia acelera sutilmente el crecimiento vegetal.",
+        "tr": "Boynuzlarından yeşil filizler ve ışıldayan küçük mantarlar çıkan görkemli orman geyiği. Çevresindeki bitkilerin büyümesini hafifçe hızlandırır.",
+        "uk": "Статний лісовий олень, на чиїх рогах ростуть зелені пагони та дрібні сяючі гриби. Своєю присутністю прискорює ріст рослин поруч."
+      },
+      "combatPower": 128.0,
+      "ecoSystemWeight": 0.74,
+      "wildGroupSize": "2~5",
+      "drawSizes": [
+        1.36,
+        1.98,
+        2.61
+      ],
+      "sprites": {
+        "east": "bestiary/AB_LeshyStag_east.png",
+        "north": "bestiary/AB_LeshyStag_north.png",
+        "south": "bestiary/AB_LeshyStag_south.png"
+      }
+    },
+    {
+      "defName": "AB_MandrakeHound",
+      "affinity": "Anima",
+      "reproduction": "SporeBloom",
+      "eggDefName": "",
+      "bodySize": 0.65,
+      "healthScale": 0.81,
+      "moveSpeed": 4.8,
+      "marketValue": 156.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Anima",
+      "leatherDef": "TM_AB_Hide_Anima",
+      "butcherProducts": {
+        "TM_AB_Trophy_Anima": 1
+      },
+      "biomes": {
+        "TemperateSwamp": 0.07,
+        "ColdBog": 0.06,
+        "TropicalRainforest": 0.08
+      },
+      "fallbackBiomes": [
+        "Swamp",
+        "Tropical"
+      ],
+      "labels": {
+        "en": "mandragora hound",
+        "ru": "корень-гончая",
+        "zh": "曼德拉猎犬",
+        "ja": "マンドラゴラハウンド",
+        "pt": "cão-mandrágora",
+        "pt-BR": "cão-mandrágora",
+        "es": "sabueso mandrágora",
+        "tr": "adamotu tazısı",
+        "uk": "корінь-гонча"
+      },
+      "descriptions": {
+        "en": "A canine construct woven from living roots, leaves, and yellow buds. Runs in packs and drops a spore pod and prized root on death.",
+        "ru": "Собакоподобный конструкт из живых корней, листьев и жёлтых бутонов. Бегает стаей, а после смерти роняет семенной стручок и ценный корень.",
+        "zh": "由活体根须、叶片与黄花蕾编织而成的犬形造物。成群活动，死亡后掉落孢荚与珍贵根茎。",
+        "ja": "生きた根や葉、黄色い蕾から編まれた犬型の造物。群れで走り、倒れると胞子さやと貴重な根を落とす。",
+        "pt": "Construto canino tecido de raízes vivas, folhas e botões amarelos. Corre em matilha e derruba uma vagem de esporos ao morrer.",
+        "pt-BR": "Construto canino tecido de raízes vivas, folhas e botões amarelos. Corre em matilha e derruba uma vagem de esporos ao morrer.",
+        "es": "Constructo canino tejido de raíces vivas, hojas y brotes amarillos. Corre en manada y deja caer una vaina de esporas al morir.",
+        "tr": "Canlı kökler, yapraklar ve sarı tomurcuklardan örülmüş köpek benzeri varlık. Sürü halinde koşar, ölünce spor kapsülü düşürür.",
+        "uk": "Собакоподібна істота з живого коріння, листя та жовтих пуп'янків. Бігає зграєю, а після смерті кидає споровий стручок."
+      },
+      "combatPower": 62.0,
+      "ecoSystemWeight": 0.36,
+      "wildGroupSize": "2~4",
+      "drawSizes": [
+        1.1,
+        1.61,
+        2.12
+      ],
+      "sprites": {
+        "east": "bestiary/AB_MandrakeHound_east.png",
+        "north": "bestiary/AB_MandrakeHound_north.png",
+        "south": "bestiary/AB_MandrakeHound_south.png"
+      }
+    },
+    {
+      "defName": "AB_Manticore",
+      "affinity": "Wild",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.55,
+      "healthScale": 1.94,
+      "moveSpeed": 3.3,
+      "marketValue": 372.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Wild",
+      "leatherDef": "TM_AB_Hide_Wild_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Wild": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "Desert": 0.03,
+        "ExtremeDesert": 0.03,
+        "TropicalRainforest": 0.02
+      },
+      "fallbackBiomes": [
+        "Arid",
+        "Tropical"
+      ],
+      "labels": {
+        "en": "wild manticore",
+        "ru": "мантикора",
+        "zh": "狂野蝎狮",
+        "ja": "荒野マンティコア",
+        "pt": "mantícora selvagem",
+        "pt-BR": "mantícora selvagem",
+        "es": "mantícora salvaje",
+        "tr": "vahşi mantikor",
+        "uk": "мантикора"
+      },
+      "descriptions": {
+        "en": "A winged tawny lion with a scorpion tail that flings barbed venomous quills. One of the deadliest ambush predators of the desert.",
+        "ru": "Крылатый рыжий лев со скорпионьим хвостом, метающим ядовитые иглы. Один из самых коварных хищников пустынь.",
+        "zh": "长着蝎尾、能射出带毒倒刺的长翼金狮。沙漠中最狡诈致命的伏击掠食者之一。",
+        "ja": "毒針を放つサソリの尾を持った有翼の獅子。砂漠で最も狡猾で危険な待ち伏せ型捕食者の一つ。",
+        "pt": "Leão alado fulvo com cauda de escorpião que lança espinhos venenosos. Um dos emboscadores mais letais do deserto.",
+        "pt-BR": "Leão alado fulvo com cauda de escorpião que lança espinhos venenosos. Um dos emboscadores mais letais do deserto.",
+        "es": "León alado leonado con cola de escorpión que arroja púas venenosas. Uno de los emboscadores más mortales del desierto.",
+        "tr": "Zehirli dikenler fırlatan akrep kuyruklu kanatlı aslan. Çölün en ölümcül pusu yırtıcılarından biridir.",
+        "uk": "Крилатий рудий лев зі скорпіонячим хвостом, що метає отруйні голки. Один із найпідступніших хижаків пустель."
+      },
+      "combatPower": 147.0,
+      "ecoSystemWeight": 0.85,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        1.52,
+        2.22,
+        2.92
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Manticore_east.png",
+        "north": "bestiary/AB_Manticore_north.png",
+        "south": "bestiary/AB_Manticore_south.png"
+      }
+    },
+    {
+      "defName": "AB_MimicCrab",
+      "affinity": "Void",
+      "reproduction": "BuddingFission",
+      "eggDefName": "",
+      "bodySize": 0.9,
+      "healthScale": 1.12,
+      "moveSpeed": 3.9,
+      "marketValue": 216.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Void",
+      "leatherDef": "TM_AB_Hide_Void_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Void": 1
+      },
+      "biomes": {
+        "TemperateForest": 0.03,
+        "TropicalRainforest": 0.03,
+        "Underground": 0.08
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Tropical",
+        "Underground"
+      ],
+      "labels": {
+        "en": "rift mimic",
+        "ru": "рунный мимик",
+        "zh": "裂隙拟态怪",
+        "ja": "裂け目のミミック",
+        "pt": "mímico da fenda",
+        "pt-BR": "mímico da fenda",
+        "es": "mímico de la grieta",
+        "tr": "yarık taklitçisi",
+        "uk": "рунний мімік"
+      },
+      "descriptions": {
+        "en": "An ambush shapeshifter resembling an old crate or chest etched with Void runes. Lunges suddenly when prey draws near.",
+        "ru": "Хищный зверь-оборотень, притворяющийся ящиком или старым сундуком с пустотными рунами. Резко бросается при приближении.",
+        "zh": "伪装成刻有虚空符文的旧木箱或宝箱的伏击拟态怪。猎物靠近时骤然突袭。",
+        "ja": "虚空ルーンが刻まれた古い箱に擬態する奇襲捕食者。獲物が近づいた瞬間に飛びかかる。",
+        "pt": "Metamorfo de emboscada que imita uma velha arca marcada com runas do Vazio. Avança de súbito quando a presa se aproxima.",
+        "pt-BR": "Metamorfo de emboscada que imita uma velha arca marcada com runas do Vazio. Avança de súbito quando a presa se aproxima.",
+        "es": "Cambiaformas emboscador que imita un viejo cofre con runas del Vacío. Se abalanza de golpe al acercarse una presa.",
+        "tr": "Hiçlik rünleriyle kazılı eski bir sandığı taklit eden pusu şekil değiştiricisi. Av yaklaşınca aniden fırlar.",
+        "uk": "Хижий перевертень, що прикидається старою скринею з рунами Порожнечі. Різко кидається на здобич."
+      },
+      "combatPower": 86.0,
+      "ecoSystemWeight": 0.5,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        1.08,
+        1.58,
+        2.08
+      ],
+      "sprites": {
+        "east": "bestiary/AB_MimicCrab_east.png",
+        "north": "bestiary/AB_MimicCrab_north.png",
+        "south": "bestiary/AB_MimicCrab_south.png"
+      }
+    },
+    {
+      "defName": "AB_MireKelpie",
+      "affinity": "Necrotic",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.3,
+      "healthScale": 1.62,
+      "moveSpeed": 3.9,
+      "marketValue": 312.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Necrotic",
+      "leatherDef": "TM_AB_Hide_Necrotic_Chitin",
+      "butcherProducts": {
+        "TM_AB_Trophy_Necrotic": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "TemperateSwamp": 0.05,
+        "TropicalSwamp": 0.04,
+        "ColdBog": 0.06
+      },
+      "fallbackBiomes": [
+        "Swamp"
+      ],
+      "labels": {
+        "en": "drowned kelpie",
+        "ru": "болотный келпи",
+        "zh": "溺水凯尔派",
+        "ja": "沼のケルピー",
+        "pt": "kelpie afogado",
+        "pt-BR": "kelpie afogado",
+        "es": "kelpie ahogado",
+        "tr": "boğulmuş kelpie",
+        "uk": "болотний келпі"
+      },
+      "descriptions": {
+        "en": "A gaunt marsh horse draped in black weed-like hair. Hard to spot through fog, dragging careless travelers beneath the mire.",
+        "ru": "Тощая болотная лошадь с гривой из чёрных водорослей. Малозаметна в тумане и затягивает жертв в трясину.",
+        "zh": "鬃毛如黑色水草般的瘦削沼马。在雾中难以察觉，将大意的旅人拖入泥潭。",
+        "ja": "黒い水草のようなたてがみを持つ痩せた沼馬。霧の中で見分けにくく、旅人を泥沼へ引きずり込む。",
+        "pt": "Cavalo pantanoso magro com crina de algas negras. Difícil de ver na neblina, arrasta viajantes descuidados ao lodo.",
+        "pt-BR": "Cavalo pantanoso magro com crina de algas negras. Difícil de ver na neblina, arrasta viajantes descuidados ao lodo.",
+        "es": "Flaco caballo pantanoso cubierto de crines como algas negras. Difícil de ver entre la niebla, arrastra incautos al lodazal.",
+        "tr": "Siyah yosun gibi yeleli zayıf bataklık atı. Siste fark edilmesi zordur; dikkatsiz yolcuları balçığa çeker.",
+        "uk": "Худа болотна конячка з гривою з чорних водоростей. Непомітна в тумані й затягує жертв у трясовину."
+      },
+      "combatPower": 124.0,
+      "ecoSystemWeight": 0.72,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        1.42,
+        2.08,
+        2.74
+      ],
+      "sprites": {
+        "east": "bestiary/AB_MireKelpie_east.png",
+        "north": "bestiary/AB_MireKelpie_north.png",
+        "south": "bestiary/AB_MireKelpie_south.png"
+      }
+    },
+    {
+      "defName": "AB_MoonHare",
+      "affinity": "Anima",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 0.35,
+      "healthScale": 0.55,
+      "moveSpeed": 4.8,
+      "marketValue": 95.0,
+      "wildness": 0.55,
+      "tempMin": -45.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Anima",
+      "leatherDef": "TM_AB_Hide_Anima",
+      "butcherProducts": {
+        "TM_AB_Trophy_Anima": 1
+      },
+      "biomes": {
+        "TemperateForest": 0.06,
+        "BorealForest": 0.05,
+        "Tundra": 0.05
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Temperate"
+      ],
+      "labels": {
+        "en": "jade moon-hare",
+        "ru": "лунный заяц",
+        "zh": "玉兔",
+        "ja": "翡翠の月兎",
+        "pt": "lebre lunar de jade",
+        "pt-BR": "lebre lunar de jade",
+        "es": "liebre lunar de jade",
+        "tr": "yeşim ay tavşanı",
+        "uk": "місячний заєць"
+      },
+      "descriptions": {
+        "en": "A graceful translucent hare with jade eyes. Beneath the full moon it gathers drops of Aetheric dew valued by alchemists.",
+        "ru": "Изящный полусветящийся заяц с нефритовыми глазами. В полнолуние выделяет капли эфирной росы, полезной в алхимии.",
+        "zh": "拥有碧玉双眸的半透明优雅玉兔。满月之夜会凝结可用于炼金的以太晨露。",
+        "ja": "翡翠の瞳を持つ半透明の優美な月兎。満月の夜に錬金術で有用なエーテルの露を宿す。",
+        "pt": "Lebre translúcida graciosa de olhos de jade. Sob a lua cheia secreta gotas de orvalho etéreo precioso para a alquimia.",
+        "pt-BR": "Lebre translúcida graciosa de olhos de jade. Sob a lua cheia secreta gotas de orvalho etéreo precioso para a alquimia.",
+        "es": "Elegante liebre translúcida de ojos de jade. Bajo la luna llena destila gotas de rocío etéreo valiosas para la alquimia.",
+        "tr": "Yeşim gözlü, yarı saydam zarif tavşan. Dolunayda simya için değerli eter çiyi damlaları biriktirir.",
+        "uk": "Витончений напівсяючий заєць із нефритовими очима. У повню виділяє краплі ефірної роси, цінної в алхімії."
+      },
+      "combatPower": 35.0,
+      "ecoSystemWeight": 0.25,
+      "wildGroupSize": "3~5",
+      "drawSizes": [
+        0.85,
+        1.14,
+        1.5
+      ],
+      "sprites": {
+        "east": "bestiary/AB_MoonHare_east.png",
+        "north": "bestiary/AB_MoonHare_north.png",
+        "south": "bestiary/AB_MoonHare_south.png"
+      }
+    },
+    {
+      "defName": "AB_NullSerpent",
+      "affinity": "Void",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_NullSerpent",
+      "bodySize": 2.2,
+      "healthScale": 3.96,
+      "moveSpeed": 3.3,
+      "marketValue": 1364.0,
+      "wildness": 0.88,
+      "tempMin": -45.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Void",
+      "leatherDef": "TM_AB_Hide_Void_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Void": 1,
+        "TM_AB_AetherBone": 48
+      },
+      "biomes": {
+        "Desert": 0.02,
+        "ExtremeDesert": 0.03,
+        "IceSheet": 0.03,
+        "SeaIce": 0.04
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Arid"
+      ],
+      "labels": {
+        "en": "null serpent",
+        "ru": "змей безмолвия",
+        "zh": "虚无巨蛇",
+        "ja": "無音の蛇",
+        "pt": "serpente do nulo",
+        "pt-BR": "serpente do nulo",
+        "es": "serpiente nula",
+        "tr": "hiçlik yılanı",
+        "uk": "змій безмов'я"
+      },
+      "descriptions": {
+        "en": "A colossal serpent clad in black star-flecked scales. Absorbs ambient Aether in its wake, leaving eerie silence behind.",
+        "ru": "Колоссальный змей из чёрной чешуи с белыми пятнами, похожими на звёзды. Поглощает окружающий эфир и приносит звенящую тишину.",
+        "zh": "覆满星斑黑鳞的巨型虚空蛇。沿途吞噬周围以太，只留下令人窒息的死寂。",
+        "ja": "星のような白斑を持つ漆黒の鱗の大蛇。周囲のエーテルを吸収し、不気味な静寂を残す。",
+        "pt": "Serpente colossal de escamas negras salpicadas de estrelas. Absorve o éter local, deixando um silêncio perturbador.",
+        "pt-BR": "Serpente colossal de escamas negras salpicadas de estrelas. Absorve o éter local, deixando um silêncio perturbador.",
+        "es": "Serpiente colosal de escamas negras salpicadas de estrellas. Absorbe el éter cercano dejando un silencio inquietante.",
+        "tr": "Yıldız benekli siyah pullarla kaplı devasa yılan. Çevresindeki eteri emerek ürkütücü bir sessizlik bırakır.",
+        "uk": "Колосальний змій із чорної луски з білими зірками. Поглинає навколишній ефір і приносить дзвінку тишу."
+      },
+      "combatPower": 396.0,
+      "ecoSystemWeight": 1.21,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        1.72,
+        2.51,
+        3.3
+      ],
+      "sprites": {
+        "east": "bestiary/AB_NullSerpent_east.png",
+        "north": "bestiary/AB_NullSerpent_north.png",
+        "south": "bestiary/AB_NullSerpent_south.png"
+      }
+    },
+    {
+      "defName": "AB_Pegasus",
+      "affinity": "Pure",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.25,
+      "healthScale": 1.56,
+      "moveSpeed": 3.9,
+      "marketValue": 300.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Pure",
+      "leatherDef": "TM_AB_Hide_Pure",
+      "butcherProducts": {
+        "TM_AB_Trophy_Pure": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "TemperateForest": 0.08,
+        "AridShrubland": 0.06,
+        "Grasslands": 0.09
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Arid"
+      ],
+      "labels": {
+        "en": "aether pegasus",
+        "ru": "эфирный пегас",
+        "zh": "以太天马",
+        "ja": "エーテルペガサス",
+        "pt": "pégaso etéreo",
+        "pt-BR": "pégaso etéreo",
+        "es": "pegaso etéreo",
+        "tr": "eter pegasusu",
+        "uk": "ефірний пегас"
+      },
+      "descriptions": {
+        "en": "A winged steed born in streams of Pure Aether. Prefers open meadows and rarely attacks first, soaring to strike with its hooves when defending its herd.",
+        "ru": "Крылатый жеребец, рождённый в потоках чистого эфира. Предпочитает открытые поля и редко нападает первым, но при защите стада взмывает и атакует копытами.",
+        "zh": "诞生于纯净以太之流的有翼骏马。喜爱开阔草地，极少主动攻击，但守护马群时会腾空以蹄击敌。",
+        "ja": "純粋エーテルの流れから生まれた有翼の駿馬。開けた草原を好み滅多に先制しないが、群れを守る際は宙を舞い蹄で打ち据える。",
+        "pt": "Um corcel alado nascido em correntes de Éter Puro. Prefere prados abertos e raramente ataca primeiro, mas ergue-se para golpear com os cascos ao defender o rebanho.",
+        "pt-BR": "Um corcel alado nascido em correntes de Éter Puro. Prefere prados abertos e raramente ataca primeiro, mas ergue-se para golpear com os cascos ao defender o rebanho.",
+        "es": "Corcel alado nacido en corrientes de Éter Puro. Prefiere praderas abiertas y rara vez ataca primero, pero se alza para golpear con sus cascos al defender la manada.",
+        "tr": "Saf Eter akımlarında doğmuş kanatlı bir küheylan. Açık çayırları tercih eder, nadiren ilk saldıran olur ama sürüsünü savunurken yükselip toynaklarıyla vurur.",
+        "uk": "Крилатий жеребець, народжений у потоках чистого ефіру. Віддає перевагу відкритим полям і рідко нападає першим, але захищаючи табун б'є копитами."
+      },
+      "combatPower": 119.0,
+      "ecoSystemWeight": 0.69,
+      "wildGroupSize": "2~4",
+      "drawSizes": [
+        1.39,
+        2.04,
+        2.68
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Pegasus_east.png",
+        "north": "bestiary/AB_Pegasus_north.png",
+        "south": "bestiary/AB_Pegasus_south.png"
+      }
+    },
+    {
+      "defName": "AB_Phoenix",
+      "affinity": "Anima",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Phoenix",
+      "bodySize": 1.2,
+      "healthScale": 1.5,
+      "moveSpeed": 3.9,
+      "marketValue": 288.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Anima",
+      "leatherDef": "TM_AB_Hide_Anima",
+      "butcherProducts": {
+        "TM_AB_PhoenixAsh": 2,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "Desert": 0.02,
+        "AridShrubland": 0.02,
+        "LavaField": 0.05
+      },
+      "fallbackBiomes": [
+        "Arid"
+      ],
+      "labels": {
+        "en": "anima phoenix",
+        "ru": "феникс",
+        "zh": "生机凤凰",
+        "ja": "アニマフェニックス",
+        "pt": "fênix de ânima",
+        "pt-BR": "fênix de ânima",
+        "es": "fénix de ánima",
+        "tr": "anima ankası",
+        "uk": "фенікс"
+      },
+      "descriptions": {
+        "en": "A sacred bird of living flame. Upon death it leaves behind a warm ash egg (with a long rebirth cooldown) and is prized by healers for its down.",
+        "ru": "Священная огненно-жизненная птица. После гибели оставляет тёплое яйцо из пепла (с длительным восстановлением) и ценится лекарями за целебный пух.",
+        "zh": "蕴含生机之火的神圣灵鸟。死亡后会留下一枚温暖的灰烬蛋（重生冷却较长），羽绒深受医者珍视。",
+        "ja": "生きた炎を宿す聖なる鳥。倒れると温かい灰の卵を残し（再生には長い冷却が必要）、柔毛は治療師に珍重される。",
+        "pt": "Ave sagrada de chama viva. Ao morrer deixa um ovo quente de cinzas (com longo intervalo de renascimento) e sua penugem é valiosa para curandeiros.",
+        "pt-BR": "Ave sagrada de chama viva. Ao morrer deixa um ovo quente de cinzas (com longo intervalo de renascimento) e sua penugem é valiosa para curandeiros.",
+        "es": "Ave sagrada de llama vital. Al morir deja un huevo cálido de ceniza (con largo enfriamiento) y los sanadores valoran su plumón.",
+        "tr": "Canlı alevin kutsal kuşu. Öldüğünde sıcak bir kül yumurtası bırakır (uzun yeniden doğuş süresiyle) ve yumuşak tüyleri şifacılarca değerlidir.",
+        "uk": "Священний вогняно-життєвий птах. Після загибелі лишає тепле попелясте яйце (з довгим відновленням) і цінується цілителями за пух."
+      },
+      "combatPower": 114.0,
+      "ecoSystemWeight": 0.66,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        1.32,
+        1.93,
+        2.54
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Phoenix_east.png",
+        "north": "bestiary/AB_Phoenix_north.png",
+        "south": "bestiary/AB_Phoenix_south.png"
+      }
+    },
+    {
+      "defName": "AB_PlagueRaven",
+      "affinity": "Necrotic",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_PlagueRaven",
+      "bodySize": 0.35,
+      "healthScale": 0.55,
+      "moveSpeed": 4.8,
+      "marketValue": 95.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Necrotic",
+      "leatherDef": "TM_AB_Hide_Necrotic_Chitin",
+      "butcherProducts": {
+        "TM_AB_Trophy_Necrotic": 1
+      },
+      "biomes": {
+        "TemperateSwamp": 0.1,
+        "ColdBog": 0.09,
+        "BorealForest": 0.06
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Swamp"
+      ],
+      "labels": {
+        "en": "plague raven",
+        "ru": "чумной ворон",
+        "zh": "瘟疫渡鸦",
+        "ja": "疫病ガラス",
+        "pt": "corvo da peste",
+        "pt-BR": "corvo da peste",
+        "es": "cuervo de la peste",
+        "tr": "veba kuzgunu",
+        "uk": "чумний ворон"
+      },
+      "descriptions": {
+        "en": "A large raven with a pale bone beak and faint greenish mist drifting off its plumage. Flocks descend swiftly on battlefields.",
+        "ru": "Крупный ворон с бледным костяным клювом и зеленоватым туманом вокруг перьев. Стаи слетаются к полям сражений.",
+        "zh": "长着惨白骨喙、羽翼萦绕淡绿雾气的大渡鸦。常成群降临新近战场。",
+        "ja": "青白い骨の嘴と緑がかった霧を纏う大ガラス。戦場の跡へいち早く群れで舞い降りる。",
+        "pt": "Corvo grande de bico ósseo pálido e névoa esverdeada nas penas. Bandos descem depressa sobre campos de batalha.",
+        "pt-BR": "Corvo grande de bico ósseo pálido e névoa esverdeada nas penas. Bandos descem depressa sobre campos de batalha.",
+        "es": "Gran cuervo de pico óseo pálido y bruma verdosa entre las plumas. Bandadas enteras descienden sobre campos de batalla.",
+        "tr": "Soluk kemik gagalı, tüylerinden yeşilimsi sis tüten büyük kuzgun. Sürüleri savaş alanlarına hızla iner.",
+        "uk": "Великий ворон із блідим кістяним дзьобом і зеленкуватим туманом довкола пір'я. Зграї злітаються на поля битв."
+      },
+      "combatPower": 35.0,
+      "ecoSystemWeight": 0.25,
+      "wildGroupSize": "4~8",
+      "drawSizes": [
+        0.85,
+        1.24,
+        1.63
+      ],
+      "sprites": {
+        "east": "bestiary/AB_PlagueRaven_east.png",
+        "north": "bestiary/AB_PlagueRaven_north.png",
+        "south": "bestiary/AB_PlagueRaven_south.png"
+      }
+    },
+    {
+      "defName": "AB_RiftMantis",
+      "affinity": "Void",
+      "reproduction": "CorpseParasite",
+      "eggDefName": "",
+      "bodySize": 0.95,
+      "healthScale": 1.19,
+      "moveSpeed": 3.9,
+      "marketValue": 228.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Void",
+      "leatherDef": "TM_AB_Hide_Void_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Void": 1
+      },
+      "biomes": {
+        "AridShrubland": 0.05,
+        "Desert": 0.04,
+        "TropicalRainforest": 0.04
+      },
+      "fallbackBiomes": [
+        "Arid",
+        "Tropical"
+      ],
+      "labels": {
+        "en": "phase mantis",
+        "ru": "пустотный богомол",
+        "zh": "相位螳螂",
+        "ja": "位相カマキリ",
+        "pt": "louva-a-deus dimensional",
+        "pt-BR": "louva-a-deus dimensional",
+        "es": "mantis de fase",
+        "tr": "faz peygamberdevesi",
+        "uk": "порожнечий богомол"
+      },
+      "descriptions": {
+        "en": "A tall predatory mantis wielding shimmering scythe-blades. Dashes briefly between strikes, slicing easily through light armor.",
+        "ru": "Высокий хищный богомол с мерцающими серповидными клинками. В атаке делает короткие рывки и быстро рассекает слабую броню.",
+        "zh": "挥舞闪烁镰刃的高大掠食螳螂。攻击间歇短距突进，轻松切开轻型护甲。",
+        "ja": "揺らめく鎌刃を振るう長身の捕食カマキリ。短い踏み込みを交えて軽装を容易く切り裂く。",
+        "pt": "Louva-a-deus predador alto com lâminas cintilantes. Avança em arrancadas curtas e rasga armaduras leves com facilidade.",
+        "pt-BR": "Louva-a-deus predador alto com lâminas cintilantes. Avança em arrancadas curtas e rasga armaduras leves com facilidade.",
+        "es": "Alta mantis depredadora con guadañas centelleantes. Da breves embestidas y corta fácilmente armaduras ligeras.",
+        "tr": "Parıldayan tırpan bıçaklı uzun yırtıcı peygamberdevesi. Kısa atılışlarla hafif zırhları kolayca yarar.",
+        "uk": "Високий хижий богомол із мерехтливими серповидними клинками. Короткими ривками легко розтинає легку броню."
+      },
+      "combatPower": 90.0,
+      "ecoSystemWeight": 0.52,
+      "wildGroupSize": "2~4",
+      "drawSizes": [
+        1.2,
+        1.75,
+        2.3
+      ],
+      "sprites": {
+        "east": "bestiary/AB_RiftMantis_east.png",
+        "north": "bestiary/AB_RiftMantis_north.png",
+        "south": "bestiary/AB_RiftMantis_south.png"
+      }
+    },
+    {
+      "defName": "AB_Roc",
+      "affinity": "Wild",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Roc",
+      "bodySize": 2.6,
+      "healthScale": 4.68,
+      "moveSpeed": 3.3,
+      "marketValue": 1612.0,
+      "wildness": 0.88,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Wild",
+      "leatherDef": "TM_AB_Hide_Wild_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Wild": 1,
+        "TM_AB_AetherBone": 48
+      },
+      "biomes": {
+        "Desert": 0.02,
+        "ExtremeDesert": 0.02,
+        "AridShrubland": 0.02
+      },
+      "fallbackBiomes": [
+        "Arid"
+      ],
+      "labels": {
+        "en": "giant roc",
+        "ru": "птица рух",
+        "zh": "巨型大鹏",
+        "ja": "大怪鳥ロック",
+        "pt": "roc gigante",
+        "pt-BR": "roc gigante",
+        "es": "ave roc gigante",
+        "tr": "dev anka kuşu",
+        "uk": "птиця рух"
+      },
+      "descriptions": {
+        "en": "A legendary bird big enough to lift an elephant. Haunts vast deserts; claiming its trophies is a feat for an entire colony.",
+        "ru": "Легендарная птица размером с дом, способная унести слона. Появляется в бескрайних пустынях; добыть её трофеи — подвиг для целой колонии.",
+        "zh": "据说能抓起大象的传说巨鸟。出没于无垠大漠，获取它的战利品堪称殖民地壮举。",
+        "ja": "象をも持ち上げるという伝説の巨鳥。果てしない砂漠に現れ、討伐はコロニー挙げての偉業となる。",
+        "pt": "Ave lendária grande o suficiente para erguer um elefante. Vaga por desertos vastos; obter seus troféus é um feito colonial.",
+        "pt-BR": "Ave lendária grande o suficiente para erguer um elefante. Vaga por desertos vastos; obter seus troféus é um feito colonial.",
+        "es": "Ave legendaria capaz de levantar un elefante. Recorre desiertos inmensos; obtener sus trofeos es una hazaña para toda la colonia.",
+        "tr": "Bir fili kaldırabilecek kadar büyük efsanevi kuş. Uçsuz bucaksız çöllerde yaşar; ganimetlerini almak tüm koloni için büyük bir başarıdır.",
+        "uk": "Легендарний птах завбільшки з дім, здатний підняти слона. Мешкає у безкрайніх пустелях; здобути його трофеї — подвиг."
+      },
+      "combatPower": 468.0,
+      "ecoSystemWeight": 1.43,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        2.24,
+        3.27,
+        4.3
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Roc_east.png",
+        "north": "bestiary/AB_Roc_north.png",
+        "south": "bestiary/AB_Roc_south.png"
+      }
+    },
+    {
+      "defName": "AB_SelkieSeal",
+      "affinity": "Anima",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 0.65,
+      "healthScale": 0.81,
+      "moveSpeed": 4.8,
+      "marketValue": 156.0,
+      "wildness": 0.55,
+      "tempMin": -45.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Anima",
+      "leatherDef": "TM_AB_Hide_Anima",
+      "butcherProducts": {
+        "TM_AB_Trophy_Anima": 1
+      },
+      "biomes": {
+        "Tundra": 0.07,
+        "ColdBog": 0.08,
+        "TemperateSwamp": 0.07
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Swamp"
+      ],
+      "labels": {
+        "en": "tide selkie-otter",
+        "ru": "селки-выдра",
+        "zh": "潮汐海豹獭",
+        "ja": "潮のセルキー",
+        "pt": "lontra selkie",
+        "pt-BR": "lontra selkie",
+        "es": "nutria selkie",
+        "tr": "gelgit selkie su samuru",
+        "uk": "селкі-видра"
+      },
+      "descriptions": {
+        "en": "A playful coastal-marsh beast that glides effortlessly through water and mud. Its pelt makes peerless cloaks against rain and cold.",
+        "ru": "Игривый прибрежно-болотный зверь, легко скользящий по воде и грязи. Из его шкуры шьют лучшие плащи от дождя и холода.",
+        "zh": "在水中与泥沼间自在穿梭的灵巧水兽。其毛皮可缝制最御寒防雨的斗篷。",
+        "ja": "水辺や泥沼を自在に滑る遊び好きな獣。その毛皮は雨や寒さに強い最高級のマントになる。",
+        "pt": "Fera brincalhona da costa e dos pântanos que desliza com facilidade na água e lama. Seu pelo rende capas impecáveis contra chuva e frio.",
+        "pt-BR": "Fera brincalhona da costa e dos pântanos que desliza com facilidade na água e lama. Seu pelo rende capas impecáveis contra chuva e frio.",
+        "es": "Juguetona bestia costera y pantanosa que se desliza por agua y barro. Su piel confecciona capas inigualables contra lluvia y frío.",
+        "tr": "Suda ve çamurda zahmetsizce kayan oyuncu kıyı-bataklık yaratığı. Kürkü yağmur ve soğuğa karşı eşsiz pelerinler verir.",
+        "uk": "Грайливий прибережно-болотний звір, що легко ковзає водою й багном. Із його шкіри шиють найкращі плащі від дощу й холоду."
+      },
+      "combatPower": 62.0,
+      "ecoSystemWeight": 0.36,
+      "wildGroupSize": "2~5",
+      "drawSizes": [
+        1.13,
+        1.65,
+        2.17
+      ],
+      "sprites": {
+        "east": "bestiary/AB_SelkieSeal_east.png",
+        "north": "bestiary/AB_SelkieSeal_north.png",
+        "south": "bestiary/AB_SelkieSeal_south.png"
+      }
+    },
+    {
+      "defName": "AB_ShoggothSlime",
+      "affinity": "Void",
+      "reproduction": "BuddingFission",
+      "eggDefName": "",
+      "bodySize": 1.1,
+      "healthScale": 1.38,
+      "moveSpeed": 3.9,
+      "marketValue": 264.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Void",
+      "leatherDef": "TM_AB_Hide_Void_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Void": 1
+      },
+      "biomes": {
+        "ColdBog": 0.05,
+        "TropicalSwamp": 0.05,
+        "Underground": 0.08
+      },
+      "fallbackBiomes": [
+        "Swamp",
+        "Underground"
+      ],
+      "labels": {
+        "en": "abyssal ooze",
+        "ru": "пустотный слизень",
+        "zh": "深渊软泥",
+        "ja": "深淵の粘液体",
+        "pt": "visgo abissal",
+        "pt-BR": "visgo abissal",
+        "es": "cieno abisal",
+        "tr": "uçurum balçığı",
+        "uk": "порожнечий слизень"
+      },
+      "descriptions": {
+        "en": "An iridescent mass dotted with wandering eyes. Creeps slowly over carrion and splits into smaller oozes when well fed.",
+        "ru": "Переливающаяся масса с десятком блуждающих глаз. Медленно ползёт, поглощая падаль, и делится на две мелкие особи.",
+        "zh": "缀满游移眼珠的虹彩粘液团。缓慢蠕动吞噬腐肉，饱食后会分裂成较小的软泥。",
+        "ja": "無数の目が揺らめく玉虫色の粘液体。死肉の上を這って吸収し、満たされると小型個体へ分裂する。",
+        "pt": "Massa iridescente salpicada de olhos errantes. Rasteja sobre carniça e divide-se em indivíduos menores quando bem alimentada.",
+        "pt-BR": "Massa iridescente salpicada de olhos errantes. Rasteja sobre carniça e divide-se em indivíduos menores quando bem alimentada.",
+        "es": "Masa iridiscente repleta de ojos errantes. Se arrastra sobre carroña y se divide en especímenes menores al alimentarse.",
+        "tr": "Gezinen gözlerle bezeli yanardöner kütle. Leşlerin üzerinde ağır ağır sürünür ve beslenince küçük balçıklara bölünür.",
+        "uk": "Мінлива маса з десятком блукаючих очей. Повільно повзе по падалі й ділиться на менші особини."
+      },
+      "combatPower": 105.0,
+      "ecoSystemWeight": 0.61,
+      "wildGroupSize": "1~3",
+      "drawSizes": [
+        1.39,
+        2.03,
+        2.67
+      ],
+      "sprites": {
+        "east": "bestiary/AB_ShoggothSlime_east.png",
+        "north": "bestiary/AB_ShoggothSlime_north.png",
+        "south": "bestiary/AB_ShoggothSlime_south.png"
+      }
+    },
+    {
+      "defName": "AB_Simurgh",
+      "affinity": "Pure",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Simurgh",
+      "bodySize": 2.1,
+      "healthScale": 3.78,
+      "moveSpeed": 3.3,
+      "marketValue": 1302.0,
+      "wildness": 0.88,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Pure",
+      "leatherDef": "TM_AB_Hide_Pure",
+      "butcherProducts": {
+        "TM_AB_Trophy_Pure": 1,
+        "TM_AB_AetherBone": 48
+      },
+      "biomes": {
+        "Desert": 0.02,
+        "AridShrubland": 0.03,
+        "TemperateForest": 0.02
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Arid"
+      ],
+      "labels": {
+        "en": "aether simurgh",
+        "ru": "симург",
+        "zh": "以太西摩格",
+        "ja": "シームルグ",
+        "pt": "simurgh etéreo",
+        "pt-BR": "simurgh etéreo",
+        "es": "simurgh etéreo",
+        "tr": "eter simurgu",
+        "uk": "симург"
+      },
+      "descriptions": {
+        "en": "An ancient giant bird with a peacock tail fan and a radiant breast. Resists ordinary gunfire well; its feathers are woven into masterwork robes.",
+        "ru": "Древняя гигантская птица с хвостом павлина и сияющей грудью. Почти неуязвима к обычной стрельбе, но перья используются в лучших артефактных мантиях.",
+        "zh": "拥有孔雀尾羽与璀璨胸羽的古老巨鸟。对普通枪弹具有极强抗性，其羽毛可织就大师级长袍。",
+        "ja": "孔雀の尾と輝く胸を持つ古の巨鳥。通常の銃撃をよく弾き、羽根は名品級のローブに織り込まれる。",
+        "pt": "Ave gigante ancestral com cauda de pavão e peito radiante. Resiste bem a disparos comuns e suas penas tecem mantos primorosos.",
+        "pt-BR": "Ave gigante ancestral com cauda de pavão e peito radiante. Resiste bem a disparos comuns e suas penas tecem mantos primorosos.",
+        "es": "Antigua ave gigante con cola de pavo real y pecho radiante. Resiste bien los disparos comunes y sus plumas tejen túnicas magistrales.",
+        "tr": "Tavus kuşu kuyruklu ve ışıldayan göğüslü kadim dev kuş. Sıradan ateşli silahlara iyi dayanır; tüyleri usta işi cüppelere dokunur.",
+        "uk": "Давній велетенський птах із павичевим хвостом і сяючими грудьми. Добре витримує звичайну стрільбу, а його пір'я йде на найкращі мантії."
+      },
+      "combatPower": 378.0,
+      "ecoSystemWeight": 1.16,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        1.86,
+        2.71,
+        3.57
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Simurgh_east.png",
+        "north": "bestiary/AB_Simurgh_north.png",
+        "south": "bestiary/AB_Simurgh_south.png"
+      }
+    },
+    {
+      "defName": "AB_SirinOwl",
+      "affinity": "Anima",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_SirinOwl",
+      "bodySize": 1.5,
+      "healthScale": 1.88,
+      "moveSpeed": 3.3,
+      "marketValue": 360.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Anima",
+      "leatherDef": "TM_AB_Hide_Anima",
+      "butcherProducts": {
+        "TM_AB_Trophy_Anima": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "BorealForest": 0.06,
+        "TemperateForest": 0.05
+      },
+      "fallbackBiomes": [
+        "Temperate"
+      ],
+      "labels": {
+        "en": "anima owlbear",
+        "ru": "совомедведь",
+        "zh": "生机枭熊",
+        "ja": "アニマオウルベア",
+        "pt": "urso-coruja de ânima",
+        "pt-BR": "urso-coruja de ânima",
+        "es": "oso-búho de ánima",
+        "tr": "anima baykuş-ayısı",
+        "uk": "сововедмідь"
+      },
+      "descriptions": {
+        "en": "A massive owl-bear hybrid nesting in deep boreal woods. Fierce and territorial, capable of shattering armor with a single swipe.",
+        "ru": "Массивный гибрид совы и медведя, гнездящийся в глухих борах. Резкий и территориальный хищник с мощным ударом лапы.",
+        "zh": "栖息于幽深北境森林的庞大枭熊。领地意识极强，一掌挥击便足以撕裂护甲。",
+        "ja": "深い針葉樹林に棲む巨大な梟熊。気性が荒く縄張り意識が強く、一撃で装甲を砕くほど強力。",
+        "pt": "Híbrido maciço de coruja e urso que nidifica em florestas boreais. Feroz e territorial, capaz de estilhaçar armaduras num golpe.",
+        "pt-BR": "Híbrido maciço de coruja e urso que nidifica em florestas boreais. Feroz e territorial, capaz de estilhaçar armaduras num golpe.",
+        "es": "Masivo híbrido de búho y oso que anida en bosques boreales profundos. Feroz y territorial, capaz de destrozar armaduras de un zarpazo.",
+        "tr": "Derin kuzey ormanlarında yuva yapan iri baykuş-ayı melezi. Bölgeci ve yırtıcıdır; tek pençe darbesiyle zırh kırabilir.",
+        "uk": "Масивний гібрид сови та ведмедя з глухих борів. Різкий і територіальний хижак із потужним ударом лапи."
+      },
+      "combatPower": 142.0,
+      "ecoSystemWeight": 0.83,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        1.63,
+        2.38,
+        3.13
+      ],
+      "sprites": {
+        "east": "bestiary/AB_SirinOwl_east.png",
+        "north": "bestiary/AB_SirinOwl_north.png",
+        "south": "bestiary/AB_SirinOwl_south.png"
+      }
+    },
+    {
+      "defName": "AB_SleipnirColt",
+      "affinity": "Pure",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.35,
+      "healthScale": 1.69,
+      "moveSpeed": 3.9,
+      "marketValue": 324.0,
+      "wildness": 0.55,
+      "tempMin": -45.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Pure",
+      "leatherDef": "TM_AB_Hide_Pure",
+      "butcherProducts": {
+        "TM_AB_Trophy_Pure": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "Tundra": 0.04,
+        "BorealForest": 0.03,
+        "GlacialPlain": 0.06
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Temperate"
+      ],
+      "labels": {
+        "en": "riftstrider steed",
+        "ru": "восьминогий жеребец",
+        "zh": "裂隙八足驹",
+        "ja": "裂界の駿馬",
+        "pt": "corcel das fendas",
+        "pt-BR": "corcel das fendas",
+        "es": "corcel de las grietas",
+        "tr": "yarık atı",
+        "uk": "восьминогий жеребець"
+      },
+      "descriptions": {
+        "en": "Descendant of the mythic eight-legged steed, able to cross snow and shallows without slowing. An extraordinarily enduring mount.",
+        "ru": "Потомок мифического восьминогого коня, способный бежать по снегу и мелководью без замедления. Исключительно выносливый ездовой зверь.",
+        "zh": "神话八足神驹的后裔，在雪地与浅水中仍能全速奔跑，耐力极为惊人。",
+        "ja": "神話の八本足の神馬の末裔。雪原や浅瀬でも速度を落とさず走れる驚異的な持久力を誇る。",
+        "pt": "Descendente do mítico corcel de oito patas, capaz de cruzar neve e águas rasas sem perder velocidade. Uma montaria de resistência extraordinária.",
+        "pt-BR": "Descendente do mítico corcel de oito patas, capaz de cruzar neve e águas rasas sem perder velocidade. Uma montaria de resistência extraordinária.",
+        "es": "Descendiente del mítico corcel de ocho patas, capaz de cruzar nieve y aguas someras sin frenar. Una montura extraordinariamente resistente.",
+        "tr": "Efsanevi sekiz bacaklı atın soyundan gelen, kar ve sığ sularda yavaşlamadan koşabilen olağanüstü dayanıklı binek.",
+        "uk": "Нащадок міфічного восьминогого коня, здатний бігти снігом та мілководдям без сповільнення. Надзвичайно витривалий їздовий звір."
+      },
+      "combatPower": 128.0,
+      "ecoSystemWeight": 0.74,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        1.42,
+        2.07,
+        2.73
+      ],
+      "sprites": {
+        "east": "bestiary/AB_SleipnirColt_east.png",
+        "north": "bestiary/AB_SleipnirColt_north.png",
+        "south": "bestiary/AB_SleipnirColt_south.png"
+      }
+    },
+    {
+      "defName": "AB_Sphinx",
+      "affinity": "Anima",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.65,
+      "healthScale": 2.06,
+      "moveSpeed": 3.3,
+      "marketValue": 396.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Anima",
+      "leatherDef": "TM_AB_Hide_Anima",
+      "butcherProducts": {
+        "TM_AB_Trophy_Anima": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "Desert": 0.03,
+        "ExtremeDesert": 0.03,
+        "AridShrubland": 0.02
+      },
+      "fallbackBiomes": [
+        "Arid"
+      ],
+      "labels": {
+        "en": "sun-anima sphinx",
+        "ru": "сфинкс",
+        "zh": "日耀斯芬克斯",
+        "ja": "陽霊スフィンクス",
+        "pt": "esfinge solar",
+        "pt-BR": "esfinge solar",
+        "es": "esfinge solar",
+        "tr": "güneş sfenksi",
+        "uk": "сфінкс"
+      },
+      "descriptions": {
+        "en": "A winged lion with a regal profile and calm gaze. Basks upon desert dunes by day and attacks only those who trespass on its domain.",
+        "ru": "Крылатый лев с царственным профилем и спокойным взглядом. Днём греется на барханах; атакует только тех, кто нарушает его территорию.",
+        "zh": "面容威严、目光沉静的有翼之狮。白昼伏于沙丘晒日，只攻击擅闯领地者。",
+        "ja": "威厳ある横顔と静かな眼差しの有翼の獅子。昼は砂丘で日光浴をし、縄張りを侵す者だけを襲う。",
+        "pt": "Leão alado de perfil régio e olhar sereno. Aquece-se nas dunas de dia e ataca apenas quem invade seu domínio.",
+        "pt-BR": "Leão alado de perfil régio e olhar sereno. Aquece-se nas dunas de dia e ataca apenas quem invade seu domínio.",
+        "es": "León alado de perfil regio y mirada serena. Se solea sobre las dunas de día y solo ataca a los intrusos.",
+        "tr": "Asil profilli ve sakin bakışlı kanatlı aslan. Gündüzleri çöl kumullarında güneşlenir ve yalnızca bölgesine girenleri saldırır.",
+        "uk": "Крилатий лев із царственим профілем і спокійним поглядом. Удень гріється на дюнах; атакує лише порушників своєї території."
+      },
+      "combatPower": 157.0,
+      "ecoSystemWeight": 0.91,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        1.73,
+        2.53,
+        3.33
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Sphinx_east.png",
+        "north": "bestiary/AB_Sphinx_north.png",
+        "south": "bestiary/AB_Sphinx_south.png"
+      }
+    },
+    {
+      "defName": "AB_StarFox",
+      "affinity": "Pure",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 0.6,
+      "healthScale": 0.75,
+      "moveSpeed": 4.8,
+      "marketValue": 144.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Pure",
+      "leatherDef": "TM_AB_Hide_Pure",
+      "butcherProducts": {
+        "TM_AB_Trophy_Pure": 1
+      },
+      "biomes": {
+        "TemperateForest": 0.05,
+        "BorealForest": 0.04
+      },
+      "fallbackBiomes": [
+        "Temperate"
+      ],
+      "labels": {
+        "en": "celestial kitsune",
+        "ru": "звёздный кицунэ",
+        "zh": "星辉狐",
+        "ja": "星狐",
+        "pt": "kitsune celestial",
+        "pt-BR": "kitsune celestial",
+        "es": "kitsune celestial",
+        "tr": "göksel kitsune",
+        "uk": "зоряний кіцуне"
+      },
+      "descriptions": {
+        "en": "A cunning multi-tailed fox tipped with Aetheric wisps. Hunts small game and vanishes swiftly at the first sign of danger.",
+        "ru": "Хитрый многохвостый лис с эфирными огнями на кончиках хвостов. Охотится на мелкую дичь и мгновенно убегает при опасности.",
+        "zh": "尾尖燃着以太微光的狡黠多尾狐。捕猎小型野味，一旦察觉危险便瞬间遁走。",
+        "ja": "尾の先にエーテルの鬼火を灯す狡猾な多尾狐。小動物を狩り、危険を察知すると一瞬で逃げ去る。",
+        "pt": "Raposa astuta de várias caudas com chamas etéreas nas pontas. Caça presas pequenas e foge rapidamente ao menor perigo.",
+        "pt-BR": "Raposa astuta de várias caudas com chamas etéreas nas pontas. Caça presas pequenas e foge rapidamente ao menor perigo.",
+        "es": "Astuto zorro de múltiples colas con llamas etéreas en las puntas. Caza presas pequeñas y huye al primer indicio de peligro.",
+        "tr": "Kuyruk uçları eter alevleriyle parlayan kurnaz çok kuyruklu tilki. Küçük avları yakalar ve tehlike anında hızla kaçar.",
+        "uk": "Хитрий багатохвостий лис з ефірними вогниками на кінчиках хвостів. Полює на дрібну дичину та миттєво тікає при небезпеці."
+      },
+      "combatPower": 57.0,
+      "ecoSystemWeight": 0.33,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        1.06,
+        1.55,
+        2.04
+      ],
+      "sprites": {
+        "east": "bestiary/AB_StarFox_east.png",
+        "north": "bestiary/AB_StarFox_north.png",
+        "south": "bestiary/AB_StarFox_south.png"
+      }
+    },
+    {
+      "defName": "AB_StarHound",
+      "affinity": "Void",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 0.9,
+      "healthScale": 1.12,
+      "moveSpeed": 3.9,
+      "marketValue": 216.0,
+      "wildness": 0.72,
+      "tempMin": -45.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Void",
+      "leatherDef": "TM_AB_Hide_Void_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Void": 1
+      },
+      "biomes": {
+        "ExtremeDesert": 0.04,
+        "Tundra": 0.04,
+        "Scarlands": 0.07
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Arid"
+      ],
+      "labels": {
+        "en": "void angle-hound",
+        "ru": "гончая тиндала",
+        "zh": "廷达罗斯猎犬",
+        "ja": "ティンダロスの猟犬",
+        "pt": "cão angular do vazio",
+        "pt-BR": "cão angular do vazio",
+        "es": "sabueso angular del vacío",
+        "tr": "hiçlik açı tazısı",
+        "uk": "гонча тиндала"
+      },
+      "descriptions": {
+        "en": "An angular crystalline hound with cold blue fire flickering within its jaws. Steps out of sharp rifts in reality.",
+        "ru": "Сухой, почти гранёный зверь с кристаллическим позвоночником и голодным синим пламенем в пасти. Появляется из резких разломов.",
+        "zh": "身躯棱角分明、口中燃着冷蓝火焰的晶体猎犬。自尖锐的空间裂隙中跃出。",
+        "ja": "角ばった結晶質の背骨と顎に冷たい青い炎を宿す猟犬。空間の鋭い裂け目から現れる。",
+        "pt": "Cão angular cristalino com chama azul fria nas mandíbulas. Emerge de fendas agudas na realidade.",
+        "pt-BR": "Cão angular cristalino com chama azul fria nas mandíbulas. Emerge de fendas agudas na realidade.",
+        "es": "Sabueso cristalino de líneas angulosas y fuego azul frío en las fauces. Surge de grietas abruptas en la realidad.",
+        "tr": "Çenelerinde soğuk mavi ateş titreşen köşeli kristal tazı. Gerçeklikteki keskin yarıklardan çıkar.",
+        "uk": "Сухий, майже гранований звір із кристалічним хребтом і холодним синім вогнем у пащі. Виходить із різких розломів."
+      },
+      "combatPower": 86.0,
+      "ecoSystemWeight": 0.5,
+      "wildGroupSize": "2~4",
+      "drawSizes": [
+        1.25,
+        1.82,
+        2.4
+      ],
+      "sprites": {
+        "east": "bestiary/AB_StarHound_east.png",
+        "north": "bestiary/AB_StarHound_north.png",
+        "south": "bestiary/AB_StarHound_south.png"
+      }
+    },
+    {
+      "defName": "AB_Thunderbird",
+      "affinity": "Wild",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Thunderbird",
+      "bodySize": 2.0,
+      "healthScale": 3.6,
+      "moveSpeed": 3.3,
+      "marketValue": 1240.0,
+      "wildness": 0.88,
+      "tempMin": -45.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Wild",
+      "leatherDef": "TM_AB_Hide_Wild_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Wild": 1,
+        "TM_AB_AetherBone": 48
+      },
+      "biomes": {
+        "Tundra": 0.03,
+        "BorealForest": 0.03,
+        "AridShrubland": 0.02
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Temperate",
+        "Arid"
+      ],
+      "labels": {
+        "en": "aether thunderbird",
+        "ru": "громовая птица",
+        "zh": "以太雷鸟",
+        "ja": "サンダーバード",
+        "pt": "pássaro-trovão etéreo",
+        "pt-BR": "pássaro-trovão etéreo",
+        "es": "ave del trueno etérea",
+        "tr": "eter gök gürültüsü kuşu",
+        "uk": "громова птиця"
+      },
+      "descriptions": {
+        "en": "A colossal eagle whose wingbeats crackle with arcs of lightning and Wild Aether. Appears ahead of storms across northern wastes and prairies.",
+        "ru": "Исполинский орёл, чьи взмахи порождают разряды электричества и дикого эфира. Встречается перед бурями на севере и в прериях.",
+        "zh": "振翅间迸发雷电与狂野以太的巨鹰。常在北境荒原与草原的暴风雨前现身。",
+        "ja": "羽ばたきのたびに雷光と荒野エーテルを迸らせる巨鷲。北方荒野や草原に嵐の前触れとして現れる。",
+        "pt": "Águia colossal cujas asas estalam com raios e Éter Selvagem. Surge antes de tempestades nas estepes frias e pradarias.",
+        "pt-BR": "Águia colossal cujas asas estalam com raios e Éter Selvagem. Surge antes de tempestades nas estepes frias e pradarias.",
+        "es": "Colosal águila cuyas alas chisporrotean con rayos y Éter Salvaje. Aparece antes de tormentas en praderas y estepas frías.",
+        "tr": "Kanat çırpışları şimşek ve Vahşi Eter saçan devasa kartal. Kuzey bozkırları ve çayırlarda fırtınadan önce belirir.",
+        "uk": "Велетенський орел, чиї помахи породжують блискавки та дикий ефір. З'являється перед бурями на півночі й у преріях."
+      },
+      "combatPower": 360.0,
+      "ecoSystemWeight": 1.1,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        1.75,
+        2.55,
+        3.36
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Thunderbird_east.png",
+        "north": "bestiary/AB_Thunderbird_north.png",
+        "south": "bestiary/AB_Thunderbird_south.png"
+      }
+    },
+    {
+      "defName": "AB_TurtleIsland",
+      "affinity": "Anima",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_TurtleIsland",
+      "bodySize": 2.4,
+      "healthScale": 4.32,
+      "moveSpeed": 3.3,
+      "marketValue": 1488.0,
+      "wildness": 0.88,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Anima",
+      "leatherDef": "TM_AB_Hide_Anima",
+      "butcherProducts": {
+        "TM_AB_Trophy_Anima": 1,
+        "TM_AB_AetherBone": 48
+      },
+      "biomes": {
+        "TropicalSwamp": 0.03,
+        "TemperateSwamp": 0.04,
+        "TropicalRainforest": 0.03
+      },
+      "fallbackBiomes": [
+        "Swamp",
+        "Tropical"
+      ],
+      "labels": {
+        "en": "grove tortoise",
+        "ru": "панцирный тортойз",
+        "zh": "林背巨龟",
+        "ja": "森甲リクガメ",
+        "pt": "jabuti do bosque",
+        "pt-BR": "jabuti do bosque",
+        "es": "tortuga del bosque",
+        "tr": "koru kaplumbağası",
+        "uk": "панцирний тортойз"
+      },
+      "descriptions": {
+        "en": "A vast, peaceful tortoise carrying a miniature grove on its back. Immensely durable; its heavy plates forge sturdy armor and shields.",
+        "ru": "Огромная мирная черепаха с миниатюрной рощей на спине. Чрезвычайно живуча — её прочные пластины идут на тяжёлые доспехи и щиты.",
+        "zh": "背负袖珍树林的温和巨龟。生命力极为顽强，其厚重甲片可打造重甲与盾牌。",
+        "ja": "背中に小さな林を乗せた温厚な巨亀。極めて頑丈で、重厚な甲板は防具や盾の材料になる。",
+        "pt": "Imensa tartaruga pacífica carregando um bosque em miniatura nas costas. Suas placas espessas forjam armaduras e escudos resistentes.",
+        "pt-BR": "Imensa tartaruga pacífica carregando um bosque em miniatura nas costas. Suas placas espessas forjam armaduras e escudos resistentes.",
+        "es": "Enorme tortuga pacífica que lleva una arboleda en miniatura sobre el caparazón. Sus pesadas placas sirven para armaduras y escudos.",
+        "tr": "Sırtında minyatür bir koru taşıyan devasa barışçıl kaplumbağa. Ağır plakalarından sağlam zırhlar ve kalkanlar yapılır.",
+        "uk": "Велетенська мирна черепаха з мініатюрним гаєм на спині. Надзвичайно живуча — її пластини йдуть на важкі обладунки й щити."
+      },
+      "combatPower": 432.0,
+      "ecoSystemWeight": 1.32,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        2.03,
+        2.96,
+        3.9
+      ],
+      "sprites": {
+        "east": "bestiary/AB_TurtleIsland_east.png",
+        "north": "bestiary/AB_TurtleIsland_north.png",
+        "south": "bestiary/AB_TurtleIsland_south.png"
+      }
+    },
+    {
+      "defName": "AB_UmbralDrake",
+      "affinity": "Void",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_UmbralDrake",
+      "bodySize": 2.05,
+      "healthScale": 3.69,
+      "moveSpeed": 3.3,
+      "marketValue": 1271.0,
+      "wildness": 0.88,
+      "tempMin": -45.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Void",
+      "leatherDef": "TM_AB_Hide_Void_Scales",
+      "butcherProducts": {
+        "TM_AB_DragonHeart": 1,
+        "TM_AB_AetherBone": 48
+      },
+      "biomes": {
+        "IceSheet": 0.02,
+        "SeaIce": 0.02,
+        "ExtremeDesert": 0.02,
+        "Scarlands": 0.05
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Arid"
+      ],
+      "labels": {
+        "en": "void dragonet",
+        "ru": "теневой драконид",
+        "zh": "暗影幼龙",
+        "ja": "虚空の幼竜",
+        "pt": "dragonete do vazio",
+        "pt-BR": "dragonete do vazio",
+        "es": "draconido del vacío",
+        "tr": "hiçlik ejderciği",
+        "uk": "тіньовий драконід"
+      },
+      "descriptions": {
+        "en": "An apex predator of the Void — a sleek winged dragon painted like the midnight sky. Hurls bolts of eclipse energy and yields priceless trophies.",
+        "ru": "Вершинный хищник Пустоты — изящный крылатый дракон цвета ночного неба. Выстреливает сгустками затмения и оставляет ценнейшие трофеи.",
+        "zh": "虚空的顶级掠食者——宛如夜空般优雅的有翼暗龙。喷吐蚀日能量并掉落无价战利品。",
+        "ja": "虚空の頂点に立つ捕食者。夜空色の優美な翼竜で、蝕の弾を放ち貴重な戦利品をもたらす。",
+        "pt": "Predador supremo do Vazio — um dragão alado elegante cor do céu noturno. Lança projéteis de eclipse e concede troféus valiosos.",
+        "pt-BR": "Predador supremo do Vazio — um dragão alado elegante cor do céu noturno. Lança projéteis de eclipse e concede troféus valiosos.",
+        "es": "Depredador supremo del Vacío: un elegante dragón alado del color de la medianoche. Dispara energía de eclipse y otorga trofeos invaluables.",
+        "tr": "Hiçliğin zirve yırtıcısı — gece gökyüzü renginde zarif kanatlı ejderha. Tutulma enerjisi fırlatır ve paha biçilmez ganimetler bırakır.",
+        "uk": "Верховний хижак Порожнечі — витончений крилатий дракон кольору нічного неба. Кидає згустки затемнення й дає безцінні трофеї."
+      },
+      "combatPower": 369.0,
+      "ecoSystemWeight": 1.13,
+      "wildGroupSize": "1~1",
+      "drawSizes": [
+        2.83,
+        4.29,
+        5.65
+      ],
+      "sprites": {
+        "east": "bestiary/AB_UmbralDrake_east.png",
+        "north": "bestiary/AB_UmbralDrake_north.png",
+        "south": "bestiary/AB_UmbralDrake_south.png"
+      }
+    },
+    {
+      "defName": "AB_Unicorn",
+      "affinity": "Pure",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.15,
+      "healthScale": 1.44,
+      "moveSpeed": 3.9,
+      "marketValue": 276.0,
+      "wildness": 0.55,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Pure",
+      "leatherDef": "TM_AB_Hide_Pure",
+      "butcherProducts": {
+        "TM_AB_UnicornHorn": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "TemperateForest": 0.03,
+        "BorealForest": 0.04
+      },
+      "fallbackBiomes": [
+        "Temperate"
+      ],
+      "labels": {
+        "en": "lumen unicorn",
+        "ru": "светлорогий единорог",
+        "zh": "光角独角兽",
+        "ja": "光角ユニコーン",
+        "pt": "unicórnio luminoso",
+        "pt-BR": "unicórnio luminoso",
+        "es": "unicornio luminoso",
+        "tr": "ışık boynuzlu tekboynuz",
+        "uk": "світлорогий єдиноріг"
+      },
+      "descriptions": {
+        "en": "A rare beast whose spiral horn purifies water and slows Aether corruption nearby. Appears in pairs in quiet forests; shy, yet dangerous in melee.",
+        "ru": "Редчайший зверь, чей витой рог очищает воду и замедляет порчу эфира вокруг. Появляется парами в тихих лесах, пуглив, но опасен в ближнем бою.",
+        "zh": "罕见灵兽，其螺旋长角能净化水源并延缓周围以太腐化。常成对出现在静谧森林，生性羞怯但近战极具威胁。",
+        "ja": "螺旋の角で水を浄化し、周囲のエーテル汚染を遅らせる稀少な獣。静かな森につがいで現れ、臆病だが近接戦では危険だ。",
+        "pt": "Uma fera raríssima cujo chifre em espiral purifica a água e retarda a corrupção do éter. Surge aos pares em florestas calmas; tímido, porém letal corpo a corpo.",
+        "pt-BR": "Uma fera raríssima cujo chifre em espiral purifica a água e retarda a corrupção do éter. Surge aos pares em florestas calmas; tímido, porém letal corpo a corpo.",
+        "es": "Bestia rarísima cuyo cuerno espiral purifica el agua y frena la corrupción del éter. Aparece en parejas en bosques tranquilos; tímido, pero peligroso cuerpo a cuerpo.",
+        "tr": "Sarmal boynuzu suyu arındıran ve çevredeki eter bozulmasını yavaşlatan nadir bir yaratık. Sakin ormanlarda çiftler halinde görülür; ürkektir ama yakın dövüşte tehlikelidir.",
+        "uk": "Рідкісний звір, чий витий ріг очищає воду й уповільнює псування ефіру. Трапляється парами в тихих лісах, лякливий, але небезпечний у ближньому бою."
+      },
+      "combatPower": 109.0,
+      "ecoSystemWeight": 0.63,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        1.32,
+        1.92,
+        2.53
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Unicorn_east.png",
+        "north": "bestiary/AB_Unicorn_north.png",
+        "south": "bestiary/AB_Unicorn_south.png"
+      }
+    },
+    {
+      "defName": "AB_VoidStalker",
+      "affinity": "Void",
+      "reproduction": "Viviparous",
+      "eggDefName": "",
+      "bodySize": 1.35,
+      "healthScale": 1.69,
+      "moveSpeed": 3.9,
+      "marketValue": 324.0,
+      "wildness": 0.72,
+      "tempMin": -45.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Void",
+      "leatherDef": "TM_AB_Hide_Void_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Void": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "Tundra": 0.03,
+        "AridShrubland": 0.03,
+        "TemperateForest": 0.02,
+        "Scarlands": 0.06
+      },
+      "fallbackBiomes": [
+        "Cold",
+        "Temperate",
+        "Arid"
+      ],
+      "labels": {
+        "en": "void displacer",
+        "ru": "пустотный ловчий",
+        "zh": "虚空移影兽",
+        "ja": "虚空の豹",
+        "pt": "deslocador do vazio",
+        "pt-BR": "deslocador do vazio",
+        "es": "desplazador del vacío",
+        "tr": "hiçlik avcısı",
+        "uk": "порожнечий ловчий"
+      },
+      "descriptions": {
+        "en": "A six-legged panther sporting twin dorsal tentacles. Warps light around its frame to spoil gunfire and closes distance in blinking leaps.",
+        "ru": "Шестиногая пантера с двумя щупальцами на спине. Искажает свет вокруг себя, снижая точность стрелков, и атакует короткими прыжками.",
+        "zh": "背生双触须的六足黑豹。扭曲周身光线干扰射击，借闪烁短跳迅速逼近。",
+        "ja": "背中に二本の触手を持つ六足の黒豹。周囲の光を歪めて射撃を惑わし、跳躍で一気に間合いを詰める。",
+        "pt": "Pantera de seis patas com tentáculos dorsais. Distorce a luz para dificultar disparos e encurta distâncias em saltos breves.",
+        "pt-BR": "Pantera de seis patas com tentáculos dorsais. Distorce a luz para dificultar disparos e encurta distâncias em saltos breves.",
+        "es": "Pantera de seis patas con tentáculos dorsales. Distorsiona la luz para dificultar disparos y acorta distancia con saltos.",
+        "tr": "Sırtında ikiz dokungaç bulunan altı bacaklı panter. Ateşli silahları şaşırtmak için ışığı büker ve kısa sıçrayışlarla saldırır.",
+        "uk": "Шестинога пантера з двома щупальцями на спині. Спотворює світло довкола, збиваючи приціл стрільців, і нападає стрибками."
+      },
+      "combatPower": 128.0,
+      "ecoSystemWeight": 0.74,
+      "wildGroupSize": "1~3",
+      "drawSizes": [
+        1.45,
+        2.12,
+        2.79
+      ],
+      "sprites": {
+        "east": "bestiary/AB_VoidStalker_east.png",
+        "north": "bestiary/AB_VoidStalker_north.png",
+        "south": "bestiary/AB_VoidStalker_south.png"
+      }
+    },
+    {
+      "defName": "AB_WhisperSpider",
+      "affinity": "Void",
+      "reproduction": "CorpseParasite",
+      "eggDefName": "",
+      "bodySize": 0.85,
+      "healthScale": 1.06,
+      "moveSpeed": 3.9,
+      "marketValue": 204.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 42.0,
+      "meatDef": "TM_AB_Meat_Void",
+      "leatherDef": "TM_AB_Hide_Void_Scales",
+      "butcherProducts": {
+        "TM_AB_VoidSilk": 6
+      },
+      "biomes": {
+        "BorealForest": 0.05,
+        "TropicalRainforest": 0.05,
+        "Underground": 0.09
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Tropical",
+        "Underground"
+      ],
+      "labels": {
+        "en": "void weaver",
+        "ru": "шепчущий паук",
+        "zh": "虚空织网者",
+        "ja": "虚空の織り手",
+        "pt": "tecelã do vazio",
+        "pt-BR": "tecelã do vazio",
+        "es": "tejedora del vacío",
+        "tr": "hiçlik dokuyucusu",
+        "uk": "павук-шептун"
+      },
+      "descriptions": {
+        "en": "A silent eight-legged weaver with violet markings across its abdomen. Its Void silk makes superlative cloth for arcane robes.",
+        "ru": "Бесшумный восьминогий ткач с фиолетовыми узорами на брюшке. Его пустотный шёлк — превосходная ткань для мантий.",
+        "zh": "腹部带有紫色纹路的无声八足织蛛。其虚空之丝是制作法袍的绝佳布料。",
+        "ja": "腹部に紫の模様を持つ無音の八足蜘蛛。その虚空の絹糸は魔導ローブ向けの極上素材になる。",
+        "pt": "Tecelã silenciosa de oito patas com marcas violetas. Sua seda do Vazio cria tecidos superiores para mantos arcanos.",
+        "pt-BR": "Tecelã silenciosa de oito patas com marcas violetas. Sua seda do Vazio cria tecidos superiores para mantos arcanos.",
+        "es": "Tejedora silenciosa de ocho patas con marcas violetas. Su seda del Vacío es tela suprema para túnicas arcanas.",
+        "tr": "Karnında mor işaretler olan sessiz sekiz bacaklı dokuyucu. Hiçlik ipeği büyücü cüppeleri için üstün kumaş sağlar.",
+        "uk": "Безшумний восьминогий ткач із фіолетовими візерунками. Його порожнечий шовк — чудова тканина для мантій."
+      },
+      "combatPower": 81.0,
+      "ecoSystemWeight": 0.47,
+      "wildGroupSize": "2~4",
+      "drawSizes": [
+        1.16,
+        1.7,
+        2.24
+      ],
+      "sprites": {
+        "east": "bestiary/AB_WhisperSpider_east.png",
+        "north": "bestiary/AB_WhisperSpider_north.png",
+        "south": "bestiary/AB_WhisperSpider_south.png"
+      }
+    },
+    {
+      "defName": "AB_Wyvern",
+      "affinity": "Wild",
+      "reproduction": "Oviparous",
+      "eggDefName": "TM_AB_Egg_AB_Wyvern",
+      "bodySize": 1.75,
+      "healthScale": 2.19,
+      "moveSpeed": 3.3,
+      "marketValue": 420.0,
+      "wildness": 0.72,
+      "tempMin": -18.0,
+      "tempMax": 60.0,
+      "meatDef": "TM_AB_Meat_Wild",
+      "leatherDef": "TM_AB_Hide_Wild_Scales",
+      "butcherProducts": {
+        "TM_AB_Trophy_Wild": 1,
+        "TM_AB_AetherBone": 24
+      },
+      "biomes": {
+        "AridShrubland": 0.04,
+        "BorealForest": 0.03,
+        "Desert": 0.03
+      },
+      "fallbackBiomes": [
+        "Temperate",
+        "Arid"
+      ],
+      "labels": {
+        "en": "wild wyvern",
+        "ru": "штормовая виверна",
+        "zh": "狂野飞龙",
+        "ja": "荒野ワイバーン",
+        "pt": "serpe selvagem",
+        "pt-BR": "serpe selvagem",
+        "es": "guiverno salvaje",
+        "tr": "vahşi vayvern",
+        "uk": "штормова віверна"
+      },
+      "descriptions": {
+        "en": "A two-legged winged reptile sporting a venomous tail stinger. Circles arid badlands and preys upon wandering herds.",
+        "ru": "Двуногий крылатый ящер с ядовитым жалом на хвосте. Кружит над засушливыми пустошами и охотится на стада животных.",
+        "zh": "尾端生有剧毒尾刺的双足飞龙。盘旋于干旱荒原上方，猎食流浪兽群。",
+        "ja": "尾に毒針を備えた二足の翼竜。乾いた荒野を旋回し、放浪する獣の群れを襲う。",
+        "pt": "Réptil alado bípede com ferrão venenoso na cauda. Sobrevoa terras áridas à caça de rebanhos errantes.",
+        "pt-BR": "Réptil alado bípede com ferrão venenoso na cauda. Sobrevoa terras áridas à caça de rebanhos errantes.",
+        "es": "Reptil alado bípedo con aguijón venenoso en la cola. Sobrevolando páramos áridos, acecha manadas errantes.",
+        "tr": "Kuyruğunda zehirli iğnesi olan iki ayaklı kanatlı sürüngen. Kurak bozkırlar üzerinde döner ve gezgin sürüleri avlar.",
+        "uk": "Двоногий крилатий ящір з отруйним жалом на хвості. Кружляє над посушливими пустками й полює на стада."
+      },
+      "combatPower": 166.0,
+      "ecoSystemWeight": 0.96,
+      "wildGroupSize": "1~2",
+      "drawSizes": [
+        2.7,
+        4.1,
+        5.4
+      ],
+      "sprites": {
+        "east": "bestiary/AB_Wyvern_east.png",
+        "north": "bestiary/AB_Wyvern_north.png",
+        "south": "bestiary/AB_Wyvern_south.png"
+      }
+    }
+  ],
+  "affinityLabels": {
+    "Pure": {
+      "en": "Pure",
+      "ru": "Чистый",
+      "zh": "纯净",
+      "ja": "純粋",
+      "pt": "Puro",
+      "pt-BR": "Puro",
+      "es": "Puro",
+      "tr": "Saf",
+      "uk": "Чистий"
+    },
+    "Anima": {
+      "en": "Anima",
+      "ru": "Анима",
+      "zh": "生机",
+      "ja": "アニマ",
+      "pt": "Ânima",
+      "pt-BR": "Ânima",
+      "es": "Ánima",
+      "tr": "Anima",
+      "uk": "Аніма"
+    },
+    "Wild": {
+      "en": "Wild",
+      "ru": "Дикий",
+      "zh": "狂野",
+      "ja": "野生",
+      "pt": "Selvagem",
+      "pt-BR": "Selvagem",
+      "es": "Salvaje",
+      "tr": "Vahşi",
+      "uk": "Дикий"
+    },
+    "Necrotic": {
+      "en": "Necrotic",
+      "ru": "Некро",
+      "zh": "死灵",
+      "ja": "ネクロ",
+      "pt": "Necro",
+      "pt-BR": "Necro",
+      "es": "Necro",
+      "tr": "Nekro",
+      "uk": "Некро"
+    },
+    "Void": {
+      "en": "Void",
+      "ru": "Пустота",
+      "zh": "虚空",
+      "ja": "ヴォイド",
+      "pt": "Vazio",
+      "pt-BR": "Vazio",
+      "es": "Vacío",
+      "tr": "Boşluk",
+      "uk": "Порожнеча"
+    }
+  },
+  "reproLabels": {
+    "Viviparous": {
+      "en": "Live birth",
+      "ru": "Живорождение",
+      "zh": "胎生",
+      "ja": "胎生",
+      "pt": "Vivíparo",
+      "pt-BR": "Vivíparo",
+      "es": "Vivíparo",
+      "tr": "Canlı doğum",
+      "uk": "Живонародження"
+    },
+    "Oviparous": {
+      "en": "Egg-laying",
+      "ru": "Яйцо",
+      "zh": "卵生",
+      "ja": "卵生",
+      "pt": "Ovíparo",
+      "pt-BR": "Ovíparo",
+      "es": "Ovíparo",
+      "tr": "Yumurtlama",
+      "uk": "Яйце"
+    },
+    "CorpseParasite": {
+      "en": "Corpse parasite",
+      "ru": "Паразит трупов",
+      "zh": "尸体寄生",
+      "ja": "死体寄生",
+      "pt": "Parasita de cadáveres",
+      "pt-BR": "Parasita de cadáveres",
+      "es": "Parásito de cadáveres",
+      "tr": "Ceset paraziti",
+      "uk": "Паразит трупів"
+    },
+    "BuddingFission": {
+      "en": "Budding / fission",
+      "ru": "Деление / почкование",
+      "zh": "出芽 / 分裂",
+      "ja": "出芽・分裂",
+      "pt": "Brotamento / fissão",
+      "pt-BR": "Brotamento / fissão",
+      "es": "Gemación / fisión",
+      "tr": "Tomurcuklanma / bölünme",
+      "uk": "Поділ / брунькування"
+    },
+    "SporeBloom": {
+      "en": "Spore pod",
+      "ru": "Споровые семена",
+      "zh": "孢子荚",
+      "ja": "胞子さや",
+      "pt": "Vagem de esporos",
+      "pt-BR": "Vagem de esporos",
+      "es": "Vaina de esporas",
+      "tr": "Spor kozası",
+      "uk": "Спорове насіння"
+    }
+  }
+}

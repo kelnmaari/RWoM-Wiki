@@ -1,0 +1,399 @@
+# -*- coding: utf-8 -*-
+r"""
+Static site builder for RWoM-Wiki (zero external Python dependencies).
+Reads:
+  - D:\golang\RWoM\RWoM-Wiki\wiki\**\*.md (+ all PNG images)
+  - D:\golang\RWoM\RWoM-Wiki\data\ecosystem.json
+  - D:\golang\RWoM\RWoM-Wiki\data\bestiary.json
+  - D:\golang\RWoM\RWoM-Wiki\public\*
+Writes:
+  - D:\golang\RWoM\RWoM-Wiki\dist\ (ready for GitHub Pages)
+"""
+from __future__ import annotations
+import html
+import json
+import re
+import shutil
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+WIKI_DIR = ROOT / "wiki"
+DATA_DIR = ROOT / "data"
+PUBLIC_DIR = ROOT / "public"
+ASSETS_DIR = ROOT / "assets"
+DIST_DIR = ROOT / "dist"
+
+
+def norm_key(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", name.lower()).strip()
+
+
+def build_media_map() -> dict[str, str]:
+    """Copy all wiki PNGs into dist/media/ and return lowercase filename -> relative URL map."""
+    media_out = DIST_DIR / "media"
+    media_out.mkdir(parents=True, exist_ok=True)
+    mapping: dict[str, str] = {}
+    for p in sorted(WIKI_DIR.rglob("*.png")):
+        fname = p.name
+        key = fname.lower()
+        dst = media_out / fname
+        if not dst.exists() or p.stat().st_size != dst.stat().st_size:
+            shutil.copy2(p, dst)
+        mapping[key] = f"media/{fname}"
+        # Also allow underscores/spaces equivalence (MediaWiki style)
+        mapping[key.replace(" ", "_")] = f"media/{fname}"
+        mapping[key.replace("_", " ")] = f"media/{fname}"
+    return mapping
+
+
+def copy_public():
+    if not PUBLIC_DIR.exists():
+        return
+    for src in PUBLIC_DIR.rglob("*"):
+        if src.is_file():
+            rel = src.relative_to(PUBLIC_DIR)
+            dst = DIST_DIR / rel
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dst)
+
+
+def parse_inline(text: str, media_map: dict[str, str], page_lookup: dict[str, str]) -> str:
+    """Convert MediaWiki + Markdown inline markup to safe HTML."""
+    # Protect inline <code>...</code> and backtick code spans first
+    code_tokens: list[str] = []
+
+    def stash_code(m):
+        code_tokens.append(f"<code>{html.escape(m.group(1))}</code>")
+        return f"\x00CODE{len(code_tokens) - 1}\x00"
+
+    text = re.sub(r"<code>(.*?)</code>", stash_code, text, flags=re.S | re.I)
+    text = re.sub(r"`([^`]+)`", stash_code, text)
+
+    # Escape raw HTML except simple safe tags we re-parse
+    text = text.replace("&amp;", "&")
+    text = html.escape(text, quote=False)
+
+    # [[File:name.png|...]]
+    def repl_file(m):
+        inner = m.group(1).strip()
+        parts = inner.split("|")
+        fname = parts[0].strip()
+        key = fname.lower()
+        url = media_map.get(key) or media_map.get(key.replace(" ", "_"))
+        width = None
+        alt = fname
+        for part in parts[1:]:
+            pm = re.match(r"^(\d+)px$", part.strip(), re.I)
+            if pm:
+                width = int(pm.group(1))
+            elif part.strip().lower() not in ("center", "left", "right", "thumb", "frameless", "border"):
+                alt = part.strip()
+        if not url:
+            return f'<span class="missing-img" title="{html.escape(fname)}">[img: {html.escape(fname)}]</span>'
+        if width and width <= 64:
+            cls = "wiki-icon"
+            style = f"width:{width}px;height:auto;"
+        elif width:
+            cls = "wiki-figure-img"
+            style = f"max-width:min(100%,{width}px);"
+        else:
+            cls = "wiki-figure-img"
+            style = "max-width:100%;"
+        return f'<img class="{cls}" style="{style}" src="{url}" alt="{html.escape(alt)}" loading="lazy" />'
+
+    text = re.sub(r"\[\[File:([^\]]+)\]\]", repl_file, text, flags=re.I)
+
+    # External MediaWiki links [https://... Label]
+    def repl_ext(m):
+        url, label = m.group(1), m.group(2).strip()
+        return f'<a href="{html.escape(url)}" target="_blank" rel="noopener">{label}</a>'
+
+    text = re.sub(r"\[(https?://[^\s\]]+)\s+([^\]]+)\]", repl_ext, text)
+    # Markdown links [Label](https://...)
+    text = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", lambda m: f'<a href="{html.escape(m.group(2))}" target="_blank" rel="noopener">{m.group(1)}</a>', text)
+
+    # Internal [[Target|Label]] or [[Target]]
+    def repl_link(m):
+        inner = m.group(1)
+        parts = inner.split("|", 1)
+        target = parts[0].strip()
+        label = parts[1].strip() if len(parts) > 1 else target.split("/")[-1].replace("_", " ")
+        # Strip Category prefix
+        if target.lower().startswith(":category:"):
+            target = target[10:]
+        elif target.lower().startswith("category:"):
+            return ""
+        pid = page_lookup.get(norm_key(target)) or page_lookup.get(norm_key(target.split("/")[-1]))
+        if pid:
+            return f'<a class="wikilink" href="#/en/page/{pid}">{label}</a>'
+        return f'<span class="wikilink-unresolved">{label}</span>'
+
+    text = re.sub(r"\[\[([^\]]+)\]\]", repl_link, text)
+
+    # Strip leftover simple MediaWiki templates like {{RWoM}}, {{Spells}}, {{News}}
+    text = re.sub(r"\{\{[^{}]*\}\}", "", text)
+
+    # Bold / italic (MediaWiki ''' ''' & '' '', Markdown ** ** & * *)
+    text = re.sub(r"'''(.+?)'''", r"<strong>\1</strong>", text)
+    text = re.sub(r"''(.+?)''", r"<em>\1</em>", text)
+    text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
+
+    # Restore code tokens
+    for i, tok in enumerate(code_tokens):
+        text = text.replace(f"\x00CODE{i}\x00", tok)
+    return text
+
+
+def render_wiki_body(raw: str, media_map: dict[str, str], page_lookup: dict[str, str]) -> tuple[str, list[dict]]:
+    """Convert a MediaWiki/Markdown document into HTML + heading TOC."""
+    lines = raw.splitlines()
+    out: list[str] = []
+    toc: list[dict] = []
+    in_table = False
+    table_rows: list[str] = []
+    current_row_cells: list[tuple[bool, str]] = []
+    in_list = False
+    list_tag = "ul"
+
+    def close_list():
+        nonlocal in_list
+        if in_list:
+            out.append(f"</{list_tag}>")
+            in_list = False
+
+    def flush_table_row():
+        nonlocal current_row_cells
+        if not current_row_cells:
+            return
+        tds = []
+        for is_hdr, content in current_row_cells:
+            tag = "th" if is_hdr else "td"
+            tds.append(f"<{tag}>{parse_inline(content.strip(), media_map, page_lookup)}</{tag}>")
+        table_rows.append("<tr>" + "".join(tds) + "</tr>")
+        current_row_cells = []
+
+    def close_table():
+        nonlocal in_table, table_rows
+        if in_table:
+            flush_table_row()
+            out.append('<div class="table-wrap"><table class="wikitable">' + "".join(table_rows) + "</table></div>")
+            table_rows = []
+            in_table = False
+
+    # Strip Fandom layout wrappers and category lines
+    cleaned_lines = []
+    for ln in lines:
+        s = ln.strip()
+        if s.startswith("<mainpage-") or re.match(r"^\[\[Category:[^\]]+\]\]$", s, re.I):
+            continue
+        cleaned_lines.append(ln)
+
+    for ln in cleaned_lines:
+        s = ln.strip()
+
+        # Table start/end
+        if s.startswith("{|"):
+            close_list()
+            in_table = True
+            table_rows = []
+            current_row_cells = []
+            continue
+        if in_table:
+            if s.startswith("|}"):
+                close_table()
+                continue
+            if s.startswith("|-"):
+                flush_table_row()
+                continue
+            if s.startswith("!"):
+                row_txt = s[1:].strip()
+                for cell in row_txt.split("!!"):
+                    current_row_cells.append((True, cell.split("|", 1)[-1] if re.match(r"^[a-z\-]+\s*=", cell.strip(), re.I) else cell))
+                continue
+            if s.startswith("|"):
+                row_txt = s[1:].strip()
+                for cell in row_txt.split("||"):
+                    current_row_cells.append((False, cell))
+                continue
+            # Continuation line inside table cell
+            if current_row_cells and s:
+                is_h, prev = current_row_cells[-1]
+                current_row_cells[-1] = (is_h, prev + " " + s)
+            continue
+
+        # MediaWiki / Markdown headings
+        mw_h = re.match(r"^(={1,4})\s*(.+?)\s*\1$", s)
+        md_h = re.match(r"^(#{1,4})\s+(.+)$", s)
+        if mw_h or md_h:
+            close_list()
+            level = len((mw_h or md_h).group(1))
+            title_txt = (mw_h or md_h).group(2).strip()
+            slug = re.sub(r"[^a-z0-9]+", "-", title_txt.lower()).strip("-") or f"sec-{len(toc)}"
+            if level >= 2:
+                toc.append({"level": level, "title": re.sub(r"<[^>]+>", "", title_txt), "id": slug})
+            out.append(f'<h{min(4, level)} id="{slug}">{parse_inline(title_txt, media_map, page_lookup)}</h{min(4, level)}>')
+            continue
+
+        # Bullet lists (* or ** or - )
+        lm = re.match(r"^(\*{1,2}|-)\s+(.+)$", s)
+        if lm:
+            if not in_list:
+                list_tag = "ul"
+                out.append("<ul>")
+                in_list = True
+            sub_cls = ' class="sub-item"' if lm.group(1) == "**" else ""
+            out.append(f"<li{sub_cls}>{parse_inline(lm.group(2), media_map, page_lookup)}</li>")
+            continue
+        else:
+            close_list()
+
+        if not s:
+            continue
+        if s.startswith("{{") and s.endswith("}}"):
+            continue
+        if s.startswith("<span") or s.startswith("<div") or s.startswith("</div>"):
+            # strip wrapper tags, keep inner text
+            inner = re.sub(r"</?(?:span|div)[^>]*>", "", s).strip()
+            if inner:
+                out.append(f"<p>{parse_inline(inner, media_map, page_lookup)}</p>")
+            continue
+        if s.startswith("[[File:") and s.endswith("]]"):
+            out.append(f'<figure class="wiki-figure">{parse_inline(s, media_map, page_lookup)}</figure>')
+            continue
+
+        out.append(f"<p>{parse_inline(s, media_map, page_lookup)}</p>")
+
+    close_list()
+    close_table()
+    return "\n".join(out), toc
+
+
+def classify_section(rel_posix: str) -> str:
+    if rel_posix.startswith("Addons/"):
+        return "Addons"
+    if rel_posix.startswith("Core/"):
+        return "Core"
+    if rel_posix.startswith("Integrations/"):
+        return "Integrations"
+    if rel_posix.startswith("Templates/"):
+        return "Templates"
+    if rel_posix.startswith("RWoM/Systems/"):
+        return "Systems"
+    if rel_posix.startswith("RWoM/Classes/"):
+        return "Classes"
+    if rel_posix.startswith("RWoM/Spells/"):
+        return "Spells & Skills"
+    if rel_posix.startswith("RWoM/World_and_Factions/"):
+        return "World & Factions"
+    if rel_posix.startswith("RWoM/"):
+        return "RWoM Core"
+    return "General"
+
+
+def main():
+    DIST_DIR.mkdir(parents=True, exist_ok=True)
+    (DIST_DIR / "data").mkdir(parents=True, exist_ok=True)
+    (DIST_DIR / "assets").mkdir(parents=True, exist_ok=True)
+    (DIST_DIR / ".nojekyll").write_text("", encoding="utf-8")
+
+    copy_public()
+    media_map = build_media_map()
+    print(f"Indexed {len(media_map)} media keys.")
+
+    md_files = sorted(WIKI_DIR.rglob("*.md"))
+    page_lookup: dict[str, str] = {}
+    pages_meta: list[dict] = []
+
+    # First pass: register every page for [[wikilink]] resolution
+    for p in md_files:
+        rel = p.relative_to(WIKI_DIR).with_suffix("")
+        pid = rel.as_posix()
+        # Skip huge raw manifest from search noise unless opened directly
+        page_lookup[norm_key(pid)] = pid
+        page_lookup[norm_key(p.stem)] = pid
+        title = p.stem.replace("_", " ")
+        # Nice alias for addon Overview pages
+        if p.name == "Overview.md" and p.parent.parent.name == "Addons":
+            addon_id = p.parent.name
+            nice = addon_id.replace("RWOM-", "RWoM: ").replace("-", " ")
+            page_lookup[norm_key(addon_id)] = pid
+            page_lookup[norm_key(nice)] = pid
+            # Alias for Trade & Guilds
+            if addon_id == "RWOM-Aether-Trade":
+                page_lookup[norm_key("RWoM: Aether Trade & Guilds")] = pid
+            if addon_id == "RWOM-Aether-Appliance":
+                page_lookup[norm_key("RWoM: Aether Appliances")] = pid
+            if addon_id == "RWOM-Aether-Crystalloid":
+                page_lookup[norm_key("RWoM: Aetheric Crystalloid")] = pid
+            if addon_id == "RWOM-Race-Support":
+                page_lookup[norm_key("RWoM: Xenotype & Race Support")] = pid
+
+    # Second pass: render each page into individual JSON (fast lazy loading!) + search index
+    pages_out_dir = DIST_DIR / "data" / "pages"
+    pages_out_dir.mkdir(parents=True, exist_ok=True)
+    search_index = []
+
+    for p in md_files:
+        rel = p.relative_to(WIKI_DIR).with_suffix("")
+        pid = rel.as_posix()
+        raw = p.read_text(encoding="utf-8", errors="replace")
+        if pid == "Templates/IMAGE_MANIFEST":
+            body_html = f"<p>Raw manifest omitted from HTML render ({len(raw):,} bytes). See repository file <code>wiki/Templates/IMAGE_MANIFEST.md</code>.</p>"
+            toc = []
+            title = "Image Manifest"
+            snippet = "Repository asset manifest (1,143+ PNG files)."
+        else:
+            body_html, toc = render_wiki_body(raw, media_map, page_lookup)
+            m_title = re.search(r"^(?:=|#)\s*(.+?)\s*(?:=)?$", raw, re.M)
+            title = html.unescape(re.sub(r"'''|''|<[^>]+>", "", m_title.group(1)).strip()) if m_title else p.stem.replace("_", " ")
+            plain = re.sub(r"<[^>]+>", " ", body_html)
+            plain = re.sub(r"\s+", " ", html.unescape(plain)).strip()
+            snippet = plain[:180]
+
+        section = classify_section(pid)
+        out_file = pages_out_dir / f"{pid}.json"
+        out_file.parent.mkdir(parents=True, exist_ok=True)
+        out_file.write_text(json.dumps({
+            "id": pid,
+            "title": title,
+            "section": section,
+            "html": body_html,
+            "toc": toc,
+            "bytes": len(raw.encode("utf-8")),
+        }, ensure_ascii=False), encoding="utf-8")
+
+        pages_meta.append({"id": pid, "title": title, "section": section, "bytes": len(raw.encode("utf-8"))})
+        if section != "Templates" or pid == "Templates/README":
+            search_index.append({
+                "id": pid,
+                "t": title,
+                "s": section,
+                "d": snippet,
+            })
+
+    # Copy extracted JSON data
+    for jf in ("ecosystem.json", "bestiary.json"):
+        src = DATA_DIR / jf
+        if src.exists():
+            shutil.copy2(src, DIST_DIR / "data" / jf)
+
+    # Save index metadata
+    (DIST_DIR / "data" / "pages_meta.json").write_text(
+        json.dumps(pages_meta, ensure_ascii=False), encoding="utf-8"
+    )
+    (DIST_DIR / "data" / "search_index.json").write_text(
+        json.dumps(search_index, ensure_ascii=False), encoding="utf-8"
+    )
+
+    # Copy frontend assets
+    for name in ("style.css", "app.js", "i18n.js"):
+        src = ASSETS_DIR / name
+        if src.exists():
+            shutil.copy2(src, DIST_DIR / "assets" / name)
+    shutil.copy2(ASSETS_DIR / "index.html", DIST_DIR / "index.html")
+
+    print(f"Built RWoM-Wiki dist/: {len(pages_meta)} pages, {len(search_index)} searchable entries.")
+
+
+if __name__ == "__main__":
+    main()

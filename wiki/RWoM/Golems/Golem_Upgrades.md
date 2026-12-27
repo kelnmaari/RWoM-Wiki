@@ -1,0 +1,51 @@
+= Golem Upgrades, Runes and Gems =
+
+[[File:RWOMA_Slide_Golems_Ecosystem.png|center|820px|Golem Ecosystem overview]]
+
+=== Upgrades ===
+
+Upgrades are bills on the dormant golem. The easiest way to plan them is the Golem Grimoire button on the golem or its workstation: it lists every upgrade, orders missing components, queues the work and recalls the golem.
+
+A golem stays dormant while its upgrade or repair bills are waiting. Activating it by hand throws away work in progress.
+
+Most golems can improve their energy capacity, efficiency and recharge, and their frame or legs. The bone golem has no energy upgrades. Weapons, tools and special parts depend on the type, and many need equipment research.
+
+Some upgrades share one slot, such as the mecha golem's axe and sword. Fitting one removes the other. The Grimoire warns you before you do it.
+
+Wood and bone golems carry one work tool at a time: woodcutter's axe, pickaxe, shovel or multi-tool. Once one is fitted, the other tool bills are hidden and cannot be started. A tool unlocks its work; the skill comes from the golem's skill upgrade (wood: skill enhancement, bone: skull carving); a wood golem also gets a bonus from the material you pick in the bill. Wood golem tools (Construction 5): stone 60 stone blocks + 30 raw magicyte (+0; not for the multi-tool), steel 30 steel + 60 raw magicyte (+2), plasteel 20 plasteel + 60 raw magicyte (+4); adding 2 components to the steel or plasteel bill gives +1 more (+3, +5); crysteel 20 crysteel + 60 raw magicyte (+4, only with Aether Crystalloid); arcalleum 15 arcalleum + 60 raw magicyte (+5). The shovel comes only in bone (1 animal corpse + 30 raw magicyte, +0), stone or steel. Bone golem tools (Construction 4) take only bone or stone, with no bonus: bone 1 animal corpse + 10 raw magicyte, stone 30 stone blocks + 10 raw magicyte (not for the multi-tool). Each bone golem skull carving costs 30 silver and 20 steel (Construction 5); making a bone golem needs Construction 4. The mod setting "Wood golem tools" hides the wood golem tool bills; the setting "Bone golem" (on by default) hides the bone golem and all its bills.
+
+A destroyed part takes its upgrade with it. The part restoration bill replaces lost parts that need no upgrade; build the others again.
+
+=== Crab hauler carapaces ===
+
+A crab wears one carapace at a time; fitting another replaces it. Pylon: shares its energy with golems nearby, but the crab no longer hauls or carries.
+
+Mana well: stores mana from idle mages who are nearly full and gives it to those who need it. The crab stops hauling.
+
+Carrier: a hangar for magic, ward and mana spheres. They recharge and heal inside, launch when enemies come near and dock again when it is calm. With its golemancer close by, the crab can also assemble spheres. Wing runes make the spheres stronger and need the carrier.
+
+=== Runes ===
+
+A golemancer who knows Rune Carving can carve runes on a resting golem, also as a bill. It costs mana and can fail, using up the ingredients. Each part holds one rune, and the rune is lost if the part is destroyed. Any crafter can scour a rune away to make room.
+
+Hardening adds armor, flow adds speed (legs), warding protects from heat and magic, the vessel adds energy capacity, drawing returns some of the energy spent (torso), and runic carving makes an arm or leg work better.
+
+=== Enchanting gems ===
+
+A mage who carries an enchanting gem can right-click a dormant golem to bind the gem to it. This needs at least 50% mana. A golem holds one gem; a new one destroys the old.
+
+* '''TM_CrabHauler_Workstation'''
+
+* '''TM_MechaGolem_Workstation'''
+
+* '''TM_GolemEnergyCore'''
+
+== Recent Tool &amp; Material Upgrades (1.7.2.124 / PR #44) ==
+* '''Wood Golem:''' Gains pickaxe, shovel, and multi-tool upgrade paths with material tiers (including optional ''Crysteel'' and ''Arcalleum'' when [[RWoM: Aetheric Crystalloid]] is installed).
+* '''Bone Golem:''' Gains multi-tool support, skull skill scaling (0–3), and Construction bills (with updated <code>TM_Bone_Skull</code> description).
+* '''Flesh Golem Mining Toggle:''' Optional mod setting (off by default) allowing Flesh Golems to mine at skill 2 without taking mining jobs from dedicated miners.
+
+
+{{RWoM}}
+[[Category:RWoM]]
+[[Category:Golems]]
