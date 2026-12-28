@@ -386,6 +386,7 @@
           <a class="btn" href="#/${state.lang}/bestiary">${esc(t("btn_bestiary"))}</a>
           <a class="btn" href="#/${state.lang}/calculator">${esc(t("btn_calc"))}</a>
           <a class="btn" href="https://github.com/kelnmaari/RWoM" target="_blank" rel="noopener">GitHub ↗</a>
+          ${mm.about.workshopId ? `<a class="btn" href="https://steamcommunity.com/sharedfiles/filedetails/?id=${esc(mm.about.workshopId)}" target="_blank" rel="noopener">Steam ↗</a>` : ""}
           <a class="btn" href="https://discord.gg/H2KPpBn4w6" target="_blank" rel="noopener">Discord ↗</a>
         </div>
       </section>
@@ -405,7 +406,9 @@
 
       <p style="margin-top:28px;color:var(--muted);font-size:0.82rem;">
         ${esc(t("synced_at"))} <code>${esc(eco.generatedAt)}</code> ·
-        Main <code>${esc(mm.about.version)}</code> · Core <code>${esc(eco.core.about.version)}</code> · Integrations <code>${esc(eco.integrations.about.version)}</code>
+        ${mm.about.workshopId ? `<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=${esc(mm.about.workshopId)}" target="_blank" rel="noopener">Main</a>` : "Main"} <code>${esc(mm.about.version)}</code> ·
+        ${eco.core.about.workshopId ? `<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=${esc(eco.core.about.workshopId)}" target="_blank" rel="noopener">Core</a>` : "Core"} <code>${esc(eco.core.about.version)}</code> ·
+        ${eco.integrations.about.workshopId ? `<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=${esc(eco.integrations.about.workshopId)}" target="_blank" rel="noopener">Integrations</a>` : "Integrations"} <code>${esc(eco.integrations.about.version)}</code>
       </p>
       ${renderSourcesFooter([
         { label: "RWoM/About/About.xml", url: "https://github.com/kelnmaari/RWoM/blob/main/About/About.xml" },
