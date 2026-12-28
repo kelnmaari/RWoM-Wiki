@@ -4754,7 +4754,7 @@
         "TraitDef": 0,
         "AbilityDef": 0
       },
-      "csFiles": 19,
+      "csFiles": 20,
       "preview": "addons/RWOM-Aether-Realms_Preview.png",
       "sourceFiles": [
         "About/About.xml",
@@ -5000,8 +5000,8 @@
         }
       ],
       "summaries": {
-        "en": "Rift Gate lifecycle (2,000u / 24h / 5% Twin-Boss), 5 pocket realms (200×200), 85% clear threshold, 5.0-tile safe zone, bosses, rare books (45%), and auto-extraction.",
-        "ru": "Жизненный цикл Врат Разлома (2 000 ед., 24ч, 5% двойной босс), 5 карманных измерений 200×200, порог 85%, безопасная зона, боссы и авто-эвакуация лута.",
+        "en": "5 endgame 200×200 pocket dungeons, wealth-scaled Tiers 1–6 (anti-one-shot bosses), escorts at T3+, and scaled Aether rewards.",
+        "ru": "5 эндгейм-измерений 200×200, скейлинг T1–T6 от богатства, анти-ваншот боссы, эскорт T3+ и эфирные награды.",
         "zh": "裂隙门周期（2000u/24h/5%双首领）、5 大 200×200 秘境、85% 清理阈值与自动撤离战利品。",
         "ja": "裂け目の門（2000u/24h/5%双ボス）、5つの200×200秘境、85%撃破条件、自動回収。",
         "pt": "Portal (2000u/24h/5% chefe duplo), 5 reinos 200×200, limiar 85% e extração automática.",
@@ -5050,7 +5050,8 @@
             "uk": "Стабілізація, боси та подвійні розломи"
           }
         }
-      ]
+      ],
+      "version": "1.7.2.4"
     },
     {
       "id": "RWOM-Aether-Relics",
