@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28 09:33 UTC",
+  "generatedAt": "2026-12-29 15:05 UTC",
   "mainMod": {
     "about": {
       "name": "A RimWorld of Magic: Aetheric",
       "packageId": "Torann.ARimworldOfMagic",
-      "version": "1.7.2.130",
+      "version": "1.7.2.132",
       "supportedVersions": [
         "1.6",
         "1.7"
@@ -74,7 +74,7 @@
     "about": {
       "name": "RWoM Integrations: Aetheric",
       "packageId": "huginn.rwom.integrations",
-      "version": "1.7.2.49",
+      "version": "1.7.2.50",
       "supportedVersions": [
         "1.7"
       ],
@@ -123,13 +123,16 @@
         "Aliza.VanillaMeleeModes",
         "DankPyon.Medieval.Overhaul",
         "Sierra.RF.HouseDoyle",
-        "det.epochsgolems"
+        "det.epochsgolems",
+        "cruesoe.ascension",
+        "cruesoe.research.organized"
       ],
       "workshopId": "3833946677"
     },
     "modules": [
       "AbilityAICompat",
       "AchievementsCompat",
+      "AscensionCompat",
       "CECompat",
       "CombatExtendedCompat",
       "ComplexJobsCompat",
@@ -146,6 +149,7 @@
       "MultiplayerCompat",
       "NeedBarsAnimatedCompat",
       "NeedBarsCompat",
+      "ResearchOrganizedCompat",
       "RimFantasyHouseDoyleCompat",
       "RimHUDCompat",
       "RoECompat",
@@ -153,8 +157,8 @@
       "UIRethemedColonistCardCompat",
       "UIRethemedCoreCompat",
       "UIRethemedResearchCompat",
-      "VanillaMeleeModesCompat",
-      "VGECompat"
+      "VGECompat",
+      "VanillaMeleeModesCompat"
     ]
   },
   "addonCount": 14,
