@@ -141,7 +141,7 @@ Mana potions, martial elixirs, Raw Magicyte, Manaweave, Arcalleum, and mana crys
 |-
 | [[File:RWoM_Mat_TM_Bullet_Shell_WildSurge.png|40px|center]] || '''Wild Aether Storm Shell''' || <code>TM_Bullet_Shell_WildSurge</code> || — || — || —
 |-
-| [[File:RWoM_Mat_TM_KnowledgeWood.png|40px|center]] || '''Wood Of Knowledge''' || <code>TM_KnowledgeWood</code> || 6.5 || 0.4 || Pale silver-ash timber harvested from a Tree of Knowledge. Faint violet-blue heartwood rings run through its grain, holding subtle arcane resonance ideal for crafting Notes of Development at a scribing table, as well as carving luminous sculptures and build...
+| [[File:RWoM_Mat_TM_KnowledgeWood.png|40px|center]] || '''Wood Of Knowledge''' || <code>TM_KnowledgeWood</code> || 6.5 || 0.4 || Pale silver-ash timber harvested from a Tree of Knowledge. Crafts Notes of Development (25+3 Raw Magicyte→1, or 100+10→4), Heart of the Colony (150), Atlas Sub-Cores (200), and fuels Aether Draft Braziers. Sculptures/artistic furniture (CompArt) radiate Aether + Anima Grace when Aether Flow is enabled (size scales output: 1×1 ×1.0 = 4.2%/s+2.6%/s, 2×2 ×2.2, 3×3+ ×4.0; quality 0.60×–2.00×; cap 142%–188%). Walls/doors conduct 72%/85% Aether.
 |}
 
 {{RWoM}}
