@@ -3,27 +3,64 @@
   "section": "Addons",
   "sidebarOrder": 7,
   "sources": [
-    { "label": "RWOM-Aether-Relics/About/About.xml", "url": "https://github.com/kelnmaari/RWOM-Aether-Relics/blob/main/About/About.xml" },
-    { "label": "RWOM-Aether-Relics/v1.7/Defs/AetherRelics_Defs.xml", "url": "https://github.com/kelnmaari/RWOM-Aether-Relics/blob/main/v1.7/Defs/AetherRelics_Defs.xml" },
-    { "label": "RWOM-Aether-Relics/Source/TorannMagic.AetherRelics/AetherRelics.cs", "url": "https://github.com/kelnmaari/RWOM-Aether-Relics/blob/main/Source/TorannMagic.AetherRelics/AetherRelics.cs" }
+    {
+      "label": "RWOM-Aether-Relics/About/About.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Relics/blob/main/About/About.xml"
+    },
+    {
+      "label": "RWOM-Aether-Relics/v1.7/Defs/AetherRelics_Defs.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Relics/blob/main/v1.7/Defs/AetherRelics_Defs.xml"
+    },
+    {
+      "label": "RWOM-Aether-Relics/Source/TorannMagic.AetherRelics/AetherRelics.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Relics/blob/main/Source/TorannMagic.AetherRelics/AetherRelics.cs"
+    }
   ],
   "locales": {
     "en": {
       "title": "RWoM: Aether Relics",
       "snippet": "Sealed Relics (20% Voyages survey drop), 4 awakened relics with exact aura pulses (500t), Reliquary Bench, Lead Casket suppression (d²<=4), and Blight Idol caveat.",
-      "body": "**RWoM: Aether Relics** (`huginn.rwom.aetherrelics`, **v1.7.2.0**) introduces cursed/blessed field artifacts recovered as `TM_AR_SealedRelic` from **[[addon:RWOM-Aether-Voyages|Aether Voyages]]** (`20%` per front survey) and unsealed at the `TM_AR_ReliquaryBench` (instant, uniform `25%` each).\n\n## All 4 Awakened Relics (Pulse every `500` ticks)\n\n| Relic | Impurity / pulse | Density Delta | Radius | Aura Effect |\n| --- | --- | ---: | ---: | --- |\n| `TM_AR_Relic_AshSeal` | Wild (`1`) `+0.08` | `+0.06` (cap `2.2`) | `3.5` | Pure atmosphere |\n| `TM_AR_Relic_SilenceHeart` | None (`-1`) | `-0.18` (floor `0.12`) | `4.0` | `+0.16` `TM_AntimagicClarityHD` to friendly non-gifted pawns |\n| `TM_AR_Relic_AnimaLantern` | Anima (`2`) `+0.09` | `+0.04` (cap `2.2`) | `4.0` | `+0.16` `TM_AetherAnimaGraceHD` to friendly pawns |\n| `TM_AR_Relic_BlightIdol` | Necrotic (`0`) `+0.09` | `+0.03` (cap `2.2`) | `4.0` | Heals 1 injury by **`1.2 HP`** on `IsNecroticAetherUndead(p)` |\n\n## Lead Casket & Subtle Caveats\n\n> [!WARNING] **`BlightIdol` heals ALL necrotic undead — including hostile raiders** — because it does not check `!HostileTo(Faction.OfPlayer)`.\n\n- **`TM_AR_LeadCasket` (`55 Steel + 20 Silver`):** silences relics strictly within **`DistanceToSquared <= 4`** (Euclidean `2.0` — diagonal `(2,1)` at `d²=5` is **NOT** suppressed!).\n- Relics stored in caravans/inventories/containers do not pulse.\n"
+      "body": "**RWoM: Aether Relics** (`huginn.rwom.aetherrelics`, **v1.7.2.1**) introduces cursed/blessed field artifacts recovered as `TM_AR_SealedRelic` from **[[addon:RWOM-Aether-Voyages|Aether Voyages]]** (`20%` per front survey) and unsealed at the `TM_AR_ReliquaryBench` (instant, uniform `25%` each).\n\n## All 4 Awakened Relics (Pulse every `500` ticks)\n\n| Relic | Impurity / pulse | Density Delta | Radius | Aura Effect |\n| --- | --- | ---: | ---: | --- |\n| `TM_AR_Relic_AshSeal` | Wild (`1`) `+0.08` | `+0.06` (cap `2.2`) | `3.5` | Pure atmosphere |\n| `TM_AR_Relic_SilenceHeart` | None (`-1`) | `-0.18` (floor `0.12`) | `4.0` | `+0.16` `TM_AntimagicClarityHD` to friendly non-gifted pawns |\n| `TM_AR_Relic_AnimaLantern` | Anima (`2`) `+0.09` | `+0.04` (cap `2.2`) | `4.0` | `+0.16` `TM_AetherAnimaGraceHD` to friendly pawns |\n| `TM_AR_Relic_BlightIdol` | Necrotic (`0`) `+0.09` | `+0.03` (cap `2.2`) | `4.0` | Heals 1 injury by **`1.2 HP`** on `IsNecroticAetherUndead(p)` |\n\n## Lead Casket & Subtle Caveats\n\n> [!WARNING] **`BlightIdol` heals ALL necrotic undead — including hostile raiders** — because it does not check `!HostileTo(Faction.OfPlayer)`.\n\n- **`TM_AR_LeadCasket` (`55 Steel + 20 Silver`):** silences relics strictly within **`DistanceToSquared <= 4`** (Euclidean `2.0` — diagonal `(2,1)` at `d²=5` is **NOT** suppressed!).\n- Relics stored in caravans/inventories/containers do not pulse.\n\n## Tips & Tricks\n\n- Always build a **Lead Containment Casket** (`1×1`, suppresses emissions within `2` tiles) *before* unsealing dangerous relics at the **Reliquary Bench**!\n- **Blight Idol** heals friendly **Anomaly shamblers** and **Necromancer undead** passively — place it beside your undead staging room (not the kitchen!).\n- Pair **Anima Lantern** next to your hospital/nursery for passive healing aura, and **Heart of Silence** at your killbox entrance to shut down enemy mages.\n"
     },
     "ru": {
       "title": "RWoM: Эфирные реликвии",
       "snippet": "Запечатанные реликвии (20% с Voyages), 4 ауры (500t), свинцовый саркофаг (d²<=4) и важная деталь про Blight Idol.",
-      "body": "**RWoM: Aether Relics** (`huginn.rwom.aetherrelics`, **v1.7.2.0**) добавляет `TM_AR_SealedRelic` (20% дроп с экспедиций **[[addon:RWOM-Aether-Voyages|Aether Voyages]]**), которые мгновенно распечатываются на `TM_AR_ReliquaryBench` (по 25% каждая).\n\n| Реликвия | Примесь/500т | Плотность | Радиус | Эффект |\n| --- | --- | ---: | ---: | --- |\n| `AshSeal` | Wild `+0.08` | `+0.06` | `3.5` | Только атмосфера |\n| `SilenceHeart` | — | `-0.18` (пол `0.12`) | `4.0` | `+0.16` `AntimagicClarity` не-магам |\n| `AnimaLantern` | Anima `+0.09` | `+0.04` | `4.0` | `+0.16` `AnimaGrace` |\n| `BlightIdol` | Necrotic `+0.09` | `+0.03` | `4.0` | Лечит `1.2 HP` нежити |\n\n> [!WARNING] **`BlightIdol` лечит ЛЮБУЮ некротическую нежить, включая враждебную!** `TM_AR_LeadCasket` подавляет реликвии только при **`DistanceToSquared <= 4`** (клетка `(2,1)` уже не гасится).\n"
+      "body": "**RWoM: Aether Relics** (`huginn.rwom.aetherrelics`, **v1.7.2.1**) добавляет `TM_AR_SealedRelic` (20% дроп с экспедиций **[[addon:RWOM-Aether-Voyages|Aether Voyages]]**), которые мгновенно распечатываются на `TM_AR_ReliquaryBench` (по 25% каждая).\n\n| Реликвия | Примесь/500т | Плотность | Радиус | Эффект |\n| --- | --- | ---: | ---: | --- |\n| `AshSeal` | Wild `+0.08` | `+0.06` | `3.5` | Только атмосфера |\n| `SilenceHeart` | — | `-0.18` (пол `0.12`) | `4.0` | `+0.16` `AntimagicClarity` не-магам |\n| `AnimaLantern` | Anima `+0.09` | `+0.04` | `4.0` | `+0.16` `AnimaGrace` |\n| `BlightIdol` | Necrotic `+0.09` | `+0.03` | `4.0` | Лечит `1.2 HP` нежити |\n\n> [!WARNING] **`BlightIdol` лечит ЛЮБУЮ некротическую нежить, включая враждебную!** `TM_AR_LeadCasket` подавляет реликвии только при **`DistanceToSquared <= 4`** (клетка `(2,1)` уже не гасится).\n\n## Советы и хитрости\n\n- Сначала постройте **Свинцовый саркофаг** (`1×1`, гасит излучение в радиусе `2` клеток), а уже потом распечатывайте реликвии!\n- **Идол скверны** пассивно лечит дружественных шатунов Anomaly и нежить — держите его в комнате некроманта (подальше от столовой).\n- **Фонарь Анимы** ставьте у госпиталя, а **Сердце тишины** — на входе в киллбокс против вражеских магов.\n"
     },
-    "zh": { "title": "RWoM：以太遗物", "snippet": "封印遗物（Voyages 20% 掉落）、4 种觉醒遗物光环与铅棺压制范围。", "body": "4 种遗物每 `500` ticks 脉冲：`AshSeal` (Wild)、`SilenceHeart` (消散+清澈)、`AnimaLantern` (Anima)、`BlightIdol` (Necrotic + 治疗**所有**亡灵，含敌对！)。`TM_AR_LeadCasket` 严格按 `DistanceToSquared <= 4` 压制。\n" },
-    "ja": { "title": "RWoM：エーテル遺物", "snippet": "封印遺物（Voyages 20%）・4種のオーラ・鉛の棺（d²<=4）。", "body": "500 ticks毎に4種のオーラ：`AshSeal`・`SilenceHeart`・`AnimaLantern`・`BlightIdol`（**敵対アンデッドも回復**）。`LeadCasket` は `DistanceToSquared <= 4`。\n" },
-    "pt": { "title": "RWoM: Relíquias de Éter", "snippet": "Relíquias seladas (20% em Voyages), 4 auras e Caixão de Chumbo.", "body": "4 relíquias (`AshSeal`, `SilenceHeart`, `AnimaLantern`, `BlightIdol` — cura **todos** os mortos-vivos, até inimigos). `LeadCasket` suprime com `d² <= 4`.\n" },
-    "pt-BR": { "title": "RWoM: Relíquias de Éter", "snippet": "Relíquias seladas (20% em Voyages), 4 auras e Caixão de Chumbo.", "body": "4 relíquias (`AshSeal`, `SilenceHeart`, `AnimaLantern`, `BlightIdol` — cura **todos** os mortos-vivos, até inimigos). `LeadCasket` suprime com `d² <= 4`.\n" },
-    "es": { "title": "RWoM: Reliquias de Éter", "snippet": "Reliquias selladas (20% en Voyages), 4 auras y Ataúd de Plomo.", "body": "4 reliquias (`AshSeal`, `SilenceHeart`, `AnimaLantern`, `BlightIdol` — cura **incluso** no-muertos hostiles). `LeadCasket` suprime con `d² <= 4`.\n" },
-    "tr": { "title": "RWoM: Eter Kalıntıları", "snippet": "Mühürlü kalıntılar (Voyages %20), 4 aura ve Kurşun Tabut.", "body": "4 kalıntı (`AshSeal`, `SilenceHeart`, `AnimaLantern`, `BlightIdol` — **düşman** ölümsüzleri de iyileştirir). `LeadCasket` `d² <= 4` bastırır.\n" },
-    "uk": { "title": "RWoM: Ефірні реліквії", "snippet": "Запечатані реліквії (20% з Voyages), 4 аури та Свинцевий саркофаг.", "body": "4 реліквії (`AshSeal`, `SilenceHeart`, `AnimaLantern`, `BlightIdol` — лікує **включно** з ворожою нежиттю). `LeadCasket` глушить при `d² <= 4`.\n" }
+    "zh": {
+      "title": "RWoM：以太遗物",
+      "snippet": "封印遗物（Voyages 20% 掉落）、4 种觉醒遗物光环与铅棺压制范围。",
+      "body": "4 种遗物每 `500` ticks 脉冲：`AshSeal` (Wild)、`SilenceHeart` (消散+清澈)、`AnimaLantern` (Anima)、`BlightIdol` (Necrotic + 治疗**所有**亡灵，含敌对！)。`TM_AR_LeadCasket` 严格按 `DistanceToSquared <= 4` 压制。\n"
+    },
+    "ja": {
+      "title": "RWoM：エーテル遺物",
+      "snippet": "封印遺物（Voyages 20%）・4種のオーラ・鉛の棺（d²<=4）。",
+      "body": "500 ticks毎に4種のオーラ：`AshSeal`・`SilenceHeart`・`AnimaLantern`・`BlightIdol`（**敵対アンデッドも回復**）。`LeadCasket` は `DistanceToSquared <= 4`。\n"
+    },
+    "pt": {
+      "title": "RWoM: Relíquias de Éter",
+      "snippet": "Relíquias seladas (20% em Voyages), 4 auras e Caixão de Chumbo.",
+      "body": "4 relíquias (`AshSeal`, `SilenceHeart`, `AnimaLantern`, `BlightIdol` — cura **todos** os mortos-vivos, até inimigos). `LeadCasket` suprime com `d² <= 4`.\n"
+    },
+    "pt-BR": {
+      "title": "RWoM: Relíquias de Éter",
+      "snippet": "Relíquias seladas (20% em Voyages), 4 auras e Caixão de Chumbo.",
+      "body": "4 relíquias (`AshSeal`, `SilenceHeart`, `AnimaLantern`, `BlightIdol` — cura **todos** os mortos-vivos, até inimigos). `LeadCasket` suprime com `d² <= 4`.\n"
+    },
+    "es": {
+      "title": "RWoM: Reliquias de Éter",
+      "snippet": "Reliquias selladas (20% en Voyages), 4 auras y Ataúd de Plomo.",
+      "body": "4 reliquias (`AshSeal`, `SilenceHeart`, `AnimaLantern`, `BlightIdol` — cura **incluso** no-muertos hostiles). `LeadCasket` suprime con `d² <= 4`.\n"
+    },
+    "tr": {
+      "title": "RWoM: Eter Kalıntıları",
+      "snippet": "Mühürlü kalıntılar (Voyages %20), 4 aura ve Kurşun Tabut.",
+      "body": "4 kalıntı (`AshSeal`, `SilenceHeart`, `AnimaLantern`, `BlightIdol` — **düşman** ölümsüzleri de iyileştirir). `LeadCasket` `d² <= 4` bastırır.\n"
+    },
+    "uk": {
+      "title": "RWoM: Ефірні реліквії",
+      "snippet": "Запечатані реліквії (20% з Voyages), 4 аури та Свинцевий саркофаг.",
+      "body": "4 реліквії (`AshSeal`, `SilenceHeart`, `AnimaLantern`, `BlightIdol` — лікує **включно** з ворожою нежиттю). `LeadCasket` глушить при `d² <= 4`.\n"
+    }
   }
 }

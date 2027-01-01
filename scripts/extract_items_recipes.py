@@ -25,7 +25,18 @@ ITEM_DESCS_DIR = DATA_DIR / "item_descs"
 
 ALL_LANGS = ["en", "ru", "zh", "ja", "pt", "pt-BR", "es", "tr", "uk"]
 SKIP_CATS = {"Mote", "Projectile", "Filth", "Gas", "Ethereal", "PsychicDrone"}
-SKIP_PATTERNS = re.compile(r"^(Mote_|Bullet_|Projectile_|Filth_|Skyfaller_|TM_Proj_|TM_Arrow_|TM_Bolt_)|(_Proj_|Proj_|Projectile|ShipPartIncoming|IncomingPod)", re.I)
+SKIP_PATTERNS = re.compile(
+    r"^(Mote_|TM_Mote_|Bullet_|TM_Bullet_|Projectile_|TM_Proj_|TM_Projectile_|TM_AC_Proj_|TM_Arrow_|TM_Bolt_|"
+    r"Filth_|Skyfaller_|TM_AC_ShipPartIncoming|FlyingObject_|Buff_|Laser_|MovingObject$|"
+    r"TM_SphereBolt_|TM_PistolSpec_Base\d+|TM_RifleSpec_Base\d+|TM_ShotgunSpec_Base\d+|TM_TechnoWeapon_Base\d+|"
+    r"TM_TechnoTurret_Base_RL|Gun_Mark-IV_RL|TM_ActiveLightPod$|TM_Meteorite(?:_I|_II|_III)?$|"
+    r"TM_ItemFireballProjectile$|TM_ItemLightningProjectile$|TM_Faceless_Projectile$|TM_Psionic_Projectile$|"
+    r"TM_EA_FrostShardProjectile$|TM_RangerHuntArrow$|TM_SidearmOrbBolt$|TM_Sniper(?:Aimed|Fracture|Opening)Round$|"
+    r"TM_Gladiator_(?:Fortitude|Sprint)$|TM_Paladin_(?:Heal|Overwhelm|Shield)$|TM_SummonedPawn$|"
+    r"TM_GravshipManaBolt$|TM_Unfinished|Unfinished)|"
+    r"(_Proj_|Proj_|Projectile|ShipPartIncoming|IncomingPod)$",
+    re.I,
+)
 
 
 def safe_xml(path: Path) -> ET.Element | None:

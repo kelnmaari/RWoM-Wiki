@@ -512,7 +512,7 @@ def get_ability_loc(dn: str, lang: str, abilities_full: dict, ab_packs: dict, la
     return cap_first(lbl) if lbl else dn, clean_pawn_tokens(dsc)
 
 
-def render_class_locale(cls: dict, lang: str, media_map: dict, page_lookup: dict, ui_terms: dict, cls_i18n: dict, abilities_full: dict, ab_packs: dict, labels: dict, descs: dict):
+def render_class_locale(cls: dict, lang: str, media_map: dict, page_lookup: dict, ui_terms: dict, cls_i18n: dict, abilities_full: dict, ab_packs: dict, labels: dict, descs: dict, class_prog: dict | None = None, class_tips: dict | None = None):
     pid = cls["id"]
     ci = cls_i18n.get(pid, {})
     name = (ci.get("name") or {}).get(lang) or (cls.get("labels") or {}).get(lang) or cls["name"]
@@ -582,6 +582,130 @@ def render_class_locale(cls: dict, lang: str, media_map: dict, page_lookup: dict
         t_pn = h("progression_notes", "Progression & Notes")
         toc.append({"level": 2, "title": t_pn, "id": "prog-2"})
         body_parts.append(f'<h2 id="prog-2">{html.escape(t_pn)}</h2><p>{html.escape(pnote)}</p>')
+
+    # === Rich Class Progression Path (Books, Trials & Spell Stages) ===
+    prog_data = class_prog or {}
+    tips_data = (class_tips or {}).get(pid, {})
+    disc = (prog_data.get("disciplinesByTrait") or {}).get(cls.get("trait", ""))
+    if not disc:
+        # Fallback match by defName/label (e.g. TM_DisciplineApothecary)
+        cname_low = cls.get("name", "").lower()
+        for drec in prog_data.get("disciplinesList") or []:
+            if (drec.get("label") or "").lower() == cname_low:
+                disc = drec
+                break
+
+    loc_hdr = {
+        "prog_path": {"ru": "Путь развития: книги, испытания и этапы", "en": "Progression Path: Books, Trials & Stages"},
+        "books_lbl": {"ru": "Книги класса", "en": "Class Books"},
+        "book_fd": {"ru": "Основа (Foundation)", "en": "Foundation Book"},
+        "book_ad": {"ru": "Адепт (Adept)", "en": "Adept Book"},
+        "book_ms": {"ru": "Мастер (Master Tome)", "en": "Master Tome"},
+        "trial_ad": {"ru": "Испытание Адепта", "en": "Adept Trial"},
+        "trial_ms": {"ru": "Испытание Мастера", "en": "Master Trial"},
+        "stages_lbl": {"ru": "Этапы открытия навыков", "en": "Ability Unlock Stages"},
+        "career_hdr": {"ru": "Карьерные и прогрессионные способности", "en": "Career & Progression Abilities"},
+        "upg_hdr": {"ru": "Прокачка и приоритет улучшений", "en": "Upgrades & Skill Point Priority"},
+        "upg_gen": {
+            "ru": "Каждое заклинание/навык улучшается очками способностей по трём веткам: <strong>Мощь</strong> (урон/сила эффекта), <strong>Эффективность</strong> (снижение цены маны/выносливости/ци и/или КД) и <strong>Универсальность</strong> (длительность, радиус, доп. цели/утилита). Нажмите кнопку <em>Авто</em> на панели навыка, чтобы включить автокаст.",
+            "en": "Every spell/skill upgrades via ability points across three tracks: <strong>Power</strong> (damage/effect strength), <strong>Efficiency</strong> (lower Mana/Stamina/Chi cost and/or cooldown), and <strong>Versatility</strong> (duration, radius, extra targets/utility). Toggle <em>Auto</em> on the ability bar for smart autocast."
+        },
+        "tips_hdr": {"ru": "Советы и хитрости (Tips & Tricks)", "en": "Tips & Tricks"},
+        "col_stage": {"ru": "Этап", "en": "Stage"},
+    }
+    lh = lambda k: (loc_hdr[k].get("ru") if lang == "ru" else loc_hdr[k].get("en"))
+
+    if disc and (disc.get("foundationBook") or disc.get("adeptBook") or disc.get("masterBook") or disc.get("spells")):
+        t_pp = lh("prog_path")
+        toc.append({"level": 2, "title": t_pp, "id": "prog-path"})
+        body_parts.append(f'<h2 id="prog-path">{html.escape(t_pp)}</h2>')
+
+        def book_chip(dn: str, role_lbl: str) -> str:
+            if not dn:
+                return ""
+            bl = (labels.get(dn) or {}).get(lang) or (labels.get(dn) or {}).get("en") or dn
+            return f'<li><strong>{html.escape(role_lbl)}:</strong> <a class="wikilink" href="#/{lang}/item/{html.escape(dn)}">{html.escape(cap_first(bl))}</a> (<code>{html.escape(dn)}</code>)</li>'
+
+        book_items = (
+            book_chip(disc.get("foundationBook", ""), lh("book_fd"))
+            + book_chip(disc.get("adeptBook", ""), lh("book_ad"))
+            + book_chip(disc.get("masterBook", ""), lh("book_ms"))
+        )
+        if disc.get("adeptTrialId"):
+            book_items += f'<li><strong>{html.escape(lh("trial_ad"))}:</strong> <code>{html.escape(disc["adeptTrialId"])}</code></li>'
+        if disc.get("masterTrialId"):
+            book_items += f'<li><strong>{html.escape(lh("trial_ms"))}:</strong> <code>{html.escape(disc["masterTrialId"])}</code></li>'
+        if book_items:
+            body_parts.append(f'<ul>{book_items}</ul>')
+
+        if disc.get("spells"):
+            body_parts.append(
+                f'<div class="table-wrap"><table class="wikitable">'
+                f'<tr><th>{html.escape(lh("col_stage"))}</th><th>{html.escape(h("col_ability", "Ability"))}</th><th>{html.escape(h("col_defname", "DefName"))}</th></tr>'
+            )
+            for sp in disc["spells"]:
+                sdn = sp.get("ability", "")
+                sst = sp.get("stage", "")
+                slbl, _ = get_ability_loc(sdn, lang, abilities_full, ab_packs, labels, descs)
+                body_parts.append(f'<tr><td><span class="badge">{html.escape(sst)}</span></td><td><strong>{html.escape(slbl)}</strong></td><td><code data-no-hydrate>{html.escape(sdn)}</code></td></tr>')
+            body_parts.append('</table></div>')
+
+    # === Career & Progression Extra Abilities ===
+    career_files = (prog_data.get("careerMap") or {}).get(cls.get("trait", ""), [])
+    career_abs = []
+    for cf in career_files:
+        career_abs.extend((prog_data.get("careerAbilities") or {}).get(cf, []))
+    if career_abs:
+        t_ca = lh("career_hdr")
+        toc.append({"level": 2, "title": t_ca, "id": "career-abs"})
+        body_parts.append(
+            f'<h2 id="career-abs">{html.escape(t_ca)} ({len(career_abs)})</h2>'
+            f'<div class="table-wrap"><table class="wikitable">'
+            f'<tr><th>{html.escape(h("col_ability", "Ability"))}</th>'
+            f'<th>{html.escape(h("col_defname", "DefName"))}</th>'
+            f'<th>{html.escape(h("col_cost", "Cost"))}</th>'
+            f'<th>{html.escape(h("col_cd", "CD (s)"))}</th>'
+            f'<th>{html.escape(h("col_range", "Range"))}</th>'
+            f'<th>{html.escape(h("col_desc", "Description"))}</th></tr>'
+        )
+        for cab in career_abs:
+            cdn = cab["defName"]
+            clbl, cdsc = get_ability_loc(cdn, lang, abilities_full, ab_packs, labels, descs)
+            cost_val = cab.get("manaCost") or cab.get("staminaCost") or cab.get("chiCost") or cab.get("bloodCost") or "—"
+            cd_val = cab.get("baseCooldown") or "—"
+            rng_val = cab.get("range") or "—"
+            body_parts.append(
+                f'<tr><td><strong>{html.escape(clbl)}</strong></td>'
+                f'<td><code data-no-hydrate>{html.escape(cdn)}</code></td>'
+                f'<td>{html.escape(str(cost_val))}</td>'
+                f'<td>{html.escape(str(cd_val))}</td>'
+                f'<td>{html.escape(str(rng_val))}</td>'
+                f'<td>{html.escape((cdsc or cab.get("description", "")).replace(chr(10), " "))}</td></tr>'
+            )
+        body_parts.append('</table></div>')
+
+    # === Upgrades & Skill Point Priority ===
+    upg_txt = ""
+    if isinstance(tips_data.get("upgrades"), dict):
+        upg_txt = tips_data["upgrades"].get("ru" if lang == "ru" else "en", "")
+    t_up = lh("upg_hdr")
+    toc.append({"level": 2, "title": t_up, "id": "upgrades-sec"})
+    body_parts.append(f'<h2 id="upgrades-sec">{html.escape(t_up)}</h2>')
+    body_parts.append(f'<p>{lh("upg_gen")}</p>')
+    if upg_txt:
+        body_parts.append(f'<div class="callout callout-note">{parse_inline(upg_txt, media_map, page_lookup, lang)}</div>')
+
+    # === Tailored Tips & Tricks ===
+    tips_list = []
+    if isinstance(tips_data.get("tips"), dict):
+        tips_list = tips_data["tips"].get("ru" if lang == "ru" else "en", []) or []
+    if tips_list:
+        t_tp = lh("tips_hdr")
+        toc.append({"level": 2, "title": t_tp, "id": "tips-sec"})
+        body_parts.append(f'<h2 id="tips-sec">{html.escape(t_tp)}</h2><ul>')
+        for tip in tips_list:
+            body_parts.append(f'<li>{parse_inline(tip, media_map, page_lookup, lang)}</li>')
+        body_parts.append('</ul>')
 
     if cls["abilities"]:
         t_det = f'{h("detailed_abilities", "Detailed Abilities Reference")} ({len(cls["abilities"])})'
@@ -777,6 +901,8 @@ def main():
     classes_full = load_json_opt(DATA_DIR / "classes_full.json", {})
     abilities_full = load_json_opt(DATA_DIR / "abilities_full.json", {})
     research_full = load_json_opt(DATA_DIR / "research_full.json", {})
+    class_prog_full = load_json_opt(DATA_DIR / "class_progression_full.json", {})
+    class_tips = load_json_opt(DATA_DIR / "class_tips.json", {})
     ui_terms = load_json_opt(PACKS_DIR / "ui_terms.json", {})
     classes_i18n = load_json_opt(PACKS_DIR / "classes_i18n.json", {})
     research_i18n = load_json_opt(PACKS_DIR / "research_i18n.json", {})
@@ -843,7 +969,7 @@ def main():
             en_payload = None
             en_snip = ""
             for lang in ALL_LANGS:
-                t_l, h_l, toc_l, src_l, snip_l = render_class_locale(cls, lang, media_map, page_lookup, ui_terms, classes_i18n, abilities_full, ab_packs, labels, descs)
+                t_l, h_l, toc_l, src_l, snip_l = render_class_locale(cls, lang, media_map, page_lookup, ui_terms, classes_i18n, abilities_full, ab_packs, labels, descs, class_prog_full, class_tips)
                 titles_map[lang] = t_l
                 payload = {"id": pid, "lang": lang, "title": t_l, "section": section, "html": h_l, "toc": toc_l, "sources": src_l, "localized": True, "bytes": len(h_l.encode("utf-8"))}
                 write_loc_page(pid, lang, payload)

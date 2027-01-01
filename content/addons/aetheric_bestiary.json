@@ -3,29 +3,72 @@
   "section": "Addons",
   "sidebarOrder": 10,
   "sources": [
-    { "label": "RWOM-Aetheric-Bestiary/About/About.xml", "url": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary/blob/main/About/About.xml" },
-    { "label": "RWOM-Aetheric-Bestiary/Source/TorannMagic.AethericBestiary/BestiaryComps.cs", "url": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary/blob/main/Source/TorannMagic.AethericBestiary/BestiaryComps.cs" },
-    { "label": "RWOM-Aetheric-Bestiary/Source/TorannMagic.AethericBestiary/ModdedBiomeFallback.cs", "url": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary/blob/main/Source/TorannMagic.AethericBestiary/ModdedBiomeFallback.cs" },
-    { "label": "RWOM-Aetheric-Bestiary/Source/TorannMagic.AethericBestiary/AetherTradeCompat.cs", "url": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary/blob/main/Source/TorannMagic.AethericBestiary/AetherTradeCompat.cs" },
-    { "label": "RWOM-Aetheric-Bestiary/v1.7/Defs/Things_Items.xml", "url": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary/blob/main/v1.7/Defs/Things_Items.xml" }
+    {
+      "label": "RWOM-Aetheric-Bestiary/About/About.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary/blob/main/About/About.xml"
+    },
+    {
+      "label": "RWOM-Aetheric-Bestiary/Source/TorannMagic.AethericBestiary/BestiaryComps.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary/blob/main/Source/TorannMagic.AethericBestiary/BestiaryComps.cs"
+    },
+    {
+      "label": "RWOM-Aetheric-Bestiary/Source/TorannMagic.AethericBestiary/ModdedBiomeFallback.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary/blob/main/Source/TorannMagic.AethericBestiary/ModdedBiomeFallback.cs"
+    },
+    {
+      "label": "RWOM-Aetheric-Bestiary/Source/TorannMagic.AethericBestiary/AetherTradeCompat.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary/blob/main/Source/TorannMagic.AethericBestiary/AetherTradeCompat.cs"
+    },
+    {
+      "label": "RWOM-Aetheric-Bestiary/v1.7/Defs/Things_Items.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Aetheric-Bestiary/blob/main/v1.7/Defs/Things_Items.xml"
+    }
   ],
   "locales": {
     "en": {
       "title": "RWoM: Aetheric Bestiary",
       "snippet": "50 Vanilla-style creatures (E/N/S sprites), exact reproduction counts (22/18/5/4/1), unique drops, Bestiary Stand, modded biome fallback, and 45% Aether Trade contracts.",
-      "body": "**RWoM: Aetheric Bestiary** (`huginn.rwom.aethericbestiary`, **v1.7.2.0**) adds **50** fantasy creatures across **5 Aether affinities** (10 each) with full **E/N/S Vanilla-style sprites** (150 PNGs), native wild-animal spawning, the **`TM_AB_BestiaryStand`** (1×1, `35 Wood + 15 Steel + 15 RawMagicyte`) with **Open in Wiki** navigation, and **[[view:bestiary|Interactive 50-Creature Catalog]]**.\n\n## Verified Reproduction Counts & Timers\n\n> [!NOTE] Actual XML counts across the 50 species: **22 Viviparous**, **18 Oviparous**, **5 Corpse Parasite**, **4 Budding Fission**, **1 Spore Bloom** *(fixing older `21/19` notes)*.\n\n- **Viviparous (22) & Oviparous (18):** gestation `12–18d`; egg interval `7.5d` or `12d`, hatch `4.0d`.\n- **Corpse Parasite (5 — `CarrionBeetle`, `BansheeMoth`, `CryptCentipede`, `RiftMantis`, `WhisperSpider`):** implants every `30,000t` (`12h`, `r=10`, map-wide cap `8`, skips desiccated corpses); hatches after **`90,000t` (`1.5d`)**.\n- **Budding Fission (4 — `BeholderKin`, `MimicCrab`, `AstralJelly`, `ShoggothSlime`):** splits every **`120,000t` (`2d`)**, food `>= 45%`, cap `6`.\n- **Spore Bloom (`AB_MandrakeHound`):** drops `TM_AB_MandrakePod` on death; sprouts after **`180,000t` (`~3d`)** **only on fertile soil (`> 0.10`)** — pauses on stone!\n- **Phoenix Rebirth (`AB_Phoenix`):** drops an egg on death with a **`15`-day cooldown** (first death always drops an egg).\n\n## Unique Drops, Biomes & Trade Guild Synergy\n\n- **Unique drops:** `TM_AB_UnicornHorn` (`$240`), `TM_AB_PhoenixAsh` (`$180` ×2), `TM_AB_HydraBlood` (`$150` ×3), `TM_AB_VoidSilk` (`$18` ×6), `TM_AB_DragonHeart` (`$380`), plus affinity meats/hides/scales/chitin and `TM_AB_AetherBone` (`×24` large / `×48` colossal).\n- **Modded Biome Fallback (`ModdedBiomeFallback.cs`):** skips 22 vanilla/DLC biomes and classifies modded biomes by `defName` substring (`Underground`, `Swamp`, `Cold`, `Arid`, `Tropical`, else `Temperate`) + `forageability < 0.25` for `Arid`.\n- **Trade Guilds (`AetherTradeCompat.cs`):** **`45%`** chance to replace a Contract Board offer with Bestiary parts (`10–25` hides/bone/silk or `1–3` trophies/uniques), paying **`max(180, round(BaseMV × count × 1.65))` Silver**.\n"
+      "body": "**RWoM: Aetheric Bestiary** (`huginn.rwom.aethericbestiary`, **v1.7.2.2**) adds **50** fantasy creatures across **5 Aether affinities** (10 each) with full **E/N/S Vanilla-style sprites** (150 PNGs), native wild-animal spawning, the **`TM_AB_BestiaryStand`** (1×1, `35 Wood + 15 Steel + 15 RawMagicyte`) with **Open in Wiki** navigation, and **[[view:bestiary|Interactive 50-Creature Catalog]]**.\n\n## Verified Reproduction Counts & Timers\n\n> [!NOTE] Actual XML counts across the 50 species: **22 Viviparous**, **18 Oviparous**, **5 Corpse Parasite**, **4 Budding Fission**, **1 Spore Bloom** *(fixing older `21/19` notes)*.\n\n- **Viviparous (22) & Oviparous (18):** gestation `12–18d`; egg interval `7.5d` or `12d`, hatch `4.0d`.\n- **Corpse Parasite (5 — `CarrionBeetle`, `BansheeMoth`, `CryptCentipede`, `RiftMantis`, `WhisperSpider`):** implants every `30,000t` (`12h`, `r=10`, map-wide cap `8`, skips desiccated corpses); hatches after **`90,000t` (`1.5d`)**.\n- **Budding Fission (4 — `BeholderKin`, `MimicCrab`, `AstralJelly`, `ShoggothSlime`):** splits every **`120,000t` (`2d`)**, food `>= 45%`, cap `6`.\n- **Spore Bloom (`AB_MandrakeHound`):** drops `TM_AB_MandrakePod` on death; sprouts after **`180,000t` (`~3d`)** **only on fertile soil (`> 0.10`)** — pauses on stone!\n- **Phoenix Rebirth (`AB_Phoenix`):** drops an egg on death with a **`15`-day cooldown** (first death always drops an egg).\n\n## Unique Drops, Biomes & Trade Guild Synergy\n\n- **Unique drops:** `TM_AB_UnicornHorn` (`$240`), `TM_AB_PhoenixAsh` (`$180` ×2), `TM_AB_HydraBlood` (`$150` ×3), `TM_AB_VoidSilk` (`$18` ×6), `TM_AB_DragonHeart` (`$380`), plus affinity meats/hides/scales/chitin and `TM_AB_AetherBone` (`×24` large / `×48` colossal).\n- **Modded Biome Fallback (`ModdedBiomeFallback.cs`):** skips 22 vanilla/DLC biomes and classifies modded biomes by `defName` substring (`Underground`, `Swamp`, `Cold`, `Arid`, `Tropical`, else `Temperate`) + `forageability < 0.25` for `Arid`.\n- **Trade Guilds (`AetherTradeCompat.cs`):** **`45%`** chance to replace a Contract Board offer with Bestiary parts (`10–25` hides/bone/silk or `1–3` trophies/uniques), paying **`max(180, round(BaseMV × count × 1.65))` Silver**.\n\n## Tips & Tricks\n\n- Check the interactive **[[view:bestiary|Bestiary Explorer]]** to filter all **50 creatures** by affinity (`Pure`, `Anima`, `Wild`, `Necrotic`, `Void`), reproduction method, biome weight, and butcher drops!\n- Keep **Hydra Blood** (`TM_AB_HydraBlood`) and **Phoenix Ash** (`TM_AB_PhoenixAsh`) — with **[[addon:RWOM-Aether-Medicine|Aether Medicine]]** they substitute into **Amber Stabilizer** and **Lightleaf Infusion**.\n- Store **fertilized Bestiary eggs** inside a pressurized **[[addon:RWOM-Aether-Storage|Aether Vault]]** to pause incubation and temperature ruin indefinitely until you're ready to hatch!\n"
     },
     "ru": {
       "title": "RWoM: Эфирный бестиарий",
       "snippet": "50 существ в стиле Vanilla RimWorld (150 E/N/S спрайтов), точные типы размножения (22/18/5/4/1), уникальный дроп, стенд и контракты Aether Trade (45%).",
-      "body": "**RWoM: Aetheric Bestiary** (`huginn.rwom.aethericbestiary`, **v1.7.2.0**) добавляет **50** фэнтезийных существ (5 стихий по 10) с полным набором спрайтов **E/N/S**, стендом **`TM_AB_BestiaryStand`** (кнопка **Open in Wiki**) и **[[view:bestiary|интерактивным каталогом]]**.\n\n- **Размножение (фактический XML):** **22** живородящих, **18** яйцекладущих (`4д`), **5** паразитов трупов (`12ч` заражение, `1.5д` вылупление, кап `8`), **4** деления (`2д`, еда `>= 45%`, кап `6`), **1** споровый (`AB_MandrakeHound` — растёт `~3д` **только на почве `> 0.10`**!). Феникс роняет яйцо при смерти (КД `15д`).\n- **Уникальный дроп:** Рог единорога (`$240`), Пепел феникса (`×2`), Кровь гидры (`×3`), Шёлк пустоты (`×6`), Сердце дракона (`$380`), кости (`×24 / ×48`).\n- **Aether Trade:** **`45%`** контрактов запрашивают части существ с оплатой **`max(180, round(BaseMV × count × 1.65))`** серебра.\n"
+      "body": "**RWoM: Aetheric Bestiary** (`huginn.rwom.aethericbestiary`, **v1.7.2.2**) добавляет **50** фэнтезийных существ (5 стихий по 10) с полным набором спрайтов **E/N/S**, стендом **`TM_AB_BestiaryStand`** (кнопка **Open in Wiki**) и **[[view:bestiary|интерактивным каталогом]]**.\n\n- **Размножение (фактический XML):** **22** живородящих, **18** яйцекладущих (`4д`), **5** паразитов трупов (`12ч` заражение, `1.5д` вылупление, кап `8`), **4** деления (`2д`, еда `>= 45%`, кап `6`), **1** споровый (`AB_MandrakeHound` — растёт `~3д` **только на почве `> 0.10`**!). Феникс роняет яйцо при смерти (КД `15д`).\n- **Уникальный дроп:** Рог единорога (`$240`), Пепел феникса (`×2`), Кровь гидры (`×3`), Шёлк пустоты (`×6`), Сердце дракона (`$380`), кости (`×24 / ×48`).\n- **Aether Trade:** **`45%`** контрактов запрашивают части существ с оплатой **`max(180, round(BaseMV × count × 1.65))`** серебра.\n\n## Советы и хитрости\n\n- Используйте интерактивный **[[view:bestiary|Бестиарий]]**, чтобы фильтровать все **50 существ** по аспекту, размножению, биомам и дропу!\n- Не продавайте **Кровь гидры** и **Пепел феникса** — в **[[addon:RWOM-Aether-Medicine|Aether Medicine]]** они заменяют ингредиенты для **Янтарного стабилизатора** и **Настоя светолиста**.\n- Храните **оплодотворённые яйца** существ в герметичном **[[addon:RWOM-Aether-Storage|Эфирном хранилище]]** — стазис заморозит вылупление и температуру, пока не построите загон!\n"
     },
-    "zh": { "title": "RWoM：以太兽典", "snippet": "50 种原版风格生物（E/N/S）、繁殖计数（22/18/5/4/1）、独特掉落与 45% 公会订单。", "body": "新增 **50** 种生物（[[view:bestiary|图鉴]]）：胎生 **22**、卵生 **18**、尸体寄生 **5**（`1.5d`）、分裂 **4**（`2d`）、孢子 **1**（仅肥沃度 `>0.10` 生长）。**Aether Trade** **`45%`** 订单收购素材，报酬 `max(180, BaseMV×n×1.65)` 银币。\n" },
-    "ja": { "title": "RWoM：エーテル魔獣図鑑", "snippet": "バニラ風50種（E/N/S）、繁殖（22/18/5/4/1）、固有ドロップ、45%交易依頼。", "body": "**50**種の生物（[[view:bestiary|図鑑]]）：胎生**22**・卵生**18**・死体寄生**5**・分裂**4**・胞子**1**。**Aether Trade** の**45%**が魔獣素材依頼になります。\n" },
-    "pt": { "title": "RWoM: Bestiário Etéreo", "snippet": "50 criaturas vanilla (E/N/S), reprodução (22/18/5/4/1), espólios e 45% contratos.", "body": "**50** criaturas ([[view:bestiary|Catálogo]]): 22 vivíparas, 18 ovíparas, 5 parasitas, 4 fissão, 1 esporo. **`45%`** dos contratos Aether Trade pedem partes.\n" },
-    "pt-BR": { "title": "RWoM: Bestiário Etéreo", "snippet": "50 criaturas vanilla (E/N/S), reprodução (22/18/5/4/1), espólios e 45% contratos.", "body": "**50** criaturas ([[view:bestiary|Catálogo]]): 22 vivíparas, 18 ovíparas, 5 parasitas, 4 fissão, 1 esporo. **`45%`** dos contratos Aether Trade pedem partes.\n" },
-    "es": { "title": "RWoM: Bestiario Etéreo", "snippet": "50 criaturas vanilla (E/N/S), reproducción (22/18/5/4/1) y 45% contratos.", "body": "**50** criaturas ([[view:bestiary|Catálogo]]): 22 vivíparas, 18 ovíparas, 5 parásitos, 4 fisión, 1 espora. **`45%`** de contratos Aether Trade piden partes.\n" },
-    "tr": { "title": "RWoM: Eterik Yaratık Külliyatı", "snippet": "50 vanilla yaratık (E/N/S), üreme (22/18/5/4/1) ve %45 sözleşme.", "body": "**50** yaratık ([[view:bestiary|Katalog]]): 22 doğuran, 18 yumurtlayan, 5 parazit, 4 bölünen, 1 spor. **`%45`** Aether Trade sözleşmesi parça ister.\n" },
-    "uk": { "title": "RWoM: Ефірний бестіарій", "snippet": "50 істот (E/N/S), розмноження (22/18/5/4/1), унікальний дроп і 45% контрактів.", "body": "**50** істот ([[view:bestiary|Каталог]]): 22 живородні, 18 яйцекладні, 5 паразитів, 4 поділи, 1 спора. **`45%`** контрактів Aether Trade просять частини.\n" }
+    "zh": {
+      "title": "RWoM：以太兽典",
+      "snippet": "50 种原版风格生物（E/N/S）、繁殖计数（22/18/5/4/1）、独特掉落与 45% 公会订单。",
+      "body": "新增 **50** 种生物（[[view:bestiary|图鉴]]）：胎生 **22**、卵生 **18**、尸体寄生 **5**（`1.5d`）、分裂 **4**（`2d`）、孢子 **1**（仅肥沃度 `>0.10` 生长）。**Aether Trade** **`45%`** 订单收购素材，报酬 `max(180, BaseMV×n×1.65)` 银币。\n"
+    },
+    "ja": {
+      "title": "RWoM：エーテル魔獣図鑑",
+      "snippet": "バニラ風50種（E/N/S）、繁殖（22/18/5/4/1）、固有ドロップ、45%交易依頼。",
+      "body": "**50**種の生物（[[view:bestiary|図鑑]]）：胎生**22**・卵生**18**・死体寄生**5**・分裂**4**・胞子**1**。**Aether Trade** の**45%**が魔獣素材依頼になります。\n"
+    },
+    "pt": {
+      "title": "RWoM: Bestiário Etéreo",
+      "snippet": "50 criaturas vanilla (E/N/S), reprodução (22/18/5/4/1), espólios e 45% contratos.",
+      "body": "**50** criaturas ([[view:bestiary|Catálogo]]): 22 vivíparas, 18 ovíparas, 5 parasitas, 4 fissão, 1 esporo. **`45%`** dos contratos Aether Trade pedem partes.\n"
+    },
+    "pt-BR": {
+      "title": "RWoM: Bestiário Etéreo",
+      "snippet": "50 criaturas vanilla (E/N/S), reprodução (22/18/5/4/1), espólios e 45% contratos.",
+      "body": "**50** criaturas ([[view:bestiary|Catálogo]]): 22 vivíparas, 18 ovíparas, 5 parasitas, 4 fissão, 1 esporo. **`45%`** dos contratos Aether Trade pedem partes.\n"
+    },
+    "es": {
+      "title": "RWoM: Bestiario Etéreo",
+      "snippet": "50 criaturas vanilla (E/N/S), reproducción (22/18/5/4/1) y 45% contratos.",
+      "body": "**50** criaturas ([[view:bestiary|Catálogo]]): 22 vivíparas, 18 ovíparas, 5 parásitos, 4 fisión, 1 espora. **`45%`** de contratos Aether Trade piden partes.\n"
+    },
+    "tr": {
+      "title": "RWoM: Eterik Yaratık Külliyatı",
+      "snippet": "50 vanilla yaratık (E/N/S), üreme (22/18/5/4/1) ve %45 sözleşme.",
+      "body": "**50** yaratık ([[view:bestiary|Katalog]]): 22 doğuran, 18 yumurtlayan, 5 parazit, 4 bölünen, 1 spor. **`%45`** Aether Trade sözleşmesi parça ister.\n"
+    },
+    "uk": {
+      "title": "RWoM: Ефірний бестіарій",
+      "snippet": "50 істот (E/N/S), розмноження (22/18/5/4/1), унікальний дроп і 45% контрактів.",
+      "body": "**50** істот ([[view:bestiary|Каталог]]): 22 живородні, 18 яйцекладні, 5 паразитів, 4 поділи, 1 спора. **`45%`** контрактів Aether Trade просять частини.\n"
+    }
   }
 }

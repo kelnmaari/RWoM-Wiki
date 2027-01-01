@@ -3,27 +3,64 @@
   "section": "Addons",
   "sidebarOrder": 8,
   "sources": [
-    { "label": "RWOM-Aether-Trade/About/About.xml", "url": "https://github.com/kelnmaari/RWOM-Aether-Trade/blob/main/About/About.xml" },
-    { "label": "RWOM-Aether-Trade/v1.7/Defs/AetherTrade_Defs.xml", "url": "https://github.com/kelnmaari/RWOM-Aether-Trade/blob/main/v1.7/Defs/AetherTrade_Defs.xml" },
-    { "label": "RWOM-Aether-Trade/Source/TorannMagic.AetherTrade/AetherTrade.cs", "url": "https://github.com/kelnmaari/RWOM-Aether-Trade/blob/main/Source/TorannMagic.AetherTrade/AetherTrade.cs" }
+    {
+      "label": "RWOM-Aether-Trade/About/About.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Trade/blob/main/About/About.xml"
+    },
+    {
+      "label": "RWOM-Aether-Trade/v1.7/Defs/AetherTrade_Defs.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Trade/blob/main/v1.7/Defs/AetherTrade_Defs.xml"
+    },
+    {
+      "label": "RWOM-Aether-Trade/Source/TorannMagic.AetherTrade/AetherTrade.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Trade/blob/main/Source/TorannMagic.AetherTrade/AetherTrade.cs"
+    }
   ],
   "locales": {
     "en": {
       "title": "RWoM: Aether Trade & Guilds",
       "snippet": "5 Aether canisters, passive Bottling Press (6.0h), Contract Board payouts (130 / 165 silver + 25% Metamagic drop), and real-code notes.",
-      "body": "**RWoM: Aether Trade & Guilds** (`huginn.rwom.aethertrade`, **v1.7.2.0**) lets colonies bottle local Aether into portable canisters and fulfill guild export contracts tied to planetary fronts (`WorldComponent_AetherCurrents`).\n\n## All 5 Aether Canisters (Gizmo Releases Gas On Tile)\n\n| Canister | Slot | Value | Density Boost | Impurity Boost |\n| --- | ---: | ---: | ---: | ---: |\n| `TM_AT_Canister_Pure` | `-1` | `85` | `+0.95` | `0.00` |\n| `TM_AT_Canister_Anima` | `2` | `115` | `+0.65` | `+0.75` |\n| `TM_AT_Canister_Wild` | `1` | `110` | `+0.75` | `+0.80` |\n| `TM_AT_Canister_Necrotic` | `0` | `105` | `+0.50` | `+0.85` |\n| `TM_AT_Canister_Void` | `3` | `120` | `+0.30` | `+0.85` |\n\n## Buildings & Payout Formulas\n\n- **Bottling Press (`TM_AT_BottlingPress`, 2×1, `65 Steel + 30 RawMagicyte`):** passive, **0 W**, checks every `250t`, pauses if `Density < 0.35`. Completes in **`15,000` ticks (6.0 hours)**. If dominant impurity `>= 0.15`, consumes `0.25` impurity and bottles that canister; else Pure. Always drains `-min(0.35, Density × 0.4)`.\n- **Contract Board (`TM_AT_ContractBoard`, 2×1, `50 Wood + 20 Steel + 15 RawMagicyte`):** reads planetary fronts (`Storm→Wild`, `Drain→Void`, `ImpurityPlume→Necrotic/Anima 50/50`, else `Pure`). Requests `1..3` canisters:\n  - Payout: **`count × (Pure ? 130 : 165)` Silver** + **`25%`** chance of `TM_MM_UnknownAspect` when **[[addon:RWOM-Metamagic|Metamagic]]** is installed.\n\n> [!WARNING] **Code vs description notes:** Contracts currently do **not** drop bonus Mana Crystals, the Refresh button has no enforced cooldown, and turning in consumes canisters from **anywhere on the map** (ignoring forbidden/reachability).\n"
+      "body": "**RWoM: Aether Trade & Guilds** (`huginn.rwom.aethertrade`, **v1.7.2.2**) lets colonies bottle local Aether into portable canisters and fulfill guild export contracts tied to planetary fronts (`WorldComponent_AetherCurrents`).\n\n## All 5 Aether Canisters (Gizmo Releases Gas On Tile)\n\n| Canister | Slot | Value | Density Boost | Impurity Boost |\n| --- | ---: | ---: | ---: | ---: |\n| `TM_AT_Canister_Pure` | `-1` | `85` | `+0.95` | `0.00` |\n| `TM_AT_Canister_Anima` | `2` | `115` | `+0.65` | `+0.75` |\n| `TM_AT_Canister_Wild` | `1` | `110` | `+0.75` | `+0.80` |\n| `TM_AT_Canister_Necrotic` | `0` | `105` | `+0.50` | `+0.85` |\n| `TM_AT_Canister_Void` | `3` | `120` | `+0.30` | `+0.85` |\n\n## Buildings & Payout Formulas\n\n- **Bottling Press (`TM_AT_BottlingPress`, 2×1, `65 Steel + 30 RawMagicyte`):** passive, **0 W**, checks every `250t`, pauses if `Density < 0.35`. Completes in **`15,000` ticks (6.0 hours)**. If dominant impurity `>= 0.15`, consumes `0.25` impurity and bottles that canister; else Pure. Always drains `-min(0.35, Density × 0.4)`.\n- **Contract Board (`TM_AT_ContractBoard`, 2×1, `50 Wood + 20 Steel + 15 RawMagicyte`):** reads planetary fronts (`Storm→Wild`, `Drain→Void`, `ImpurityPlume→Necrotic/Anima 50/50`, else `Pure`). Requests `1..3` canisters:\n  - Payout: **`count × (Pure ? 130 : 165)` Silver** + **`25%`** chance of `TM_MM_UnknownAspect` when **[[addon:RWOM-Metamagic|Metamagic]]** is installed.\n\n> [!WARNING] **Code vs description notes:** Contracts currently do **not** drop bonus Mana Crystals, the Refresh button has no enforced cooldown, and turning in consumes canisters from **anywhere on the map** (ignoring forbidden/reachability).\n\n## Tips & Tricks\n\n- Bottle surplus **Wild / Necrotic / Void** impurities via **Aether Bottling Press** instead of venting them — sell sealed canisters to traders or crack them open inside a raid killbox!\n- Check the **Guild Contract Board** regularly: with **[[addon:RWOM-Metamagic|Metamagic]]** installed, contracts grant a **25% bonus chance** for rare **Unknown Aspects**.\n- With **[[addon:RWOM-Aether-Medicine|Aether Medicine]]**, **Anima Canisters** also fuel **Stabilization Pods**.\n"
     },
     "ru": {
       "title": "RWoM: Торговля эфиром и гильдии",
       "snippet": "5 канистр эфира, пассивный пресс розлива (6.0ч), награды контрактов (130 / 165 серебра + 25% Metamagic) и реальное поведение кода.",
-      "body": "**RWoM: Aether Trade & Guilds** (`huginn.rwom.aethertrade`, **v1.7.2.0**) позволяет разливать эфир в канистры и выполнять контракты гильдий по планетарным фронтам.\n\n- **Пресс розлива (`TM_AT_BottlingPress`, 0 Вт):** цикл **`15 000` тиков (6.0 часов)**, пауза при `Density < 0.35`. Выпускает канистру доминирующей примеси (`>= 0.15`), иначе Pure.\n- **Доска контрактов (`TM_AT_ContractBoard`):** просит `1..3` канистры. Награда: **`count × (Pure ? 130 : 165)` серебра** + **`25%`** шанс на `TM_MM_UnknownAspect` (при **[[addon:RWOM-Metamagic|Metamagic]]**).\n- **5 канистр:** `Pure` (`85`, `+0.95`), `Anima` (`115`), `Wild` (`110`), `Necrotic` (`105`), `Void` (`120`). Вскрытие канистры возвращает газ в клетку (даже больше, чем забирает пресс!).\n\n> [!WARNING] Кнопка обновления не имеет кулдауна, сдача берёт канистры с любой точки карты, а бонусные кристаллы маны фактически **не** выдаются.\n"
+      "body": "**RWoM: Aether Trade & Guilds** (`huginn.rwom.aethertrade`, **v1.7.2.2**) позволяет разливать эфир в канистры и выполнять контракты гильдий по планетарным фронтам.\n\n- **Пресс розлива (`TM_AT_BottlingPress`, 0 Вт):** цикл **`15 000` тиков (6.0 часов)**, пауза при `Density < 0.35`. Выпускает канистру доминирующей примеси (`>= 0.15`), иначе Pure.\n- **Доска контрактов (`TM_AT_ContractBoard`):** просит `1..3` канистры. Награда: **`count × (Pure ? 130 : 165)` серебра** + **`25%`** шанс на `TM_MM_UnknownAspect` (при **[[addon:RWOM-Metamagic|Metamagic]]**).\n- **5 канистр:** `Pure` (`85`, `+0.95`), `Anima` (`115`), `Wild` (`110`), `Necrotic` (`105`), `Void` (`120`). Вскрытие канистры возвращает газ в клетку (даже больше, чем забирает пресс!).\n\n> [!WARNING] Кнопка обновления не имеет кулдауна, сдача берёт канистры с любой точки карты, а бонусные кристаллы маны фактически **не** выдаются.\n\n## Советы и хитрости\n\n- Закатывайте излишки **Wild / Necrotic / Void** примесей в канистры через **Пресс разлива** вместо сброса — продавайте их караванам или вскрывайте прямо в киллбоксе!\n- Проверяйте **Доску контрактов гильдии**: с **[[addon:RWOM-Metamagic|Metamagic]]** контракты дают **25% шанс** на редкий **Неизвестный аспект**.\n- **Канистры Анимы** также подходят как топливо для **Капсулы стабилизации** (`Aether Medicine`).\n"
     },
-    "zh": { "title": "RWoM：以太贸易与公会", "snippet": "5 种以太罐、6.0h 灌装机与合同板奖励公式。", "body": "`TM_AT_BottlingPress` 每 **`15,000` ticks (6.0h)** 灌装 1 罐；`TM_AT_ContractBoard` 奖励 **`count × (Pure ? 130 : 165)` 银币** + **`25%`** 几率掉落 `TM_MM_UnknownAspect`。\n" },
-    "ja": { "title": "RWoM：エーテル交易とギルド", "snippet": "5種のキャニスター、6.0hボトリング機、契約報酬式。", "body": "`TM_AT_BottlingPress` は **`15,000` ticks (6.0h)** で充填。`TM_AT_ContractBoard` の報酬は **`count × (Pure ? 130 : 165)` シルバー**＋**25%** で `TM_MM_UnknownAspect`。\n" },
-    "pt": { "title": "RWoM: Comércio de Éter e Guildas", "snippet": "5 recipientes, prensa de 6.0h e contratos de guilda.", "body": "`TM_AT_BottlingPress` leva **`15.000` ticks (6.0h)**; contratos pagam **`count × (Pure ? 130 : 165)` prata** + **`25%`** `TM_MM_UnknownAspect`.\n" },
-    "pt-BR": { "title": "RWoM: Comércio de Éter e Guildas", "snippet": "5 recipientes, prensa de 6.0h e contratos de guilda.", "body": "`TM_AT_BottlingPress` leva **`15.000` ticks (6.0h)**; contratos pagam **`count × (Pure ? 130 : 165)` prata** + **`25%`** `TM_MM_UnknownAspect`.\n" },
-    "es": { "title": "RWoM: Comercio de Éter y Gremios", "snippet": "5 recipientes, prensa de 6.0h y contratos.", "body": "`TM_AT_BottlingPress` tarda **`15.000` ticks (6.0h)**; los contratos pagan **`count × (Pure ? 130 : 165)` plata** + **`25%`** `TM_MM_UnknownAspect`.\n" },
-    "tr": { "title": "RWoM: Eter Ticareti ve Loncalar", "snippet": "5 kanister, 6.0sa dolum presi ve lonca sözleşmeleri.", "body": "`TM_AT_BottlingPress` **`15.000` tick (6.0sa)** sürer; sözleşmeler **`count × (Pure ? 130 : 165)` gümüş** + **`%25`** `TM_MM_UnknownAspect` verir.\n" },
-    "uk": { "title": "RWoM: Торгівля ефіром і гільдії", "snippet": "5 каністр, прес 6.0г і винагороди контрактів.", "body": "`TM_AT_BottlingPress` працює **`15 000` тіків (6.0г)**; контракти дають **`count × (Pure ? 130 : 165)` срібла** + **`25%`** `TM_MM_UnknownAspect`.\n" }
+    "zh": {
+      "title": "RWoM：以太贸易与公会",
+      "snippet": "5 种以太罐、6.0h 灌装机与合同板奖励公式。",
+      "body": "`TM_AT_BottlingPress` 每 **`15,000` ticks (6.0h)** 灌装 1 罐；`TM_AT_ContractBoard` 奖励 **`count × (Pure ? 130 : 165)` 银币** + **`25%`** 几率掉落 `TM_MM_UnknownAspect`。\n"
+    },
+    "ja": {
+      "title": "RWoM：エーテル交易とギルド",
+      "snippet": "5種のキャニスター、6.0hボトリング機、契約報酬式。",
+      "body": "`TM_AT_BottlingPress` は **`15,000` ticks (6.0h)** で充填。`TM_AT_ContractBoard` の報酬は **`count × (Pure ? 130 : 165)` シルバー**＋**25%** で `TM_MM_UnknownAspect`。\n"
+    },
+    "pt": {
+      "title": "RWoM: Comércio de Éter e Guildas",
+      "snippet": "5 recipientes, prensa de 6.0h e contratos de guilda.",
+      "body": "`TM_AT_BottlingPress` leva **`15.000` ticks (6.0h)**; contratos pagam **`count × (Pure ? 130 : 165)` prata** + **`25%`** `TM_MM_UnknownAspect`.\n"
+    },
+    "pt-BR": {
+      "title": "RWoM: Comércio de Éter e Guildas",
+      "snippet": "5 recipientes, prensa de 6.0h e contratos de guilda.",
+      "body": "`TM_AT_BottlingPress` leva **`15.000` ticks (6.0h)**; contratos pagam **`count × (Pure ? 130 : 165)` prata** + **`25%`** `TM_MM_UnknownAspect`.\n"
+    },
+    "es": {
+      "title": "RWoM: Comercio de Éter y Gremios",
+      "snippet": "5 recipientes, prensa de 6.0h y contratos.",
+      "body": "`TM_AT_BottlingPress` tarda **`15.000` ticks (6.0h)**; los contratos pagan **`count × (Pure ? 130 : 165)` plata** + **`25%`** `TM_MM_UnknownAspect`.\n"
+    },
+    "tr": {
+      "title": "RWoM: Eter Ticareti ve Loncalar",
+      "snippet": "5 kanister, 6.0sa dolum presi ve lonca sözleşmeleri.",
+      "body": "`TM_AT_BottlingPress` **`15.000` tick (6.0sa)** sürer; sözleşmeler **`count × (Pure ? 130 : 165)` gümüş** + **`%25`** `TM_MM_UnknownAspect` verir.\n"
+    },
+    "uk": {
+      "title": "RWoM: Торгівля ефіром і гільдії",
+      "snippet": "5 каністр, прес 6.0г і винагороди контрактів.",
+      "body": "`TM_AT_BottlingPress` працює **`15 000` тіків (6.0г)**; контракти дають **`count × (Pure ? 130 : 165)` срібла** + **`25%`** `TM_MM_UnknownAspect`.\n"
+    }
   }
 }

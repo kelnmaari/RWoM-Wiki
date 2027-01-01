@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 r"""
 Authoritative XML/metadata extractor for RWoM-Wiki.
-Reads live data from D:\golang\RWoM\RWoM (main mod, Core, Integrations, all 14 RWOM-* addons)
+Reads live data from D:\golang\RWoM\RWoM (main mod, Core, Integrations, all 15 RWOM-* addons)
 and writes normalized JSON files into D:\golang\RWoM\RWoM-Wiki\data\.
 Zero guesswork: every number comes directly from About.xml / Defs / Languages.
 """

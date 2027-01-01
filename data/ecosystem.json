@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29 15:05 UTC",
+  "generatedAt": "2027-01-01 13:48 UTC",
   "mainMod": {
     "about": {
       "name": "A RimWorld of Magic: Aetheric",
       "packageId": "Torann.ARimworldOfMagic",
-      "version": "1.7.2.132",
+      "version": "1.7.2.143",
       "supportedVersions": [
         "1.6",
         "1.7"
@@ -54,7 +54,7 @@
     "about": {
       "name": "RWoM Core: Aetheric",
       "packageId": "huginn.rwom.core",
-      "version": "1.7.2.7",
+      "version": "1.7.2.9",
       "supportedVersions": [
         "1.7"
       ],
@@ -74,7 +74,7 @@
     "about": {
       "name": "RWoM Integrations: Aetheric",
       "packageId": "huginn.rwom.integrations",
-      "version": "1.7.2.50",
+      "version": "1.7.2.56",
       "supportedVersions": [
         "1.7"
       ],
@@ -98,6 +98,7 @@
         "Kure.AROM",
         "vanillaexpanded.gravship",
         "vanillaexpanded.gravship2",
+        "kentington.saveourship2",
         "OskarPotocki.VanillaFactionsExpanded.Core",
         "VanillaExpanded.VPsycastsE",
         "erdelf.HumanoidAlienRaces",
@@ -125,13 +126,15 @@
         "Sierra.RF.HouseDoyle",
         "det.epochsgolems",
         "cruesoe.ascension",
-        "cruesoe.research.organized"
+        "cruesoe.research.organized",
+        "WorldDivine.Core"
       ],
       "workshopId": "3833946677"
     },
     "modules": [
       "AbilityAICompat",
       "AchievementsCompat",
+      "AlphaBooksCompat",
       "AscensionCompat",
       "CECompat",
       "CombatExtendedCompat",
@@ -154,14 +157,19 @@
       "RimHUDCompat",
       "RoECompat",
       "RoyaltyCompat",
+      "SOS2Compat",
       "UIRethemedColonistCardCompat",
       "UIRethemedCoreCompat",
       "UIRethemedResearchCompat",
+      "UndeadArmoryCompat",
+      "UndeadCoreCompat",
+      "UndeadXenotypesCompat",
+      "VanillaMeleeModesCompat",
       "VGECompat",
-      "VanillaMeleeModesCompat"
+      "WorldDivineCompat"
     ]
   },
-  "addonCount": 14,
+  "addonCount": 15,
   "addons": [
     {
       "id": "RWOM-Aether-Appliance",
@@ -169,7 +177,7 @@
       "about": {
         "name": "RWoM: Aether Appliances",
         "packageId": "huginn.rwom.aetherappliances",
-        "version": "1.7.2.6",
+        "version": "1.7.2.8",
         "supportedVersions": [
           "1.7"
         ],
@@ -1004,26 +1012,26 @@
         }
       ],
       "summaries": {
-        "en": "21 piped-Aether buildings immune to Solar Flares & EMP, exact impurity efficiency/drain multipliers, Wild overload burn, and Heater/Cooler double-step note.",
-        "ru": "21 безэлектрическая постройка с иммунитетом к вспышкам и EMP, таблица множителей примесей (1.40× крематорий, 1.35× дикий), нюансы обогревателя/охладителя и лампы солнца.",
-        "zh": "21 种免疫太阳耀斑/EMP 的管道以太建筑与杂质倍率表。",
-        "ja": "EMP/太陽フレア耐性の21種配管エーテル設備と不純物倍率。",
-        "pt": "21 edifícios imunes a EMP/erupções solares e multiplicadores de impureza.",
-        "pt-BR": "21 construções imunes a EMP/erupção solar e multiplicadores de impureza.",
-        "es": "21 edificios inmunes a EMP y multiplicadores de impureza.",
-        "tr": "EMP/güneş patlamasına bağışık 21 yapı ve safsızlık çarpanları.",
-        "uk": "21 споруда з імунітетом до спалахів/EMP та таблиця домішок."
+        "en": "21 solar-flare & EMP-immune Aether buildings in 6 Architect dropdown slots: workbenches, lights, heater/cooler, scanners, deep drill, Pondering Orb, and 1200 W Aether Generator.",
+        "ru": "21 постройка на эфире (иммунитет к вспышкам и ЭМИ): верстаки, свет, климат, сканеры, бур, Шар созерцания и Эфирный генератор 1200 Вт.",
+        "zh": "21 座免受太阳耀斑/EMP 影响的以太建筑与 1200W 以太发电机。",
+        "ja": "太陽フレア/EMP無効のエーテル建築21種と1200W発電機。",
+        "pt": "21 edifícios imunes a PEM/erupções solares e Gerador de 1200 W.",
+        "pt-BR": "21 edifícios imunes a PEM/erupções solares e Gerador de 1200 W.",
+        "es": "21 edificios inmunes a EMP/llamaradas solares y Generador de 1200 W.",
+        "tr": "Güneş patlaması/EMP bağışıklı 21 yapı ve 1200 W Jeneratör.",
+        "uk": "21 споруда з імунітетом до спалахів/ЕМІ та генератор 1200 Вт."
       },
       "titles": {
         "en": "RWoM: Aether Appliances",
-        "ru": "RWoM: Эфирные приборы",
+        "ru": "RWoM: Эфирная техника",
         "zh": "RWoM：以太电器",
         "ja": "RWoM：エーテル家電",
-        "pt": "RWoM: Aparelhos de Éter",
-        "pt-BR": "RWoM: Aparelhos de Éter",
-        "es": "RWoM: Aparatos de Éter",
-        "tr": "RWoM: Eter Cihazları",
-        "uk": "RWoM: Ефірні прилади"
+        "pt": "RWoM: Aparelhos Etéreos",
+        "pt-BR": "RWoM: Aparelhos Etéreos",
+        "es": "RWoM: Aparatos Etéreos",
+        "tr": "RWoM: Eter Aletleri",
+        "uk": "RWoM: Ефірна техніка"
       },
       "subPages": [
         {
@@ -1048,7 +1056,7 @@
       "about": {
         "name": "RWoM: Aether Bastion",
         "packageId": "huginn.rwom.aetherbastion",
-        "version": "1.7.2.0",
+        "version": "1.7.2.2",
         "supportedVersions": [
           "1.7"
         ],
@@ -1067,7 +1075,7 @@
           "huginn.rwom.core",
           "Torann.ARimworldOfMagic"
         ],
-        "workshopId": "3862896071"
+        "workshopId": ""
       },
       "counts": {
         "ThingDef": 6,
@@ -1310,7 +1318,7 @@
       "about": {
         "name": "RWoM: Aetheric Crystalloid",
         "packageId": "huginn.rwom.aethericcrystalloid",
-        "version": "1.7.0.1",
+        "version": "1.7.0.2",
         "supportedVersions": [
           "1.7"
         ],
@@ -1334,7 +1342,7 @@
           "huginn.rwom.core",
           "Torann.ARimworldOfMagic"
         ],
-        "workshopId": "3861672419"
+        "workshopId": ""
       },
       "counts": {
         "ThingDef": 53,
@@ -1388,9 +1396,7 @@
           "source": "TM_AC_Abilities.xml",
           "labels": {
             "en": "resonant shard"
-          },
-          "hasRecipe": false,
-          "itemKind": "Item"
+          }
         },
         {
           "kind": "HediffDef",
@@ -2122,9 +2128,7 @@
           "source": "TM_AC_ConstructBuildings.xml",
           "labels": {
             "en": "collective siege hub (incoming)"
-          },
-          "hasRecipe": false,
-          "itemKind": "Item"
+          }
         },
         {
           "kind": "Building",
@@ -2399,9 +2403,7 @@
           "source": "TM_AC_Weapons.xml",
           "labels": {
             "en": "crystal shard"
-          },
-          "hasRecipe": false,
-          "itemKind": "Item"
+          }
         },
         {
           "kind": "Item",
@@ -2412,9 +2414,7 @@
           "source": "TM_AC_Weapons.xml",
           "labels": {
             "en": "heavy shard"
-          },
-          "hasRecipe": false,
-          "itemKind": "Item"
+          }
         },
         {
           "kind": "Item",
@@ -2425,9 +2425,7 @@
           "source": "TM_AC_Weapons.xml",
           "labels": {
             "en": "psicharge beam"
-          },
-          "hasRecipe": false,
-          "itemKind": "Item"
+          }
         },
         {
           "kind": "Item",
@@ -2438,9 +2436,7 @@
           "source": "TM_AC_Weapons.xml",
           "labels": {
             "en": "heavy psicharge beam"
-          },
-          "hasRecipe": false,
-          "itemKind": "Item"
+          }
         },
         {
           "kind": "Item",
@@ -2451,9 +2447,7 @@
           "source": "TM_AC_Weapons.xml",
           "labels": {
             "en": "aetheric barrage"
-          },
-          "hasRecipe": false,
-          "itemKind": "Item"
+          }
         },
         {
           "kind": "Item",
@@ -2938,7 +2932,7 @@
       "about": {
         "name": "RWoM: Aether Ecology",
         "packageId": "huginn.rwom.aetherecology",
-        "version": "1.7.2.2",
+        "version": "1.7.2.4",
         "supportedVersions": [
           "1.7"
         ],
@@ -2957,7 +2951,7 @@
           "huginn.rwom.core",
           "Torann.ARimworldOfMagic"
         ],
-        "workshopId": "3862895552"
+        "workshopId": ""
       },
       "counts": {
         "ThingDef": 17,
@@ -3149,10 +3143,9 @@
           "kind": "Building",
           "defName": "TM_AE_ResonancePlanter",
           "label": "resonance planter",
-          "description": "A carved stone-and-brass planter conduit that draws gentle Aether into nearby soil, boosting Aether flora growth by +25% within 2 tiles.",
+          "description": "A carved stone-and-brass planter conduit made from any stone blocks. Draws gentle Aether into nearby soil and boosts Aether Ecology flora growth by +25% in a 5×5 area around it (does not affect Paracyte Thornbush or vanilla crops).",
           "extra": {
             "cost": {
-              "BlocksGranite": "25",
               "RawMagicyte": "20"
             }
           },
@@ -3169,15 +3162,15 @@
             "uk": "діжка-резонатор"
           },
           "descriptions": {
-            "en": "A carved stone-and-brass planter conduit that draws gentle Aether into nearby soil, boosting Aether flora growth by +25% within 2 tiles.",
-            "ru": "Каменная кадка с латунными рунами, ускоряющая рост эфирной флоры на +25% в радиусе 2 клеток.",
-            "zh": "刻有黄铜符文的石制花盆，使半径 2 格内的以太植物生长速度提升 +25%。",
-            "ja": "真鍮のルーンを刻んだ石造のプランター。半径2セル内のエーテル植物の成長速度を +25% 促進します。",
-            "pt": "Floreira de pedra com runas de latão que acelera o crescimento da flora de Éter em +25% num raio de 2 células.",
-            "pt-BR": "Um vaso de pedra com runas de latão que acelera o crescimento da flora etérea em +25% em um raio de 2 células.",
-            "es": "Macetero de piedra grabado con runas de latón que acelera el crecimiento de la flora etérea en un +25% en un radio de 2 casillas.",
-            "tr": "2 kare yarıçapında Eter bitki örtüsünün büyümesini +%25 hızlandıran pirinç rünlü taş saksı.",
-            "uk": "Кам’яна діжка з латунними рунами, що прискорює ріст ефірної флори на +25% у радіусі 2 клітинок."
+            "en": "A carved stone-and-brass planter conduit made from any stone blocks. Draws gentle Aether into nearby soil and boosts Aether Ecology flora growth by +25% in a 5×5 area around it (does not affect Paracyte Thornbush or vanilla crops).",
+            "ru": "Кадка с латунными рунами, которую можно построить из любого камня. Мягко насыщает почву Эфиром и ускоряет рост флоры Aether Ecology на +25% в зоне 5×5 вокруг (не действует на парацитовый терновник и ванильные культуры).",
+            "zh": "可用任意石砖建造的刻有黄铜符文的花盆。可将柔和的以太引入周围土壤，使 5×5 范围内的 Aether Ecology 以太植物生长速度提升 +25%（不影响寄生荆棘或原版作物）。",
+            "ja": "任意の石材ブロックで作れる真鍮ルーンのプランター。周囲の土壌に穏やかなエーテルを引き込み、5×5範囲内のAether Ecologyエーテル植物の成長速度を +25% 促進します（パラサイトイバラやバニラ作物には効果なし）。",
+            "pt": "Floreira de pedra com runas de latão construída com qualquer bloco de pedra. Atrai Éter suave para o solo próximo e acelera o crescimento da flora de Aether Ecology em +25% numa área 5×5 (não afeta o Espinheiro-Paracita nem culturas vanilla).",
+            "pt-BR": "Um vaso de pedra com runas de latão feito com qualquer bloco de pedra. Atrai Éter suave para o solo próximo e acelera o crescimento da flora de Aether Ecology em +25% em uma área 5×5 (não afeta o Espinheiro-Paracita nem plantas vanilla).",
+            "es": "Macetero de piedra con runas de latón fabricado con cualquier bloque de piedra. Atrae Éter suave al suelo cercano y acelera el crecimiento de la flora de Aether Ecology en un +25% en un área de 5×5 (no afecta al Espino Paracita ni a los cultivos vanilla).",
+            "tr": "Herhangi bir taş bloktan yapılabilen pirinç rünlü saksı. Yakındaki toprağa hafif Eter çeker ve 5×5 alandaki Aether Ecology bitkilerinin büyümesini +%25 hızlandırır (Paracyte dikenini ve vanilya ekinlerini etkilemez).",
+            "uk": "Діжка з латунними рунами, яку можна збудувати з будь-якого каменю. М’яко насичує ґрунт Ефіром і прискорює ріст флори Aether Ecology на +25% у зоні 5×5 навколо (не діє на парацитовий терен і ванільні культури)."
           },
           "icon": "icons/ResonancePlanter_bb7a5a.png",
           "hasRecipe": true,
@@ -3569,7 +3562,7 @@
       "about": {
         "name": "RWoM: Aether Medicine",
         "packageId": "huginn.rwom.aethermedicine",
-        "version": "1.7.2.1",
+        "version": "1.7.2.3",
         "supportedVersions": [
           "1.7"
         ],
@@ -3590,7 +3583,7 @@
           "huginn.rwom.aetherecology",
           "VanillaExpanded.VBrewE"
         ],
-        "workshopId": "3862895814"
+        "workshopId": ""
       },
       "counts": {
         "ThingDef": 14,
@@ -4683,15 +4676,15 @@
         }
       ],
       "summaries": {
-        "en": "5 magical diseases, exact exposure/pain formulas, 5 potions (Ecology crops or Luciferium fallback), 4 relaxants + 4 VBrewE drinks with prophylaxis, Stabilization Pod, and Antimagic Damper.",
-        "ru": "5 магических болезней, формулы боли, 5 зелий (травы Ecology или люциферий), 4 релаксанта + 4 напитка VBrewE с профилактикой, капсула стабилизации и демпфер.",
-        "zh": "5 种魔法疾病、5 种药剂、4 种放松饮品 + 4 种 VBrewE 酒类与稳定舱。",
-        "ja": "5種の魔法病・5種の特効薬・VBrewE酒類・安定ポッド。",
-        "pt": "5 doenças mágicas, 5 poções, bebidas VBrewE e Cápsula de Estabilização.",
-        "pt-BR": "5 doenças mágicas, 5 poções, bebidas VBrewE e Cápsula de Estabilização.",
-        "es": "5 enfermedades mágicas, 5 pociones, bebidas VBrewE y Cápsula de Estabilización.",
-        "tr": "5 büyülü hastalık, 5 iksir, VBrewE içecekleri ve Stabilizasyon Kapsülü.",
-        "uk": "5 магічних хвороб, 5 зілль, напої VBrewE та капсула стабілізації."
+        "en": "5 magical diseases (v1.7.2.3 fix: Aether Parasites never waste medicine), exact exposure/pain formulas, 5 potions, 4 relaxants + 4 VBrewE drinks with prophylaxis, Stabilization Pod, and Antimagic Damper.",
+        "ru": "5 магических болезней (фикс v1.7.2.3: паразиты больше не жрут медикаменты!), формулы, 5 зелий, 4 релаксанта + 4 напитка VBrewE, капсула стабилизации и демпфер.",
+        "zh": "5 种魔法疾病（v1.7.2.3 修复寄生虫无限消耗药品）、5 种药剂、8 种预防饮品与稳定舱。",
+        "ja": "5種の魔法病（v1.7.2.3 寄生虫の医薬品無限消費修正）・特効薬・VBrewE酒類・安定ポッド。",
+        "pt": "5 doenças mágicas (v1.7.2.3 corrige loop de remédios), 5 poções e Cápsula de Estabilização.",
+        "pt-BR": "5 doenças mágicas (v1.7.2.3 corrige loop de remédios), 5 poções e Cápsula de Estabilização.",
+        "es": "5 enfermedades mágicas (v1.7.2.3 corrige gasto infinito de medicinas), 5 pociones y Cápsula.",
+        "tr": "5 büyülü hastalık (v1.7.2.3 sonsuz ilaç tüketimi düzeltildi), 5 iksir ve Kapsül.",
+        "uk": "5 магічних хвороб (v1.7.2.3 виправлено витрату медикаментів), 5 зілль і капсула."
       },
       "titles": {
         "en": "RWoM: Aether Medicine",
@@ -4727,7 +4720,7 @@
       "about": {
         "name": "RWoM: Aether Realms",
         "packageId": "huginn.rwom.aetherrealms",
-        "version": "1.7.2.4",
+        "version": "1.7.2.5",
         "supportedVersions": [
           "1.7"
         ],
@@ -4764,6 +4757,7 @@
         "About/About.xml",
         "v1.7/Defs/TM_AetherRealms_Defs.xml",
         "Source/TorannMagic.AetherRealms/AetherRealmProfiles.cs",
+        "Source/TorannMagic.AetherRealms/AetherRealmScaling.cs",
         "Source/TorannMagic.AetherRealms/AetherRealmsDefCache.cs",
         "Source/TorannMagic.AetherRealms/AetherRealmsModSettings.cs",
         "Source/TorannMagic.AetherRealms/AetherRealmsStartup.cs",
@@ -5004,15 +4998,15 @@
         }
       ],
       "summaries": {
-        "en": "5 endgame 200×200 pocket dungeons, wealth-scaled Tiers 1–6 (anti-one-shot bosses), escorts at T3+, and scaled Aether rewards.",
-        "ru": "5 эндгейм-измерений 200×200, скейлинг T1–T6 от богатства, анти-ваншот боссы, эскорт T3+ и эфирные награды.",
-        "zh": "裂隙门周期（2000u/24h/5%双首领）、5 大 200×200 秘境、85% 清理阈值与自动撤离战利品。",
-        "ja": "裂け目の門（2000u/24h/5%双ボス）、5つの200×200秘境、85%撃破条件、自動回収。",
-        "pt": "Portal (2000u/24h/5% chefe duplo), 5 reinos 200×200, limiar 85% e extração automática.",
-        "pt-BR": "Portal (2000u/24h/5% chefe duplo), 5 reinos 200×200, limiar 85% e extração automática.",
-        "es": "Portal (2000u/24h/5% jefe doble), 5 reinos 200×200, umbral 85% y extracción automática.",
-        "tr": "Yarık Kapısı (2000u/24sa/%5 ikiz boss), 5 diyar 200×200 ve otomatik ganimet çekimi.",
-        "uk": "Брама Розлому (2000u/24г/5% подвійний бос), 5 світів 200×200 і авто-евакуація луту."
+        "en": "Rift Gate lifecycle (2,000u / 24h / 5% Twin-Boss), 5 pocket realms (200x200), wealth-scaled Tiers 1-6 (anti-one-shot bosses), Aether-focused loot, and auto-extraction.",
+        "ru": "Врата Разлома (2 000 ед., 24ч, 5% двойной босс), 5 миров 200×200, скейлинг T1–T6 от богатства колонии, защита от ваншотов и эфирные награды.",
+        "zh": "裂隙门周期（2000u/24h/5%双首领）、5 大 200×200 秘境、基于殖民地财富的 T1–T6 动态缩放、防秒杀护甲与以太奖励。",
+        "ja": "裂け目の門（2000u/24h/5%双ボス）、5つの200×200秘境、資産連動T1–T6スケーリング、即死防止とエーテル報酬。",
+        "pt": "Portal (2000u/24h/5% chefe duplo), 5 reinos 200×200, escala T1–T6 por riqueza e recompensas de Éter.",
+        "pt-BR": "Portal (2000u/24h/5% chefe duplo), 5 reinos 200×200, escala T1–T6 por riqueza e recompensas de Éter.",
+        "es": "Portal (2000u/24h/5% jefe doble), 5 reinos 200×200, escalado T1–T6 por riqueza y recompensas de Éter.",
+        "tr": "Yarık Kapısı (2000u/24sa/%5 ikiz boss), 5 diyar, servet ölçekli T1–T6 ve Eter ödülleri.",
+        "uk": "Брама Розлому (2000u/24г/5% подвійний бос), 5 світів, скейлінг T1–T6 від багатства і ефірні нагороди."
       },
       "titles": {
         "en": "RWoM: Aether Realms",
@@ -5062,7 +5056,7 @@
       "about": {
         "name": "RWoM: Aether Relics",
         "packageId": "huginn.rwom.aetherrelics",
-        "version": "1.7.2.0",
+        "version": "1.7.2.1",
         "supportedVersions": [
           "1.7"
         ],
@@ -5081,7 +5075,7 @@
           "huginn.rwom.core",
           "Torann.ARimworldOfMagic"
         ],
-        "workshopId": "3862895172"
+        "workshopId": ""
       },
       "counts": {
         "ThingDef": 8,
@@ -5388,12 +5382,315 @@
       ]
     },
     {
+      "id": "RWOM-Aether-Storage",
+      "repoUrl": "https://github.com/kelnmaari/RWOM-Aether-Storage",
+      "about": {
+        "name": "RWoM: Aether Storage",
+        "packageId": "huginn.rwom.aetherstorage",
+        "version": "1.7.2.3",
+        "supportedVersions": [
+          "1.7"
+        ],
+        "dependencies": [
+          {
+            "packageId": "brrainz.harmony",
+            "displayName": "Harmony"
+          },
+          {
+            "packageId": "Torann.ARimworldOfMagic",
+            "displayName": "A RimWorld of Magic: Aetheric"
+          }
+        ],
+        "loadAfter": [
+          "brrainz.harmony",
+          "huginn.rwom.core",
+          "Torann.ARimworldOfMagic",
+          "huginn.rwom.aetherappliances",
+          "huginn.rwom.integrations",
+          "adaptive.storage.framework",
+          "LWM.DeepStorage",
+          "Ogre.OgreStack",
+          "Indeed.StackXXL"
+        ],
+        "workshopId": "3867840729"
+      },
+      "counts": {
+        "ThingDef": 7,
+        "BuildingDef": 2,
+        "RecipeDef": 0,
+        "ResearchProjectDef": 0,
+        "PawnKindDef": 0,
+        "HediffDef": 0,
+        "TraitDef": 0,
+        "AbilityDef": 0
+      },
+      "csFiles": 9,
+      "preview": "addons/RWOM-Aether-Storage_Preview.png",
+      "sourceFiles": [
+        "About/About.xml",
+        "v1.7/Defs/TM_AetherStorage_Defs.xml",
+        "Source/TorannMagic.AetherStorage/AetherStorageImpurityProfile.cs",
+        "Source/TorannMagic.AetherStorage/AetherStorageStartup.cs",
+        "Source/TorannMagic.AetherStorage/AetherVaultNetwork.cs",
+        "Source/TorannMagic.AetherStorage/Building_AetherStorage.cs",
+        "Source/TorannMagic.AetherStorage/Building_AetherStorageTerminal.cs",
+        "Source/TorannMagic.AetherStorage/CompAetherStorage.cs",
+        "Source/TorannMagic.AetherStorage/ITab_AetherNetwork.cs"
+      ],
+      "catalogCount": 6,
+      "catalog": [
+        {
+          "kind": "Item",
+          "defName": "TM_AS_Vault_32",
+          "label": "aether vault I (32)",
+          "description": "A compact pressurized Aether storage vault that folds space to hold up to 32 item stacks on a single tile. Powered by RWoM Aether pipes and immune to solar flares and EMP. Existing items remain safely inside if pressure drops.",
+          "extra": {},
+          "source": "TM_AetherStorage_Defs.xml",
+          "labels": {
+            "en": "aether vault I (32)",
+            "ru": "эфирное хранилище I (32)",
+            "zh": "以太仓库 I (32)",
+            "ja": "エーテル保管庫 I (32)",
+            "pt": "cofre de éter I (32)",
+            "pt-BR": "cofre de éter I (32)",
+            "es": "cámara de éter I (32)",
+            "tr": "eter mahzeni I (32)",
+            "uk": "ефірне сховище I (32)"
+          },
+          "descriptions": {
+            "en": "A compact pressurized Aether storage vault that folds space to hold up to 32 item stacks on a single tile. Powered by RWoM Aether pipes and immune to solar flares and EMP. Existing items remain safely inside if pressure drops.",
+            "ru": "Компактное эфирное хранилище под давлением, сжимающее пространство для хранения до 32 стаков предметов на одной клетке. Работает от труб Aether Flow и не боится солнечных вспышек и ЭМИ. При падении давления предметы остаются в безопасности.",
+            "zh": "紧凑的加压以太仓库，通过折叠空间在单格内最多存放 32 组物品。由 RWoM 以太管道供能，免疫太阳耀斑和 EMP。失压时现有物品会安全保留在内。",
+            "ja": "空間を折りたたんで1マスに最大32スタックのアイテムを収納する小型の加圧式エーテル保管庫。RWoMエーテルパイプで稼働し、太陽フレアとEMPに完全耐性があります。減圧時も保管品は安全です。",
+            "pt": "Um cofre de Éter pressurizado compacto que dobra o espaço para guardar até 32 pilhas numa única célula. Alimentado por tubos de Éter do RWoM e imune a erupções solares e PEM. Os itens permanecem seguros se a pressão cair.",
+            "pt-BR": "Um cofre de Éter pressurizado compacto que dobra o espaço para guardar até 32 pilhas em uma única célula. Alimentado por tubos de Éter do RWoM e imune a erupções solares e PEM. Os itens permanecem seguros se a pressão cair.",
+            "es": "Una cámara de Éter presurizada compacta que pliega el espacio para guardar hasta 32 pilas en una sola casilla. Alimentada por tuberías de Éter de RWoM e inmune a llamaradas solares y PEM. Los objetos permanecen seguros si baja la presión.",
+            "tr": "Tek bir karede 32 eşya yığınına kadar saklamak için uzayı büken kompakt basınçlı Eter mahzeni. RWoM Eter borularıyla çalışır ve güneş patlamaları ile EMP'ye bağışıktır. Basınç düşerse eşyalar güvenle içeride kalır.",
+            "uk": "Компактне ефірне сховище під тиском, що стискає простір для зберігання до 32 стеків предметів на одній клітинці. Працює від труб Aether Flow та не боїться сонячних спалахів і ЕМІ. У разі падіння тиску предмети залишаються в безпеці."
+          },
+          "icon": "icons/AetherVault_32_south_8fcfff.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AS_Vault_64",
+          "label": "aether vault II (64)",
+          "description": "A reinforced pressurized Aether vault with dual containment manifolds holding up to 64 item stacks on a single tile. Solar-flare and EMP immune. Existing items remain safely inside if pressure drops.",
+          "extra": {},
+          "source": "TM_AetherStorage_Defs.xml",
+          "labels": {
+            "en": "aether vault II (64)",
+            "ru": "эфирное хранилище II (64)",
+            "zh": "以太仓库 II (64)",
+            "ja": "エーテル保管庫 II (64)",
+            "pt": "cofre de éter II (64)",
+            "pt-BR": "cofre de éter II (64)",
+            "es": "cámara de éter II (64)",
+            "tr": "eter mahzeni II (64)",
+            "uk": "ефірне сховище II (64)"
+          },
+          "descriptions": {
+            "en": "A reinforced pressurized Aether vault with dual containment manifolds holding up to 64 item stacks on a single tile. Solar-flare and EMP immune. Existing items remain safely inside if pressure drops.",
+            "ru": "Усиленное эфирное хранилище с двойными контурами удержания, вмещающее до 64 стаков предметов на одной клетке. Не боится солнечных вспышек и ЭМИ. При падении давления предметы остаются в безопасности.",
+            "zh": "配备双约束管路的强化以太仓库，单格最多存放 64 组物品。免疫太阳耀斑和 EMP。失压时现有物品会安全保留在内。",
+            "ja": "二重収容マニホールドを備え、1マスに最大64スタック収納する強化エーテル保管庫。太陽フレアとEMPに完全耐性があります。減圧時も保管品は安全です。",
+            "pt": "Um cofre de Éter reforçado com coletores duplos capaz de guardar até 64 pilhas numa única célula. Imune a erupções solares e PEM. Os itens permanecem seguros se a pressão cair.",
+            "pt-BR": "Um cofre de Éter reforçado com coletores duplos capaz de guardar até 64 pilhas em uma única célula. Imune a erupções solares e PEM. Os itens permanecem seguros se a pressão cair.",
+            "es": "Una cámara de Éter reforzada con colectores dobles capaz de guardar hasta 64 pilas en una sola casilla. Inmune a llamaradas solares y PEM. Los objetos permanecen seguros si baja la presión.",
+            "tr": "Çift muhafaza manifolduna sahip, tek karede 64 eşya yığınına kadar tutabilen güçlendirilmiş Eter mahzeni. Güneş patlamaları ve EMP'ye bağışıktır. Basınç düşerse eşyalar güvenle içeride kalır.",
+            "uk": "Посилене ефірне сховище з подвійними контурами утримання, що вміщує до 64 стеків предметів на одній клітинці. Не боїться сонячних спалахів і ЕМІ. У разі падіння тиску предмети залишаються в безпеці."
+          },
+          "icon": "icons/AetherVault_64_south_e73c51.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AS_Vault_128",
+          "label": "aether vault III (128)",
+          "description": "A heavy spatial-compression Aether vault storing up to 128 item stacks on a single tile. Solar-flare and EMP immune. Existing items remain safely inside if pressure drops.",
+          "extra": {},
+          "source": "TM_AetherStorage_Defs.xml",
+          "labels": {
+            "en": "aether vault III (128)",
+            "ru": "эфирное хранилище III (128)",
+            "zh": "以太仓库 III (128)",
+            "ja": "エーテル保管庫 III (128)",
+            "pt": "cofre de éter III (128)",
+            "pt-BR": "cofre de éter III (128)",
+            "es": "cámara de éter III (128)",
+            "tr": "eter mahzeni III (128)",
+            "uk": "ефірне сховище III (128)"
+          },
+          "descriptions": {
+            "en": "A heavy spatial-compression Aether vault storing up to 128 item stacks on a single tile. Solar-flare and EMP immune. Existing items remain safely inside if pressure drops.",
+            "ru": "Тяжёлое эфирное хранилище пространственного сжатия, вмещающее до 128 стаков предметов на одной клетке. Не боится солнечных вспышек и ЭМИ. При падении давления предметы остаются в безопасности.",
+            "zh": "重型空间压缩以太仓库，单格最多存放 128 组物品。免疫太阳耀斑和 EMP。失压时现有物品会安全保留在内。",
+            "ja": "1マスに最大128スタックを収納する重装甲の空間圧縮エーテル保管庫。太陽フレアとEMPに完全耐性があります。減圧時も保管品は安全です。",
+            "pt": "Um cofre pesado de compressão espacial a Éter que guarda até 128 pilhas numa única célula. Imune a erupções solares e PEM. Os itens permanecem seguros se a pressão cair.",
+            "pt-BR": "Um cofre pesado de compressão espacial a Éter que guarda até 128 pilhas em uma única célula. Imune a erupções solares e PEM. Os itens permanecem seguros se a pressão cair.",
+            "es": "Una cámara pesada de compresión espacial de Éter que almacena hasta 128 pilas en una sola casilla. Inmune a llamaradas solares y PEM. Los objetos permanecen seguros si baja la presión.",
+            "tr": "Tek karede 128 eşya yığınına kadar depolayan ağır uzamsal sıkıştırmalı Eter mahzeni. Güneş patlamaları ve EMP'ye bağışıktır. Basınç düşerse eşyalar güvenle içeride kalır.",
+            "uk": "Важке ефірне сховище просторового стиснення, що вміщує до 128 стеків предметів на одній клітинці. Не боїться сонячних спалахів і ЕМІ. У разі падіння тиску предмети залишаються в безпеці."
+          },
+          "icon": "icons/AetherVault_128_south_3dbc97.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AS_Vault_256",
+          "label": "aether vault IV (256)",
+          "description": "A high-capacity master stasis Aether vault holding up to 256 item stacks on a single tile. Solar-flare and EMP immune. Existing items remain safely inside if pressure drops.",
+          "extra": {},
+          "source": "TM_AetherStorage_Defs.xml",
+          "labels": {
+            "en": "aether vault IV (256)",
+            "ru": "эфирное хранилище IV (256)",
+            "zh": "以太仓库 IV (256)",
+            "ja": "エーテル保管庫 IV (256)",
+            "pt": "cofre de éter IV (256)",
+            "pt-BR": "cofre de éter IV (256)",
+            "es": "cámara de éter IV (256)",
+            "tr": "eter mahzeni IV (256)",
+            "uk": "ефірне сховище IV (256)"
+          },
+          "descriptions": {
+            "en": "A high-capacity master stasis Aether vault holding up to 256 item stacks on a single tile. Solar-flare and EMP immune. Existing items remain safely inside if pressure drops.",
+            "ru": "Мастерское стазисное эфирное хранилище высокой вместимости, вмещающее до 256 стаков предметов на одной клетке. Не боится солнечных вспышек и ЭМИ. При падении давления предметы остаются в безопасности.",
+            "zh": "大容量大师级静滞以太仓库，单格最多存放 256 组物品。免疫太阳耀斑和 EMP。失压时现有物品会安全保留在内。",
+            "ja": "1マスに最大256スタックを収納する大容量マスターステイシス保管庫。太陽フレアとEMPに完全耐性があります。減圧時も保管品は安全です。",
+            "pt": "Um cofre de estase mestre de alta capacidade que guarda até 256 pilhas numa única célula. Imune a erupções solares e PEM. Os itens permanecem seguros se a pressão cair.",
+            "pt-BR": "Um cofre de estase mestre de alta capacidade que guarda até 256 pilhas em uma única célula. Imune a erupções solares e PEM. Os itens permanecem seguros se a pressão cair.",
+            "es": "Una cámara de estasis maestra de alta capacidad que guarda hasta 256 pilas en una sola casilla. Inmune a llamaradas solares y PEM. Los objetos permanecen seguros si baja la presión.",
+            "tr": "Tek karede 256 eşya yığınına kadar saklayan yüksek kapasiteli usta staz Eter mahzeni. Güneş patlamaları ve EMP'ye bağışıktır. Basınç düşerse eşyalar güvenle içeride kalır.",
+            "uk": "Майстерне стазисне ефірне сховище високої місткості, що вміщує до 256 стеків предметів на одній клітинці. Не боїться сонячних спалахів і ЕМІ. У разі падіння тиску предмети залишаються в безпеці."
+          },
+          "icon": "icons/AetherVault_256_south_dd6224.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AS_Vault_512",
+          "label": "aether vault V (512)",
+          "description": "An apex archmage tesseract vault suspending a massive pocket dimension capable of holding up to 512 item stacks on a single tile. Solar-flare and EMP immune. Existing items remain safely inside if pressure drops.",
+          "extra": {},
+          "source": "TM_AetherStorage_Defs.xml",
+          "labels": {
+            "en": "aether vault V (512)",
+            "ru": "эфирное хранилище V (512)",
+            "zh": "以太仓库 V (512)",
+            "ja": "エーテル保管庫 V (512)",
+            "pt": "cofre de éter V (512)",
+            "pt-BR": "cofre de éter V (512)",
+            "es": "cámara de éter V (512)",
+            "tr": "eter mahzeni V (512)",
+            "uk": "ефірне сховище V (512)"
+          },
+          "descriptions": {
+            "en": "An apex archmage tesseract vault suspending a massive pocket dimension capable of holding up to 512 item stacks on a single tile. Solar-flare and EMP immune. Existing items remain safely inside if pressure drops.",
+            "ru": "Вершина эфирной инженерии — тессерактовое хранилище архимага с карманным измерением на 512 стаков предметов в одной клетке. Не боится солнечных вспышек и ЭМИ. При падении давления предметы остаются в безопасности.",
+            "zh": "大法师巅峰杰作——超立方体口袋维度仓库，单格最多存放 512 组物品。免疫太阳耀斑和 EMP。失压时现有物品会安全保留在内。",
+            "ja": "ポケットディメンションを内包し、1マスに最大512スタックを収納する大魔導師のテッセラクト保管庫。太陽フレアとEMPに完全耐性があります。減圧時も保管品は安全です。",
+            "pt": "Um cofre tesseract de arquimago que suspende uma dimensão de bolso para guardar até 512 pilhas numa única célula. Imune a erupções solares e PEM. Os itens permanecem seguros se a pressão cair.",
+            "pt-BR": "Um cofre tesseract de arquimago que mantém uma dimensão de bolso capaz de guardar até 512 pilhas em uma única célula. Imune a erupções solares e PEM. Os itens permanecem seguros se a pressão cair.",
+            "es": "Una cámara teseracto de archimago que sostiene una dimensión de bolsillo para almacenar hasta 512 pilas en una sola casilla. Inmune a llamaradas solares y PEM. Los objetos permanecen seguros si baja la presión.",
+            "tr": "Tek karede 512 eşya yığınına kadar tutabilen devasa bir cep boyutunu askıda tutan başbüyücü teserakt mahzeni. Güneş patlamaları ve EMP'ye bağışıktır. Basınç düşerse eşyalar güvenle içeride kalır.",
+            "uk": "Вершина ефірної інженерії — тесерактове сховище архімага з кишеньковим виміром на 512 стеків предметів в одній клітинці. Не боїться сонячних спалахів і ЕМІ. У разі падіння тиску предмети залишаються в безпеці."
+          },
+          "icon": "icons/AetherVault_512_south_174249.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AS_WallTerminal",
+          "label": "aether access terminal",
+          "description": "A compact wall-mounted rune interface linked to an Aether pipe network. Colonists can haul items into it to automatically route them to the closest pressurized vault that already holds matching goods with space (or the nearest free vault). Also provides an Aether Net tab to pull items straight out of storage and serves nearby workbenches within 8 tiles.",
+          "extra": {
+            "size": "(1,1)",
+            "cost": {
+              "Steel": "25",
+              "RawMagicyte": "10",
+              "ComponentIndustrial": "1"
+            }
+          },
+          "source": "TM_AetherStorage_Defs.xml",
+          "labels": {
+            "en": "aether access terminal",
+            "ru": "эфирный терминал доступа",
+            "zh": "以太存取终端",
+            "ja": "エーテル・アクセスターミナル",
+            "pt": "terminal de acesso etéreo",
+            "pt-BR": "terminal de acesso etéreo",
+            "es": "terminal de acceso etéreo",
+            "tr": "eter erişim terminali",
+            "uk": "ефірний термінал доступу"
+          },
+          "descriptions": {
+            "en": "A compact wall-mounted rune interface linked to an Aether pipe network. Colonists can haul items into it to automatically route them to the closest pressurized vault that already holds matching goods with space (or the nearest free vault). Also provides an Aether Net tab to pull items straight out of storage and serves nearby workbenches within 8 tiles.",
+            "ru": "Компактный настенный рунический интерфейс, подключённый к сети эфирных труб. Колонисты могут складывать в него предметы для автоматической отправки в ближайшее хранилище под давлением с похожим предметом и свободным местом (или в ближайшее свободное). Также открывает вкладку «Эфирная сеть» для забора предметов и обслуживает верстаки в радиусе 8 клеток.",
+            "zh": "连接到以太管道网络的紧凑型壁挂符文终端。殖民者可将物品搬运至此，自动路由至最近且已有同类物品并有空位的增压仓库（或最近的空余仓库）。同时提供“以太网络”标签页用于直接取物，并为8格内的工作台提供远程取料服务。",
+            "ja": "エーテル配管網に接続するコンパクトな壁掛けルーン端末。入植者が運び込んだアイテムを、同種アイテムと空きがある最寄りの加圧保管庫（または最寄りの空き保管庫）へ自動転送します。エーテル網タブから直接引き出せるほか、周囲8マスの作業台にも自動で素材を供給します。",
+            "pt": "Uma interface rúnica compacta montada na parede e ligada a uma rede de tubos de Éter. Os colonos podem transportar itens para ela para encaminhá-los automaticamente ao cofre pressurizado mais próximo que já tenha itens semelhantes com espaço (ou ao cofre livre mais próximo). Também inclui a aba Rede Etérea para retirar itens e atende bancadas num raio de 8 células.",
+            "pt-BR": "Uma interface rúnica compacta montada na parede e conectada a uma rede de tubos de Éter. Os colonos podem levar itens até ela para encaminhá-los automaticamente ao cofre pressurizado mais próximo que já tenha itens semelhantes com espaço (ou ao cofre livre mais próximo). Também inclui a aba Rede Etérea para retirar itens e atende bancadas em um raio de 8 células.",
+            "es": "Una interfaz rúnica compacta montada en la pared y conectada a una red de tuberías de Éter. Los colonos pueden depositar objetos para enviarlos automáticamente a la cámara presurizada más cercana con objetos similares y espacio libre (o a la cámara libre más cercana). También ofrece la pestaña Red Etérea para extraer objetos y abastece bancos de trabajo en un radio de 8 casillas.",
+            "tr": "Eter boru ağına bağlı kompakt, duvara monte rünik bir arayüz. Kolonistler eşyaları buraya taşıyarak benzer eşya ve boş yer bulunan en yakın basınçlı kasaya (veya en yakın boş kasaya) otomatik olarak yönlendirebilir. Ayrıca eşyaları doğrudan çekmek için Eter Ağı sekmesi sunar ve 8 kare içindeki çalışma tezgahlarına hizmet verir.",
+            "uk": "Компактний настінний рунічний інтерфейс, підключений до мережі ефірних труб. Колоністи можуть складати в нього предмети для автоматичної відправки до найближчого сховища під тиском зі схожим предметом і вільним місцем (або до найближчого вільного). Також відкриває вкладку «Ефірна мережа» для забирання предметів і обслуговує верстати в радіусі 8 клітин."
+          },
+          "icon": "icons/AetherWallTerminal_MenuIcon_21ce79.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        }
+      ],
+      "subPages": [
+        {
+          "id": "Addons/RWOM-Aether-Storage/Network_and_Compat",
+          "titles": {
+            "en": "Aether Storage — Layouts, Pricing & Compatibility",
+            "ru": "Эфирные хранилища — схемы, тарифы и совместимость",
+            "zh": "以太仓储 — 布局、资费与兼容",
+            "ja": "エーテル倉庫 — 配置・料金・互換性",
+            "pt": "Armazenamento Etéreo — Layouts e Compatibilidade",
+            "pt-BR": "Armazenamento Etéreo — Layouts e Compatibilidade",
+            "es": "Almacenamiento Etéreo — Diseños y Compatibilidad",
+            "tr": "Eter Depolama — Düzenler ve Uyumluluk",
+            "uk": "Ефірні сховища — схеми, тарифи та сумісність"
+          }
+        }
+      ],
+      "summaries": {
+        "en": "5 pressurized dimensional vault tiers (32/64/128/256/512 stacks), full stasis (roof, zero rot for food & corpses, paused eggs), Wall Access Terminal, paid Aether Net, and 9 impurity profiles.",
+        "ru": "5 уровней герметичных хранилищ (32/64/128/256/512 стаков), полный стазис (крыша, ноль гниения еды и трупов, пауза яиц), настенный терминал доступа, платная сеть и 9 профилей примесей.",
+        "zh": "5 级以太空间仓库（32/64/128/256/512 组）、完全静滞（防雨、食物与尸体永不腐烂、暂停孵化）、墙面终端与联网付费转移。",
+        "ja": "5段階の空間圧縮倉庫（32/64/128/256/512スタック）、完全静止（屋根扱い・食料/死体腐敗停止・卵孵化停止）、壁掛け端末と有料ネットワーク。",
+        "pt": "5 níveis de cofres (32/64/128/256/512 pilhas), estase total, terminal de parede e rede paga.",
+        "pt-BR": "5 níveis de cofres (32/64/128/256/512 pilhas), estase total, terminal de parede e rede paga.",
+        "es": "5 niveles de bóvedas (32/64/128/256/512 pilas), estasis total, terminal de pared y red de pago.",
+        "tr": "5 kademe mahzen (32/64/128/256/512 yığın), tam duraklama, duvar terminali ve ücretli ağ.",
+        "uk": "5 рівнів сховищ (32/64/128/256/512 стаків), повний стазис, настінний термінал та платна мережа."
+      },
+      "titles": {
+        "en": "RWoM: Aether Storage",
+        "ru": "RWoM: Эфирные хранилища",
+        "zh": "RWoM：以太仓储",
+        "ja": "RWoM：エーテル倉庫",
+        "pt": "RWoM: Armazenamento Etéreo",
+        "pt-BR": "RWoM: Armazenamento Etéreo",
+        "es": "RWoM: Almacenamiento Etéreo",
+        "tr": "RWoM: Eter Depolama",
+        "uk": "RWoM: Ефірні сховища"
+      }
+    },
+    {
       "id": "RWOM-Aether-Trade",
       "repoUrl": "https://github.com/kelnmaari/RWOM-Aether-Trade",
       "about": {
         "name": "RWoM: Aether Trade & Guilds",
         "packageId": "huginn.rwom.aethertrade",
-        "version": "1.7.2.0",
+        "version": "1.7.2.2",
         "supportedVersions": [
           "1.7"
         ],
@@ -5413,7 +5710,7 @@
           "Torann.ARimworldOfMagic",
           "huginn.rwom.metamagic"
         ],
-        "workshopId": "3862897198"
+        "workshopId": ""
       },
       "counts": {
         "ThingDef": 8,
@@ -5732,7 +6029,7 @@
       "about": {
         "name": "RWoM: Aether Voyages",
         "packageId": "huginn.rwom.aethervoyages",
-        "version": "1.7.2.0",
+        "version": "1.7.2.1",
         "supportedVersions": [
           "1.7"
         ],
@@ -5753,7 +6050,7 @@
           "huginn.rwom.metamagic",
           "huginn.rwom.aetherrelics"
         ],
-        "workshopId": "3862896809"
+        "workshopId": ""
       },
       "counts": {
         "ThingDef": 2,
@@ -5898,7 +6195,7 @@
       "about": {
         "name": "RWoM: Aetheric Bestiary",
         "packageId": "huginn.rwom.aethericbestiary",
-        "version": "1.7.2.0",
+        "version": "1.7.2.2",
         "supportedVersions": [
           "1.7"
         ],
@@ -5919,7 +6216,7 @@
           "huginn.rwom.aethertrade",
           "ludeon.rimworld.odyssey"
         ],
-        "workshopId": "3864575548"
+        "workshopId": ""
       },
       "counts": {
         "ThingDef": 94,
@@ -9168,7 +9465,7 @@
       "about": {
         "name": "RWoM: Arcane Academy",
         "packageId": "huginn.rwom.arcaneacademy",
-        "version": "1.7.2.1",
+        "version": "1.7.2.4",
         "supportedVersions": [
           "1.7"
         ],
@@ -9188,26 +9485,33 @@
           "Torann.ARimworldOfMagic",
           "huginn.rwom.metamagic"
         ],
-        "workshopId": "3862896992"
+        "workshopId": ""
       },
       "counts": {
-        "ThingDef": 3,
-        "BuildingDef": 2,
+        "ThingDef": 9,
+        "BuildingDef": 5,
         "RecipeDef": 1,
         "ResearchProjectDef": 0,
         "PawnKindDef": 0,
-        "HediffDef": 2,
+        "HediffDef": 6,
         "TraitDef": 0,
         "AbilityDef": 0
       },
-      "csFiles": 3,
+      "csFiles": 10,
       "preview": "addons/RWOM-Arcane-Academy_Preview.png",
       "sourceFiles": [
         "About/About.xml",
         "v1.7/Defs/ArcaneAcademy_Defs.xml",
-        "Source/TorannMagic.ArcaneAcademy/ArcaneAcademy.cs"
+        "Source/TorannMagic.ArcaneAcademy/AcademyDefsAndCache.cs",
+        "Source/TorannMagic.ArcaneAcademy/AcademyDialogsAndSymposium.cs",
+        "Source/TorannMagic.ArcaneAcademy/AcademyGameComponent.cs",
+        "Source/TorannMagic.ArcaneAcademy/AcademyItemsAndBeacon.cs",
+        "Source/TorannMagic.ArcaneAcademy/AcademyRoomCache.cs",
+        "Source/TorannMagic.ArcaneAcademy/ArcaneAcademy.cs",
+        "Source/TorannMagic.ArcaneAcademy/ThesisDesk.cs",
+        "Source/TorannMagic.ArcaneAcademy/TrialCircle.cs"
       ],
-      "catalogCount": 6,
+      "catalogCount": 16,
       "catalog": [
         {
           "kind": "HediffDef",
@@ -9238,10 +9542,66 @@
           }
         },
         {
+          "kind": "HediffDef",
+          "defName": "TM_AAc_GraduateSpikeHD",
+          "label": "academy triumph",
+          "description": "A brief, blazing surge of confidence and focus after graduating an apprentice or mastering a lineage folio.",
+          "extra": {},
+          "source": "ArcaneAcademy_Defs.xml",
+          "labels": {
+            "en": "academy triumph"
+          },
+          "descriptions": {
+            "en": "A brief, blazing surge of confidence and focus after graduating an apprentice or mastering a lineage folio."
+          }
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AAc_SymposiumGlowHD",
+          "label": "symposium respite",
+          "description": "Restored and inspired after an Arcane Symposium. Converts hard-won tension into clarity, rest, and learning pace.",
+          "extra": {},
+          "source": "ArcaneAcademy_Defs.xml",
+          "labels": {
+            "en": "symposium respite"
+          },
+          "descriptions": {
+            "en": "Restored and inspired after an Arcane Symposium. Converts hard-won tension into clarity, rest, and learning pace."
+          }
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AAc_CatchupInsightHD",
+          "label": "inherited resolve",
+          "description": "Guided by a fallen mentor's Memorial Codex. Accelerates study until you reclaim the lost height.",
+          "extra": {},
+          "source": "ArcaneAcademy_Defs.xml",
+          "labels": {
+            "en": "inherited resolve"
+          },
+          "descriptions": {
+            "en": "Guided by a fallen mentor's Memorial Codex. Accelerates study until you reclaim the lost height."
+          }
+        },
+        {
+          "kind": "HediffDef",
+          "defName": "TM_AAc_ThesisStrainHD",
+          "label": "thesis backlash strain",
+          "description": "Mental fatigue and arcane static from pushing an experimental thesis too far.",
+          "extra": {},
+          "source": "ArcaneAcademy_Defs.xml",
+          "labels": {
+            "en": "thesis backlash strain"
+          },
+          "descriptions": {
+            "en": "Mental fatigue and arcane static from pushing an experimental thesis too far."
+          }
+        },
+        {
           "kind": "Building",
           "defName": "TM_AAc_MentorLectern",
           "label": "mentor's lectern",
-          "description": "An ornate mahogany-and-brass lectern that radiates scholarly focus to nearby colonists, granting Intellectual XP and the Arcane Lecture buff. Amplified by nearby Archive Bookcases and Unknown Aspects from RWoM: Metamagic.",
+          "description": "An ornate mahogany-and-brass lectern that radiates scholarly focus to nearby colonists, granting Intellectual XP and the Arcane Lecture buff. Amplified by nearby Archive Bookcases, Relics, Bestiary Stands, and Unknown Aspects from RWoM: Metamagic. Also manages Mentor-Apprentice bonds, Academy Insights, Faculty Charters, and Arcane Symposiums.",
           "extra": {
             "size": "(2,1)",
             "cost": {
@@ -9255,23 +9615,23 @@
             "en": "mentor's lectern",
             "ru": "кафедра наставника",
             "zh": "导师讲台",
-            "ja": "導師の演台",
-            "pt": "atril de mentor",
-            "pt-BR": "púlpito do mentor",
-            "es": "atril de mentor",
-            "tr": "eğitmen kürsüsü",
+            "ja": "師の演台",
+            "pt": "atril do mentor",
+            "pt-BR": "atril do mentor",
+            "es": "atril del mentor",
+            "tr": "mentor kürsüsü",
             "uk": "кафедра наставника"
           },
           "descriptions": {
-            "en": "An ornate mahogany-and-brass lectern that radiates scholarly focus to nearby colonists, granting Intellectual XP and the Arcane Lecture buff. Amplified by nearby Archive Bookcases and Unknown Aspects from RWoM: Metamagic.",
-            "ru": "Раздаёт ближайшим колонистам бонус к исследованиям, обучению и опыт в Интеллекте. Усиливается архивами и Неизвестными аспектами из RWoM: Metamagic.",
-            "zh": "为附近殖民者提供研究加成、学习加成与智识经验。可由档案柜及 RWoM: Metamagic 的未知星相进一步强化。",
-            "ja": "周囲の入植者に研究速度・学習速度のボーナスと知力経験値をもたらします。書庫本棚およびRWoM: Metamagicの「未知のアスペクト」によって強化されます。",
-            "pt": "Concede aos colonos próximos bónus de investigação, aprendizagem e experiência em Intelectual. Amplificado por arquivos e Aspetos Desconhecidos de RWoM: Metamagic.",
-            "pt-BR": "Concede aos colonos próximos um bônus de pesquisa, aprendizado e experiência em Inteligência. É amplificado por arquivos e Aspectos Desconhecidos de RWoM: Metamagic.",
-            "es": "Otorga a los colonos cercanos una bonificación de investigación, aprendizaje y experiencia en Intelecto. Se potencia con archivos y Aspectos desconocidos de RWoM: Metamagic.",
-            "tr": "Yakındaki kolonistlere araştırma, öğrenme ve Zekâ deneyimi bonusu verir. Arşivler ve RWoM: Metamagic'teki Bilinmeyen Aspektlerle güçlenir.",
-            "uk": "Надає найближчим колоністам бонус до досліджень, навчання та досвіду в Інтелекті. Підсилюється архівами та Невідомими аспектами з RWoM: Metamagic."
+            "en": "An ornate mahogany-and-brass lectern that radiates scholarly focus to nearby colonists, granting Intellectual XP and the Arcane Lecture buff. Amplified by nearby Archive Bookcases, Relics, Bestiary Stands, and Unknown Aspects from RWoM: Metamagic. Also manages Mentor-Apprentice bonds, Academy Insights, Faculty Charters, and Arcane Symposiums.",
+            "ru": "Раздаёт ближайшим колонистам бонус к исследованиям, обучению и опыт в Интеллекте. Усиливается архивами, реликвиями, бестиарием и Неизвестными аспектами из RWoM: Metamagic. Управляет договорами наставничества, Аккредитацией, хартиями и симпозиумами.",
+            "zh": "向附近殖民者散发学术专注光环（提升研究速度、学习效率与智识经验），并管理师徒契约、学院学识、宪章与研讨会。",
+            "ja": "周囲の入植者に学術集中オーラ（研究速度・学習効率・知力XP）を授け、師弟関係、学院知見、憲章、シンポジウムを管理する。",
+            "pt": "Irradia foco académico aos colonos próximos (+Pesquisa, +Aprendizagem e XP intelectual). Gere laços, Pontos de Academia, cartas e simpósios.",
+            "pt-BR": "Irradia foco acadêmico aos colonos próximos (+Pesquisa, +Aprendizado e XP intelectual). Gerencia laços, Pontos de Academia, cartas e simpósios.",
+            "es": "Irradia concentración académica a los colonos cercanos (+Investigación, +Aprendizaje y XP intelectual). Gestiona vínculos, Puntos de Academia, cartas y simposios.",
+            "tr": "Yakındaki kolonistlere araştırma, öğrenme ve Zekâ XP aurası yayar. Usta-çırak bağlarını, Akademi İçgörüsünü, tüzükleri ve sempozyumları yönetir.",
+            "uk": "Роздає найближчим колоністам бонус до досліджень, навчання і досвід Інтелекту. Підсилюється архівами, реліквіями, бестіарієм і Невідомими аспектами з RWoM: Metamagic."
           },
           "icon": "icons/MentorLectern_52e350.png",
           "hasRecipe": true,
@@ -9281,7 +9641,7 @@
           "kind": "Building",
           "defName": "TM_AAc_ArchiveBookcase",
           "label": "archive bookcase",
-          "description": "A carved arcane bookshelf stocked with gilded spell tomes. Boosts nearby Mentor's Lecterns and beautifies study rooms.",
+          "description": "A carved arcane bookshelf stocked with gilded spell tomes. Boosts nearby Mentor's Lecterns, tracks colony chronicle events, and transcribes Heirloom Grimoires or Master Folios.",
           "extra": {
             "size": "(2,1)",
             "cost": {
@@ -9294,7 +9654,7 @@
             "en": "archive bookcase",
             "ru": "книжный шкаф-архив",
             "zh": "档案书柜",
-            "ja": "書庫の本棚",
+            "ja": "アーカイブ本棚",
             "pt": "estante de arquivo",
             "pt-BR": "estante de arquivo",
             "es": "estantería de archivo",
@@ -9302,17 +9662,137 @@
             "uk": "книжкова шафа-архів"
           },
           "descriptions": {
-            "en": "A carved arcane bookshelf stocked with gilded spell tomes. Boosts nearby Mentor's Lecterns and beautifies study rooms.",
-            "ru": "Усиливает ближайшую кафедру наставника и украшает учебный зал.",
-            "zh": "强化附近的导师讲台，并为讲学大厅增添装饰。",
-            "ja": "周囲の「導師の演台」を強化し、書斎を彩ります。",
-            "pt": "Reforça o atril de mentor mais próximo e embeleza a sala de estudo.",
-            "pt-BR": "Reforça o púlpito do mentor mais próximo e embeleza a sala de estudos.",
-            "es": "Refuerza el atril de mentor más cercano y embellece la sala de estudio.",
-            "tr": "Yakındaki eğitmen kürsüsünü güçlendirir ve çalışma salonunu süsler.",
-            "uk": "Підсилює найближчу кафедру наставника та прикрашає навчальну залу."
+            "en": "A carved arcane bookshelf stocked with gilded spell tomes. Boosts nearby Mentor's Lecterns, tracks colony chronicle events, and transcribes Heirloom Grimoires or Master Folios.",
+            "ru": "Усиливает ближайшую кафедру наставника, записывает события хроники и создаёт фамильные гримуары или магистерские фолианты.",
+            "zh": "强化附近的导师讲台，记录殖民地编年史，并抄录传承魔导书或宗师典籍。",
+            "ja": "近くの師の演台を強化し、年代記を記録して伝承の魔導書や達人の大書を写本する。",
+            "pt": "Reforça atrís próximos, regista crónicas da colónia e transcreve grimórios herdados ou fólios mestres.",
+            "pt-BR": "Reforça atrís próximos, registra crônicas da colônia e transcreve grimórios herdados ou fólios mestres.",
+            "es": "Refuerza atriles cercanos, registra crónicas coloniales y transcribe grimorios heredados o folios maestros.",
+            "tr": "Yakındaki kürsüleri güçlendirir, koloni kayıtlarını tutar ve yadigâr büyü kitapları ya da usta folyolar kopyalar.",
+            "uk": "Підсилює найближчу кафедру наставника, записує хроніку колонії та створює родинні гримуари або магістерські фоліанти."
           },
           "icon": "icons/ArchiveBookcase_76a0f0.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AAc_ThesisDesk",
+          "label": "thesis desk",
+          "description": "An experimental mahogany-and-brass workbench for drafting Academy theses. Choose a Safe Lecture (steady, no backlash) or a Risky Thesis (3x faster doubling draft that must be manually banked before a backlash wipes it).",
+          "extra": {
+            "size": "(2,1)",
+            "cost": {
+              "WoodLog": "60",
+              "Steel": "30",
+              "RawMagicyte": "35"
+            }
+          },
+          "source": "ArcaneAcademy_Defs.xml",
+          "labels": {
+            "en": "thesis desk",
+            "ru": "стол диссертаций",
+            "zh": "论文工作台",
+            "ja": "論文机",
+            "pt": "mesa de teses",
+            "pt-BR": "mesa de teses",
+            "es": "mesa de tesis",
+            "tr": "tez masası",
+            "uk": "стіл дисертацій"
+          },
+          "descriptions": {
+            "en": "An experimental mahogany-and-brass workbench for drafting Academy theses. Choose a Safe Lecture (steady, no backlash) or a Risky Thesis (3x faster doubling draft that must be manually banked before a backlash wipes it).",
+            "ru": "Экспериментальный стол для подготовки академических трудов. Выберите безопасную лекцию (стабильно, без отката) или рискованную диссертацию (в 3 раза быстрее с ручной фиксацией до срыва).",
+            "zh": "用于起草学院论文的实验台：稳健讲座（无反噬）或冒险论文（3倍速翻倍，需手动结算）。",
+            "ja": "学院論文を起草する実験机。安全な講義（反動0%）か、3倍速で倍増する危険な論文（手動確定）を選べる。",
+            "pt": "Mesa experimental para redigir teses académicas: aula segura sem ricochete ou tese arriscada 3x mais rápida com guarda manual.",
+            "pt-BR": "Mesa experimental para redigir teses acadêmicas: aula segura sem ricochete ou tese arriscada 3x mais rápida com salvamento manual.",
+            "es": "Mesa experimental para redactar tesis académicas: lección segura sin contragolpe o tesis arriesgada 3x más rápida con guardado manual.",
+            "tr": "Akademi tezleri hazırlamak için deneysel masa: geri tepmesiz güvenli ders veya elle kaydedilen 3 kat hızlı riskli tez.",
+            "uk": "Експериментальний стіл для підготовки академічних праць: безпечна лекція (без відкату) або ризикована дисертація (в 3 рази швидше, фіксується вручну)."
+          },
+          "icon": "icons/ThesisDesk_e8114d.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AAc_TrialCircle",
+          "label": "trial circle",
+          "description": "A carved stone-and-brass dueling circle for non-lethal practical exams. Distinct telegraphed attacks let students brace and counter for Academy Insights, class XP, and instant retry on failure.",
+          "extra": {
+            "size": "(3,3)",
+            "cost": {
+              "BlocksGranite": "60",
+              "Steel": "20",
+              "RawMagicyte": "30"
+            }
+          },
+          "source": "ArcaneAcademy_Defs.xml",
+          "labels": {
+            "en": "trial circle",
+            "ru": "круг испытаний",
+            "zh": "试炼圆环",
+            "ja": "試練の円陣",
+            "pt": "círculo de provas",
+            "pt-BR": "círculo de provas",
+            "es": "círculo de pruebas",
+            "tr": "sınav çemberi",
+            "uk": "коло випробувань"
+          },
+          "descriptions": {
+            "en": "A carved stone-and-brass dueling circle for non-lethal practical exams. Distinct telegraphed attacks let students brace and counter for Academy Insights, class XP, and instant retry on failure.",
+            "ru": "Каменный круг с латунными рунами для несмертельных практических экзаменов. Читаемые атаки позволяют блокировать и контратаковать ради очков Аккредитации и мгновенного повтора.",
+            "zh": "刻有黄铜符文的石制圆环，用于非致命实践考核，带有清晰予兆与一键立即重试。",
+            "ja": "非致死の実技試験に使う石と真鍮の円陣。予兆付き攻撃とワンクリック即時リトライに対応。",
+            "pt": "Círculo de pedra e latão para exames práticos não letais com ataques telegrafados e repetição imediata.",
+            "pt-BR": "Círculo de pedra e latão para exames práticos não letais com ataques telegrafados e repetição imediata.",
+            "es": "Círculo de piedra y latón para exámenes prácticos no letales con ataques telegrafiados y reintento instantáneo.",
+            "tr": "Ölümcül olmayan pratik sınavlar için taş ve pirinç çember. Önceden belli olan saldırılar ve anında tekrar sunar.",
+            "uk": "Кам'яне коло з латунними рунами для несмертельних практичних іспитів із читаними атаками та миттєвим повтором."
+          },
+          "icon": "icons/TrialCircle_8b05d7.png",
+          "hasRecipe": true,
+          "itemKind": "Building"
+        },
+        {
+          "kind": "Building",
+          "defName": "TM_AAc_AcademyBeacon",
+          "label": "academy beacon",
+          "description": "A resonating arcane signal pylon that spends Academy Insights to request Sealed Manuscripts and visiting exchange shipments, with extra bonuses alongside RWoM: Aether Trade or Voyages.",
+          "extra": {
+            "size": "(1,1)",
+            "cost": {
+              "Steel": "35",
+              "RawMagicyte": "45",
+              "Gold": "5"
+            }
+          },
+          "source": "ArcaneAcademy_Defs.xml",
+          "labels": {
+            "en": "academy beacon",
+            "ru": "маяк Академии",
+            "zh": "学院信标",
+            "ja": "学院ビーコン",
+            "pt": "farol académico",
+            "pt-BR": "farol acadêmico",
+            "es": "faro académico",
+            "tr": "akademi işaretçisi",
+            "uk": "маяк Академії"
+          },
+          "descriptions": {
+            "en": "A resonating arcane signal pylon that spends Academy Insights to request Sealed Manuscripts and visiting exchange shipments, with extra bonuses alongside RWoM: Aether Trade or Voyages.",
+            "ru": "Резонансный пилон, тратящий очки Аккредитации на вызов запечатанных манускриптов и обменных поставок. Получает бонусы от RWoM: Aether Trade и Voyages.",
+            "zh": "消耗学院学识召唤封印手稿与交流补给的奥术信标塔，并与 RWoM: Aether Trade 和 Voyages 协同。",
+            "ja": "学院知見を消費して封印手稿と交流便を呼ぶ共鳴塔。Aether Trade や Voyages と連携する。",
+            "pt": "Pilar arcano que gasta Pontos de Academia para pedir Manuscritos Selados e envios de troca.",
+            "pt-BR": "Pilar arcano que gasta Pontos de Academia para pedir Manuscritos Selados e envios de troca.",
+            "es": "Pilón arcano que gasta Puntos de Academia para solicitar Manuscritos Sellados y envíos de intercambio.",
+            "tr": "Mühürlü Elyazmaları ve değişim gönderimleri çağırmak için Akademi İçgörüsü harcayan gizemli kule.",
+            "uk": "Резонансний пілон, що витрачає очки Акредитації на виклик запечатаних манускриптів та обмінних поставок."
+          },
+          "icon": "icons/AcademyBeacon_54dede.png",
           "hasRecipe": true,
           "itemKind": "Building"
         },
@@ -9320,7 +9800,7 @@
           "kind": "Item",
           "defName": "TM_AAc_HeirloomGrimoire",
           "label": "heirloom grimoire",
-          "description": "A sapphire-bound heirloom spellbook inscribed with accumulated arcane wisdom. Right-click with a colonist to study it for Heirloom Insight and Intellectual XP.",
+          "description": "A sapphire-bound heirloom spellbook inscribed with accumulated arcane wisdom and colony lineage records. Right-click with a colonist to study it for Heirloom Insight, Intellectual XP, and lineage combo bonuses.",
           "extra": {
             "marketValue": "220"
           },
@@ -9328,27 +9808,132 @@
           "labels": {
             "en": "heirloom grimoire",
             "ru": "фамильный гримуар",
-            "zh": "传世魔典",
+            "zh": "传承魔导书",
             "ja": "伝承の魔導書",
-            "pt": "grimório de família",
-            "pt-BR": "grimório de herança",
-            "es": "grimorio familiar",
-            "tr": "yadigâr grimoire",
+            "pt": "grimório herdado",
+            "pt-BR": "grimório herdado",
+            "es": "grimorio heredado",
+            "tr": "yadigâr büyü kitabı",
             "uk": "родинний гримуар"
           },
           "descriptions": {
-            "en": "A sapphire-bound heirloom spellbook inscribed with accumulated arcane wisdom. Right-click with a colonist to study it for Heirloom Insight and Intellectual XP.",
-            "ru": "Реликвия знаний. При изучении даёт «Наследное озарение» и опыт в Интеллекте.",
-            "zh": "蕴含知识的遗物。研读后可获得“传世洞察”与智识经验。",
-            "ja": "知識の遺物。研究すると「伝承の閃き」と知力経験値を得られます。",
-            "pt": "Relíquia do conhecimento. Ao ser estudado concede «Iluminação de Família» e experiência em Intelectual.",
-            "pt-BR": "Uma relíquia de conhecimento. Ao ser estudado, concede «Intuição de Herança» e experiência em Inteligência.",
-            "es": "Reliquia de conocimiento. Al estudiarlo otorga «Perspicacia ancestral» y experiencia en Intelecto.",
-            "tr": "Bilgi yadigârı. İncelendiğinde «Yadigâr Sezgisi» ve Zekâ deneyimi kazandırır.",
-            "uk": "Реліквія знань. Під час вивчення дає «Родинне осяяння» та досвід в Інтелекті."
+            "en": "A sapphire-bound heirloom spellbook inscribed with accumulated arcane wisdom and colony lineage records. Right-click with a colonist to study it for Heirloom Insight, Intellectual XP, and lineage combo bonuses.",
+            "ru": "Реликвия знаний с записью династии. При изучении даёт «Наследное озарение», опыт и комбо-бонусы поколений.",
+            "zh": "记载殖民地传承的蓝宝石魔法书。研读后获得“传承洞见”、智识经验与世代连胜加成。",
+            "ja": "系譜記録を刻んだ藍玉の魔導書。読むと「継承の洞察」、知力XP、世代連続ボーナスを得る。",
+            "pt": "Tomo de sabedoria com registo de linhagem. Estudá-lo concede Discernimento Herdado, XP intelectual e bónus de série.",
+            "pt-BR": "Tomo de sabedoria com registro de linhagem. Estudá-lo concede Discernimento Herdado, XP intelectual e bônus de série.",
+            "es": "Tomo de sabiduría con registro de linaje. Al estudiarlo otorga Perspicacia Heredada, XP intelectual y bonos de racha.",
+            "tr": "Soy kayıtlarını taşıyan safir ciltli kitap. İncelendiğinde Yadigâr İçgörüsü, Zekâ XP ve nesil seri bonusu verir.",
+            "uk": "Реліквія знань із записом династії. Під час вивчення дає «Спадкове осяяння», досвід і бонуси поколінь."
           },
           "icon": "icons/HeirloomGrimoire_59d530.png",
           "hasRecipe": true,
+          "itemKind": "Material"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AAc_MasterFolio",
+          "label": "master folio",
+          "description": "A grand gilded lineage tome transcribed from a full Archive and Academy Insights. Grants Heirloom Insight, a temporary Academy Triumph surge, heavy XP, and strong generation combo bonuses.",
+          "extra": {
+            "marketValue": "540"
+          },
+          "source": "ArcaneAcademy_Defs.xml",
+          "labels": {
+            "en": "master folio",
+            "ru": "магистерский фолиант",
+            "zh": "宗师典籍",
+            "ja": "達人の大書",
+            "pt": "fólio mestre",
+            "pt-BR": "fólio mestre",
+            "es": "folio maestro",
+            "tr": "usta folyo",
+            "uk": "магістерський фоліант"
+          },
+          "descriptions": {
+            "en": "A grand gilded lineage tome transcribed from a full Archive and Academy Insights. Grants Heirloom Insight, a temporary Academy Triumph surge, heavy XP, and strong generation combo bonuses.",
+            "ru": "Величественный позолоченный том династии, переписанный из полного Архива. Даёт «Наследное озарение», прилив триумфа, много опыта и сильные бонусы поколений.",
+            "zh": "由完整档案馆抄录的镀金传承巨著。提供“传承洞见”、学院凯旋增益与大量经验。",
+            "ja": "完全なアーカイブから写本された豪華な系譜大書。継承の洞察、学院の凱歌、大量のXPを与える。",
+            "pt": "Grande tomo dourado de linhagem transcrito de um arquivo completo. Concede triunfo académico, discernimento e muito XP.",
+            "pt-BR": "Grande tomo dourado de linhagem transcrito de um arquivo completo. Concede triunfo acadêmico, discernimento e muito XP.",
+            "es": "Gran tomo dorado de linaje transcrito desde un archivo completo. Otorga triunfo académico, perspicacia y gran cantidad de XP.",
+            "tr": "Tam bir arşivden kopyalanan görkemli altın soy kitabı. Zafer artışı, içgörü ve yüksek XP kazandırır.",
+            "uk": "Величний позолочений том династії з повного Архіву. Дає «Спадкове осяяння», приплив тріумфу та багато досвіду."
+          },
+          "icon": "icons/MasterFolio_c9480b.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AAc_MemorialCodex",
+          "label": "memorial codex",
+          "description": "A solemn remembrance tome crystallized when a gifted colonist falls. Preserves their honest progress and grants catch-up learning to students until they reclaim that lost height.",
+          "extra": {
+            "marketValue": "180"
+          },
+          "source": "ArcaneAcademy_Defs.xml",
+          "labels": {
+            "en": "memorial codex",
+            "ru": "мемориальный кодекс",
+            "zh": "纪念法典",
+            "ja": "追悼法典",
+            "pt": "códice memorial",
+            "pt-BR": "códice memorial",
+            "es": "códice memorial",
+            "tr": "anıt kodeksi",
+            "uk": "меморіальний кодекс"
+          },
+          "descriptions": {
+            "en": "A solemn remembrance tome crystallized when a gifted colonist falls. Preserves their honest progress and grants catch-up learning to students until they reclaim that lost height.",
+            "ru": "Торжественный том памяти погибшего одарённого колониста. Сохраняет честный прогресс и ускоряет обучение нового ученика, пока тот не догонит потерянную высоту.",
+            "zh": "天赋殖民者阵亡时凝聚的纪念典籍，记录真实进度并帮助后辈快速追赶。",
+            "ja": "才能ある入植者が倒れた際に残る追悼書。真の進行度を刻み、後継者の追い上げを加速する。",
+            "pt": "Tomo comemorativo criado quando um colono dotado tomba. Acelera o estudo até recuperar a altura perdida.",
+            "pt-BR": "Tomo comemorativo criado quando um colono dotado cai. Acelera o estudo até recuperar o nível perdido.",
+            "es": "Tomo conmemorativo creado al caer un colono dotado. Acelera el aprendizaje de los estudiantes hasta alcanzar el nivel perdido.",
+            "tr": "Yetenekli bir kolonist öldüğünde oluşan anıt kitap. Kayıp seviyeye yetişene kadar öğrencileri hızlandırır.",
+            "uk": "Урочистий том пам'яті полеглого мага чи бійця. Прискорює навчання учня, поки той не наздожене втрачену висоту."
+          },
+          "icon": "icons/MemorialCodex_cb04bc.png",
+          "hasRecipe": false,
+          "itemKind": "Material"
+        },
+        {
+          "kind": "Item",
+          "defName": "TM_AAc_SealedManuscript",
+          "label": "sealed manuscript",
+          "description": "A wax-sealed arcane dispatch scroll. Always contains useful supplies and study notes, with a rare chance (and soft guarantee) of uncovering an ancient jackpot relic or unknown aspect.",
+          "extra": {
+            "marketValue": "160"
+          },
+          "source": "ArcaneAcademy_Defs.xml",
+          "labels": {
+            "en": "sealed manuscript",
+            "ru": "запечатанный манускрипт",
+            "zh": "封印手稿",
+            "ja": "封印手稿",
+            "pt": "manuscrito selado",
+            "pt-BR": "manuscrito selado",
+            "es": "manuscrito sellado",
+            "tr": "mühürlü elyazması",
+            "uk": "запечатаний манускрипт"
+          },
+          "descriptions": {
+            "en": "A wax-sealed arcane dispatch scroll. Always contains useful supplies and study notes, with a rare chance (and soft guarantee) of uncovering an ancient jackpot relic or unknown aspect.",
+            "ru": "Свиток с сургучной печатью. Всегда содержит полезные припасы и заметки, с редким шансом (и гарантией) на древний джекпот или неизвестный аспект.",
+            "zh": "火漆封印的奥术卷轴，必定包含有用物资与笔记，并有稀有概率（含保底）开出古老遗物。",
+            "ja": "封蝋で閉じられた秘術の巻物。必ず有用な物資が入り、低確率（天井あり）で希少遺物が出る。",
+            "pt": "Pergaminho selado com suprimentos úteis e uma rara hipótese garantida de revelar uma relíquia antiga.",
+            "pt-BR": "Pergaminho selado com suprimentos úteis e uma rara chance garantida de revelar uma relíquia antiga.",
+            "es": "Pergamino lacrado con suministros útiles y una rara probabilidad garantizada de descubrir una reliquia antigua.",
+            "tr": "Mühürlü parşömen. Her zaman yararlı malzemeler içerir ve nadir (garantili) büyük ödül şansı taşır.",
+            "uk": "Сувій із сургучною печаткою. Завжди містить корисні припаси та нотатки, з рідкісним шансом на стародавній джекпот."
+          },
+          "icon": "icons/SealedManuscript_804e4b.png",
+          "hasRecipe": false,
           "itemKind": "Material"
         },
         {
@@ -9372,15 +9957,15 @@
         }
       ],
       "summaries": {
-        "en": "Mentor Lectern lecture formula (radius 5.5, max 2 bookcases), Heirloom Grimoire (+1,800 XP), and instant Ascended Mage Mentor Initiation.",
-        "ru": "Формула лекций (радиус 5.5, макс. 2 шкафа), Фамильный гримуар (+1 800 XP) и мгновенное наставничество возвышенного мага.",
-        "zh": "讲坛公式（半径 5.5、最多 2 个书柜）、传承魔导书（+1800 XP）与飞升导师传授。",
-        "ja": "講壇の講義式（半径5.5・本棚最大2）、家宝魔導書（+1800 XP）、昇華導師の伝授。",
-        "pt": "Fórmula de aula (raio 5.5, máx 2 estantes), Grimório (+1800 XP) e iniciação de mentor.",
-        "pt-BR": "Fórmula de aula (raio 5.5, máx 2 estantes), Grimório (+1800 XP) e iniciação de mentor.",
-        "es": "Fórmula de clases (radio 5.5, máx 2 estanterías), Grimorio (+1800 XP) e iniciación.",
-        "tr": "Ders formülü (yarıçap 5.5, maks 2 kitaplık), Grimoire (+1800 XP) ve eğitmenlik.",
-        "uk": "Формула лекцій (радіус 5.5, макс 2 шафи), Гримуар (+1800 XP) і наставництво."
+        "en": "Major v1.7.2.4 rework: 5 buildings (Mentor Lectern, Archive Bookcase, Thesis Desk, Trial Circle, Academy Beacon), 4 lineage items, 6 buffs, and Ascended Mentor Initiation.",
+        "ru": "Крупная переработка v1.7.2.4: 5 построек (кафедра, шкаф, стол тезисов, круг испытаний, маяк академии), 4 уникальных предмета, 6 баффов и наставничество.",
+        "zh": "v1.7.2.4 大型重做：5 建筑、4 传承物品、6 增益与飞升导师传授。",
+        "ja": "v1.7.2.4 大規模刷新：建築5種・遺産アイテム4種・バフ6種。",
+        "pt": "Rework v1.7.2.4: 5 edifícios, 4 itens, 6 buffs e iniciação de mentor.",
+        "pt-BR": "Rework v1.7.2.4: 5 edifícios, 4 itens, 6 buffs e iniciação de mentor.",
+        "es": "Rediseño v1.7.2.4: 5 edificios, 4 objetos, 6 mejoras e iniciación.",
+        "tr": "v1.7.2.4 yenilemesi: 5 yapı, 4 eşya, 6 etki ve eğitmenlik.",
+        "uk": "Переробка v1.7.2.4: 5 споруд, 4 предмети, 6 бафів і наставництво."
       },
       "titles": {
         "en": "RWoM: Arcane Academy",
@@ -9436,7 +10021,7 @@
           "Torann.ARimworldOfMagic",
           "huginn.rwom.aetherbastion"
         ],
-        "workshopId": "3862896461"
+        "workshopId": ""
       },
       "counts": {
         "ThingDef": 11,
@@ -9757,10 +10342,7 @@
           "source": "ElementalAether_Defs.xml",
           "labels": {
             "en": "frost shard"
-          },
-          "icon": "icons/Crystal_Frost_38df45.png",
-          "hasRecipe": false,
-          "itemKind": "Item"
+          }
         },
         {
           "kind": "Item",
@@ -10247,15 +10829,15 @@
         }
       ],
       "summaries": {
-        "en": "Fire, Frost, Lightning, and Gale Aether (answers 'What is Gale Aether?'), real C# thresholds (40°C / -5°C), Frost food preservation, Lightning Rod (65%), and 10-charge staves.",
-        "ru": "Огонь, Мороз, Молния и Штормовой (Gale) эфир, реальные пороги (40°C / -5°C), консервация еды морозом, Громоотвод (65%) и свитки/посохи.",
-        "zh": "火/霜/雷/烈风（Gale）以太、真实阈值（40°C / -5°C）、寒霜保鲜与避雷针（65%）。",
-        "ja": "火・氷・雷・疾風（Gale）、実際の閾値（40°C/-5°C）、凍結保存、避雷針（65%）。",
-        "pt": "Fogo, Gelo, Raio e Gale (limiares reais 40°C / -5°C), conservação e para-raios (65%).",
-        "pt-BR": "Fogo, Gelo, Raio e Gale (limiares reais 40°C / -5°C), conservação e para-raios (65%).",
-        "es": "Fuego, Escarcha, Rayo y Gale (40°C / -5°C), conservación y pararrayos (65%).",
-        "tr": "Ateş, Don, Yıldırım ve Gale (40°C / -5°C), gıda koruma ve paratoner (%65).",
-        "uk": "Вогонь, Мороз, Блискавка та Gale (40°C / -5°C), консервація їжі та громовідвід (65%)."
+        "en": "Native AetherFlow channels 4–7 (Pyro, Cryo, Storm, Gale), unified filters & Pure Mana blocking, Fire+Frost steam annihilation, Frost food preservation, Lightning Rod (65%), and 9 languages.",
+        "ru": "Родные каналы AetherFlow 4–7 (Пиро, Крио, Гроза, Ветер), единые фильтры, строгая блокировка чистой маны, пар Fire+Frost, консервация еды, Громоотвод (65%) и 9 языков.",
+        "zh": "原生 AetherFlow 通道 4–7（烈焰/寒霜/雷霆/疾风）、统一过滤器、严格纯魔力拦截、火霜对消与9语言支持。",
+        "ja": "AetherFlow標準スロット4–7（火・氷・雷・疾風）、統合フィルター、純マナ厳格制御、9言語対応。",
+        "pt": "Canais nativos AetherFlow 4–7 (Piro, Crio, Tempestade, Vendaval), filtro único e suporte a 9 idiomas.",
+        "pt-BR": "Canais nativos AetherFlow 4–7 (Piro, Crio, Tempestade, Vendaval), filtro único e 9 idiomas.",
+        "es": "Canales nativos AetherFlow 4–7 (Piro, Crio, Tormenta, Vendaval), filtro único y 9 idiomas.",
+        "tr": "Yerel AetherFlow kanalları 4–7 (Piro, Kriyo, Fırtına, Rüzgâr), tek filtre menüsü ve 9 dil.",
+        "uk": "Рідні канали AetherFlow 4–7 (Піро, Кріо, Гроза, Вітер), єдиний фільтр, суворе блокування чистої мани та 9 мов."
       },
       "titles": {
         "en": "RWoM: Elemental Aether",
@@ -10310,7 +10892,7 @@
           "huginn.rwom.core",
           "Torann.ARimworldOfMagic"
         ],
-        "workshopId": "3862800517"
+        "workshopId": ""
       },
       "counts": {
         "ThingDef": 2,
@@ -10520,7 +11102,7 @@
           "Kure.AROM",
           "local.fantasyce.combinedtest"
         ],
-        "workshopId": "3861877811"
+        "workshopId": ""
       },
       "counts": {
         "ThingDef": 0,

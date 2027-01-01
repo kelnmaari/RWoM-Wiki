@@ -1,6 +1,6 @@
 # RWoM: Aetheric Wiki
 
-Official documentation & knowledge base for **A RimWorld of Magic: Aetheric** (`1.7`), covering `Core`, `Integrations` (27 compat modules), and all **14 modular addons** (including **RWoM: Aetheric Bestiary**).
+Official documentation & knowledge base for **A RimWorld of Magic: Aetheric** (`1.7.2.143`), covering `Core` (`1.7.2.9`), `Integrations` (`1.7.2.56`, 35 compat modules), and all **15 modular addons** (including **RWoM: Aether Storage** and **RWoM: Aetheric Bestiary**).
 
 - **Live site (GitHub Pages):** https://kelnmaari.github.io/RWoM-Wiki/
 - **Main mod repo:** https://github.com/kelnmaari/RWoM

@@ -3,27 +3,64 @@
   "section": "Addons",
   "sidebarOrder": 2,
   "sources": [
-    { "label": "RWOM-Aether-Bastion/About/About.xml", "url": "https://github.com/kelnmaari/RWOM-Aether-Bastion/blob/main/About/About.xml" },
-    { "label": "RWOM-Aether-Bastion/v1.7/Defs/AetherBastion_Defs.xml", "url": "https://github.com/kelnmaari/RWOM-Aether-Bastion/blob/main/v1.7/Defs/AetherBastion_Defs.xml" },
-    { "label": "RWOM-Aether-Bastion/Source/TorannMagic.AetherBastion/AetherBastion.cs", "url": "https://github.com/kelnmaari/RWOM-Aether-Bastion/blob/main/Source/TorannMagic.AetherBastion/AetherBastion.cs" }
+    {
+      "label": "RWOM-Aether-Bastion/About/About.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Bastion/blob/main/About/About.xml"
+    },
+    {
+      "label": "RWOM-Aether-Bastion/v1.7/Defs/AetherBastion_Defs.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Bastion/blob/main/v1.7/Defs/AetherBastion_Defs.xml"
+    },
+    {
+      "label": "RWOM-Aether-Bastion/Source/TorannMagic.AetherBastion/AetherBastion.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Bastion/blob/main/Source/TorannMagic.AetherBastion/AetherBastion.cs"
+    }
   ],
   "locales": {
     "en": {
       "title": "RWoM: Aether Bastion",
       "snippet": "Sluice Gate valve (82% open / 0% closed), Barrier Pylon (Stabilize 5.9 vs Quarantine 4.5), and 3 impurity traps with real-code caveats.",
-      "body": "**RWoM: Aether Bastion** (`huginn.rwom.aetherbastion`, **v1.7.2.0**) adds **5** defensive/flow-control structures built for choke points and impurity rooms.\n\n| Building (`defName`) | Cost | Key Mechanics (`pulse = 250t`) |\n| --- | --- | --- |\n| `TM_AB_SluiceGate` | `35 Steel, 15 RawMagicyte` | Wall embrasure (`320 HP`), defaults **open** (`82%` permeability open / `0%` closed). |\n| `TM_AB_BarrierPylon` | `60 Steel, 40 RawMagicyte, 2 Pure` | `20 RawMagicyte` tank. **Stabilize (`r=5.9`):** pulls density toward `0.70..1.35`, scrubs `-0.03` Necrotic/Wild/Void. **Quarantine (`r=4.5`):** `0.25 Mag/pulse` (`80` pulses ≈ `5.56m`), drains toward `0.16`, `+0.25 Mute` to hostile mages & `+0.30 Clarity` to non-gifted allies. |\n| `TM_AB_TrapNecroticMine` | `20 Steel, 1 Necrotic` | `r=2.6`, `+0.85` Necrotic, heals necrotic undead (`10 HP`), **`+0.45` Chill to ALL non-Necromancers**. |\n| `TM_AB_TrapWildDischarger` | `25 Steel, 1 Wild` | `r=2.6`, `+0.90` Wild, **hostiles only:** `12 EMP` dmg (`AP 0.5`) + `+0.40` Overload. |\n| `TM_AB_TrapVacuumCutter` | `25 Steel, 1 Void` | `r=3.4`, drains density to `0.08`; hostiles `+0.55 Mute`, non-gifted allies `+0.50 Clarity`. |\n\n> [!WARNING] **Caveats:** Quarantine radius is **`4.5`** (smaller than the `5.9` display ring) and **silently falls back to Stabilize** when out of fuel. `TrapNecroticMine` has no friendly-fire filter for living non-Necromancers.\n"
+      "body": "**RWoM: Aether Bastion** (`huginn.rwom.aetherbastion`, **v1.7.2.2**) adds **5** defensive/flow-control structures built for choke points and impurity rooms.\n\n| Building (`defName`) | Cost | Key Mechanics (`pulse = 250t`) |\n| --- | --- | --- |\n| `TM_AB_SluiceGate` | `35 Steel, 15 RawMagicyte` | Wall embrasure (`320 HP`), defaults **open** (`82%` permeability open / `0%` closed). |\n| `TM_AB_BarrierPylon` | `60 Steel, 40 RawMagicyte, 2 Pure` | `20 RawMagicyte` tank. **Stabilize (`r=5.9`):** pulls density toward `0.70..1.35`, scrubs `-0.03` Necrotic/Wild/Void. **Quarantine (`r=4.5`):** `0.25 Mag/pulse` (`80` pulses ≈ `5.56m`), drains toward `0.16`, `+0.25 Mute` to hostile mages & `+0.30 Clarity` to non-gifted allies. |\n| `TM_AB_TrapNecroticMine` | `20 Steel, 1 Necrotic` | `r=2.6`, `+0.85` Necrotic, heals necrotic undead (`10 HP`), **`+0.45` Chill to ALL non-Necromancers**. |\n| `TM_AB_TrapWildDischarger` | `25 Steel, 1 Wild` | `r=2.6`, `+0.90` Wild, **hostiles only:** `12 EMP` dmg (`AP 0.5`) + `+0.40` Overload. |\n| `TM_AB_TrapVacuumCutter` | `25 Steel, 1 Void` | `r=3.4`, drains density to `0.08`; hostiles `+0.55 Mute`, non-gifted allies `+0.50 Clarity`. |\n\n> [!WARNING] **Caveats:** Quarantine radius is **`4.5`** (smaller than the `5.9` display ring) and **silently falls back to Stabilize** when out of fuel. `TrapNecroticMine` has no friendly-fire filter for living non-Necromancers.\n\n## Tips & Tricks\n\n- Place **Aether Sluice Gates** around your **Void Haze** storage or **Necrotic Miasma** lab so you can seal contaminated air instantly during pump failures or raids.\n- Trigger **Barrier Pylon Quarantine** right as hostile mages enter your killbox: drains the air into anti-magic vacuum, silencing enemy casters while granting ordinary defenders **Antimagic Clarity**.\n- **Necrotic Miasma Mines** double as emergency healers for friendly Anomaly shamblers and Necromancer undead!\n"
     },
     "ru": {
       "title": "RWoM: Эфирный бастион",
       "snippet": "Шлюз-амбразура (82% / 0%), Пилон барьера (Стабилизация 5.9 / Карантин 4.5) и 3 эфирные ловушки.",
-      "body": "**RWoM: Aether Bastion** (`huginn.rwom.aetherbastion`, **v1.7.2.0**) добавляет **5** оборонительных построек:\n\n- **`TM_AB_SluiceGate`:** стена-амбразура (`82%` открыт / `0%` закрыт).\n- **`TM_AB_BarrierPylon`:** **Стабилизация (`r=5.9`)** чистит `-0.03` примесей; **Карантин (`r=4.5`)** тратит `0.25 RawMagicyte/250t`, вешает `Mute` вражеским магам и `Clarity` союзным не-магам. При пустом баке **тихо переключается на Стабилизацию**.\n- **3 мины:** `NecroticMine` (`r=2.6`, **задевает и своих живых не-некромантов!**), `WildDischarger` (`12 EMP` только врагам), `VacuumCutter` (`r=3.4`, высасывает эфир до `0.08`).\n"
+      "body": "**RWoM: Aether Bastion** (`huginn.rwom.aetherbastion`, **v1.7.2.2**) добавляет **5** оборонительных построек:\n\n- **`TM_AB_SluiceGate`:** стена-амбразура (`82%` открыт / `0%` закрыт).\n- **`TM_AB_BarrierPylon`:** **Стабилизация (`r=5.9`)** чистит `-0.03` примесей; **Карантин (`r=4.5`)** тратит `0.25 RawMagicyte/250t`, вешает `Mute` вражеским магам и `Clarity` союзным не-магам. При пустом баке **тихо переключается на Стабилизацию**.\n- **3 мины:** `NecroticMine` (`r=2.6`, **задевает и своих живых не-некромантов!**), `WildDischarger` (`12 EMP` только врагам), `VacuumCutter` (`r=3.4`, высасывает эфир до `0.08`).\n\n## Советы и хитрости\n\n- Ставьте **Эфирные шлюзы** вокруг комнат с **Void Haze** или **некротическим миазмом**, чтобы мгновенно изолировать воздух при авариях или рейдах.\n- Включайте **карантин барьерного пилона**, когда вражеские маги заходят в киллбокс — вакуум глушит кастеров и усиливает обычных стрелков ясностью.\n- **Мины некротического миазма** лечат дружественных шатунов Anomaly и нежить некроманта!\n"
     },
-    "zh": { "title": "RWoM：以太堡垒", "snippet": "闸门射击孔、屏障塔（稳定 5.9 / 隔离 4.5）与 3 种以太陷阱。", "body": "5 种防御建筑：`SluiceGate`（82%/0%）、`BarrierPylon`（隔离半径 `4.5`，缺燃料时自动回退稳定模式）、`NecroticMine`（会冻伤己方非死灵活人！）、`WildDischarger`（12 EMP 仅限敌方）、`VacuumCutter`（`r=3.4` 抽真空）。\n" },
-    "ja": { "title": "RWoM：エーテル砦", "snippet": "水門銃眼・障壁パイロン（安定5.9/隔離4.5）・3種の罠。", "body": "5種の防衛設備：`SluiceGate`・`BarrierPylon`（隔離半径`4.5`、燃料切れで安定モードへ切替）・`NecroticMine`（味方にも冷気）・`WildDischarger`（敵に12 EMP）・`VacuumCutter`。\n" },
-    "pt": { "title": "RWoM: Bastião de Éter", "snippet": "Comporta, Pilão de Barreira (5.9 / 4.5) e 3 armadilhas.", "body": "5 estruturas: `SluiceGate`, `BarrierPylon` (Quarentena `r=4.5`, cai para Estabilizar sem combustível), `NecroticMine` (afeta aliados vivos), `WildDischarger` (`12 EMP`), `VacuumCutter`.\n" },
-    "pt-BR": { "title": "RWoM: Bastião de Éter", "snippet": "Comporta, Pilão de Barreira (5.9 / 4.5) e 3 armadilhas.", "body": "5 estruturas: `SluiceGate`, `BarrierPylon` (Quarentena `r=4.5`, cai para Estabilizar sem combustível), `NecroticMine` (afeta aliados vivos), `WildDischarger` (`12 EMP`), `VacuumCutter`.\n" },
-    "es": { "title": "RWoM: Bastión de Éter", "snippet": "Compuerta, Pilón de Barrera (5.9 / 4.5) y 3 trampas.", "body": "5 estructuras: `SluiceGate`, `BarrierPylon` (Cuarentena `r=4.5`, vuelve a Estabilizar sin combustible), `NecroticMine` (afecta aliados vivos), `WildDischarger` (`12 EMP`), `VacuumCutter`.\n" },
-    "tr": { "title": "RWoM: Eter Kalesi", "snippet": "Savak Kapısı, Bariyer Pilonu (5.9 / 4.5) ve 3 tuzak.", "body": "5 savunma yapısı: `SluiceGate`, `BarrierPylon` (Karantina `r=4.5`), `NecroticMine` (dost canlıları da üşütür), `WildDischarger` (`12 EMP`), `VacuumCutter`.\n" },
-    "uk": { "title": "RWoM: Ефірний бастіон", "snippet": "Шлюз-амбразура, Пілон бар'єру (5.9 / 4.5) і 3 пастки.", "body": "5 споруд: `SluiceGate`, `BarrierPylon` (Карантин `r=4.5`, без палива переходить у Стабілізацію), `NecroticMine` (зачіпає і своїх живих), `WildDischarger` (`12 EMP`), `VacuumCutter`.\n" }
+    "zh": {
+      "title": "RWoM：以太堡垒",
+      "snippet": "闸门射击孔、屏障塔（稳定 5.9 / 隔离 4.5）与 3 种以太陷阱。",
+      "body": "5 种防御建筑：`SluiceGate`（82%/0%）、`BarrierPylon`（隔离半径 `4.5`，缺燃料时自动回退稳定模式）、`NecroticMine`（会冻伤己方非死灵活人！）、`WildDischarger`（12 EMP 仅限敌方）、`VacuumCutter`（`r=3.4` 抽真空）。\n"
+    },
+    "ja": {
+      "title": "RWoM：エーテル砦",
+      "snippet": "水門銃眼・障壁パイロン（安定5.9/隔離4.5）・3種の罠。",
+      "body": "5種の防衛設備：`SluiceGate`・`BarrierPylon`（隔離半径`4.5`、燃料切れで安定モードへ切替）・`NecroticMine`（味方にも冷気）・`WildDischarger`（敵に12 EMP）・`VacuumCutter`。\n"
+    },
+    "pt": {
+      "title": "RWoM: Bastião de Éter",
+      "snippet": "Comporta, Pilão de Barreira (5.9 / 4.5) e 3 armadilhas.",
+      "body": "5 estruturas: `SluiceGate`, `BarrierPylon` (Quarentena `r=4.5`, cai para Estabilizar sem combustível), `NecroticMine` (afeta aliados vivos), `WildDischarger` (`12 EMP`), `VacuumCutter`.\n"
+    },
+    "pt-BR": {
+      "title": "RWoM: Bastião de Éter",
+      "snippet": "Comporta, Pilão de Barreira (5.9 / 4.5) e 3 armadilhas.",
+      "body": "5 estruturas: `SluiceGate`, `BarrierPylon` (Quarentena `r=4.5`, cai para Estabilizar sem combustível), `NecroticMine` (afeta aliados vivos), `WildDischarger` (`12 EMP`), `VacuumCutter`.\n"
+    },
+    "es": {
+      "title": "RWoM: Bastión de Éter",
+      "snippet": "Compuerta, Pilón de Barrera (5.9 / 4.5) y 3 trampas.",
+      "body": "5 estructuras: `SluiceGate`, `BarrierPylon` (Cuarentena `r=4.5`, vuelve a Estabilizar sin combustible), `NecroticMine` (afecta aliados vivos), `WildDischarger` (`12 EMP`), `VacuumCutter`.\n"
+    },
+    "tr": {
+      "title": "RWoM: Eter Kalesi",
+      "snippet": "Savak Kapısı, Bariyer Pilonu (5.9 / 4.5) ve 3 tuzak.",
+      "body": "5 savunma yapısı: `SluiceGate`, `BarrierPylon` (Karantina `r=4.5`), `NecroticMine` (dost canlıları da üşütür), `WildDischarger` (`12 EMP`), `VacuumCutter`.\n"
+    },
+    "uk": {
+      "title": "RWoM: Ефірний бастіон",
+      "snippet": "Шлюз-амбразура, Пілон бар'єру (5.9 / 4.5) і 3 пастки.",
+      "body": "5 споруд: `SluiceGate`, `BarrierPylon` (Карантин `r=4.5`, без палива переходить у Стабілізацію), `NecroticMine` (зачіпає і своїх живих), `WildDischarger` (`12 EMP`), `VacuumCutter`.\n"
+    }
   }
 }

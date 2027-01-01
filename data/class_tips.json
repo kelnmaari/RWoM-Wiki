@@ -1,0 +1,664 @@
+{
+  "RWoM/Classes/Magic_Classes/Arcanist": {
+    "upgrades": {
+      "en": "Prioritize **Efficiency** on `TM_Blink` and `TM_ArcaneBolt` first to keep mobility cheap, then **Power** on `TM_MagicMissile` / `TM_Summon` / `TM_ArcanePower` for burst and colony logistics. Max `TM_Teleport` / `TM_Portal` only after establishing a stable mana income.",
+      "ru": "Сначала качайте **Эффективность** на `TM_Blink` и `TM_ArcaneBolt` для дешёвой мобильности, затем **Мощь** на `TM_MagicMissile` и `TM_ArcanePower` ради взрывного урона. `TM_Portal` и телепорты максимизируйте после налаживания притока маны."
+    },
+    "tips": {
+      "en": [
+        "Set `TM_Blink` to evade melee threats rather than opening fights; always leave a sliver of mana for escape.",
+        "Use **Arcane Bolt** + **Magic Missile** against unarmored raids, and coordinate **Summon** / **Portal** with allies to reposition defenders instantly across the map.",
+        "Pair an Arcanist with **Manaweave** gear and high **Psychic Sensitivity** or **Anima Grace** air to sustain rapid spellcasting without Arcane Weakness."
+      ],
+      "ru": [
+        "Держите `TM_Blink` как кнопку отхода от милишников, а не для прыжка в толпу; всегда оставляйте резерв маны на побег.",
+        "Используйте **Портал** и **Призыв** для мгновенной переброски защитников, торговцев или раненых по всей карте.",
+        "Одежда из **манаткaни** и воздух с **Благодатью Анимы** позволяют спамить заклинаниями с минимальным риском Арканной слабости."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Bard": {
+    "upgrades": {
+      "en": "Upgrade **Power** and **Versatility** on `TM_BardTraining` / `TM_Lullaby` / `TM_Entertain` for stronger colony-wide mood and work speed, and **Efficiency** on `TM_SongOfHope` / `TM_Inspire` so buffs stay up continuously.",
+      "ru": "Качайте **Мощь** и **Универсальность** на песнях вдохновения и развлечения для максимального настроения и скорости работы, а **Эффективность** — на поддерживаемых гимнах, чтобы баффы не спадали."
+    },
+    "tips": {
+      "en": [
+        "Station your Bard near workshops, hospitals, or dining halls — aura uptime multiplies colony productivity more than a single extra crafter.",
+        "Requires decent **Social** skill when initiating via Mentor Lectern (`RWOM-Arcane-Academy`).",
+        "Combine Bard mood buffs with **Anima Tea** (`RWOM-Aether-Medicine`) to prevent mental breaks during extreme Psychic Drones or Void raids."
+      ],
+      "ru": [
+        "Держите барда рядом с мастерской, госпиталем или столовой — постоянный бафф окупается сильнее, чем ещё один рабочий.",
+        "При наставничестве через кафедру академии (`RWOM-Arcane-Academy`) барду требуется подходящий навык **Общения**.",
+        "Комбинируйте песни барда с **Чаем Анимы** (`RWOM-Aether-Medicine`), чтобы гасить ментальные срывы во время пси-гулов."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Blood_Mage": {
+    "upgrades": {
+      "en": "Balance **Efficiency** (reduces self-damage/blood drain) and **Power** on `TM_BloodBolt`, `TM_BloodMoon`, and `TM_BloodGift`. Always invest early in survival sustain before pushing damage.",
+      "ru": "Балансируйте **Эффективность** (снижает самоповреждение и расход крови) и **Мощь** на `TM_BloodBolt`, `TM_BloodMoon` и `TM_BloodGift`. Сначала вложитесь в выживаемость, потом в урон."
+    },
+    "tips": {
+      "en": [
+        "Treat Blood Mage HP like a second mana bar — pair them with a **Priest**, **Druid**, or **Regeneration** staff so they never accidentally bleed out mid-raid.",
+        "Keep autocast **off** during non-lethal injuries or when the pawn is below 70% HP.",
+        "`TM_BloodGift` is devastating when used to fuel high-priority ally casters right before a boss or breach wave."
+      ],
+      "ru": [
+        "Воспринимайте здоровье мага крови как вторую полосу маны — держите рядом **Жреца**, **Друида** или посох регенерации.",
+        "Выключайте автокаст, если маг крови ранен или его здоровье упало ниже 70%.",
+        "`TM_BloodGift` отлично разгоняет союзных кастеров прямо перед боссом или волной прорыва."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Brightmage": {
+    "upgrades": {
+      "en": "Put early points into **Power** and **Versatility** on `TM_Sunfire` / `TM_LightLance` / `TM_Refraction`, plus **Efficiency** on `TM_SunlitPath` / `TM_Daylight` if using them to grow crops or counter darkness.",
+      "ru": "Сначала качайте **Мощь** и **Универсальность** на солнечных атаках и `TM_Refraction`, а **Эффективность** — на аурах света, если используете их для освещения и поддержки."
+    },
+    "tips": {
+      "en": [
+        "Brightmage shines against **Necrotic**, **Anomaly**, and darkness-reliant enemies — position them behind cover with clear sightlines.",
+        "Avoid clustering your own **Necromancer undead** directly in front of Brightmage AoE rays.",
+        "Sustained light buffs counter darkness mood penalties during Solar Eclipses and indoor sieges."
+      ],
+      "ru": [
+        "Маг Света особенно силён против **некротических** врагов и существ **Anomaly** — ставьте его за укрытие с чистой линией огня.",
+        "Не ставьте союзную нежить прямо под лучевые AoE-атаки Мага Света.",
+        "Поддерживаемые ауры света снимают штрафы темноты во время затмений и осад."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Chaos_Mage": {
+    "upgrades": {
+      "en": "Chaos Mage learns **random spells from all magic classes** and shifts them with `TM_ChaosTradition`! Upgrade **Efficiency** and **Versatility** on `TM_ChaosTradition` first so rerolls stay cheap and flexible, then selectively upgrade the **strongest rolled spells** once you lock a loadout.",
+      "ru": "Маг Хаоса получает **случайные заклинания любых школ** и меняет набор через `TM_ChaosTradition`. Сначала качайте **Эффективность** и **Универсальность** `TM_ChaosTradition`, а затем точечно вкладывайтесь в лучшие выпавшие скиллы."
+    },
+    "tips": {
+      "en": [
+        "Because rolled spells are random, do **not** dump points into a weak spell before deciding whether to reroll with `TM_ChaosTradition`.",
+        "Global Learning Factor `+25%`, Research Speed `+10%`, and Psychic Sensitivity `+50%` make Chaos Mages incredible backup researchers between raids.",
+        "Watch out for Arcane Flux / random misfires in crowded storage rooms or near explosives — cast from open ground."
+      ],
+      "ru": [
+        "Не вкладывайте очки в слабые случайные спеллы раньше, чем решите оставить текущий набор после `TM_ChaosTradition`.",
+        "Бонусы `+25%` к обучению, `+10%` к исследованиям и `+50%` к пси-чувствительности делают Мага Хаоса отличным учёным в мирное время.",
+        "Из-за случайных эффектов хаоса не кастуйте прямо среди складов со взрывчаткой или раненых союзников."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Chronomancer": {
+    "upgrades": {
+      "en": "Prioritize **Efficiency** on `TM_AccelerateTime` and `TM_ReverseTime`, then **Power** / **Versatility** on `TM_Recall` and `TM_TimeBubble`. High mana regen lets Chronomancer double as your colony's fastest grower, healer, and repairer.",
+      "ru": "Сначала качайте **Эффективность** на `TM_AccelerateTime` и `TM_ReverseTime`, затем **Мощь** и **Универсальность** на `TM_Recall` и `TM_TimeBubble`. Высокая регенерация маны делает хрономанта ускорителем всей колонии."
+    },
+    "tips": {
+      "en": [
+        "Use `TM_AccelerateTime` on **Aether crops**, **heal-over-time patients**, or **slow crafting benches** when safe; use `TM_ReverseTime` carefully on aging injuries or spoiled gear.",
+        "Watch aging side effects — reversing or accelerating pawns affects biological age and mana exhaustion!",
+        "Combo `TM_Recall` with melee skirmishers: dive in, dump cooldowns, and snap back to safety."
+      ],
+      "ru": [
+        "`TM_AccelerateTime` творит чудеса на эфирных культурах, долгом лечении и сложных проектах вне боя.",
+        "Следите за биологическим возрастом пешек и накоплением Арканной слабости при частых играх со временем.",
+        "`TM_Recall` идеально страхует бойцов в рискованных вылазках."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Demon_Kin": {
+    "upgrades": {
+      "en": "Focus **Power** on `TM_DemonBolt` / `TM_Hellfire` and **Efficiency** on `TM_Flight` / `TM_SoulDrain`. Demon Kin thrives on aggressive tempo and self-sustain.",
+      "ru": "Качайте **Мощь** на атакующих способностях и **Эффективность** на `TM_Flight` и похищении души — класс живёт за счёт высокого темпа и вампиризма."
+    },
+    "tips": {
+      "en": [
+        "Gender-locked variants (**Succubus / Warlock**) apply during initiation (check Mentor Lectern rules in `RWOM-Arcane-Academy`).",
+        "Use mobility (`TM_Flight` / leap) to dive enemy snipers and artillery while keeping escape routes clear.",
+        "Maintain **Soul** / mana reserves before major raids — running dry exposes you in close quarters."
+      ],
+      "ru": [
+        "При наставничестве в `RWOM-Arcane-Academy` учитываются ограничения пола для вариантов **Succubus / Warlock**.",
+        "Используйте полёт/прыжки, чтобы вырезать вражеских снайперов и операторов артиллерии.",
+        "Перед рейдом заранее восполняйте запас ресурса — без него класс уязвим в ближнем бою."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Druid": {
+    "upgrades": {
+      "en": "Put early points into **Efficiency** on `TM_RegrowLimb` / `TM_Soothe` / `TM_CureDisease`, then **Power** on `TM_Poison` / `TM_BriarPatch` / `TM_Regenerate`. Druid is one of the strongest colony-saving utility casters.",
+      "ru": "Сначала качайте **Эффективность** на исцелении болезней, регенерации и `TM_RegrowLimb`, затем **Мощь** на корнях/ядах и массовой поддержке."
+    },
+    "tips": {
+      "en": [
+        "**Regrow Limb** saves priceless bionic costs — prioritize it for key crafters and fighters with destroyed fingers, eyes, or spines.",
+        "Use **Briar Patch** and terrain slows in killbox chokepoints to stack damage from ranged defenders.",
+        "Pair Druid with **Aether Ecology** greenhouses (`RWOM-Aether-Ecology`) for effortless medicinal farming and low disease pressure."
+      ],
+      "ru": [
+        "**Отращивание конечности** экономит дорогие бионические протезы — используйте его для ключевых ремесленников и бойцов.",
+        "Ставьте шипы и замедления в узких проходах киллбокса, чтобы стрелки успевали разбирать врагов.",
+        "В связке с **Aether Ecology** друид закрывает и сельское хозяйство, и медицину колонии."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Empath": {
+    "upgrades": {
+      "en": "Max **Efficiency** and **Versatility** on `TM_Soothe` / calming auras first, then **Power** on mental control abilities. Higher uptime stops raids from breaking your defenders.",
+      "ru": "Сначала максимизируйте **Эффективность** и **Универсальность** успокаивающих аур, затем **Мощь** на ментальном контроле и ослаблении врагов."
+    },
+    "tips": {
+      "en": [
+        "Empath pairs exceptionally well with **high-psychic-sensitivity** pawns and **Eltex** gear.",
+        "Use calming pulses on prisoners before recruiting to keep mood sky-high and prevent prison breaks.",
+        "Keep Empaths out of direct line of fire — their value comes from staying active through the whole siege."
+      ],
+      "ru": [
+        "Эмпат отлично раскрывается с высокой **пси-чувствительностью** и эльтекс-снаряжением.",
+        "Успокаивайте заключённых перед вербовкой — это ускоряет набор и снижает риск побегов.",
+        "Держите эмпата в тылу: его главная ценность — непрерывная работа на протяжении всей осады."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Enchanter": {
+    "upgrades": {
+      "en": "Upgrade **Power** and **Versatility** on `TM_EnchantWeapon`, `TM_EnchantArmor`, and `TM_Transmute` — enchanted gear boosts **every** fighter in your colony permanently!",
+      "ru": "Качайте **Мощь** и **Универсальность** на зачаровании оружия/брони и трансмутации — эти баффы навсегда усиливают **всех** бойцов колонии."
+    },
+    "tips": {
+      "en": [
+        "Keep an Enchanter near your **TableGemcutting / Arcane Forge** and stockpile raw gems (`Jade`, `Sapphire`, `Emerald`, `Ruby`, `RawMagicyte`).",
+        "Use **Transmute** to convert surplus common stone or low-tier metal into critical mid-game resources.",
+        "Enchanter is a top-tier late-game multiplier: enchant masterwork weapons and **Sovereign** armor first."
+      ],
+      "ru": [
+        "Держите зачарователя рядом со столом огранки/кузней и копите самоцветы и сырой магоцит.",
+        "Используйте **Трансмутацию**, чтобы превращать излишки камня и дешёвого металла в нужные ресурсы.",
+        "В первую очередь зачаровывайте шедевральное оружие и топовую броню основных танков и стрелков."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Fire_Mage": {
+    "upgrades": {
+      "en": "Progression path: `Torn_BookOfInnerFire` → `BookOfInnerFire` (Trial: Firebolt damage) → `TM_MasterTomeFire` (Trial: Fireclaw pair). Invest in **Power** on `TM_Firebolt` and `TM_Fireball`, **Efficiency** on `TM_Firestorm` (Ascended).",
+      "ru": "Путь развития: `Torn_BookOfInnerFire` → `BookOfInnerFire` (испытание урона огненной стрелой) → `TM_MasterTomeFire` (испытание парным огненным когтем). Вкладывайте **Мощь** в `TM_Firebolt`/`TM_Fireball`, **Эффективность** в `TM_Firestorm`."
+    },
+    "tips": {
+      "en": [
+        "Always check flammable floors and ally melee pawns before enabling autocast on `TM_Fireball` or `TM_Firestorm`!",
+        "Fire Mage dominates clustered organic raids, tribal swarms, and insect infestations — lure bugs into stone corridors and incinerate.",
+        "Use `TM_RayofHope` early on allies for cheap Foundation warmth/inspiration while leveling toward Adept."
+      ],
+      "ru": [
+        "Всегда проверяйте горючие полы и позицию своих милишников перед автокастом `TM_Fireball` и `TM_Firestorm`.",
+        "Идеален против толп дикарей и жуков — заманивайте насекомых в каменные коридоры и выжигайте.",
+        "На старте не забывайте `TM_RayofHope` — дешёвая поддержка союзников, пока качаетесь до Адепта."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Geomancer": {
+    "upgrades": {
+      "en": "Upgrade **Power** on `TM_Meteor` / `TM_StoneSkin` and **Efficiency** on `TM_LivingWall` / `TM_Sentinel` / `TM_Stoneskin`. Geomancer is unmatched at reshaping terrain and fortifying choke points.",
+      "ru": "Качайте **Мощь** на `TM_Meteor` и `TM_StoneSkin`, **Эффективность** на живых стенах и `TM_Sentinel` — геомант лучше всех управляет рельефом."
+    },
+    "tips": {
+      "en": [
+        "Use `TM_LivingWall` to seal breaches during emergencies or trap enemy snipers out of sightlines.",
+        "Keep **Meteor** off autocast inside your base — its friendly-fire radius can shatter roofs and turrets.",
+        "Stoneskin + armor turns frontline tanks into walking bunkers against mechanoids and Rift bosses."
+      ],
+      "ru": [
+        "Используйте живые стены для экстренного закрытия проломов и отсечения вражеских стрелков.",
+        "Отключайте автокаст **Метеора** внутри базы, чтобы не разнести крыши и турели.",
+        "**Каменная кожа** в паре с бронёй превращает танка в ходячий бункер против механоидов и боссов."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Golemancer": {
+    "upgrades": {
+      "en": "Focus **Efficiency** on `TM_GolemEnergy` / repair abilities and **Power** on summoned/commanded golems. Upgrade golem workstations (`Straw`, `Wood`, `Stone`, `Flesh`, `Bone`, `Mecha`, `Maharal`) as research unlocks them.",
+      "ru": "Качайте **Эффективность** на энергии/ремонте големов и **Мощь** на боевых призывах. Постепенно обновляйте верстаки големов (`Straw` → `Wood` → `Stone` → `Mecha`/`Maharal`)."
+    },
+    "tips": {
+      "en": [
+        "Build **Wood/Straw Golems** early to automate hauling and farming so colonists focus on combat and research.",
+        "When **RWoM: Aetheric Crystalloid** is installed, Wood Golems gain optional **Crysteel** tool upgrades alongside Arcalleum!",
+        "Before collapsing an **Aether Realms** portal (`RWOM-Aether-Realms`), always pack up any dormant golem workstation left inside."
+      ],
+      "ru": [
+        "Соломенные и деревянные големы с самого старта снимают рутину переноски и фермы с живых колонистов.",
+        "С аддоном **Aetheric Crystalloid** деревянные големы получают инструменты из **крисстали** наравне с аркаллеумом.",
+        "Перед закрытием портала **Aether Realms** обязательно забирайте оттуда спящие верстаки големов."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Ice_Mage": {
+    "upgrades": {
+      "en": "Progression path: `Torn_BookOfHeartOfFrost` → `BookOfHeartOfFrost` → `TM_MasterTomeIce`. Prioritize **Power** on `TM_FrostRay` / `TM_Blizzard` and **Efficiency** on `TM_Icebolt` / `TM_Soothe`.",
+      "ru": "Путь развития: `Torn_BookOfHeartOfFrost` → `BookOfHeartOfFrost` → `TM_MasterTomeIce`. Вкладывайтесь в **Мощь** `TM_FrostRay`/`TM_Blizzard` и **Эффективность** `TM_Icebolt`/`TM_Soothe`."
+    },
+    "tips": {
+      "en": [
+        "Ice Mage excels at **crowd control** — slowing raids with `TM_Blizzard` and hypothermia lets snipers and turrets shred without taking return fire.",
+        "`TM_Rainmaker` can extinguish massive base fires instantly, saving wooden bases from Fire Mages and lightning storms.",
+        "Great synergy with **Frost Aether** (`RWOM-Elemental-Aether`) for cold-themed control rooms and lower vault drain."
+      ],
+      "ru": [
+        "Маг Льда — король контроля: `TM_Blizzard` и переохлаждение замедляют волны, давая турелям и снайперам свободный отстрел.",
+        "`TM_Rainmaker` мгновенно тушит крупные пожары на базе.",
+        "Отлично сочетается с **Эфиром мороза** из `RWOM-Elemental-Aether`."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Lightning_Mage": {
+    "upgrades": {
+      "en": "Progression path: `Torn_BookOfStormBorn` → `BookOfStormBorn` → `TM_MasterTomeLightning`. Focus **Power** on `TM_ChainLightning` / `TM_LightningStorm` / `TM_EyeOfTheStorm`, and **Efficiency** on `TM_AMP` and `TM_LightningBolt`.",
+      "ru": "Путь развития: `Torn_BookOfStormBorn` → `BookOfStormBorn` → `TM_MasterTomeLightning`. Качайте **Мощь** цепной молнии и бури, **Эффективность** `TM_AMP` и `TM_LightningBolt`."
+    },
+    "tips": {
+      "en": [
+        "`TM_ChainLightning` annihilates tightly packed raiders and mechanoid clusters — lure enemies through 1–2 tile doors.",
+        "Watch out for fires ignited outdoors during dry thunderstorms; keep stone firebreaks around crops.",
+        "`TM_AMP` gives cheap burst tempo and stacks nicely in long defensive sieges."
+      ],
+      "ru": [
+        "`TM_ChainLightning` уничтожает плотные группы рейдеров и механоидов — вытягивайте врагов через узкие проходы.",
+        "Следите за пожарами от ударов молний в сухую погоду и держите каменные противопожарные полосы.",
+        "`TM_AMP` отлично разгоняет темп в затяжной обороне."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Necromancer": {
+    "upgrades": {
+      "en": "Progression path: `Torn_BookOfUndead` → `BookOfNecromancer` → `TM_MasterTomeNecromancer`. Upgrade **Efficiency** on `TM_RaiseUndead` (so upkeep mana drops drastically!) and **Power** on `TM_DeathBolt` / `TM_CorpExplosion` / `TM_ConsumeCorpse`.",
+      "ru": "Путь развития: `Torn_BookOfUndead` → `BookOfNecromancer` → `TM_MasterTomeNecromancer`. Сначала качайте **Эффективность** `TM_RaiseUndead` (снижает постоянное удержание маны!), затем **Мощь** взрыва трупов и `TM_DeathBolt`."
+    },
+    "tips": {
+      "en": [
+        "Use a pressurized **Aether Vault** (`RWOM-Aether-Storage`) set to accept **Corpses** to keep fresh corpses frozen in stasis forever for raising!",
+        "Avoid mixing friendly undead with **Brightmage** AoEs — instead pair with **Necrotic Miasma** (`Blight Idol` from `Aether Relics` / `Necrotic Mine` from `Aether Bastion`), which **heals** friendly undead!",
+        "Keep a backup mana battery/potions: if the Necromancer drops to 0 mana or goes down, raised minions lose cohesion."
+      ],
+      "ru": [
+        "Держите отдельное герметичное **Эфирное хранилище** (`RWOM-Aether-Storage`) с разрешёнными **трупами** — они останутся свежими навечно для поднятия!",
+        "Комбинируйте нежить с **Некротическим миазмом** (`Blight Idol` и мины `Aether Bastion`) — они **лечат** союзную нежить и шатунов.",
+        "Всегда имейте зелья маны: при нуле маны или потере сознания некромантом контроль над нежитью падает."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Paladin": {
+    "upgrades": {
+      "en": "Progression path: `Torn_BookOfValiant` → `BookOfValiant` → `TM_MasterTomePaladin`. Upgrade **Power** on `TM_Shield` / `TM_ValiantCharge` and **Efficiency** on `TM_Heal` / `TM_Overwhelm`.",
+      "ru": "Путь развития: `Torn_BookOfValiant` → `BookOfValiant` → `TM_MasterTomePaladin`. Качайте **Мощь** щита и рывка, **Эффективность** лечения и `TM_Overwhelm`."
+    },
+    "tips": {
+      "en": [
+        "Paladin is the premier **frontline anchor**: jump into breaches with `TM_ValiantCharge`, pop shields, and hold aggro while ranged mages nuke.",
+        "Equip heavy **Royal** / **Arcalleum** armor and a sturdy shield belt or melee weapon.",
+        "Use Paladin heals to stabilize downed allies under fire when your Priest is busy purifying diseases."
+      ],
+      "ru": [
+        "Паладин — лучший якорь передовой: врывайтесь в пролом через `TM_ValiantCharge`, включайте щит и держите удар.",
+        "Выдавайте лучшую тяжёлую броню и оружие ближнего боя — паладин живёт в центре схватки.",
+        "Используйте лечение паладина, чтобы поднимать павших прямо под огнём, пока жрец занят массовым лечением."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Possessed": {
+    "upgrades": {
+      "en": "Invest in **Efficiency** to reduce spirit strain/corruption and **Power** on offensive possession skills. Manage mental break risk carefully before maxing aggressive upgrades.",
+      "ru": "Сначала качайте **Эффективность** для снижения нагрузки и риска срывов, затем **Мощь** на боевых навыках одержимости."
+    },
+    "tips": {
+      "en": [
+        "Keep mood high with **Anima Tea**, **Bard** songs, or fine meals — Possessed pawns walk a tightrope between massive burst and mental breaks.",
+        "Avoid putting Possessed pawns on high-risk solo caravan trips without calm backup.",
+        "Best deployed as a shock breaker during critical raids or boss phases."
+      ],
+      "ru": [
+        "Держите настроение на максимуме (Чай Анимы, бард, хорошая еда) — одержимый даёт мощный урон, но чувствителен к стрессу.",
+        "Не отправляйте одержимого в одиночные караваны без страховки.",
+        "Лучше всего работает как ударный джокер против тяжёлых рейдов и боссов."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Priest": {
+    "upgrades": {
+      "en": "Progression path: `Torn_BookOfPriest` → `BookOfPriest` (Trial: Heal ally) → `TM_MasterTomePriest` (Trial: Purify ally). Max **Efficiency** on `TM_Heal`, `TM_Purify`, and `TM_HealingCircle`, then **Power** on `TM_Resurrection` (Ascended).",
+      "ru": "Путь развития: `Torn_BookOfPriest` → `BookOfPriest` (испытание лечения) → `TM_MasterTomePriest` (испытание очищения). Сначала **Эффективность** на лечении и очищении, затем **Мощь** на `TM_Resurrection`."
+    },
+    "tips": {
+      "en": [
+        "**Purify** cures infections, toxic buildup, and permanent scars — keep a Priest on hospital duty whenever raids hit.",
+        "**Resurrection** (Ascended) brings back fallen colonists before rot sets in — store dead colonists in a pressurized **Aether Vault** (`RWOM-Aether-Storage`) while preparing mana!",
+        "Keep Priests safe behind walls and give them **Mana Potions** so they never run dry mid-battle."
+      ],
+      "ru": [
+        "**Очищение** снимает инфекции, токсины и даже старые шрамы — держите жреца в резерве возле госпиталя.",
+        "**Воскрешение** возвращает погибших колонистов: держите тела в герметичном **Эфирном хранилище** (`RWOM-Aether-Storage`), пока готовите ману!",
+        "Берегите жреца в тылу и держите ему в инвентаре запас зелий маны."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Shaman": {
+    "upgrades": {
+      "en": "Shaman has the rich **Spirit Aspects** progression (`Abilities_SpiritAspects.xml`) — upgrade **Efficiency** on spirit totems/healing first, then **Power** and **Versatility** on your chosen Spirit Bond (`Wolf`, `Bear`, `Crow`, `Mongoose`).",
+      "ru": "У Шамана глубокая прогрессия **Аспектов духа** (`Abilities_SpiritAspects.xml`): сначала **Эффективность** на тотемах и лечении, затем **Мощь** и **Универсальность** выбранной связи (`Волк`, `Медведь`, `Ворон`, `Мангуст`)."
+    },
+    "tips": {
+      "en": [
+        "Use `MagicArtifact_RerollSpiritBond` if you want to switch your Spirit Bond to match your colony's role (tank Bear, scout Crow, DPS Wolf).",
+        "Place spirit totems inside chokepoints and hospitals to support entire squads passively.",
+        "Monitor **Spirit Exhaustion** (`Hediffs_SpiritExhaustion.xml`) during marathon sieges — rotate casters when needed."
+      ],
+      "ru": [
+        "Артефакт `MagicArtifact_RerollSpiritBond` позволяет сменить связь духа под нужды колонии (танк-Медведь, разведчик-Ворон, ДПС-Волк).",
+        "Ставьте тотемы в узких точках обороны и госпитале — пассивная польза огромна.",
+        "Следите за **истощением духа** (`Hediffs_SpiritExhaustion.xml`) в затяжных боях."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Summoner": {
+    "upgrades": {
+      "en": "Progression path: `Torn_BookOfSummoner` → `BookOfSummoner` → `TM_MasterTomeSummoner`. Max **Efficiency** on `TM_SummonMinion` / `TM_SummonPylon` first so summons cost almost nothing to maintain, then **Power** on `TM_SummonElemental` / `TM_Pop`.",
+      "ru": "Путь развития: `Torn_BookOfSummoner` → `BookOfSummoner` → `TM_MasterTomeSummoner`. Сначала **Эффективность** на призыве миньонов и пилонов, затем **Мощь** на элементалях."
+    },
+    "tips": {
+      "en": [
+        "Summoned minions absorb **massive** amounts of damage — send them into breaches and centipede squads ahead of real colonists.",
+        "**Defense Pylons** excel at holding choke points and secondary walls without exposing pawns.",
+        "Use `TM_Summon` / recall timing to pull overloaded elementals out before they drain the Summoner completely."
+      ],
+      "ru": [
+        "Призванные существа отлично танкуют урон — пускайте их в проломы и на сороконожек впереди колонистов.",
+        "**Защитные пилоны** идеально прикрывают фланги и второстепенные стены.",
+        "Своевременно отзывайте призванных существ, чтобы не остаться с нулевой маной."
+      ]
+    }
+  },
+  "RWoM/Classes/Magic_Classes/Technomancer": {
+    "upgrades": {
+      "en": "Focus **Power** on `TM_TechnoWeapon` / `TM_Sentinel` / `TM_Overdrive` and **Efficiency** on `TM_Sabotage` / `TM_ManaReactor`. Great synergy with industrial/spacer bases!",
+      "ru": "Качайте **Мощь** на оружии техноманта, турелях и `TM_Overdrive`, а **Эффективность** — на `TM_Sabotage` и реакторе маны."
+    },
+    "tips": {
+      "en": [
+        "`TM_Sabotage` shuts down dangerous **mechanoid** clusters and heavy enemy turrets cleanly from cover.",
+        "Pair Technomancer with **Aether Appliances** (`RWOM-Aether-Appliance`) and **Aether Generator** (`1200 W`) for solar-flare-proof high-tech industry.",
+        "Use `TM_ManaReactor` / repair utilities to keep your base defenses online during consecutive raids."
+      ],
+      "ru": [
+        "`TM_Sabotage` отлично отключает опасные кластеры **механоидов** и тяжёлые турели прямо из укрытия.",
+        "В паре с **Aether Appliances** (`1200 Вт` генератор) техномант строит полностью защищённую от вспышек промышленность.",
+        "Поддерживайте турели и дронов техноманта между волнами рейдов."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Apothecary": {
+    "upgrades": {
+      "en": "Has dedicated **Career Progression** (`Abilities_ApothecaryCareer.xml`: `TM_ApothecaryAntitoxin` & `TM_ApothecaryGoldenHour`)! Upgrade **Efficiency** on herbal flasks (`HerbalBliss`, `HerbalClarity`) and **Power** on Antitoxin / Golden Hour.",
+      "ru": "Имеет отдельную **карьерную прогрессию** (`TM_ApothecaryAntitoxin` и `TM_ApothecaryGoldenHour`)! Качайте **Эффективность** на травяных настоях и **Мощь** на Антитоксине и Золотом часе."
+    },
+    "tips": {
+      "en": [
+        "`TM_ApothecaryGoldenHour` is a lifesaver during mass-casualty raids — stabilize bleeding colonists immediately before hauling to beds.",
+        "Keep stockpiles of **Healroot / Herbal Medicine** nearby so the Apothecary can craft and use elixirs seamlessly.",
+        "Combines naturally with **RWoM: Aether Medicine** and **Aether Ecology** greenhouses."
+      ],
+      "ru": [
+        "`TM_ApothecaryGoldenHour` спасает колонистов при массовых потерях — стабилизируйте кровотечение прямо на поле боя.",
+        "Держите запас лечебных трав под рукой для бесперебойной работы аптекаря.",
+        "Отличная синергия с аддонами **Aether Medicine** и **Aether Ecology**."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Bladedancer": {
+    "upgrades": {
+      "en": "Has progression unlocks `TM_BladePassage` (`Abilities_BladePassage.xml`) and `TM_BladeSevenSteps` (`Abilities_BladeSevenSteps.xml`)! Invest in **Power** and **Efficiency** on mobility slashes to chain kills safely.",
+      "ru": "Имеет открываемые навыки прогрессии: `TM_BladePassage` и `TM_BladeSevenSteps`! Качайте **Мощь** и **Эффективность** на рывковых ударах для безопасных цепочек убийств."
+    },
+    "tips": {
+      "en": [
+        "Equip high-DPS light melee blades (**Thrumbo Saber**, Plasteel Longsword) — Bladedancer multiplies raw weapon damage.",
+        "Use `TM_BladePassage` to slip past frontline bruisers and delete high-value enemy casters/artillery.",
+        "Do **not** stand still tanking shotgun bursts; weave in and out between cooldowns."
+      ],
+      "ru": [
+        "Выдавайте лёгкие клинки с высоким ДПС (**Сабля трумбо**, пластальный меч) — класс масштабируется от урона оружия.",
+        "`TM_BladePassage` позволяет проскользнуть мимо танков прямо к вражеским магам и стрелкам.",
+        "Не танкуйте залпы в упор — играйте через постоянное движение между откатами."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Commander": {
+    "upgrades": {
+      "en": "Rich **Career Progression** (`Abilities_CommanderCareer.xml`): `TM_CommanderWorkCrew`, `TM_CommanderRally`, `TM_CommanderOperationEvac`, `TM_CommanderOperationAid`! Upgrade **Versatility** and **Efficiency** on Rally & Work Crew first for massive colony tempo.",
+      "ru": "Богатая **карьерная прогрессия** (`Abilities_CommanderCareer.xml`): `TM_CommanderWorkCrew`, `TM_CommanderRally`, `TM_CommanderOperationEvac`, `TM_CommanderOperationAid`! Сначала качайте **Универсальность** и **Эффективность** на призыве и рабочей бригаде."
+    },
+    "tips": {
+      "en": [
+        "Use `TM_CommanderWorkCrew` during harvest deadlines or emergency wall repairs — it dramatically speeds up nearby allies.",
+        "`TM_CommanderOperationEvac` and `TM_CommanderOperationAid` turn disastrous ambushes into recoverable fights.",
+        "Give the Commander a long-range rifle/support weapon so they stay alive issuing orders."
+      ],
+      "ru": [
+        "`TM_CommanderWorkCrew` незаменим во время срочного сбора урожая и экстренного ремонта стен.",
+        "`TM_CommanderOperationEvac` и `TM_CommanderOperationAid` вытаскивают безнадёжные засады.",
+        "Вооружайте командира дальнобойным оружием, чтобы он жил и непрерывно раздавал приказы."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Death_Knight": {
+    "upgrades": {
+      "en": "Has dedicated **Career** (`TM_DeathKnightCareer.xml`). Upgrade **Efficiency** on `TM_Shroud` / `TM_Spite` and **Power** on `TM_LifeSteal` / `TM_GraveBlade` for unkillable bruiser sustain.",
+      "ru": "Имеет отдельную **карьерную прогрессию** (`TM_DeathKnightCareer.xml`). Качайте **Эффективность** на `TM_Shroud` и **Мощь** на похищении жизни и тёмных ударах."
+    },
+    "tips": {
+      "en": [
+        "Death Knight heals by hitting enemies — never let them get kited in open fields; fight in doorways and trenches.",
+        "Synergizes well with **Necrotic Miasma** (`Aether Relics` / `Aether Bastion`) if paired with undead allies.",
+        "Give heavy armor and a heavy melee weapon (**Thrumbo Axe**, Zeushammer) to maximize cleaving lifesteal."
+      ],
+      "ru": [
+        "Рыцарь смерти лечится в ближнем бою — деритесь в узких дверях и коридорах, чтобы враги не кайтили.",
+        "Отлично работает с **некротическими** аурами в паре с союзной нежитью.",
+        "Тяжёлая броня и мощный двуручник (**Топор трумбо**) раскрывают вампиризм на максимум."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Faceless": {
+    "upgrades": {
+      "en": "Has dedicated **Career Progression** (`Abilities_FacelessCareer.xml`: `TM_FacelessEcho`). Upgrade **Efficiency** on mimic/copy abilities and **Power** on your preferred copied loadout.",
+      "ru": "Имеет **карьерную прогрессию** (`TM_FacelessEcho`). Качайте **Эффективность** копирования и **Мощь** выбранного боевого профиля."
+    },
+    "tips": {
+      "en": [
+        "Mimic your colony's strongest specialist right before a raid — instant extra Paladin, Priest, Sniper, or Bladedancer!",
+        "`TM_FacelessEcho` multiplies flexibility during multi-front threats.",
+        "Note: not all abilities have `canCopy = true`; test favorite spells before relying on them in Ironman."
+      ],
+      "ru": [
+        "Копируйте сильнейшего специалиста колонии перед боем — мгновенно получаете второго Паладина, Жреца или Снайпера!",
+        "`TM_FacelessEcho` даёт колоссальную гибкость при обороне на нескольких фронтах.",
+        "Не все способности разрешены для копирования (`canCopy`) — проверяйте заранее."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Field_Medic": {
+    "upgrades": {
+      "en": "Prioritize **Efficiency** on `TM_Emergency` and `TM_Medigel` for fast combat stabilization, then **Power** on `TM_CombatDrugs` and `TM_MedicalSupply`.",
+      "ru": "Сначала качайте **Эффективность** на `TM_Emergency` и `TM_Medigel` для быстрой стабилизации в бою, затем **Мощь** на `TM_CombatDrugs` и `TM_MedicalSupply`."
+    },
+    "tips": {
+      "en": [
+        "Use `TM_MedicalSupply` to conjure emergency field meds during caravans or long **Aether Realms** expeditions.",
+        "`TM_CombatDrugs` gives massive temporary fighting punch — use it right as raiders enter your killbox.",
+        "Pair a Field Medic with **RWoM: Aether Medicine**'s **Stabilization Pod** for unstoppable colony hospitals."
+      ],
+      "ru": [
+        "`TM_MedicalSupply` спасает в караванах и экспедициях **Aether Realms**, когда кончились бинты.",
+        "`TM_CombatDrugs` включайте прямо в момент входа врагов в киллбокс.",
+        "Отличная пара с **Капсулой стабилизации** из `RWOM-Aether-Medicine`."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Gladiator": {
+    "upgrades": {
+      "en": "Has progression unlocks `TM_GladiatorManeuver` and `TM_GladiatorSweep` (`Abilities_GladiatorProgression.xml`). Upgrade **Power** on `TM_Whirlwind` / `TM_GladiatorSweep` and **Efficiency** on `TM_Sprint` / `TM_GrapplingHook`.",
+      "ru": "Имеет открываемые навыки прогрессии: `TM_GladiatorManeuver` и `TM_GladiatorSweep`! Качайте **Мощь** на вихре/взмахе и **Эффективность** на рывке и крюке."
+    },
+    "tips": {
+      "en": [
+        "Use `TM_GrapplingHook` to pull high-priority enemy snipers or mages straight into your melee pack!",
+        "`TM_GladiatorSweep` shreds surrounding melee swarms — position in the front corner of chokepoints.",
+        "Pairs brutally with **Paladin** shields or **Priest** healing behind the wall."
+      ],
+      "ru": [
+        "`TM_GrapplingHook` выдёргивает вражеских снайперов и магов прямо в толпу ваших милишников!",
+        "`TM_GladiatorSweep` перемалывает окружение — ставьте гладиатора на угол узкого прохода.",
+        "Идеально работает под щитом паладина или подхилом жреца."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Monk": {
+    "upgrades": {
+      "en": "Has dedicated **Career Progression** (`Abilities_MonkCareer.xml`: `TM_MonkPalmSeal`, `TM_MonkSilentMeridian`)! Balance **Chi Efficiency** first, then **Power** on `TM_ChiBurst` / `TM_PalmSeal`.",
+      "ru": "Имеет **карьерную прогрессию**: `TM_MonkPalmSeal` и `TM_MonkSilentMeridian`! Сначала качайте **Эффективность ци**, затем **Мощь** на `TM_ChiBurst` и печати ладони."
+    },
+    "tips": {
+      "en": [
+        "Monk thrives **unarmored or in light gear** with martial/brawler stats — check armor penalties before giving heavy marine plate.",
+        "`TM_MonkSilentMeridian` shuts down dangerous enemy casters right before they unleash AoE ultimates.",
+        "Keep a healthy Chi pool before tough fights; meditation builds it fast between waves."
+      ],
+      "ru": [
+        "Монах лучше всего раскрывается в **лёгкой экипировке** — тяжёлая броня режет его мобильность и бонусы.",
+        "`TM_MonkSilentMeridian` вовремя затыкает опасных вражеских кастеров перед их ультами.",
+        "Держите запас ци перед боем — медитация быстро восстанавливает его между волнами."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Psionic": {
+    "upgrades": {
+      "en": "Has dedicated **Career Progression** (`Abilities_PsionicCareer.xml`: `TM_PsionicKineticCrucible`). Focus **Power** on `TM_PsionicBlast` / `TM_PsionicStorm` and **Efficiency** on `TM_PsionicBarrier` / `TM_PsionicDash`.",
+      "ru": "Имеет **карьерную прогрессию**: `TM_PsionicKineticCrucible`. Качайте **Мощь** на пси-ударе/шторме и **Эффективность** на барьере и рывке."
+    },
+    "tips": {
+      "en": [
+        "Psionic scales heavily with **Psychic Sensitivity** — combine with **Royalty** Eltex gear or psychic traits!",
+        "Use `TM_PsionicBarrier` to hold off lethal barrages while advancing or evacuating injured allies.",
+        "Avoid fighting inside **Antimagic Vacuum / Silence** fields from `Aether Bastion` or `Aether Relics`."
+      ],
+      "ru": [
+        "Псионик сильно зависит от **пси-чувствительности** — отлично сочетается с эльтекс-снаряжением **Royalty**.",
+        "`TM_PsionicBarrier` помогает пережить плотные залпы при отходе или спасении раненых.",
+        "Не деритесь внутри антимагического вакуума и полей тишины (`Aether Bastion` / `Aether Relics`)."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Ranger": {
+    "upgrades": {
+      "en": "Has progression unlocks `TM_RangerBreakthrough` and `TM_RangerSafeTrail` (`Abilities_RangerBreakthrough.xml`, `Abilities_RangerSafeTrail.xml`). Upgrade **Power** on `TM_ArrowStorm` / `TM_AnimalCompanion` and **Efficiency** on traps & trail utilities.",
+      "ru": "Имеет навыки прогрессии: `TM_RangerBreakthrough` и `TM_RangerSafeTrail`. Качайте **Мощь** на стрелах и питомце, **Эффективность** на ловушках и походных навыках."
+    },
+    "tips": {
+      "en": [
+        "Equip **Thrum Bow** or **Elephant Bow** for devastating volley damage that shreds unarmored raids and dragons.",
+        "`TM_RangerSafeTrail` is awesome for caravans, hunting trips, and **Aether Voyages**.",
+        "A loyal bonded pet tanks melee raiders while the Ranger kites freely from max bow range."
+      ],
+      "ru": [
+        "**Лук трумбо** или **Слоновий лук** раскрывают залпы рейнджера на полную мощность.",
+        "`TM_RangerSafeTrail` сильно облегчает караваны, охоту и вылазки **Aether Voyages**.",
+        "Прирученный зверь связывает врагов в ближнем бою, пока рейнджер расстреливает их с максимальной дистанции."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Shadow": {
+    "upgrades": {
+      "en": "Has dedicated **Career** (`TM_ShadowWalkerCareer.xml`). Prioritize **Efficiency** on `TM_ShadowWalk` and `TM_VeilOfShadows`, then **Power** on `TM_ShadowStrike` and `TM_Nightshade`.",
+      "ru": "Имеет **карьерную прогрессию** (`TM_ShadowWalkerCareer.xml`). Сначала **Эффективность** `TM_ShadowWalk` и `TM_VeilOfShadows`, затем **Мощь** `TM_ShadowStrike` и `TM_Nightshade`."
+    },
+    "tips": {
+      "en": [
+        "Classic assassin loop: cloak with `TM_ShadowWalk` → flank enemy sniper/mage/mortar operator → delete with `TM_ShadowStrike` → drop `TM_VeilOfShadows` to escape!",
+        "Avoid fighting inside bright **Brightmage** fields or tightly packed killboxes where AoEs hit through stealth.",
+        "Devastating in **Aether Realms** for picking off ranged aspect mutants safely."
+      ],
+      "ru": [
+        "Классическая ротация: невидимость `TM_ShadowWalk` → заход к снайперу/магу/миномётчику → убийство с `TM_ShadowStrike` → отход через `TM_VeilOfShadows`.",
+        "Не держите тень под чужими AoE-атаками — они задевают и в невидимости.",
+        "Отлично работает в **Aether Realms** для точечного устранения опасных мутантов."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Sniper": {
+    "upgrades": {
+      "en": "Has **3 progression abilities** (`TM_SniperAimedShot`, `TM_SniperArmorFracture`, `TM_SniperSingleOpening`)! Prioritize **Power** on `TM_SniperAimedShot` / `TM_SniperArmorFracture` and **Efficiency** on positioning shots.",
+      "ru": "Имеет **3 навыка прогрессии**: `TM_SniperAimedShot`, `TM_SniperArmorFracture`, `TM_SniperSingleOpening`! Качайте **Мощь** пробивающих выстрелов и **Эффективность** позиционных способностей."
+    },
+    "tips": {
+      "en": [
+        "Open boss fights (or **Centipedes** / **Rift Bosses**) with `TM_SniperArmorFracture` so your entire firing line shreds armor!",
+        "Use `TM_SniperSingleOpening` for high-value targets behind low cover, and keep clear sightlines (no trees blocking shots).",
+        "Position at max range behind embrasures or **Aether Sluice Gates** (`RWOM-Aether-Bastion`)."
+      ],
+      "ru": [
+        "Начинайте бой с боссами и сороконожками через `TM_SniperArmorFracture` — броня проседает для всей линии стрелков!",
+        "Держите чистую линию огня без деревьев и ставьте снайпера за бойницами или **Эфирными шлюзами** (`Aether Bastion`).",
+        "Снайпер — лучший инструмент для сноса ключевых целей ещё до входа в киллбокс."
+      ]
+    }
+  },
+  "RWoM/Classes/Might_Classes/Super_Soldier": {
+    "upgrades": {
+      "en": "Has dedicated **Career** (`TM_SuperSoldierCareer.xml`) and **Field Manual** (`TM_SuperSoldierFieldManual`). Upgrade **Efficiency** on `TM_FieldDressing` / stims first, then **Power** on grenades and combat focus.",
+      "ru": "Имеет **карьерную прогрессию** (`TM_SuperSoldierCareer.xml`) и **Полевое руководство** (`TM_SuperSoldierFieldManual`). Сначала **Эффективность** перевязки и стимуляторов, затем **Мощь** гранат и боевого фокуса."
+    },
+    "tips": {
+      "en": [
+        "Keep **Field Dressings** stocked for instant mid-battle stabilization when no Priest or Medic is nearby.",
+        "Super Soldier handles **sustained firefights** better than bursty assassins — equip top-tier charge rifles or heavy LMGs.",
+        "Read `TM_SuperSoldierFieldManual` early to unlock key progression boosts."
+      ],
+      "ru": [
+        "Держите запас полевых перевязочных пакетов для мгновенной стабилизации прямо под огнём.",
+        "Суперсолдат силён в затяжных перестрелках — выдавайте ему лучшие энерговинтовки и пулемёты.",
+        "Не забывайте использовать `TM_SuperSoldierFieldManual` для ускорения развития."
+      ]
+    }
+  },
+  "RWoM/Classes/Shared_and_Utility/Wanderer": {
+    "upgrades": {
+      "en": "Starter **Might/Utility** class with compact stamina skills (`2` core abilities). Great stepping stone before reading a full Combat Manual (`BookOf*` / `SkillOf_*`), or as a flexible all-rounder using universal **Combat Skills**!",
+      "ru": "Стартовый **боевой/универсальный** класс (2 базовых навыка выносливости). Отличная база перед переходом в полноценный класс по книге или универсальный боец на общих свитках навыков."
+    },
+    "tips": {
+      "en": [
+        "Teach Wanderer universal `SkillOf_*` manuals (Sprint, Strong Back, Gear Repair, Inner Healing) to create an ultra-useful hauler/crafter.",
+        "Zero wasted investment — Wanderer shines early-game when food and gear are scarce."
+      ],
+      "ru": [
+        "Обучайте Странника общим навыкам (`SkillOf_*`: Спринт, Крепкая спина, Починка, Внутреннее исцеление) — получите идеального универсала.",
+        "Очень выгоден в начале игры при нехватке снаряжения и книг классов."
+      ]
+    }
+  },
+  "RWoM/Classes/Shared_and_Utility/Wayfarer": {
+    "upgrades": {
+      "en": "Starter **Magic/Utility** class (`2` core abilities). Ideal early-game mana user — learn universal `SpellOf_*` cantrips/scrolls (`Blink`, `Heal`, `Soothe`, `Purify`, `AetherBreeze`) to fill colony gaps before specializing!",
+      "ru": "Стартовый **магический/универсальный** класс (2 базовых навыка маны). Идеальный ранний маг — учите универсальные свитки (`SpellOf_*`: Скачок, Лечение, Успокоение, Эфирный бриз), чтобы закрыть нужды колонии."
+    },
+    "tips": {
+      "en": [
+        "Give Wayfarer utility scrolls from **TableMagicPrinter** or traders — one Wayfarer with `Blink` + `Heal` + `AetherBreeze` saves entire early colonies.",
+        "Upgrade efficiency on utility cantrips only if you plan to keep them long-term instead of advancing into a full class."
+      ],
+      "ru": [
+        "Выдайте Путнику свитки поддержки со стола печати или от торговцев — один Путник со `Скачком`, `Лечением` и `Эфирным бризом` спасает старт игры.",
+        "Если планируете позже перевести Путника в основной класс мага, не тратьте лишние очки в проходные трюки."
+      ]
+    }
+  }
+}

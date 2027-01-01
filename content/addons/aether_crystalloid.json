@@ -3,29 +3,72 @@
   "section": "Addons",
   "sidebarOrder": 3,
   "sources": [
-    { "label": "RWOM-Aether-Crystalloid/About/About.xml", "url": "https://github.com/kelnmaari/RWOM-Aether-Crystalloid/blob/main/About/About.xml" },
-    { "label": "RWOM-Aether-Crystalloid/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidSymbiosis.cs", "url": "https://github.com/kelnmaari/RWOM-Aether-Crystalloid/blob/main/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidSymbiosis.cs" },
-    { "label": "RWOM-Aether-Crystalloid/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidIndustry.cs", "url": "https://github.com/kelnmaari/RWOM-Aether-Crystalloid/blob/main/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidIndustry.cs" },
-    { "label": "RWOM-Aether-Crystalloid/Source/TorannMagic.AethericCrystalloid/CrystalloidAbilities.cs", "url": "https://github.com/kelnmaari/RWOM-Aether-Crystalloid/blob/main/Source/TorannMagic.AethericCrystalloid/CrystalloidAbilities.cs" },
-    { "label": "RWOM-Aether-Crystalloid/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidConstructs.cs", "url": "https://github.com/kelnmaari/RWOM-Aether-Crystalloid/blob/main/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidConstructs.cs" }
+    {
+      "label": "RWOM-Aether-Crystalloid/About/About.xml",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Crystalloid/blob/main/About/About.xml"
+    },
+    {
+      "label": "RWOM-Aether-Crystalloid/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidSymbiosis.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Crystalloid/blob/main/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidSymbiosis.cs"
+    },
+    {
+      "label": "RWOM-Aether-Crystalloid/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidIndustry.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Crystalloid/blob/main/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidIndustry.cs"
+    },
+    {
+      "label": "RWOM-Aether-Crystalloid/Source/TorannMagic.AethericCrystalloid/CrystalloidAbilities.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Crystalloid/blob/main/Source/TorannMagic.AethericCrystalloid/CrystalloidAbilities.cs"
+    },
+    {
+      "label": "RWOM-Aether-Crystalloid/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidConstructs.cs",
+      "url": "https://github.com/kelnmaari/RWOM-Aether-Crystalloid/blob/main/Source/TorannMagic.AethericCrystalloid/AetherCrystalloidConstructs.cs"
+    }
   ],
   "locales": {
     "en": {
       "title": "RWoM: Aetheric Crystalloid",
       "snippet": "3 Biotech xenotypes, 3 racial magic classes (18 spells), Aether symbiosis (+80% safe density), industry fluid profiles (12% Void Ekrian Shard), Panel Wall (0× bullet dmg), and constructs.",
-      "body": "**RWoM: Aetheric Crystalloid** (`huginn.rwom.aethericcrystalloid`, **v1.7.0.1**, requires **Biotech**) adds **3 inheritable xenotypes** (`TM_AC_Crystalloid`, `TM_AC_Biolithic`, female-only `TM_AC_Valkyrie`), **3 racial advanced magic classes** (18 spells total), **Crystalline industry**, **Construct Hubs**, and **Royalty** titles/permits.\n\n## Symbiosis Formula (`sync = 250` ticks)\n\n```text\nSafeDensityLimitPct = baseSafeLimitPct + 80%   (typically 295%)\nResonanceSeverity   = clamp(density * 0.50, 0.01, 1.0)   [5 stages: up to +12% Consc, +20% PsySens, 1.50× heal]\nDead zone (density < 0.15): ManaRegen 0.85×, Healing 0.80× (LithicBlood)\nNormal (density >= 0.15):   ManaRegen 1.0 + 0.18*norm, SpellPower +0.04*norm\n  + Anima: +0.12*str regen, up to 1.45× heal | Wild: +0.12*str spell | Void: +0.10*str spell + Ascension\n```\n\n## 3 Racial Advanced Classes (6 Innate Spells Each)\n\n- **`TM_AC_Resonant`:** `ShatterShard`, `Envelop`, `Infusion`, `ConjureCrystal` (1d node), `DetonateCrystal`, `SummonThetaPrism` (max **2**).\n- **`TM_AC_Ekris`:** `Sacrifice` (`EkrianShard`, 2 in Void/Necrotic), `EkrianCommune` (max 5 stacks, 12% psychotic wander at 4–5), `Empower`, `Genesis` (spawns adult Crystalloid), `Devastate` (`r=6.5`), `Obliterate` (`65` dmg, **`120` execute** at `<=22%` HP).\n- **`TM_AC_Biolith`:** `Exsanguinate`, `Tourniquet`, `Regeneration` (heals **permanent wounds**!), `RapidRefresh`, `Diminish` (refunds mana), `Wither`.\n\n## Industry, Constructs & Pitfalls\n\n- **Void bonus:** `TM_AC_SynthesisTubes` has **`12%`** chance per batch to yield a bonus `TM_AC_EkrianShard` on Void Haze.\n- **`TM_AC_PanelWall` (`360 HP`):** **`0×` Bullet damage** (bulletproof, vulnerable to melee/explosions).\n- **`TM_AC_AnimaIncubator`:** needs **`>= 30` crystal fuel**; **1.5× faster on Anima Grace**; **Void or Necrotic spawns hostile Prisms!**\n- **`TM_AC_ShieldBelt`:** allows **ranged weapons**, recharge scales up to **`+65%`** with density `0.40..1.60`.\n- **Destroying or deconstructing** a Construct Hub vanishes all tethered constructs.\n"
+      "body": "**RWoM: Aetheric Crystalloid** (`huginn.rwom.aethericcrystalloid`, **v1.7.0.2**, requires **Biotech**) adds **3 inheritable xenotypes** (`TM_AC_Crystalloid`, `TM_AC_Biolithic`, female-only `TM_AC_Valkyrie`), **3 racial advanced magic classes** (18 spells total), **Crystalline industry**, **Construct Hubs**, and **Royalty** titles/permits.\n\n## Symbiosis Formula (`sync = 250` ticks)\n\n```text\nSafeDensityLimitPct = baseSafeLimitPct + 80%   (typically 295%)\nResonanceSeverity   = clamp(density * 0.50, 0.01, 1.0)   [5 stages: up to +12% Consc, +20% PsySens, 1.50× heal]\nDead zone (density < 0.15): ManaRegen 0.85×, Healing 0.80× (LithicBlood)\nNormal (density >= 0.15):   ManaRegen 1.0 + 0.18*norm, SpellPower +0.04*norm\n  + Anima: +0.12*str regen, up to 1.45× heal | Wild: +0.12*str spell | Void: +0.10*str spell + Ascension\n```\n\n## 3 Racial Advanced Classes (6 Innate Spells Each)\n\n- **`TM_AC_Resonant`:** `ShatterShard`, `Envelop`, `Infusion`, `ConjureCrystal` (1d node), `DetonateCrystal`, `SummonThetaPrism` (max **2**).\n- **`TM_AC_Ekris`:** `Sacrifice` (`EkrianShard`, 2 in Void/Necrotic), `EkrianCommune` (max 5 stacks, 12% psychotic wander at 4–5), `Empower`, `Genesis` (spawns adult Crystalloid), `Devastate` (`r=6.5`), `Obliterate` (`65` dmg, **`120` execute** at `<=22%` HP).\n- **`TM_AC_Biolith`:** `Exsanguinate`, `Tourniquet`, `Regeneration` (heals **permanent wounds**!), `RapidRefresh`, `Diminish` (refunds mana), `Wither`.\n\n## Industry, Constructs & Pitfalls\n\n- **Void bonus:** `TM_AC_SynthesisTubes` has **`12%`** chance per batch to yield a bonus `TM_AC_EkrianShard` on Void Haze.\n- **`TM_AC_PanelWall` (`360 HP`):** **`0×` Bullet damage** (bulletproof, vulnerable to melee/explosions).\n- **`TM_AC_AnimaIncubator`:** needs **`>= 30` crystal fuel**; **1.5× faster on Anima Grace**; **Void or Necrotic spawns hostile Prisms!**\n- **`TM_AC_ShieldBelt`:** allows **ranged weapons**, recharge scales up to **`+65%`** with density `0.40..1.60`.\n- **Destroying or deconstructing** a Construct Hub vanishes all tethered constructs.\n\n## Tips & Tricks\n\n- Keep your **Crysteel Refinery** and **Anima Cultivator** supplied with stable **Pure/Anima** Aether for fast endgame gear scaling.\n- When **Golemancer** is active, upgrade **Wood Golems** with optional **Crysteel** tools alongside Arcalleum.\n- Combine **Crystalloid** armor mantles and shield belts with frontline **Paladins** or **Death Knights** for extreme tankiness.\n"
     },
     "ru": {
       "title": "RWoM: Эфирные кристаллоиды",
       "snippet": "3 ксенотипа Biotech, 3 расовых класса (18 заклинаний), симбиоз с эфиром (+80% порог), 12% Void-бонус Ekrian Shard, пуленепробиваемые стены и конструкты.",
-      "body": "**RWoM: Aetheric Crystalloid** (`huginn.rwom.aethericcrystalloid`, **v1.7.0.1**, нужен **Biotech**) добавляет **3 ксенотипа** (`Crystalloid`, `Biolithic`, женский `Valkyrie`), **3 расовых класса** (`Resonant`, `Ekris`, `Biolith` — **18** заклинаний), промышленность, конструкты и титулы Royalty.\n\n- **Симбиоз (`+80%` к безопасному пределу плотности):** до `+12%` Созн., `+20%` Пси-чувств., `1.50×` лечение; в мёртвой зоне (`< 0.15`) штраф `0.85×` мана / `0.80×` лечение.\n- **Промышленность:** в `Void Haze` `TM_AC_SynthesisTubes` даёт **`12%`** бонусный `EkrianShard`. **`TM_AC_PanelWall`** имеет **`0×` урона от пуль**.\n- **`TM_AC_AnimaIncubator`:** нужно `>= 30` кристаллов; на Anima быстрее в **`1.5×`**, а на **Void/Necrotic рождает враждебных Призм**!\n- **`TM_AC_ShieldBelt`:** не блокирует стрелковое оружие, реген щита до **`+65%`** от плотности эфира.\n"
+      "body": "**RWoM: Aetheric Crystalloid** (`huginn.rwom.aethericcrystalloid`, **v1.7.0.2**, нужен **Biotech**) добавляет **3 ксенотипа** (`Crystalloid`, `Biolithic`, женский `Valkyrie`), **3 расовых класса** (`Resonant`, `Ekris`, `Biolith` — **18** заклинаний), промышленность, конструкты и титулы Royalty.\n\n- **Симбиоз (`+80%` к безопасному пределу плотности):** до `+12%` Созн., `+20%` Пси-чувств., `1.50×` лечение; в мёртвой зоне (`< 0.15`) штраф `0.85×` мана / `0.80×` лечение.\n- **Промышленность:** в `Void Haze` `TM_AC_SynthesisTubes` даёт **`12%`** бонусный `EkrianShard`. **`TM_AC_PanelWall`** имеет **`0×` урона от пуль**.\n- **`TM_AC_AnimaIncubator`:** нужно `>= 30` кристаллов; на Anima быстрее в **`1.5×`**, а на **Void/Necrotic рождает враждебных Призм**!\n- **`TM_AC_ShieldBelt`:** не блокирует стрелковое оружие, реген щита до **`+65%`** от плотности эфира.\n\n## Советы и хитрости\n\n- Держите **очиститель крисстали** и **культиватор анимы** на стабильном эфире для быстрого выхода в эндгейм-снаряжение.\n- Если есть **Големант**, улучшайте **древесных големов** инструментами из **крисстали** наравне с аркаллеумом.\n- Мантии и щиты кристаллоидов отлично сидят на танках — **Паладинах** и **Рыцарях смерти**.\n"
     },
-    "zh": { "title": "RWoM：以太晶灵", "snippet": "3 大 Biotech 异种、3 个种族职业（18 法术）、以太共生、虚空 12% Ekrian Shard 与防弹墙。", "body": "需 **Biotech**。新增 **3** 异种、**3** 种族职业（`Resonant`、`Ekris`、`Biolith`，18 法术）。`TM_AC_PanelWall` **免疫子弹（0×）**；`TM_AC_SynthesisTubes` 在 Void 下 **`12%`** 概率额外产出 `EkrianShard`；`AnimaIncubator` 在 Void/Necrotic 下会生成**敌对**棱镜。\n" },
-    "ja": { "title": "RWoM：エーテル晶霊", "snippet": "Biotech 3ゼノタイプ、3種族クラス（18呪文）、防弾壁、Voidボーナス。", "body": "**Biotech** 必須。3ゼノタイプ＋3種族クラス（18呪文）。`PanelWall` は**銃弾ダメージ0×**、`SynthesisTubes` は Void で **`12%`** `EkrianShard`。`AnimaIncubator` の Void/Necrotic は敵対プリズムを生成。\n" },
-    "pt": { "title": "RWoM: Cristaloides Etéreos", "snippet": "3 xenotipos Biotech, 3 classes raciais (18 magias) e paredes à prova de balas.", "body": "Requer **Biotech**. 3 xenotipos, 3 classes (`Resonant`, `Ekris`, `Biolith`), `PanelWall` (**0× bala**), `12%` `EkrianShard` em Void e `AnimaIncubator` perigoso em Void/Necrotic.\n" },
-    "pt-BR": { "title": "RWoM: Cristaloides Etéreos", "snippet": "3 xenótipos Biotech, 3 classes raciais (18 magias) e paredes à prova de balas.", "body": "Requer **Biotech**. 3 xenótipos, 3 classes (`Resonant`, `Ekris`, `Biolith`), `PanelWall` (**0× bala**), `12%` `EkrianShard` em Void e `AnimaIncubator` perigoso em Void/Necrotic.\n" },
-    "es": { "title": "RWoM: Cristaloides Etéreos", "snippet": "3 xenotipos Biotech, 3 clases raciales (18 hechizos) y muros antibalas.", "body": "Requiere **Biotech**. 3 xenotipos, 3 clases (`Resonant`, `Ekris`, `Biolith`), `PanelWall` (**0× bala**), `12%` `EkrianShard` en Void e `AnimaIncubator` hostil en Void/Necrotic.\n" },
-    "tr": { "title": "RWoM: Eterik Kristaloitler", "snippet": "3 Biotech ksenotip, 3 ırk sınıfı (18 büyü) ve kurşun geçirmez duvar.", "body": "**Biotech** gerekir. 3 ksenotip, 3 sınıf (`Resonant`, `Ekris`, `Biolith`), `PanelWall` (**0× mermi**), Void'da `%12` `EkrianShard`.\n" },
-    "uk": { "title": "RWoM: Ефірні кристалоїди", "snippet": "3 ксенотипи Biotech, 3 расові класи (18 заклинань) і куленепробивні стіни.", "body": "Потрібен **Biotech**. 3 ксенотипи, 3 класи (`Resonant`, `Ekris`, `Biolith`), `PanelWall` (**0× кулі**), `12%` `EkrianShard` у Void.\n" }
+    "zh": {
+      "title": "RWoM：以太晶灵",
+      "snippet": "3 大 Biotech 异种、3 个种族职业（18 法术）、以太共生、虚空 12% Ekrian Shard 与防弹墙。",
+      "body": "需 **Biotech**。新增 **3** 异种、**3** 种族职业（`Resonant`、`Ekris`、`Biolith`，18 法术）。`TM_AC_PanelWall` **免疫子弹（0×）**；`TM_AC_SynthesisTubes` 在 Void 下 **`12%`** 概率额外产出 `EkrianShard`；`AnimaIncubator` 在 Void/Necrotic 下会生成**敌对**棱镜。\n"
+    },
+    "ja": {
+      "title": "RWoM：エーテル晶霊",
+      "snippet": "Biotech 3ゼノタイプ、3種族クラス（18呪文）、防弾壁、Voidボーナス。",
+      "body": "**Biotech** 必須。3ゼノタイプ＋3種族クラス（18呪文）。`PanelWall` は**銃弾ダメージ0×**、`SynthesisTubes` は Void で **`12%`** `EkrianShard`。`AnimaIncubator` の Void/Necrotic は敵対プリズムを生成。\n"
+    },
+    "pt": {
+      "title": "RWoM: Cristaloides Etéreos",
+      "snippet": "3 xenotipos Biotech, 3 classes raciais (18 magias) e paredes à prova de balas.",
+      "body": "Requer **Biotech**. 3 xenotipos, 3 classes (`Resonant`, `Ekris`, `Biolith`), `PanelWall` (**0× bala**), `12%` `EkrianShard` em Void e `AnimaIncubator` perigoso em Void/Necrotic.\n"
+    },
+    "pt-BR": {
+      "title": "RWoM: Cristaloides Etéreos",
+      "snippet": "3 xenótipos Biotech, 3 classes raciais (18 magias) e paredes à prova de balas.",
+      "body": "Requer **Biotech**. 3 xenótipos, 3 classes (`Resonant`, `Ekris`, `Biolith`), `PanelWall` (**0× bala**), `12%` `EkrianShard` em Void e `AnimaIncubator` perigoso em Void/Necrotic.\n"
+    },
+    "es": {
+      "title": "RWoM: Cristaloides Etéreos",
+      "snippet": "3 xenotipos Biotech, 3 clases raciales (18 hechizos) y muros antibalas.",
+      "body": "Requiere **Biotech**. 3 xenotipos, 3 clases (`Resonant`, `Ekris`, `Biolith`), `PanelWall` (**0× bala**), `12%` `EkrianShard` en Void e `AnimaIncubator` hostil en Void/Necrotic.\n"
+    },
+    "tr": {
+      "title": "RWoM: Eterik Kristaloitler",
+      "snippet": "3 Biotech ksenotip, 3 ırk sınıfı (18 büyü) ve kurşun geçirmez duvar.",
+      "body": "**Biotech** gerekir. 3 ksenotip, 3 sınıf (`Resonant`, `Ekris`, `Biolith`), `PanelWall` (**0× mermi**), Void'da `%12` `EkrianShard`.\n"
+    },
+    "uk": {
+      "title": "RWoM: Ефірні кристалоїди",
+      "snippet": "3 ксенотипи Biotech, 3 расові класи (18 заклинань) і куленепробивні стіни.",
+      "body": "Потрібен **Biotech**. 3 ксенотипи, 3 класи (`Resonant`, `Ekris`, `Biolith`), `PanelWall` (**0× кулі**), `12%` `EkrianShard` у Void.\n"
+    }
   }
 }
