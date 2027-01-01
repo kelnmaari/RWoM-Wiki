@@ -22,8 +22,8 @@ window.RWOM_UI = {
     k_All: "All", k_Building: "Buildings", k_Weapon: "Weapons", k_Apparel: "Apparel", k_Consumable: "Consumables", k_Material: "Materials", k_Artifact: "Gems & Artifacts", k_Scroll: "Scrolls & Tomes", k_Prosthetic: "Prosthetics", k_Plant: "Plants", k_Creature: "Creatures", k_Item: "Items", k_RecipeDef: "Recipes", k_ResearchProjectDef: "Research", k_HediffDef: "Hediffs",
     search_btn: "Search…", search_ph: "Search pages, addons, defNames, creatures…", search_empty: "No matches.",
     hero_title: "A RimWorld of Magic: Aetheric Wiki",
-    hero_sub: "Complete knowledge base auto-synced from live v1.7 Defs across the main mod, Core, Integrations, and all 14 modular addons.",
-    btn_addons: "Browse 14 Addons", btn_bestiary: "Open Bestiary (50)", btn_calc: "Aether Calculator",
+    hero_sub: "Complete knowledge base auto-synced from live v1.7 Defs across the main mod, Core, Integrations, and all 15 modular addons.",
+    btn_addons: "Browse 15 Addons", btn_bestiary: "Open Bestiary (50)", btn_calc: "Aether Calculator",
     st_addons: "Official Addons", st_bestiary: "Bestiary Creatures", st_classes: "Class Disciplines", st_abilities: "Abilities", st_buildings: "Buildings", st_items: "Items & Things", st_recipes: "Recipes", st_compat: "Integration Modules",
     addons_title: "Official RWoM: Aetheric Addons", open_page: "Open article", live_defs: "Extracted Defs",
     col_type: "Type", col_name: "Name / DefName", col_desc: "Description (XML)",
@@ -40,7 +40,7 @@ window.RWOM_UI = {
     calc_wild_yes: "YES — ≥50% Wild Aether for 6h can trigger Wild Corruption", calc_wild_no: "No",
     calc_app_anima: "+10% efficiency / lower drain", calc_app_wild: "+35% speed (overload risk)", calc_app_necro: "140% Crematorium speed", calc_app_void: "Corrosive / Abyssal Fold fuel", calc_app_pure: "1.0× baseline",
     toc_title: "On this page", synced_at: "Auto-extracted from v1.7/Defs on", data_sources: "Data Sources (code & XML)",
-    g_core: "Ecosystem", g_systems: "Core Mechanics", g_addons: "All 14 Addons", g_classes: "Classes", g_world: "World & Factions", g_docs: "Spells, Items & More"
+    g_core: "Ecosystem", g_systems: "Core Mechanics", g_addons: "All 15 Addons", g_classes: "Classes", g_world: "World & Factions", g_docs: "Spells, Items & More"
   },
   ru: {
     nav_home: "Главная", nav_items: "Предметы", nav_addons: "Аддоны", nav_bestiary: "Бестиарий", nav_classes: "Классы", nav_world: "Мир", nav_calc: "Калькулятор", nav_systems: "Механики",
@@ -52,10 +52,10 @@ window.RWOM_UI = {
     k_All: "Все", k_Building: "Постройки", k_Weapon: "Оружие", k_Apparel: "Одежда и броня", k_Consumable: "Расходники", k_Material: "Материалы", k_Artifact: "Самоцветы и артефакты", k_Scroll: "Свитки и тома", k_Prosthetic: "Протезы", k_Plant: "Растения", k_Creature: "Существа", k_Item: "Предметы", k_RecipeDef: "Рецепты", k_ResearchProjectDef: "Исследования", k_HediffDef: "Состояния",
     search_btn: "Поиск…", search_ph: "Поиск страниц, аддонов, defName, существ…", search_empty: "Ничего не найдено.",
     hero_title: "A RimWorld of Magic: Aetheric — Вики",
-    hero_sub: "Единая база знаний, автоматически синхронизированная с v1.7 Defs основного мода, Core, Integrations и всех 14 аддонов.",
-    btn_addons: "Все 14 аддонов", btn_bestiary: "Бестиарий (50)", btn_calc: "Калькулятор эфира",
+    hero_sub: "Единая база знаний, автоматически синхронизированная с v1.7 Defs основного мода, Core, Integrations и всех 15 аддонов.",
+    btn_addons: "Все 15 аддонов", btn_bestiary: "Бестиарий (50)", btn_calc: "Калькулятор эфира",
     st_addons: "Аддоны", st_bestiary: "Существа бестиария", st_classes: "Классы", st_abilities: "Способности", st_buildings: "Постройки", st_items: "Предметы", st_recipes: "Рецепты", st_compat: "Интеграции",
-    addons_title: "Все 14 официальных аддонов RWoM: Aetheric", open_page: "Открыть статью", live_defs: "Извлечено из XML",
+    addons_title: "Все 15 официальных аддонов RWoM: Aetheric", open_page: "Открыть статью", live_defs: "Извлечено из XML",
     col_type: "Тип", col_name: "Название / DefName", col_desc: "Описание (XML)",
     meta_pkg: "Package ID", meta_cs: "Файлов C#", meta_defs: "Defs",
     no_defs: "Чистый C# / Harmony-аддон (без отдельных XML Defs).",
@@ -70,7 +70,7 @@ window.RWOM_UI = {
     calc_wild_yes: "ДА — ≥50% дикого эфира 6 ч может вызвать заражение", calc_wild_no: "Нет",
     calc_app_anima: "+10% КПД / ниже расход", calc_app_wild: "+35% скорость (риск перегрузки)", calc_app_necro: "140% скорость крематория", calc_app_void: "Едкая / топливо Разлома", calc_app_pure: "1.0× база",
     toc_title: "Содержание", synced_at: "Автовыгрузка из v1.7/Defs:", data_sources: "Источники данных (код и XML)",
-    g_core: "Экосистема", g_systems: "Механики ядра", g_addons: "Все 14 аддонов", g_classes: "Классы", g_world: "Мир и фракции", g_docs: "Заклинания и прочее"
+    g_core: "Экосистема", g_systems: "Механики ядра", g_addons: "Все 15 аддонов", g_classes: "Классы", g_world: "Мир и фракции", g_docs: "Заклинания и прочее"
   },
   zh: {
     nav_home: "首页", nav_items: "物品", nav_addons: "扩展", nav_bestiary: "兽典", nav_classes: "职业", nav_world: "世界", nav_calc: "计算器", nav_systems: "机制",
@@ -82,10 +82,10 @@ window.RWOM_UI = {
     k_All: "全部", k_Building: "建筑", k_Weapon: "武器", k_Apparel: "护甲服饰", k_Consumable: "消耗品", k_Material: "材料", k_Artifact: "宝石与神器", k_Scroll: "卷轴与典籍", k_Prosthetic: "义体", k_Plant: "植物", k_Creature: "生物", k_Item: "物品", k_RecipeDef: "配方", k_ResearchProjectDef: "研究", k_HediffDef: "状态",
     search_btn: "搜索…", search_ph: "搜索页面、扩展、defName、生物…", search_empty: "未找到匹配项。",
     hero_title: "A RimWorld of Magic: Aetheric 维基",
-    hero_sub: "直接从 v1.7 Defs 自动同步的知识库，涵盖主模组、Core、Integrations 与全部 14 个官方扩展。",
-    btn_addons: "浏览 14 个扩展", btn_bestiary: "以太兽典 (50)", btn_calc: "以太计算器",
+    hero_sub: "直接从 v1.7 Defs 自动同步的知识库，涵盖主模组、Core、Integrations 与全部 15 个官方扩展。",
+    btn_addons: "浏览 15 个扩展", btn_bestiary: "以太兽典 (50)", btn_calc: "以太计算器",
     st_addons: "官方扩展", st_bestiary: "兽典生物", st_classes: "职业", st_abilities: "技能", st_buildings: "建筑", st_items: "物品", st_recipes: "配方", st_compat: "兼容模块",
-    addons_title: "全部 14 个官方扩展", open_page: "打开词条", live_defs: "XML 实时数据",
+    addons_title: "全部 15 个官方扩展", open_page: "打开词条", live_defs: "XML 实时数据",
     col_type: "类型", col_name: "名称 / DefName", col_desc: "说明 (XML)",
     meta_pkg: "Package ID", meta_cs: "C# 文件", meta_defs: "Defs",
     no_defs: "纯 C# / Harmony 扩展（无独立 XML Defs）。",
@@ -100,7 +100,7 @@ window.RWOM_UI = {
     calc_wild_yes: "是 — ≥50% 狂野以太持续 6 小时可引发污染", calc_wild_no: "否",
     calc_app_anima: "+10% 效率 / 更低能耗", calc_app_wild: "+35% 速度（过载风险）", calc_app_necro: "140% 火化速度", calc_app_void: "腐蚀性 / 深渊燃料", calc_app_pure: "1.0× 基准",
     toc_title: "本页目录", synced_at: "提取自 v1.7/Defs：", data_sources: "数据来源（代码与 XML）",
-    g_core: "生态系统", g_systems: "核心机制", g_addons: "全部 14 个扩展", g_classes: "职业", g_world: "世界与派系", g_docs: "法术与物品"
+    g_core: "生态系统", g_systems: "核心机制", g_addons: "全部 15 个扩展", g_classes: "职业", g_world: "世界与派系", g_docs: "法术与物品"
   },
   ja: {
     nav_home: "ホーム", nav_items: "アイテム", nav_addons: "アドオン", nav_bestiary: "魔獣図鑑", nav_classes: "クラス", nav_world: "世界", nav_calc: "計算機", nav_systems: "仕組み",
@@ -112,10 +112,10 @@ window.RWOM_UI = {
     k_All: "すべて", k_Building: "建築", k_Weapon: "武器", k_Apparel: "防具・衣装", k_Consumable: "消耗品", k_Material: "素材", k_Artifact: "宝石・遺物", k_Scroll: "巻物・書物", k_Prosthetic: "義体", k_Plant: "植物", k_Creature: "生物", k_Item: "アイテム", k_RecipeDef: "レシピ", k_ResearchProjectDef: "研究", k_HediffDef: "状態",
     search_btn: "検索…", search_ph: "ページ・アドオン・defName・生物を検索…", search_empty: "該当なし。",
     hero_title: "A RimWorld of Magic: Aetheric Wiki",
-    hero_sub: "本体・Core・Integrations・全14アドオンの v1.7 Defs から自動同期される総合データベース。",
-    btn_addons: "14アドオン一覧", btn_bestiary: "魔獣図鑑 (50)", btn_calc: "エーテル計算機",
+    hero_sub: "本体・Core・Integrations・全15アドオンの v1.7 Defs から自動同期される総合データベース。",
+    btn_addons: "15アドオン一覧", btn_bestiary: "魔獣図鑑 (50)", btn_calc: "エーテル計算機",
     st_addons: "公式アドオン", st_bestiary: "図鑑生物", st_classes: "クラス", st_abilities: "アビリティ", st_buildings: "建築", st_items: "アイテム", st_recipes: "レシピ", st_compat: "互換モジュール",
-    addons_title: "公式アドオン全14種", open_page: "記事を開く", live_defs: "XML抽出データ",
+    addons_title: "公式アドオン全15種", open_page: "記事を開く", live_defs: "XML抽出データ",
     col_type: "種別", col_name: "名前 / DefName", col_desc: "説明 (XML)",
     meta_pkg: "Package ID", meta_cs: "C#ファイル", meta_defs: "Defs",
     no_defs: "純C# / Harmonyパッチアドオン。",
@@ -130,7 +130,7 @@ window.RWOM_UI = {
     calc_wild_yes: "あり — 50%以上の野生エーテル6時間で発症", calc_wild_no: "なし",
     calc_app_anima: "+10% 効率 / 低消費", calc_app_wild: "+35% 速度（過負荷リスク）", calc_app_necro: "火葬炉 140% 速度", calc_app_void: "腐食 / 深淵燃料", calc_app_pure: "1.0× 基準",
     toc_title: "目次", synced_at: "v1.7/Defs 自動抽出日時:", data_sources: "データ出典（コード・XML）",
-    g_core: "エコシステム", g_systems: "コアシステム", g_addons: "全14アドオン", g_classes: "クラス", g_world: "世界と派閥", g_docs: "呪文・アイテム"
+    g_core: "エコシステム", g_systems: "コアシステム", g_addons: "全15アドオン", g_classes: "クラス", g_world: "世界と派閥", g_docs: "呪文・アイテム"
   },
   pt: {
     nav_home: "Início", nav_items: "Itens", nav_addons: "Addons", nav_bestiary: "Bestiário", nav_classes: "Classes", nav_world: "Mundo", nav_calc: "Calc.", nav_systems: "Mecânicas",
@@ -142,10 +142,10 @@ window.RWOM_UI = {
     k_All: "Tudo", k_Building: "Construções", k_Weapon: "Armas", k_Apparel: "Vestuário", k_Consumable: "Consumíveis", k_Material: "Materiais", k_Artifact: "Gemas e Artefactos", k_Scroll: "Pergaminhos", k_Prosthetic: "Próteses", k_Plant: "Plantas", k_Creature: "Criaturas", k_Item: "Itens", k_RecipeDef: "Receitas", k_ResearchProjectDef: "Pesquisa", k_HediffDef: "Condições",
     search_btn: "Pesquisar…", search_ph: "Pesquisar páginas, addons, defNames, criaturas…", search_empty: "Sem resultados.",
     hero_title: "Wiki A RimWorld of Magic: Aetheric",
-    hero_sub: "Base de conhecimento sincronizada automaticamente dos Defs v1.7 do mod principal, Core, Integrations e 14 addons.",
-    btn_addons: "Ver 14 Addons", btn_bestiary: "Bestiário (50)", btn_calc: "Calculadora de Éter",
+    hero_sub: "Base de conhecimento sincronizada automaticamente dos Defs v1.7 do mod principal, Core, Integrations e 15 addons.",
+    btn_addons: "Ver 15 Addons", btn_bestiary: "Bestiário (50)", btn_calc: "Calculadora de Éter",
     st_addons: "Addons Oficiais", st_bestiary: "Criaturas", st_classes: "Classes", st_abilities: "Habilidades", st_buildings: "Construções", st_items: "Itens", st_recipes: "Receitas", st_compat: "Integrações",
-    addons_title: "Todos os 14 Addons Oficiais", open_page: "Abrir artigo", live_defs: "Defs extraídos",
+    addons_title: "Todos os 15 Addons Oficiais", open_page: "Abrir artigo", live_defs: "Defs extraídos",
     col_type: "Tipo", col_name: "Nome / DefName", col_desc: "Descrição (XML)",
     meta_pkg: "Package ID", meta_cs: "Ficheiros C#", meta_defs: "Defs",
     no_defs: "Addon puramente C# / Harmony.",
@@ -160,7 +160,7 @@ window.RWOM_UI = {
     calc_wild_yes: "SIM — ≥50% Éter Selvagem por 6h", calc_wild_no: "Não",
     calc_app_anima: "+10% eficiência", calc_app_wild: "+35% velocidade (sobrecarga)", calc_app_necro: "140% Crematório", calc_app_void: "Corrosivo / combustível", calc_app_pure: "1.0× base",
     toc_title: "Nesta página", synced_at: "Extraído de v1.7/Defs em", data_sources: "Fontes de dados (código e XML)",
-    g_core: "Ecossistema", g_systems: "Mecânicas Principais", g_addons: "Todos os 14 Addons", g_classes: "Classes", g_world: "Mundo e Facções", g_docs: "Magias e Itens"
+    g_core: "Ecossistema", g_systems: "Mecânicas Principais", g_addons: "Todos os 15 Addons", g_classes: "Classes", g_world: "Mundo e Facções", g_docs: "Magias e Itens"
   },
   "pt-BR": {
     nav_home: "Início", nav_items: "Itens", nav_addons: "Addons", nav_bestiary: "Bestiário", nav_classes: "Classes", nav_world: "Mundo", nav_calc: "Calc.", nav_systems: "Mecânicas",
@@ -172,10 +172,10 @@ window.RWOM_UI = {
     k_All: "Tudo", k_Building: "Construções", k_Weapon: "Armas", k_Apparel: "Roupas e Armaduras", k_Consumable: "Consumíveis", k_Material: "Materiais", k_Artifact: "Gemas e Artefatos", k_Scroll: "Pergaminhos", k_Prosthetic: "Próteses", k_Plant: "Plantas", k_Creature: "Criaturas", k_Item: "Itens", k_RecipeDef: "Receitas", k_ResearchProjectDef: "Pesquisa", k_HediffDef: "Condições",
     search_btn: "Buscar…", search_ph: "Buscar páginas, addons, defNames, criaturas…", search_empty: "Nenhum resultado.",
     hero_title: "Wiki A RimWorld of Magic: Aetheric",
-    hero_sub: "Base de conhecimento sincronizada automaticamente dos Defs v1.7 do mod principal, Core, Integrations e 14 addons.",
-    btn_addons: "Ver 14 Addons", btn_bestiary: "Bestiário (50)", btn_calc: "Calculadora de Éter",
+    hero_sub: "Base de conhecimento sincronizada automaticamente dos Defs v1.7 do mod principal, Core, Integrations e 15 addons.",
+    btn_addons: "Ver 15 Addons", btn_bestiary: "Bestiário (50)", btn_calc: "Calculadora de Éter",
     st_addons: "Addons Oficiais", st_bestiary: "Criaturas", st_classes: "Classes", st_abilities: "Habilidades", st_buildings: "Construções", st_items: "Itens", st_recipes: "Receitas", st_compat: "Integrações",
-    addons_title: "Todos os 14 Addons Oficiais", open_page: "Abrir artigo", live_defs: "Defs extraídos",
+    addons_title: "Todos os 15 Addons Oficiais", open_page: "Abrir artigo", live_defs: "Defs extraídos",
     col_type: "Tipo", col_name: "Nome / DefName", col_desc: "Descrição (XML)",
     meta_pkg: "Package ID", meta_cs: "Arquivos C#", meta_defs: "Defs",
     no_defs: "Addon puramente C# / Harmony.",
@@ -190,7 +190,7 @@ window.RWOM_UI = {
     calc_wild_yes: "SIM — ≥50% Éter Selvagem por 6h", calc_wild_no: "Não",
     calc_app_anima: "+10% eficiência", calc_app_wild: "+35% velocidade (sobrecarga)", calc_app_necro: "140% Crematório", calc_app_void: "Corrosivo / combustível", calc_app_pure: "1.0× base",
     toc_title: "Nesta página", synced_at: "Extraído de v1.7/Defs em", data_sources: "Fontes de dados (código e XML)",
-    g_core: "Ecossistema", g_systems: "Mecânicas Principais", g_addons: "Todos os 14 Addons", g_classes: "Classes", g_world: "Mundo e Facções", g_docs: "Magias e Itens"
+    g_core: "Ecossistema", g_systems: "Mecânicas Principais", g_addons: "Todos os 15 Addons", g_classes: "Classes", g_world: "Mundo e Facções", g_docs: "Magias e Itens"
   },
   es: {
     nav_home: "Inicio", nav_items: "Objetos", nav_addons: "Addons", nav_bestiary: "Bestiario", nav_classes: "Clases", nav_world: "Mundo", nav_calc: "Calc.", nav_systems: "Mecánicas",
@@ -202,10 +202,10 @@ window.RWOM_UI = {
     k_All: "Todo", k_Building: "Edificios", k_Weapon: "Armas", k_Apparel: "Ropa y Armadura", k_Consumable: "Consumibles", k_Material: "Materiales", k_Artifact: "Gemas y Artefactos", k_Scroll: "Pergaminos", k_Prosthetic: "Prótesis", k_Plant: "Plantas", k_Creature: "Criaturas", k_Item: "Objetos", k_RecipeDef: "Recetas", k_ResearchProjectDef: "Investigación", k_HediffDef: "Estados",
     search_btn: "Buscar…", search_ph: "Buscar páginas, addons, defNames, criaturas…", search_empty: "Sin resultados.",
     hero_title: "Wiki A RimWorld of Magic: Aetheric",
-    hero_sub: "Base de conocimiento sincronizada automáticamente con los Defs v1.7 del mod principal, Core, Integrations y 14 addons.",
-    btn_addons: "Ver 14 Addons", btn_bestiary: "Bestiario (50)", btn_calc: "Calculadora de Éter",
+    hero_sub: "Base de conocimiento sincronizada automáticamente con los Defs v1.7 del mod principal, Core, Integrations y 15 addons.",
+    btn_addons: "Ver 15 Addons", btn_bestiary: "Bestiario (50)", btn_calc: "Calculadora de Éter",
     st_addons: "Addons Oficiales", st_bestiary: "Criaturas", st_classes: "Clases", st_abilities: "Habilidades", st_buildings: "Edificios", st_items: "Objetos", st_recipes: "Recetas", st_compat: "Integraciones",
-    addons_title: "Los 14 Addons Oficiales", open_page: "Abrir artículo", live_defs: "Defs extraídos",
+    addons_title: "Los 15 Addons Oficiales", open_page: "Abrir artículo", live_defs: "Defs extraídos",
     col_type: "Tipo", col_name: "Nombre / DefName", col_desc: "Descripción (XML)",
     meta_pkg: "Package ID", meta_cs: "Archivos C#", meta_defs: "Defs",
     no_defs: "Addon solo C# / Harmony.",
@@ -220,7 +220,7 @@ window.RWOM_UI = {
     calc_wild_yes: "SÍ — ≥50% Éter Salvaje por 6h", calc_wild_no: "No",
     calc_app_anima: "+10% eficiencia", calc_app_wild: "+35% velocidad (sobrecarga)", calc_app_necro: "140% Crematorio", calc_app_void: "Corrosivo / combustible", calc_app_pure: "1.0× base",
     toc_title: "En esta página", synced_at: "Extraído de v1.7/Defs el", data_sources: "Fuentes de datos (código y XML)",
-    g_core: "Ecosistema", g_systems: "Mecánicas Básicas", g_addons: "Los 14 Addons", g_classes: "Clases", g_world: "Mundo y Facciones", g_docs: "Hechizos y Objetos"
+    g_core: "Ecosistema", g_systems: "Mecánicas Básicas", g_addons: "Los 15 Addons", g_classes: "Clases", g_world: "Mundo y Facciones", g_docs: "Hechizos y Objetos"
   },
   tr: {
     nav_home: "Ana Sayfa", nav_items: "Eşyalar", nav_addons: "Eklentiler", nav_bestiary: "Yaratıklar", nav_classes: "Sınıflar", nav_world: "Dünya", nav_calc: "Hesap", nav_systems: "Mekanik",
@@ -232,10 +232,10 @@ window.RWOM_UI = {
     k_All: "Tümü", k_Building: "Yapılar", k_Weapon: "Silahlar", k_Apparel: "Zırh ve Giyim", k_Consumable: "Tüketilebilir", k_Material: "Malzemeler", k_Artifact: "Mücevher ve Eserler", k_Scroll: "Parşömenler", k_Prosthetic: "Protezler", k_Plant: "Bitkiler", k_Creature: "Yaratıklar", k_Item: "Eşyalar", k_RecipeDef: "Tarifler", k_ResearchProjectDef: "Araştırma", k_HediffDef: "Durumlar",
     search_btn: "Ara…", search_ph: "Sayfa, eklenti, defName, yaratık ara…", search_empty: "Sonuç yok.",
     hero_title: "A RimWorld of Magic: Aetheric Wiki",
-    hero_sub: "Ana mod, Core, Integrations ve 14 eklentinin v1.7 Defs verilerinden otomatik senkronize edilen bilgi tabanı.",
-    btn_addons: "14 Eklentiyi Gör", btn_bestiary: "Yaratık Külliyatı (50)", btn_calc: "Eter Hesaplayıcı",
+    hero_sub: "Ana mod, Core, Integrations ve 15 eklentinin v1.7 Defs verilerinden otomatik senkronize edilen bilgi tabanı.",
+    btn_addons: "15 Eklentiyi Gör", btn_bestiary: "Yaratık Külliyatı (50)", btn_calc: "Eter Hesaplayıcı",
     st_addons: "Resmi Eklentiler", st_bestiary: "Yaratıklar", st_classes: "Sınıflar", st_abilities: "Yetenekler", st_buildings: "Yapılar", st_items: "Eşyalar", st_recipes: "Tarifler", st_compat: "Entegrasyonlar",
-    addons_title: "Tüm 14 Resmi Eklenti", open_page: "Makaleyi aç", live_defs: "XML Verileri",
+    addons_title: "Tüm 15 Resmi Eklenti", open_page: "Makaleyi aç", live_defs: "XML Verileri",
     col_type: "Tür", col_name: "Ad / DefName", col_desc: "Açıklama (XML)",
     meta_pkg: "Package ID", meta_cs: "C# dosyası", meta_defs: "Defs",
     no_defs: "Yalnızca C# / Harmony eklentisi.",
@@ -250,7 +250,7 @@ window.RWOM_UI = {
     calc_wild_yes: "EVET — 6sa ≥50% Vahşi Eter", calc_wild_no: "Hayır",
     calc_app_anima: "+10% verim", calc_app_wild: "+35% hız (aşırı yük riski)", calc_app_necro: "140% Krematoryum", calc_app_void: "Aşındırıcı / yakıt", calc_app_pure: "1.0× temel",
     toc_title: "Bu sayfada", synced_at: "v1.7/Defs çıkarma zamanı:", data_sources: "Veri kaynakları (kod ve XML)",
-    g_core: "Ekosistem", g_systems: "Temel Mekanikler", g_addons: "14 Eklenti", g_classes: "Sınıflar", g_world: "Dünya ve Gruplar", g_docs: "Büyüler ve Eşyalar"
+    g_core: "Ekosistem", g_systems: "Temel Mekanikler", g_addons: "15 Eklenti", g_classes: "Sınıflar", g_world: "Dünya ve Gruplar", g_docs: "Büyüler ve Eşyalar"
   },
   uk: {
     nav_home: "Головна", nav_items: "Предмети", nav_addons: "Адони", nav_bestiary: "Бестіарій", nav_classes: "Класи", nav_world: "Світ", nav_calc: "Калькулятор", nav_systems: "Механіки",
@@ -262,10 +262,10 @@ window.RWOM_UI = {
     k_All: "Усі", k_Building: "Будівлі", k_Weapon: "Зброя", k_Apparel: "Одяг і броня", k_Consumable: "Витратні", k_Material: "Матеріали", k_Artifact: "Самоцвіти й артефакти", k_Scroll: "Сувої й томи", k_Prosthetic: "Протези", k_Plant: "Рослини", k_Creature: "Істоти", k_Item: "Предмети", k_RecipeDef: "Рецепти", k_ResearchProjectDef: "Дослідження", k_HediffDef: "Стани",
     search_btn: "Пошук…", search_ph: "Пошук сторінок, адонів, defName, істот…", search_empty: "Нічого не знайдено.",
     hero_title: "A RimWorld of Magic: Aetheric — Вікі",
-    hero_sub: "Єдина база знань, автоматично синхронізована з v1.7 Defs основного мода, Core, Integrations і всіх 14 адонів.",
-    btn_addons: "Усі 14 адонів", btn_bestiary: "Бестіарій (50)", btn_calc: "Калькулятор ефіру",
+    hero_sub: "Єдина база знань, автоматично синхронізована з v1.7 Defs основного мода, Core, Integrations і всіх 15 адонів.",
+    btn_addons: "Усі 15 адонів", btn_bestiary: "Бестіарій (50)", btn_calc: "Калькулятор ефіру",
     st_addons: "Адони", st_bestiary: "Істоти бестіарію", st_classes: "Класи", st_abilities: "Здібності", st_buildings: "Будівлі", st_items: "Предмети", st_recipes: "Рецепти", st_compat: "Інтеграції",
-    addons_title: "Усі 14 офіційних адонів RWoM: Aetheric", open_page: "Відкрити статтю", live_defs: "Витягнуто з XML",
+    addons_title: "Усі 15 офіційних адонів RWoM: Aetheric", open_page: "Відкрити статтю", live_defs: "Витягнуто з XML",
     col_type: "Тип", col_name: "Назва / DefName", col_desc: "Опис (XML)",
     meta_pkg: "Package ID", meta_cs: "Файлів C#", meta_defs: "Defs",
     no_defs: "Чистий C# / Harmony-адон (без окремих XML Defs).",
@@ -280,6 +280,6 @@ window.RWOM_UI = {
     calc_wild_yes: "ТАК — ≥50% дикого ефіру 6 год може викликати зараження", calc_wild_no: "Ні",
     calc_app_anima: "+10% ККД / менше витрат", calc_app_wild: "+35% швидкість (ризик перевантаження)", calc_app_necro: "140% швидкість крематорію", calc_app_void: "Їдка / паливо Розлому", calc_app_pure: "1.0× база",
     toc_title: "Зміст", synced_at: "Автовивантаження з v1.7/Defs:", data_sources: "Джерела даних (код і XML)",
-    g_core: "Екосистема", g_systems: "Механіки ядра", g_addons: "Усі 14 адонів", g_classes: "Класи", g_world: "Світ і фракції", g_docs: "Заклинання та інше"
+    g_core: "Екосистема", g_systems: "Механіки ядра", g_addons: "Усі 15 адонів", g_classes: "Класи", g_world: "Світ і фракції", g_docs: "Заклинання та інше"
   }
 };

@@ -330,9 +330,9 @@
       // Home: clean compact section directory
       html = hdr(t("g_core"))
         + `<a href="#/${state.lang}/home" class="active">${esc(t("nav_home"))}</a>`
-        + `<a href="#/${state.lang}/page/RWoM/Systems/Aether_Flow">${esc(t("nav_systems"))} (13)</a>`
+        + `<a href="#/${state.lang}/page/RWoM/Systems/Aether_Flow">${esc(t("nav_systems"))} (${state.pagesMeta.filter((p) => p.section === "Systems").length})</a>`
         + `<a href="#/${state.lang}/items">${esc(t("nav_items"))} (${Object.keys(state.itemsDb || {}).length})</a>`
-        + `<a href="#/${state.lang}/addons">${esc(t("nav_addons"))} (14)</a>`
+        + `<a href="#/${state.lang}/addons">${esc(t("nav_addons"))} (${(state.ecosystem?.addons || []).length})</a>`
         + `<a href="#/${state.lang}/bestiary">${esc(t("nav_bestiary"))} (50)</a>`
         + `<a href="#/${state.lang}/page/RWoM/Classes/Classes_Index">${esc(t("nav_classes"))} (43)</a>`
         + `<a href="#/${state.lang}/page/RWoM/World_and_Factions/Factions_and_Enemies">${esc(t("nav_world"))}</a>`
