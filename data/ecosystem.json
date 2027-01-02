@@ -11071,7 +11071,7 @@
       "about": {
         "name": "RWoM: Xenotype & Race Support",
         "packageId": "huginn.rwom.racesupport",
-        "version": "1.7.0.3",
+        "version": "1.7.0.4",
         "supportedVersions": [
           "1.7"
         ],
@@ -11102,7 +11102,7 @@
           "Kure.AROM",
           "local.fantasyce.combinedtest"
         ],
-        "workshopId": ""
+        "workshopId": "3861877811"
       },
       "counts": {
         "ThingDef": 0,
