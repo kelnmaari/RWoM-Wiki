@@ -4,7 +4,7 @@
     "about": {
       "name": "A RimWorld of Magic: Aetheric",
       "packageId": "Torann.ARimworldOfMagic",
-      "version": "1.7.2.143",
+      "version": "1.7.2.144",
       "supportedVersions": [
         "1.6",
         "1.7"
@@ -5387,7 +5387,7 @@
       "about": {
         "name": "RWoM: Aether Storage",
         "packageId": "huginn.rwom.aetherstorage",
-        "version": "1.7.2.3",
+        "version": "1.7.2.5",
         "supportedVersions": [
           "1.7"
         ],
@@ -6195,7 +6195,7 @@
       "about": {
         "name": "RWoM: Aetheric Bestiary",
         "packageId": "huginn.rwom.aethericbestiary",
-        "version": "1.7.2.2",
+        "version": "1.7.2.3",
         "supportedVersions": [
           "1.7"
         ],
